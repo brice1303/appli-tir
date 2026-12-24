@@ -1,10 +1,17 @@
 {
  "adresse": "https://brice1303.github.io/appli-tir/",
+ "version": "0.2.2",
  "reglage": "Source de GitHub Pages réglée sur « GitHub Actions » le 24 décembre 2026, dans un navigateur où le propriétaire du dépôt s'est connecté lui-même",
- "execution": 51542751370,
- "commit": "e7cc9dd",
- "etapes": {"tests": "success", "publication": "success"},
- "publie_le": "2026-12-24 08:12:42 UTC",
- "execution_precedente": {"id": 51534869807, "commit": "589ee26", "tests": "success", "publication": "failure", "raison": "GitHub Pages n'était pas encore activé"},
- "second_navigateur": "Dans un second navigateur (Chrome hébergé, hors atelier), à la même adresse : cible simulée ouverte, référence prise, 3 tirs comptés, analyse en 15 ms par image"
+ "execution": 51552016821,
+ "commit": "b019ff6",
+ "etapes": {
+  "tests": "success",
+  "publication": "success"
+ },
+ "publie_le": "2026-12-24 09:09:29 UTC",
+ "historique": [
+  "Exécution n° 51534869807, envoi 589ee26, version 0.2.1 : tests réussis, publication échouée (GitHub Pages n'était pas encore activé).",
+  "Exécution n° 51542751370, envoi e7cc9dd, version 0.2.1 : tests et publication réussis le 2026-12-24 à 08:12:42 UTC ; 61 essais du navigateur réussis sur 61 à l'adresse réelle (`essais/rapport-0.2.1-en-ligne.json`)."
+ ],
+ "second_navigateur": "Dans un second navigateur (Chrome 159 hébergé, hors atelier), qui avait ouvert la 0.2.1 à 08:22 UTC et laissé une série de 8 tirs en cours : à la réouverture de la même adresse, le diagnostic affiche « Version 0.2.2 », « Utilisable hors ligne : oui », et l'accueil propose de reprendre la série de 8 tirs. La mise à jour depuis une version déjà ouverte s'est donc faite sans perte"
 }

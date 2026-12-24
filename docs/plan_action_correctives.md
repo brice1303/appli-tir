@@ -1,4 +1,4 @@
-# Plan d'action correctives, versions 0.2.0 et 0.2.1
+# Plan d'action correctives, versions 0.2.0 à 0.2.2
 
 Ouvert le 23 décembre 2026 sur les cinq dettes déclarées à la livraison de la version 0.2.0. Mis à jour le 24 décembre 2026.
 
@@ -14,7 +14,10 @@ Règle suivie : ce qui peut être fait tout de suite est fait tout de suite. Une
 | MD1c | iPhone réel non testé | Dérouler `docs/essai-terrain.md` au stand | Utilisateur | Différer | DIFFÉRÉ |
 | MD2 | Contre-essai indépendant interrompu | Relancer un testeur indépendant sur la version 0.2.0 | Claude | Exécuter maintenant | FAIT |
 | MD5 | Constats du contre-essai (4 nouveaux défauts, 4 restes) | Corriger, ajouter les essais, tout relancer : version 0.2.1 | Claude | Exécuter maintenant | FAIT |
-| MD6 | Corrections de la 0.2.1 non vues par un testeur indépendant | Contre-essai indépendant de la version publiée | Claude | Différer | DIFFÉRÉ |
+| MD6 | Corrections de la 0.2.1 non vues par un testeur indépendant | Contre-essai indépendant de la version publiée | Claude | Exécuter maintenant | FAIT |
+| MD7 | Constats du contre-essai de la 0.2.1 (4 défauts mineurs, 1 remarque) | Corriger, ajouter les essais, tout relancer, publier : version 0.2.2 | Claude | Exécuter maintenant | FAIT |
+| MD8 | Remarque du contre-essai : réglette de zone en partie masquée en 320 × 568 | Revoir le cadrage sur petit écran | Claude, après une information de l'utilisateur | Différer | DIFFÉRÉ |
+| MD9 | Corrections de la 0.2.2 non vues par un testeur indépendant | Contre-essai indépendant, groupé avec la prochaine version | Claude | Différer | DIFFÉRÉ |
 | MD3 | Aperçu vérifié en fenêtre large seulement | Vérifier l'aperçu au format téléphone | Claude | Exécuter maintenant | FAIT |
 | MD4 | Détail des essais non repris dans le compte rendu | Aucune | — | Ne pas traiter | N/A |
 
@@ -78,9 +81,55 @@ Version 0.2.1, du 24 décembre 2026. Détail dans `essais/journal-corrections.js
 
 Après ces corrections, tout a été relancé : 61 essais réussis sur 61 dans le navigateur, 56 tests réussis sur 56 pour le code pur, banc du détecteur refait. Preuve : `docs/preuve-de-test-0.2.1.md`.
 
-### MD6, DIFFÉRÉ
+### MD6, FAIT
 
-Justification : les corrections D44 à D50 ne sont vérifiées que par la suite de l'auteur. Un nouveau contre-essai indépendant a plus de valeur sur la version en ligne, à son adresse réelle : il attend MD1b. Acteur : Claude, dès la mise en ligne.
+Contre-essai du 24 décembre 2026, de 08:23 à 08:34 UTC, par un troisième testeur indépendant, sur la version 0.2.1 à son adresse réelle, avec ses propres scripts. Il n'a ni lu ni lancé la suite de l'auteur. Rapport signé : `essais/rapport-testeur-0.2.1.md` ; scripts, relevés et 6 captures : `essais/contre-essai-0.2.1/`.
+
+| Point vérifié | Verdict du testeur |
+| --- | --- |
+| Corrections D44 à D50 | 7 confirmées sur 7 ; aucune partielle, aucune non corrigée, aucune non lancée |
+| Parcours complet à l'adresse réelle | 11 étapes réussies sur 11, dont deux ouvertures sans réseau |
+| Erreurs de console | aucune |
+| Défauts nouveaux | 0 bloquant, 0 gênant, 4 mineurs (N5 à N8), 2 remarques |
+
+Ce que le testeur n'a pas pu lancer : D44 avec une caméra qui s'ouvre (couvert depuis par l'essai F63), D48 sur une image de caméra non carrée, D49 sur des groupements serrés détectés (impacts posés à la main), et tout ce qui demande un iPhone.
+
+### MD7, FAIT
+
+Version 0.2.2, du 24 décembre 2026. Détail dans `essais/journal-corrections.json`, entrées D51 à D55.
+
+| Constat du contre-essai | Correction | Revérifié par |
+| --- | --- | --- |
+| N5, mineur : numéros coupés par le bord de l'image | D51 : les numéros restent dans l'image | Essai F61, tests « étiquettes : avec un cadre » |
+| N6, mineur : numéros empilés sur le tracé de la fiche | D52 : un point par impact, son numéro à côté, sans recouvrement | Essai F61, essais F11, F38 et F56 adaptés |
+| N7, mineur : mention de rangement collée à la note | D53 : la note est close par un point | Essai F60 |
+| N8, mineur : série rangée alors que la caméra ne s'ouvre pas | D54 : rangement après l'ouverture de la caméra | Essais F60 et F63 |
+| Remarque : « Effacer cette série » restait armé après « Reprendre » | D55 | Essai F64 |
+
+Contrôle négatif : lancés contre la 0.2.1 encore en ligne, les essais F60, F61 et F64 échouent sur ces défauts (numéro à −21,2 px du bord ; série rangée sans caméra ; bouton resté armé). F63 y réussit : c'est un ajout de couverture, pas un défaut.
+
+Après ces corrections, tout a été relancé, puis la version a été publiée et réessayée à son adresse réelle :
+
+| Série d'essais | Résultat |
+| --- | --- |
+| Navigateur, copie locale | 63 réussis sur 63 |
+| Code pur | 59 réussis sur 59 |
+| Banc du détecteur | refait ; limites connues inchangées |
+| GitHub, exécution n° 51552016821, envoi `b019ff6` | tests : réussi ; publication : réussi, à 09:09:29 UTC |
+| Navigateur, adresse réelle https://brice1303.github.io/appli-tir/, le 2026-12-24 09:17:12 UTC | 63 réussis sur 63 (`essais/rapport-0.2.2-en-ligne.json`) |
+| Mise à jour d'un navigateur qui avait déjà ouvert la 0.2.1 | « Version 0.2.2 » au diagnostic, série de 8 tirs en cours toujours proposée à la reprise |
+
+Preuve : `docs/preuve-de-test-0.2.2.md`.
+
+### MD8, DIFFÉRÉ
+
+Constat du testeur : en 320 × 568, au cadrage, la réglette « Taille de la zone » est en partie sous le bouton principal ; il faut faire défiler pour l'atteindre. Rien n'est inaccessible.
+
+Justification : cette taille d'écran est celle des plus petits iPhone. Le réglage à retenir dépend du téléphone réellement utilisé, que l'atelier ne connaît pas. Acteur : Claude, dès que l'utilisateur a indiqué son modèle d'iPhone ou envoyé le diagnostic de l'étape T3. Inscrit aux limites connues en attendant.
+
+### MD9, DIFFÉRÉ
+
+Justification : les corrections D51 à D55 sont cinq retouches mineures, vérifiées par la suite de l'auteur et par un contrôle négatif. Un quatrième passage de testeur coûte autant que le précédent (149 299 jetons et 13 min 50 s mesurés) pour un gain faible ; il sera groupé avec les corrections qui sortiront de l'essai sur iPhone. Acteur : Claude, à la prochaine version.
 
 ### MD3, FAIT
 

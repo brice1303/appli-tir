@@ -13,6 +13,7 @@ Essais du 2026-12-24 09:05:00 UTC. Navigateur : Chromium 158.0.8127.107 piloté 
 | Série d'essais | Réussis | Total |
 | --- | --- | --- |
 | Fonctions de l'appli dans le navigateur, copie locale | 63 | 63 |
+| Les mêmes essais, sur la version publiée (https://brice1303.github.io/appli-tir/) | 63 | 63 |
 | Code pur : détecteur, mesures, stockage | 59 | 59 |
 | Défauts trouvés puis corrigés et revérifiés (dont 5 dans cette version) | 55 | 55 |
 | dont essais ajoutés pour vérifier une correction | 35 | 35 |
@@ -86,6 +87,34 @@ Essais du 2026-12-24 09:05:00 UTC. Navigateur : Chromium 158.0.8127.107 piloté 
 | F64 | Reprise après un effacement commencé | Toucher « Effacer cette série » puis « Reprendre » reprend la série, et le bouton d'effacement ne reste pas armé | « Effacer cette série » touché (« Confirmer : effacer cette série »), puis « Reprendre » : série de 2 tirs reprise, bouton revenu à « Effacer cette série », rien d'effacé 6,5 s plus tard | réussi | valeurs lues |
 
 Film d'une série complète, de l'accueil à la fiche de résultat : `essais/captures/serie-complete.mp4`.
+
+## Version publiée
+
+Source de GitHub Pages réglée sur « GitHub Actions » le 24 décembre 2026, dans un navigateur où le propriétaire du dépôt s'est connecté lui-même. Sur GitHub, l'exécution n° 51552016821 du flux « Tests et publication » (envoi b019ff6, version 0.2.2) a réussi ses deux étapes : tests, puis publication, terminée le 2026-12-24 09:09:29 UTC.
+
+Publications précédentes :
+
+- Exécution n° 51534869807, envoi 589ee26, version 0.2.1 : tests réussis, publication échouée (GitHub Pages n'était pas encore activé).
+- Exécution n° 51542751370, envoi e7cc9dd, version 0.2.1 : tests et publication réussis le 2026-12-24 à 08:12:42 UTC ; 61 essais du navigateur réussis sur 61 à l'adresse réelle (`essais/rapport-0.2.1-en-ligne.json`).
+
+Les 63 essais du navigateur ont ensuite été relancés contre l'adresse réelle, https://brice1303.github.io/appli-tir/, le 2026-12-24 09:17:12 UTC : 63 réussis sur 63. Résultat brut : `essais/rapport-0.2.2-en-ligne.json`. Captures : `essais/captures/en-ligne-0.2.2/`.
+
+Ce que seule la version publiée pouvait montrer :
+
+| N° | Fonction | Obtenu à l'adresse réelle | Résultat |
+| --- | --- | --- | --- |
+| F01 | Ouverture de l'appli | titre « Appli Tir », onglets ['Tir', 'Séries', 'Réglages'], 0 erreur console | réussi |
+| F24 | Utilisation hors ligne | cache ['appli-tir-0.2.2'] avec 14 fichiers ; réseau coupé : rechargement, série de 2 tirs détectée et enregistrée | réussi |
+| F27 | Installation sur l'écran d'accueil : fichiers | manifeste « Appli Tir », affichage standalone, icônes ['180x180', '192x192', '512x512'], icône Apple icons/icone-180.png | réussi |
+| F28 | Caméra en direct (flux vidéo d'essai présenté comme caméra) | flux caméra 640×480 reçu par getUserMedia, 4 tirs sur 4, écart maximal 1.0 px, analyse 5 ms par image, caméra libérée à l'arrêt | réussi |
+| F52 | Appli affichée dans un cadre qui bloque la caméra | dans un cadre sans droit de caméra : « Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. Cette page est affichée dans un cadre qui bloque la caméra : ouvre l'appli à son adresse https, directement dans le navigateur. Tu peux essayer l'appli sur une cible simulée en attendant. » ; la cible simulée y fonctionne | réussi |
+| F55 | Mise à jour de l'appli hors ligne | cache « appli-tir-0.1.0 » présent avant l'ouverture ; après installation : ['appli-tir-0.2.2'], appli servie en version 0.2.2 | réussi |
+
+Pour F52, la page-cadre qui bloque la caméra est un outil d'essai, absent du site publié : l'essai la fournit lui-même à la même adresse ; l'appli affichée dans le cadre est bien celle en ligne.
+
+Dans un second navigateur (Chrome 159 hébergé, hors atelier), qui avait ouvert la 0.2.1 à 08:22 UTC et laissé une série de 8 tirs en cours : à la réouverture de la même adresse, le diagnostic affiche « Version 0.2.2 », « Utilisable hors ligne : oui », et l'accueil propose de reprendre la série de 8 tirs. La mise à jour depuis une version déjà ouverte s'est donc faite sans perte.
+
+Limite : ces essais tournent dans Chromium, avec une vidéo d'essai à la place de la caméra. Ils ne disent rien de Safari sur iPhone.
 
 ## Tests du code pur
 
@@ -367,4 +396,3 @@ L'appli est aussi enregistrée comme aperçu privé dans Claude, pour l'essayer 
 - Lecteur d'écran réel et texte agrandi.
 - Maintien de l'écran allumé pendant la série.
 - Rotation du téléphone en cours de série.
-- Version publiée : pas encore essayée à son adresse réelle.
