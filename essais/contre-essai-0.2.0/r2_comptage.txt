@@ -1,0 +1,10 @@
+D1 {"requete": "tirs=12&intervalle=500&graine=3", "comptes": 12, "verite": 12, "manques": 0, "en_trop": 0, "journal": []}
+D1 {"requete": "tirs=12&intervalle=500&graine=3", "comptes": 12, "verite": 12, "manques": 0, "en_trop": 0, "journal": []}
+D1 {"requete": "tirs=12&intervalle=500&graine=3", "comptes": 12, "verite": 12, "manques": 0, "en_trop": 0, "journal": []}
+D1 {"requete": "tirs=12&intervalle=500&graine=3", "comptes": 12, "verite": 12, "manques": 0, "en_trop": 0, "journal": []}
+D1 {"requete": "tirs=12&intervalle=500&graine=3", "comptes": 12, "verite": 12, "manques": 0, "en_trop": 0, "journal": []}
+D1 {"requete": "tirs=10&intervalle=150&graine=5", "comptes": 9, "verite": 10, "manques": 1, "en_trop": 0, "journal": []}
+S3 True [[(301.85, 264.44), (278.99, 220.88), (321.25, 263.17)], [(301.85, 264.44), (278.99, 220.88), (321.25, 263.17)], [(301.85, 264.44), (278.99, 220.88), (321.25, 263.17)], [(301.85, 264.44), (278.99, 220.88), (321.25, 263.17)], [(301.85, 264.44), (278.99, 220.88), (321.25, 263.17)]]
+D2 graine 3 {"comptes": 30, "verite": 30, "manques": 0, "en_trop": 0, "journal": [], "puces": 30, "bouton_retrait": "Retirer le tir n° 15", "puce_pressee": "true", "apres_retrait": {"n": 29, "tir15_encore_la": false, "message": "Tir n° 15 retiré. Les suivants sont renumérotés.", "derniere_puce": "29", "bouton": "Annuler le dernier"}, "4s5_apres_retrait": {"n": 29, "trou_recompte": false}, "fiche_tirs": "29"}
+D2 graine 1 {"comptes": 30, "verite": 30, "manques": 0, "en_trop": 0, "journal": []}
+D2 graine 7 {"comptes": 30, "verite": 30, "manques": 0, "en_trop": 0, "journal": []}

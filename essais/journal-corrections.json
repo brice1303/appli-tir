@@ -1,0 +1,432 @@
+[
+ {
+  "id": "D01",
+  "defaut": "Un même trou était compté deux ou trois fois, et des tirs étaient manqués (banc : 42 détectés sur 50, 17 fausses détections en conditions normales).",
+  "cause": "Le fond d'éclairage était estimé sur une fenêtre à peine plus large qu'un trou : chaque trou créait un halo autour de lui.",
+  "trouve_par": "Banc d'essai du détecteur",
+  "correction": "Fond estimé sur une fenêtre de 32 px de rayon, bien plus large qu'un trou.",
+  "reverifie_par": "Banc d'essai, tests « détection »",
+  "version": "0.1.0",
+  "testeur": ""
+ },
+ {
+  "id": "D02",
+  "defaut": "Des centaines de fausses taches le long des anneaux de la cible rendaient la plupart des images inexploitables, et l'analyse d'une image pouvait prendre plusieurs secondes.",
+  "cause": "Un trait fin n'a pas la même profondeur d'une image à l'autre selon sa position par rapport aux pixels ; la réunion des taches avait un coût qui explosait avec leur nombre.",
+  "trouve_par": "Banc d'essai du détecteur (chronométrage par étape)",
+  "correction": "Un pixel n'est retenu que s'il sort de la plage des valeurs voisines de la référence, élargie d'une part du contraste local ; réunion des taches en une passe ; au-delà de 60 taches l'image est jugée instable.",
+  "reverifie_par": "Banc d'essai : 0 image instable hors perturbation, 7 à 17 ms par image",
+  "version": "0.1.0",
+  "testeur": ""
+ },
+ {
+  "id": "D03",
+  "defaut": "Un trou à cheval sur un anneau était coupé en deux et compté deux fois.",
+  "cause": "La tolérance sur les traits masquait la partie du trou posée sur le trait.",
+  "trouve_par": "Banc d'essai, scénario « fort tremblement »",
+  "correction": "Rattachement des pixels voisins nettement différents de la référence (pontage), et réunion des morceaux proches.",
+  "reverifie_par": "Tests « détection », scénarios tremblement et trous qui se touchent",
+  "version": "0.1.0",
+  "testeur": ""
+ },
+ {
+  "id": "D04",
+  "defaut": "Une mouche traversant la cible pouvait laisser une fausse détection à l'endroit où elle disparaissait.",
+  "cause": "Le lissage dans le temps laissait une trace qui s'effaçait sur quatre images, assez pour être confirmée.",
+  "trouve_par": "Banc d'essai complet, scénario « mouche », tirage n° 4",
+  "correction": "Une tache n'est comptée que si elle garde au moins 60 % de son contraste maximal : un trou le garde, une trace s'efface.",
+  "reverifie_par": "Test « perturbation : mouche » sur les tirages 1 et 4",
+  "version": "0.1.0",
+  "testeur": ""
+ },
+ {
+  "id": "D05",
+  "defaut": "Le bouton principal (« Prendre la référence », « Terminer la série ») se retrouvait sous les onglets, hors de l'écran, quand la fiche était longue.",
+  "cause": "Bouton placé en fin de fiche, sans ancrage.",
+  "trouve_par": "Première capture d'écran au format iPhone",
+  "correction": "Bouton principal ancré au-dessus des onglets.",
+  "reverifie_par": "Essai F25 (trois tailles d'écran), essai F30",
+  "version": "0.1.0",
+  "testeur": ""
+ },
+ {
+  "id": "D06",
+  "defaut": "Pendant 2,6 s après la prise de référence, le message « Référence prise » recouvrait le bouton « Terminer la série » : le toucher n'arrivait pas au bouton.",
+  "cause": "Message affiché en bas d'écran, au même endroit que le bouton.",
+  "trouve_par": "Essai F21 (série sans tir), qui comptait un tir de trop à cause de l'attente",
+  "correction": "Message déplacé en haut de l'écran et rendu transparent aux touchers.",
+  "reverifie_par": "Essai F29, créé pour ce défaut",
+  "version": "0.1.0",
+  "testeur": ""
+ },
+ {
+  "id": "D07",
+  "defaut": "Avec une image plus haute que large (téléphone debout), l'image aurait été déformée dès qu'elle dépassait la hauteur autorisée.",
+  "cause": "Largeur imposée à 100 % avec une hauteur plafonnée : les proportions n'étaient plus respectées.",
+  "trouve_par": "Relecture de la mise en page après les captures",
+  "correction": "Cadre dimensionné par la plus petite des deux contraintes, proportions toujours exactes.",
+  "reverifie_par": "Essai F30, créé pour ce défaut",
+  "version": "0.1.0",
+  "testeur": ""
+ },
+ {
+  "id": "D08",
+  "version": "0.2.0",
+  "testeur": "1",
+  "defaut": "À 2 tirs par seconde, des tirs n'étaient pas comptés (10 ou 11 sur 12).",
+  "cause": "Pendant 1,2 s après un impact, toute tache voisine lui était rattachée comme « morceau tardif » : un vrai second trou proche disparaissait.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Rattachement limité à 0,4 s et aux taches nettement plus petites que l'impact voisin (60 % de son aire au plus).",
+  "reverifie_par": "Tests « tir rapide » (10 tirages), banc « Deux tirs par seconde », essai F33"
+ },
+ {
+  "id": "D09",
+  "version": "0.2.0",
+  "testeur": "2",
+  "defaut": "Un impact était parfois compté en trop, sur le trait d'un anneau, au bord d'un trou déjà compté (9 fois sur 906 tirs simulés).",
+  "cause": "Le bord d'un trou qui coupe un trait ne retombe pas au même pixel d'une image à l'autre : il reste une petite tache stable, prise pour un tir.",
+  "trouve_par": "Testeur indépendant, puis mesure sur 60 séries simulées",
+  "correction": "Une tache de moins de 25 % de l'aire d'un impact voisin, à son contact, est un reste de bord : elle entre dans la référence sans être comptée. Compteur « Restes de bord écartés » au diagnostic.",
+  "reverifie_par": "Test « reste de bord » (7 tirages qui échouaient), banc « Longue série », essai F33 ; mesure refaite : 0 en trop sur 906"
+ },
+ {
+  "id": "D10",
+  "version": "0.2.0",
+  "testeur": "2",
+  "defaut": "Un impact compté à tort ne pouvait être retiré que s'il était le dernier.",
+  "cause": "Seule l'annulation du dernier impact existait.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Toucher un numéro de la bande choisit ce tir ; le bouton devient « Retirer le tir n° N ». Les suivants sont renumérotés.",
+  "reverifie_par": "Essai F31"
+ },
+ {
+  "id": "D11",
+  "version": "0.2.0",
+  "testeur": "3",
+  "defaut": "Téléphone couché, l'image de la cible mesurait 60 × 60 px.",
+  "cause": "La hauteur de l'image était calculée pour un écran debout.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Mise en page à deux colonnes en paysage : image sur toute la hauteur à gauche, fiche à droite.",
+  "reverifie_par": "Essai F34 (image de 326 px, toucher précis, boutons visibles)"
+ },
+ {
+  "id": "D12",
+  "version": "0.2.0",
+  "testeur": "4",
+  "defaut": "La consigne de pointage recouvrait le haut de l'image : impossible d'y pointer.",
+  "cause": "La consigne était posée par-dessus l'image.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Consigne placée sous l'image ; elle prend la place de la ligne d'état pendant le pointage.",
+  "reverifie_par": "Essai F35 (impact posé à 5 px du bord haut, message affiché ou non), essai F25"
+ },
+ {
+  "id": "D13",
+  "version": "0.2.0",
+  "testeur": "5",
+  "defaut": "Les notes tapées après l'enregistrement étaient perdues.",
+  "cause": "Le bouton restait figé sur « Série enregistrée ».",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Toute modification des notes rouvre l'enregistrement (« Enregistrer les changements »), sans créer de doublon.",
+  "reverifie_par": "Essai F36"
+ },
+ {
+  "id": "D14",
+  "version": "0.2.0",
+  "testeur": "6",
+  "defaut": "Recharger la page en pleine série effaçait tout, sans avertissement.",
+  "cause": "La série en cours n'existait qu'en mémoire.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "La série en cours est gardée à chaque impact ; au retour, l'accueil propose de la reprendre ou de l'effacer. Le geste « tirer vers le bas pour rafraîchir » est désactivé.",
+  "reverifie_par": "Essai F37, test « brouillon ». Le geste de rafraîchissement n'est pas vérifiable sans téléphone."
+ },
+ {
+  "id": "D15",
+  "version": "0.2.0",
+  "testeur": "7",
+  "defaut": "Un double appui sur « Supprimer la série » supprimait sans vraie confirmation.",
+  "cause": "Le bouton de confirmation apparaissait sous le doigt.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Un second appui à moins de 0,7 s du premier est ignoré. Même règle pour toutes les confirmations.",
+  "reverifie_par": "Essais F32 et F17"
+ },
+ {
+  "id": "D16",
+  "version": "0.2.0",
+  "testeur": "8",
+  "defaut": "Une distance d'échelle énorme figeait l'appli à l'affichage de la fiche.",
+  "cause": "Aucune borne sur la saisie ; le tracé dessinait un anneau par pas, jusqu'à des centaines de milliers.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Distance bornée à 2000 mm, échelle bornée de 0,005 à 20 mm par pixel, message clair ; tracé limité à huit anneaux quelle que soit l'étendue.",
+  "reverifie_par": "Essai F38 (fiche en 0,13 s à 19 mm/px), test « échelle : une distance absurde »"
+ },
+ {
+  "id": "D17",
+  "version": "0.2.0",
+  "testeur": "9",
+  "defaut": "Sur un petit écran (320 × 568), les outils passaient sous le bouton principal.",
+  "cause": "La fiche était plus haute que la place laissée par l'image.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Fiche raccourcie en série (repères lus sur les boutons, ligne d'état unique), hauteur de l'image calculée pour que tout tienne.",
+  "reverifie_par": "Essai F25 sur quatre tailles d'écran, consigne affichée ou non"
+ },
+ {
+  "id": "D18",
+  "version": "0.2.0",
+  "testeur": "10",
+  "defaut": "Un double appui sur « Nouvelle série, même cible » terminait aussitôt la nouvelle série.",
+  "cause": "« Terminer la série » apparaissait sous le doigt.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "La nouvelle série commence par une prise de référence d'une seconde, bouton principal inactif.",
+  "reverifie_par": "Essai F49 (trois appuis au même endroit, deux tailles d'écran)"
+ },
+ {
+  "id": "D19",
+  "version": "0.2.0",
+  "testeur": "11",
+  "defaut": "Le formulaire d'échelle restait ouvert après « Arrêter », et sa validation affichait une erreur technique en anglais.",
+  "cause": "Le formulaire n'était pas refermé aux changements d'écran.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Formulaire refermé et repères effacés à chaque changement de cible ; message en clair si les repères manquent.",
+  "reverifie_par": "Essai F39"
+ },
+ {
+  "id": "D20",
+  "version": "0.2.0",
+  "testeur": "12",
+  "defaut": "« 12,5 » devenait 125 quand le navigateur n'est pas en français.",
+  "cause": "Les champs de type nombre laissent le navigateur interpréter la virgule.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Champs de texte à clavier numérique, lus par l'appli : virgule et point acceptés partout.",
+  "reverifie_par": "Essais F38 et F40 avec un navigateur en anglais, test « saisie »"
+ },
+ {
+  "id": "D21",
+  "version": "0.2.0",
+  "testeur": "13",
+  "defaut": "Des réglages hors bornes étaient enregistrés ; un champ vidé affichait « Réglages enregistrés » ; une distance à deux décimales était refusée.",
+  "cause": "Les bornes n'étaient vérifiées que par le navigateur.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Bornes vérifiées par l'appli : valeur refusée avec un message, ancienne valeur rétablie, rien d'enregistré. Champ vidé signalé.",
+  "reverifie_par": "Essai F40, essai F38 (62,25 accepté)"
+ },
+ {
+  "id": "D22",
+  "version": "0.2.0",
+  "testeur": "14",
+  "defaut": "Le texte « Copier pour le coach » ne donnait ni l'écart au centre ni la correction, et utilisait le point décimal.",
+  "cause": "Le texte était construit à part de la fiche.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Écart au centre et correction ajoutés ; même phrase et même écriture des nombres que la fiche.",
+  "reverifie_par": "Essais F41 et F15, test « texte pour le coach »"
+ },
+ {
+  "id": "D23",
+  "version": "0.2.0",
+  "testeur": "15",
+  "defaut": "Les trous apparus pendant l'affichage de la fiche étaient comptés dans la série suivante.",
+  "cause": "La nouvelle série reprenait l'ancienne référence.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "« Nouvelle série, même cible » reprend une référence : tout ce qui est déjà sur la cible est ignoré.",
+  "reverifie_par": "Essais F42 et F19"
+ },
+ {
+  "id": "D24",
+  "version": "0.2.0",
+  "testeur": "16",
+  "defaut": "Une série non enregistrée était abandonnée sans avertissement.",
+  "cause": "Aucune confirmation à la sortie de la fiche ni à « Arrêter ».",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Confirmation demandée quand des tirs seraient perdus ; sortie directe si la série est enregistrée ou vide.",
+  "reverifie_par": "Essai F43"
+ },
+ {
+  "id": "D25",
+  "version": "0.2.0",
+  "testeur": "17",
+  "defaut": "Une entrée illisible dans le stockage vidait l'onglet Séries et bloquait l'enregistrement.",
+  "cause": "La liste était lue sans contrôle.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Entrées illisibles écartées à la lecture ; réglages illisibles remplacés par les valeurs par défaut.",
+  "reverifie_par": "Essai F44, tests « stockage abîmé » et « réglages illisibles »"
+ },
+ {
+  "id": "D26",
+  "version": "0.2.0",
+  "testeur": "18",
+  "defaut": "Avec la caméra, « Changer de cible » gardait l'échelle et le centre de l'ancienne cible.",
+  "cause": "Seule la cible simulée remettait ces repères à zéro.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Échelle et centre effacés dans les deux cas, avec un message.",
+  "reverifie_par": "Essai F45 (caméra d'essai)"
+ },
+ {
+  "id": "D27",
+  "version": "0.2.0",
+  "testeur": "19",
+  "defaut": "Message d'erreur caméra en anglais brut (« Not supported »).",
+  "cause": "Le texte du navigateur était recopié dans le message.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Message en français avec la marche à suivre ; le détail technique part au diagnostic.",
+  "reverifie_par": "Essai F46"
+ },
+ {
+  "id": "D28",
+  "version": "0.2.0",
+  "testeur": "20",
+  "defaut": "Trois zones de texte sans étiquette pour les lecteurs d'écran.",
+  "cause": "Étiquettes oubliées.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Étiquettes ajoutées.",
+  "reverifie_par": "Essai F47"
+ },
+ {
+  "id": "D29",
+  "version": "0.2.0",
+  "testeur": "21",
+  "defaut": "Contraste insuffisant du blanc sur rose (3,5 pour 1).",
+  "cause": "Couleur du texte.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Chiffres noirs sur rose (6,0 pour 1) dans la bande, sur l'image et sur le tracé.",
+  "reverifie_par": "Essai F47 (contraste mesuré)"
+ },
+ {
+  "id": "D30",
+  "version": "0.2.0",
+  "testeur": "22",
+  "defaut": "Sans toucher l'écran, impossible de pointer sur l'image ; focus perdu après chaque étape ; compteur non annoncé.",
+  "cause": "L'image ne prenait pas le focus.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Pointage au clavier (flèches, Entrée), focus placé après chaque étape, compteur annoncé.",
+  "reverifie_par": "Essai F47"
+ },
+ {
+  "id": "D31",
+  "version": "0.2.0",
+  "testeur": "23",
+  "defaut": "Le détail d'une série s'ouvrait hors de l'écran quand la liste était défilée.",
+  "cause": "La page gardait sa position de défilement.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Le détail s'ouvre en haut de page ; les notes y sont affichées.",
+  "reverifie_par": "Essai F48"
+ },
+ {
+  "id": "D32",
+  "version": "0.2.0",
+  "testeur": "24",
+  "defaut": "Un appui juste après un glissement rapide du cadre était perdu.",
+  "cause": "Le navigateur prenait le glissement pour un défilement et avalait l'appui suivant.",
+  "trouve_par": "Testeur indépendant (appuis de synthèse), reproduit ensuite",
+  "correction": "Le glissement sur l'image n'est plus traité comme un défilement.",
+  "reverifie_par": "Essai F50 (référence lancée en 65 ms). À confirmer au doigt sur le téléphone."
+ },
+ {
+  "id": "D33",
+  "version": "0.2.0",
+  "testeur": "25",
+  "defaut": "Petits défauts : aide passant sous le bouton principal, échelle affichée « 0,06 » pour 0,0625, notes illisibles dans le détail.",
+  "cause": "Divers.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Fiche raccourcie, échelle à trois décimales sous 0,1 mm, notes affichées. Les cercles se recouvrent encore sur un groupement serré (repères réduits, non résolu).",
+  "reverifie_par": "Essais F25, F38, F48"
+ },
+ {
+  "id": "D34",
+  "version": "0.2.0",
+  "testeur": "soupçon 3",
+  "defaut": "La même graine ne donnait pas les mêmes tirs simulés d'un essai à l'autre.",
+  "cause": "Le même générateur servait au bruit de chaque image et à la position des tirs.",
+  "trouve_par": "Testeur indépendant (lecture du code)",
+  "correction": "Générateur séparé pour les tirs.",
+  "reverifie_par": "Essai F54, test « cible simulée »"
+ },
+ {
+  "id": "D35",
+  "version": "0.2.0",
+  "testeur": "soupçon 6",
+  "defaut": "Après le second repère d'échelle, le champ de distance perdait le focus.",
+  "cause": "Le pointage se faisait à l'appui, avant la fin du geste, qui reprenait le focus.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Pointage à la fin du geste : le champ garde le focus et le clavier s'ouvre.",
+  "reverifie_par": "Essai F38 (focus contrôlé)"
+ },
+ {
+  "id": "D36",
+  "version": "0.2.0",
+  "testeur": "soupçon 7",
+  "defaut": "Stockage plein : les séries déjà enregistrées n'étaient plus visibles.",
+  "cause": "Un stockage plein était traité comme un stockage interdit.",
+  "trouve_par": "Testeur indépendant",
+  "correction": "Lecture conservée quand seul l'enregistrement échoue ; diagnostic « oui, mais plein ».",
+  "reverifie_par": "Essai F51, test « stockage plein »"
+ },
+ {
+  "id": "D37",
+  "version": "0.2.0",
+  "testeur": "",
+  "defaut": "Sur la fiche de résultat, l'alerte d'un enregistrement raté restait invisible.",
+  "cause": "Le bandeau d'alerte appartenait à l'écran de tir, masqué pendant la fiche.",
+  "trouve_par": "Essai F51, pendant cette campagne",
+  "correction": "Bandeau d'alerte commun à tous les écrans.",
+  "reverifie_par": "Essai F51"
+ },
+ {
+  "id": "D38",
+  "version": "0.2.0",
+  "testeur": "",
+  "defaut": "À partir de dix tirs, la bande ne suivait plus le dernier tir.",
+  "cause": "Le compteur, en passant à deux chiffres, rétrécissait la bande avant la mesure du défilement.",
+  "trouve_par": "Essai F33, pendant cette campagne",
+  "correction": "Mesure faite avant la mise à jour du compteur.",
+  "reverifie_par": "Essai F33 (dernier tir visible à 30 tirs)"
+ },
+ {
+  "id": "D39",
+  "version": "0.2.0",
+  "testeur": "",
+  "defaut": "La commande `npm test` échouait sur Node 22, donc aussi l'intégration continue prévue.",
+  "cause": "Un dossier était passé à `node --test` au lieu des fichiers.",
+  "trouve_par": "Relance complète des tests",
+  "correction": "Fichiers de test nommés dans la commande.",
+  "reverifie_par": "`npm test` relancé : voir le tableau des tests du code pur"
+ },
+ {
+  "id": "D40",
+  "version": "0.2.0",
+  "testeur": "",
+  "defaut": "Dans un aperçu qui affiche l'appli dans un cadre, la caméra est refusée sans explication ; la lecture de `navigator.serviceWorker` pouvait y lever une exception.",
+  "cause": "Cas non prévu.",
+  "trouve_par": "Revue du code avant publication",
+  "correction": "Message dédié (« ouvre l'appli à son adresse https ») et accès protégés.",
+  "reverifie_par": "Essai F52"
+ },
+ {
+  "id": "D41",
+  "version": "0.2.0",
+  "testeur": "",
+  "defaut": "Sur de petits trous (1 mm par pixel), un reste de bord était encore compté comme un tir (banc : 1 en trop sur 40).",
+  "cause": "La règle de D09 comparait la tache à un quart de l'aire du trou voisin : sur un petit trou, le reste de bord pèse davantage.",
+  "trouve_par": "Banc d'essai relancé après D09",
+  "correction": "Plafond en pixels ajouté pour les petits trous (12 px², sans dépasser la moitié du trou voisin).",
+  "reverifie_par": "Tests « reste de bord sur de petits trous » et « trous minuscules voisins », banc relancé en entier"
+ },
+ {
+  "id": "D42",
+  "version": "0.2.0",
+  "testeur": "",
+  "defaut": "Sur un petit écran (320 × 568), le champ de distance de l'échelle était recouvert par le bouton principal.",
+  "cause": "Le bouton principal reste collé en bas de l'écran, par-dessus la fiche qui défile.",
+  "trouve_par": "Sorties brutes du contre-essai du testeur (interrompu)",
+  "correction": "Le bouton principal s'efface pendant la saisie de l'échelle ; le formulaire s'arrête au-dessus de la barre d'onglets.",
+  "reverifie_par": "Essai F58 (champ et bouton réellement touchables, deux tailles d'écran)"
+ },
+ {
+  "id": "D43",
+  "version": "0.2.0",
+  "testeur": "",
+  "defaut": "Au clavier, le focus retombait sur la page après la prise de référence et après l'enregistrement.",
+  "cause": "Un bouton qui se désactive perd le focus.",
+  "trouve_par": "Sorties brutes du contre-essai du testeur (interrompu)",
+  "correction": "Focus replacé sur le bouton principal après la référence, sur « Copier pour le coach » après l'enregistrement.",
+  "reverifie_par": "Essai F47"
+ }
+]

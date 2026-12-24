@@ -1,0 +1,148 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  echelleDepuisPoints, centreGroupement, dispersionMax, rayonMoyen, mmParClic, bilanSerie,
+  impactsEnMm, texteSerie, MM_PAR_MOA_A_100M, lireNombre, ecrireNombre, phraseCorrection,
+  ECHELLE_MIN, ECHELLE_MAX, DISTANCE_REPERES_MAX,
+} from '../../js/vision/mesures.js';
+
+const proche = (a, b, tol = 1e-6) => assert.ok(Math.abs(a - b) <= tol, `${a} attendu proche de ${b}`);
+
+test('échelle : 200 px pour 100 mm donnent 0,5 mm par pixel', () => {
+  proche(echelleDepuisPoints({ x: 10, y: 10 }, { x: 210, y: 10 }, 100), 0.5);
+  proche(echelleDepuisPoints({ x: 0, y: 0 }, { x: 30, y: 40 }, 25), 0.5);
+});
+
+test('échelle : points confondus ou distance nulle refusés', () => {
+  assert.throws(() => echelleDepuisPoints({ x: 5, y: 5 }, { x: 5, y: 5 }, 10));
+  assert.throws(() => echelleDepuisPoints({ x: 0, y: 0 }, { x: 10, y: 0 }, 0));
+});
+
+test('groupement : centre, dispersion maximale, rayon moyen', () => {
+  const carre = [{ x: 0, y: 0 }, { x: 10, y: 0 }, { x: 10, y: 10 }, { x: 0, y: 10 }];
+  assert.deepEqual(centreGroupement(carre), { x: 5, y: 5 });
+  proche(dispersionMax(carre), Math.hypot(10, 10));
+  proche(rayonMoyen(carre), Math.hypot(5, 5));
+  assert.equal(centreGroupement([]), null);
+  assert.equal(dispersionMax([{ x: 1, y: 1 }]), 0);
+});
+
+test('clic : un quart de MOA vaut 7,27 mm à 100 m et 1,82 mm à 25 m', () => {
+  proche(MM_PAR_MOA_A_100M, 100000 * Math.tan(Math.PI / 180 / 60), 1e-3);
+  proche(mmParClic(0.25, 'moa', 100), 7.2722, 1e-3);
+  proche(mmParClic(0.25, 'moa', 25), 1.81805, 1e-3);
+});
+
+test('clic : 0,1 MRAD vaut 10 mm à 100 m', () => {
+  proche(mmParClic(0.1, 'mrad', 100), 10);
+  assert.equal(mmParClic(0, 'moa', 25), null);
+  assert.equal(mmParClic(0.25, 'moa', 0), null);
+});
+
+test('bilan : groupement à droite et en bas, correction vers la gauche et vers le haut', () => {
+  // Centre de la cible en (100, 100). Groupement centré en (120, 110) px, à 0,5 mm/px : 10 mm à droite, 5 mm en bas.
+  const impacts = [{ x: 118, y: 108 }, { x: 122, y: 108 }, { x: 122, y: 112 }, { x: 118, y: 112 }];
+  const b = bilanSerie(impacts, { mmParPixel: 0.5, centreCible: { x: 100, y: 100 }, clic: { valeur: 0.25, unite: 'moa' }, distanceM: 25 });
+  assert.equal(b.tirs, 4);
+  assert.equal(b.unite, 'mm');
+  proche(b.droite, 10);
+  proche(b.haut, -5);
+  proche(b.dispersionMax, Math.hypot(4, 4) * 0.5);
+  assert.equal(b.correction.horizontal.sens, 'gauche');
+  assert.equal(b.correction.horizontal.clics, Math.round(10 / 1.81805)); // 6 clics
+  assert.equal(b.correction.vertical.sens, 'haut');
+  assert.equal(b.correction.vertical.clics, Math.round(5 / 1.81805)); // 3 clics
+});
+
+test('bilan : groupement à gauche et en haut, correction vers la droite et vers le bas', () => {
+  const b = bilanSerie([{ x: 80, y: 90 }, { x: 80, y: 90 }], { mmParPixel: 1, centreCible: { x: 100, y: 100 }, clic: { valeur: 0.1, unite: 'mrad' }, distanceM: 100 });
+  proche(b.droite, -20);
+  proche(b.haut, 10);
+  assert.deepEqual(b.correction.horizontal, { clics: 2, sens: 'droite' });
+  assert.deepEqual(b.correction.vertical, { clics: 1, sens: 'bas' });
+});
+
+test('bilan : sans échelle les valeurs restent en pixels, sans centre il n\'y a pas de correction', () => {
+  const b = bilanSerie([{ x: 0, y: 0 }, { x: 3, y: 4 }], {});
+  assert.equal(b.unite, 'px');
+  proche(b.dispersionMax, 5);
+  assert.equal(b.echelleConnue, false);
+  assert.equal(b.centreConnu, false);
+  assert.equal(b.correction, undefined);
+});
+
+test('bilan : série vide', () => {
+  const b = bilanSerie([], { mmParPixel: 0.5 });
+  assert.equal(b.tirs, 0);
+  assert.equal(b.dispersionMax, undefined);
+});
+
+test('bilan : groupement centré, aucune correction demandée', () => {
+  const b = bilanSerie([{ x: 100.5, y: 100 }], { mmParPixel: 0.5, centreCible: { x: 100, y: 100 }, clic: { valeur: 0.25, unite: 'moa' }, distanceM: 25 });
+  assert.deepEqual(b.correction.horizontal, { clics: 0, sens: null });
+  assert.deepEqual(b.correction.vertical, { clics: 0, sens: null });
+});
+
+test('impacts en millimètres : x vers la droite, y vers le haut', () => {
+  const mm = impactsEnMm([{ x: 110, y: 90, manuel: true }], 0.5, { x: 100, y: 100 });
+  assert.deepEqual(mm, [{ ordre: 1, x: 5, y: 5, manuel: true }]);
+  assert.equal(impactsEnMm([{ x: 1, y: 1 }], null, { x: 0, y: 0 }), null);
+});
+
+test('texte pour le coach : contient les mesures et signale ce qui manque', () => {
+  const serie = {
+    date: '2026-12-22T10:00:00.000Z',
+    reglages: { arme: 'CZ 457', calibre: '.22 LR', distanceM: 25, clicValeur: 0.25, clicUnite: 'moa' },
+    mmParPixel: 0.5, centreCible: { x: 100, y: 100 },
+    impacts: [{ x: 118, y: 108 }, { x: 122, y: 112, manuel: true }],
+    notes: 'vent de droite',
+  };
+  const t = texteSerie(serie);
+  assert.match(t, /CZ 457, \.22 LR, 25 m/);
+  assert.match(t, /Tirs : 2/);
+  assert.match(t, /Dispersion maximale : 2,8 mm/);
+  assert.match(t, /Écart au centre : 11,2 mm/);
+  assert.match(t, /10,0 mm à droite, 5,0 mm en bas/);
+  assert.match(t, /Correction de lunette : 6 clics vers la gauche, 3 clics vers le haut\. Un clic vaut 1,82 mm à 25 m\./);
+  assert.match(t, /1:\(9,0 ; −4,0\) 2:\(11,0 ; −6,0\)\*/);
+  assert.doesNotMatch(t, /\d\.\d/, 'aucun point décimal dans le texte');
+  assert.match(t, /impact ajouté à la main/);
+  assert.match(t, /vent de droite/);
+  const sans = texteSerie({ impacts: [{ x: 0, y: 0 }], reglages: {} });
+  assert.match(sans, /Échelle non étalonnée/);
+  assert.match(sans, /Centre de la cible non pointé/);
+});
+
+// --- Ajouts de la version 0.2.0 ---
+
+test('saisie : la virgule et le point sont compris, le reste est refusé', () => {
+  assert.equal(lireNombre('12,5'), 12.5);
+  assert.equal(lireNombre('12.5'), 12.5);
+  assert.equal(lireNombre(' 0,25 '), 0.25);
+  assert.equal(lireNombre('62,25'), 62.25);
+  assert.equal(lireNombre('100'), 100);
+  for (const refus of ['', 'abc', '12,5,3', '1e3', '12 mm', '--5', null, undefined]) assert.ok(Number.isNaN(lireNombre(refus)), `« ${refus} » devrait être refusé`);
+});
+
+test('écriture : virgule décimale et nombre de décimales fixe', () => {
+  assert.equal(ecrireNombre(61.55), '61,6');
+  assert.equal(ecrireNombre(5, 2), '5,00');
+  assert.equal(ecrireNombre(-3.24), '−3,2');
+  assert.equal(ecrireNombre(0.0625, 3), '0,063');
+});
+
+test('échelle : une distance absurde ou des repères absents sont refusés', () => {
+  const a = { x: 0, y: 0 }, b = { x: 200, y: 0 };
+  assert.throws(() => echelleDepuisPoints(a, b, 999999999999), /trop grande/);
+  assert.throws(() => echelleDepuisPoints(a, b, DISTANCE_REPERES_MAX + 1), /trop grande/);
+  assert.throws(() => echelleDepuisPoints(a, { x: 10, y: 0 }, 1000), /impossible/);
+  assert.throws(() => echelleDepuisPoints(a, { x: 2000, y: 0 }, 1), /impossible/);
+  assert.throws(() => echelleDepuisPoints(undefined, undefined, 50), /deux repères/);
+  assert.ok(ECHELLE_MIN < echelleDepuisPoints(a, b, 62.25) && echelleDepuisPoints(a, b, 62.25) < ECHELLE_MAX);
+});
+
+test('correction : même phrase pour la fiche et le texte, y compris sans correction à faire', () => {
+  const b = bilanSerie([{ x: 100, y: 100 }, { x: 101, y: 100 }], { mmParPixel: 0.5, centreCible: { x: 100, y: 100 }, clic: { valeur: 0.25, unite: 'moa' }, distanceM: 25 });
+  assert.match(phraseCorrection(b.correction, 25), /Pas de correction : le groupement est centré à moins d'un demi-clic \(1,82 mm par clic\)\./);
+  assert.equal(phraseCorrection(null, 25), null);
+});

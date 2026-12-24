@@ -1,0 +1,263 @@
+{
+ "version": "0.1.0",
+ "date": "2026-12-22 07:55:25 UTC",
+ "navigateur": "Chromium (Playwright), format iPhone 390×844, écran tactile",
+ "total": 28,
+ "reussis": 25,
+ "echoues": 3,
+ "film": null,
+ "essais": [
+  {
+   "id": "F01",
+   "fonction": "Ouverture de l'appli",
+   "attendu": "La page se charge sans erreur, avec ses trois onglets et ses deux boutons de départ",
+   "obtenu": "titre « Appli Tir », onglets ['Tir', 'Séries', 'Réglages'], 0 erreur console",
+   "statut": "réussi",
+   "preuve": "essais/captures/F01_accueil.png",
+   "duree_s": 0.5
+  },
+  {
+   "id": "F02",
+   "fonction": "Cible simulée",
+   "attendu": "La cible simulée s'affiche et l'appli passe au cadrage",
+   "obtenu": "image 480×480 px, niveaux de gris de 26 à 220",
+   "statut": "réussi",
+   "preuve": "essais/captures/F02_cible_simulee.png",
+   "duree_s": 0.8
+  },
+  {
+   "id": "F03",
+   "fonction": "Zone surveillée : taille et déplacement",
+   "attendu": "Le curseur change la taille, le doigt déplace le cadre, le cadre reste dans l'image",
+   "obtenu": "taille 50 % -> {'x': 120, 'y': 120, 'c': 240}, glissé -> {'x': 180, 'y': 170, 'c': 240}, poussé hors image -> {'x': 240, 'y': 240, 'c': 240}",
+   "statut": "réussi",
+   "preuve": "essais/captures/F03_zone.png",
+   "duree_s": 0.5
+  },
+  {
+   "id": "F04",
+   "fonction": "Prise de référence",
+   "attendu": "La référence se construit sur 8 images, puis la série démarre",
+   "obtenu": "« Référence en cours : 0 image sur 8. Ne touche pas le téléphone. » puis série ouverte, compteur à 0",
+   "statut": "réussi",
+   "preuve": "essais/captures/F04_reference.png",
+   "duree_s": 1.5
+  },
+  {
+   "id": "F05",
+   "fonction": "Détection des impacts en direct",
+   "attendu": "Chaque tir simulé est compté une fois, au bon endroit, dans l'ordre",
+   "obtenu": "6 tirs sur 6, écart maximal 1.1 px soit 0.6 mm, ordre respecté",
+   "statut": "réussi",
+   "preuve": "essais/captures/F05_detection.png",
+   "duree_s": 13.1
+  },
+  {
+   "id": "F06",
+   "fonction": "Annuler le dernier impact",
+   "attendu": "Le dernier impact est retiré et n'est pas recompté",
+   "obtenu": "3 impacts -> 2 après annulation, toujours 2 trois secondes plus tard ; bouton inactif à 0",
+   "statut": "réussi",
+   "preuve": "essais/captures/F06_annuler.png",
+   "duree_s": 11.4
+  },
+  {
+   "id": "F07",
+   "fonction": "Ajouter un impact à la main",
+   "attendu": "Un toucher sur l'image ajoute un impact marqué comme manuel",
+   "obtenu": "consigne « Touche l'endroit de l'impact à ajouter. », impact posé en (100, 380) pour (100, 380) visé",
+   "statut": "réussi",
+   "preuve": "essais/captures/F07_ajout_manuel.png",
+   "duree_s": 1.5
+  },
+  {
+   "id": "F08",
+   "fonction": "Étalonnage de l'échelle",
+   "attendu": "Deux repères et une distance réelle donnent les millimètres par pixel",
+   "obtenu": "« Touche le premier repère sur l'image. » puis « Touche le second repère. » ; 200 px pour 100 mm -> 1 px = 0.500 mm",
+   "statut": "réussi",
+   "preuve": "essais/captures/F08_echelle.png",
+   "duree_s": 0.6
+  },
+  {
+   "id": "F09",
+   "fonction": "Échelle : saisie refusée et abandon",
+   "attendu": "Une distance nulle est refusée, l'abandon efface les repères",
+   "obtenu": "distance 0 refusée (« Il faut deux points distincts et une distance réelle positive. »), abandon efface les repères, repères confondus refusés",
+   "statut": "réussi",
+   "preuve": null,
+   "duree_s": 0.6
+  },
+  {
+   "id": "F10",
+   "fonction": "Pointage du centre de la cible",
+   "attendu": "Un toucher fixe le centre de la cible",
+   "obtenu": "centre posé en (240, 240) pour (240, 240) visé",
+   "statut": "réussi",
+   "preuve": "essais/captures/F10_centre.png",
+   "duree_s": 0.4
+  },
+  {
+   "id": "F11",
+   "fonction": "Fiche de résultat",
+   "attendu": "Tirs, dispersion, rayon moyen et écart au centre affichés correspondent au calcul indépendant et à la vérité terrain",
+   "obtenu": "affiché : dispersion 43,5 mm, rayon 17,9 mm, écart 24,2 mm ; vérité terrain : 43.7 / 18.0 / 23.9 mm",
+   "statut": "réussi",
+   "preuve": "essais/captures/F11_resultat.png",
+   "duree_s": 16.5
+  },
+  {
+   "id": "F12",
+   "fonction": "Correction en clics",
+   "attendu": "Le sens et le nombre de clics correspondent à l'écart mesuré et au réglage de la lunette",
+   "obtenu": "groupement +10.2 mm en x, -8.6 mm en y -> « Correction de lunette : 6 clics vers la gauche, 5 clics vers le haut. Un clic vaut 1,82 mm à 25 m. »",
+   "statut": "réussi",
+   "preuve": null,
+   "duree_s": 16.1
+  },
+  {
+   "id": "F13",
+   "fonction": "Enregistrer une série",
+   "attendu": "La série est enregistrée sur le téléphone et apparaît dans l'onglet Séries",
+   "obtenu": "1 série en stockage (3 impacts, notes gardées) ; liste : « 22/12/2026 07:53 — .22 LR, 25 m — 3 tirs, dispersion 80,8 px »",
+   "statut": "réussi",
+   "preuve": "essais/captures/F13_series.png",
+   "duree_s": 6.7
+  },
+  {
+   "id": "F14",
+   "fonction": "Les séries survivent à la fermeture",
+   "attendu": "Après rechargement de la page, la série est toujours là, avec les mêmes chiffres",
+   "obtenu": "mêmes chiffres avant et après rechargement : {'Tirs': '3', 'Dispersion maximale': '81,4 px', 'Rayon moyen': '33,2 px'}",
+   "statut": "réussi",
+   "preuve": "essais/captures/F14_detail_apres_rechargement.png",
+   "duree_s": 7.0
+  },
+  {
+   "id": "F15",
+   "fonction": "Copier pour le coach",
+   "attendu": "Le texte copié contient les mesures de la série",
+   "obtenu": "presse-papiers : Série de tir du 22/12/2026 / .22 LR, 25 m / Tirs : 6 / Dispersion maximale : 54.9 mm / Rayon moyen : 22.6 mm",
+   "statut": "réussi",
+   "preuve": null,
+   "duree_s": 16.5
+  },
+  {
+   "id": "F16",
+   "fonction": "Copie refusée par le navigateur",
+   "attendu": "Si la copie automatique échoue, le texte est affiché et sélectionné",
+   "obtenu": "playwright._impl._errors.Error: Page.evaluate: Error: refus\n    at navigator.clipboard.writeText (eval at evaluate (:311:30), <anonymous>:1:54)\n    at UtilityScript.evaluate (<anonymous>:318:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+   "statut": "échoué",
+   "preuve": null,
+   "duree_s": 0.2
+  },
+  {
+   "id": "F17",
+   "fonction": "Supprimer une série",
+   "attendu": "La suppression demande une confirmation, puis retire la série du téléphone",
+   "obtenu": "premier appui : « Confirmer la suppression définitive », série encore là ; second appui : stockage vide",
+   "statut": "réussi",
+   "preuve": "essais/captures/F17_suppression.png",
+   "duree_s": 8.2
+  },
+  {
+   "id": "F18",
+   "fonction": "Réglages",
+   "attendu": "Arme, calibre, distance et clic sont enregistrés, gardés après rechargement et repris dans les séries",
+   "obtenu": "par défaut « Un clic déplace l'impact de 1,82 mm à 25 m. » ; après saisie « Un clic déplace l'impact de 10,00 mm à 100 m. » ; relus après rechargement ['CZ 457', '9 mm', '100', '0.1', 'mrad'] ; repris dans la série",
+   "statut": "réussi",
+   "preuve": "essais/captures/F18_reglages.png",
+   "duree_s": 5.0
+  },
+  {
+   "id": "F19",
+   "fonction": "Nouvelle série sur la même cible",
+   "attendu": "Le compteur repart de zéro, les anciens trous ne sont pas recomptés, les nouveaux tirs le sont",
+   "obtenu": "2e série : 3 nouveaux tirs comptés, les 3 anciens trous ignorés (6 trous sur la cible)",
+   "statut": "réussi",
+   "preuve": "essais/captures/F19_meme_cible.png",
+   "duree_s": 15.8
+  },
+  {
+   "id": "F20",
+   "fonction": "Changer de cible et arrêter",
+   "attendu": "« Changer de cible » ramène au cadrage, « Arrêter » ramène à l'accueil",
+   "obtenu": "cadrage après « Changer de cible », accueil après « Arrêter », source fermée",
+   "statut": "réussi",
+   "preuve": null,
+   "duree_s": 4.6
+  },
+  {
+   "id": "F21",
+   "fonction": "Série sans aucun tir",
+   "attendu": "Terminer sans impact donne une fiche claire, sans erreur",
+   "obtenu": "Tirs\n1\nDispersion maximale\n0,0 px\nRayon moyen\n0,0 px\nanneaux tous les 1 px\n1\n\nCentre de la cible non pointé : l'écart au centre et la correction ne sont pas calculés.\n\nÉchelle non étalonnée : les valeurs sont en pixels. Étalonne l'échelle pour les obtenir en millimètres.\n\nMoins de trois tirs : ces mesures ne disent presque rien du réglage ni du tireur. / []",
+   "statut": "échoué",
+   "preuve": null,
+   "duree_s": 4.4
+  },
+  {
+   "id": "F22",
+   "fonction": "Caméra : chaque panne a son message",
+   "attendu": "Refus, caméra absente, caméra occupée, navigateur sans caméra : message clair et repli proposé",
+   "obtenu": "playwright._impl._errors.Error: Page.evaluate: NotAllowedError: essai",
+   "statut": "échoué",
+   "preuve": null,
+   "duree_s": 0.2
+  },
+  {
+   "id": "F23",
+   "fonction": "Diagnostic",
+   "attendu": "Le diagnostic liste la version, l'image reçue, l'échelle et le navigateur, et se copie",
+   "obtenu": "15 lignes, dont version 0.1.0, image 480 × 480 px, analyse 17 ms par image ; copie vérifiée",
+   "statut": "réussi",
+   "preuve": "essais/captures/F23_diagnostic.png",
+   "duree_s": 2.7
+  },
+  {
+   "id": "F24",
+   "fonction": "Utilisation hors ligne",
+   "attendu": "Après une première visite, l'appli se recharge et fonctionne réseau coupé",
+   "obtenu": "cache ['appli-tir-0.1.0'] avec 14 fichiers ; réseau coupé : rechargement, série de 2 tirs détectée et enregistrée",
+   "statut": "réussi",
+   "preuve": "essais/captures/F24_hors_ligne.png",
+   "duree_s": 5.6
+  },
+  {
+   "id": "F25",
+   "fonction": "Mise en page sur petits et grands téléphones",
+   "attendu": "Aucun défilement horizontal, boutons d'au moins 44 px, action principale visible",
+   "obtenu": "six écrans contrôlés sur 320×568, 390×844, 430×932 : aucun débord, aucun bouton sous 44 px",
+   "statut": "réussi",
+   "preuve": "essais/captures/F25_petit_telephone_320.png",
+   "duree_s": 15.8
+  },
+  {
+   "id": "F26",
+   "fonction": "Stockage bloqué par le navigateur",
+   "attendu": "Si le navigateur refuse le stockage, l'appli le dit et ne plante pas",
+   "obtenu": "message « Série gardée jusqu'à la fermeture : ce navigateur bloque le stockage. », série visible pendant la session, 0 erreur console",
+   "statut": "réussi",
+   "preuve": null,
+   "duree_s": 4.6
+  },
+  {
+   "id": "F27",
+   "fonction": "Installation sur l'écran d'accueil : fichiers",
+   "attendu": "Le manifeste est valide et toutes ses icônes existent",
+   "obtenu": "manifeste « Appli Tir », affichage standalone, icônes ['180x180', '192x192', '512x512'], icône Apple icons/icone-180.png",
+   "statut": "réussi",
+   "preuve": null,
+   "duree_s": 0.2
+  },
+  {
+   "id": "F28",
+   "fonction": "Caméra en direct (flux vidéo d'essai présenté comme caméra)",
+   "attendu": "La caméra s'ouvre par getUserMedia, l'image arrive, les tirs filmés sont comptés au bon endroit",
+   "obtenu": "flux caméra 640×480 reçu par getUserMedia, 4 tirs sur 4, écart maximal 0.9 px, analyse 7 ms par image, caméra libérée à l'arrêt",
+   "statut": "réussi",
+   "preuve": "essais/captures/F28_camera_detection.png",
+   "duree_s": 21.4
+  }
+ ]
+}

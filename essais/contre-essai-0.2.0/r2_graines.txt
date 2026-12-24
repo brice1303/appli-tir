@@ -1,0 +1,8 @@
+{"graine": 2, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}
+{"graine": 4, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}
+{"graine": 5, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}
+{"graine": 6, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}
+{"graine": 8, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}
+{"graine": 9, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}
+{"graine": 10, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}
+{"graine": 11, "comptes": 12, "verite": 12, "manques": [], "en_trop": [], "journal": []}

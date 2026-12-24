@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""Rassemble les résultats d'essais en un seul document de preuve : docs/preuve-de-test-<version>.md
+
+Entrées : essais/rapport-<version>.json (navigateur), sortie de `node --test` (code pur),
+essais/resultats.md (banc du détecteur), essais/journal-corrections.json, essais/rapport-testeur-<version>.md.
+Usage : python3 essais/ecrire_preuve.py
+"""
+import json, re, subprocess, sys
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parents[1]
+VERSION = json.loads((RACINE / 'package.json').read_text())['version']
+
+
+def tests_node():
+    fichiers = sorted(str(f.relative_to(RACINE)) for f in (RACINE / 'essais' / 'node').glob('*.test.mjs'))
+    r = subprocess.run(['node', '--test', '--test-reporter=tap', *fichiers], cwd=RACINE, capture_output=True, text=True)
+    lignes = [l for l in r.stdout.splitlines() if re.match(r'^(ok|not ok) \d+ - ', l)]
+    tests = [(l.startswith('ok'), re.sub(r'^(ok|not ok) \d+ - ', '', l)) for l in lignes]
+    return tests, r.returncode
+
+
+def cellule(texte):
+    return str(texte).replace('|', '/').replace('\n', ' ').strip()
+
+
+def main():
+    rapport = json.loads((RACINE / 'essais' / f'rapport-{VERSION}.json').read_text())
+    journal = json.loads((RACINE / 'essais' / 'journal-corrections.json').read_text())
+    banc = (RACINE / 'essais' / 'resultats.md').read_text()
+    tableau_banc = '\n'.join(l for l in banc.splitlines() if l.startswith('|'))
+    tests, code = tests_node()
+    chromium = subprocess.run([sys.executable, '-c', 'from playwright.sync_api import sync_playwright as s\nwith s() as p:\n b=p.chromium.launch(); print(b.version); b.close()'], capture_output=True, text=True).stdout.strip()
+    node = subprocess.run(['node', '-v'], capture_output=True, text=True).stdout.strip()
+    ok_node = sum(1 for t in tests if t[0])
+    o = []
+    o.append(f'# Preuve de test, version {VERSION}')
+    o.append('')
+    o.append(f'Essais du {rapport["date"]}. Navigateur : Chromium {chromium} piloté par Playwright, au format iPhone (390 × 844, écran tactile). Node {node}.')
+    o.append('')
+    o.append('## Ce que cette preuve couvre, et ce qu\'elle ne couvre pas')
+    o.append('')
+    o.append('- **Couvert** : chaque fonction de l\'appli, exécutée pour de vrai dans un navigateur, avec un contrôle chiffré du résultat. La caméra est testée par son vrai chemin (`getUserMedia`), le navigateur présentant une vidéo d\'essai comme caméra.')
+    o.append('- **Non couvert** : Safari sur iPhone, la vraie caméra, la vraie optique, de vrais trous. Chromium est le seul navigateur installé dans l\'atelier ; ces points sont dans `docs/essai-terrain.md` et restent à tester au stand.')
+    o.append('- Les chiffres de détection viennent d\'une cible **simulée** dont la position exacte des tirs est connue.')
+    o.append('')
+    o.append('## Synthèse')
+    o.append('')
+    o.append('| Série d\'essais | Réussis | Total |')
+    o.append('| --- | --- | --- |')
+    o.append(f'| Fonctions de l\'appli dans le navigateur | {rapport["reussis"]} | {rapport["total"]} |')
+    o.append(f'| Code pur : détecteur, mesures, stockage | {ok_node} | {len(tests)} |')
+    o.append(f'| Défauts trouvés puis corrigés et revérifiés (dont {sum(1 for d in journal if d.get("version") == VERSION)} dans cette version) | {len(journal)} | {len(journal)} |')
+    nouveaux = [e for e in rapport['essais'] if int(e['id'][1:]) >= 31 or e['id'] == 'F29' or e['id'] == 'F30']
+    o.append(f'| dont essais ajoutés pour vérifier une correction | {sum(1 for e in nouveaux if e["statut"] == "réussi")} | {len(nouveaux)} |')
+    o.append('')
+    o.append('## Matrice des fonctions')
+    o.append('')
+    o.append('| N° | Fonction | Attendu | Obtenu | Résultat | Preuve |')
+    o.append('| --- | --- | --- | --- | --- | --- |')
+    for e in rapport['essais']:
+        preuve = f'`{e["preuve"]}`' if e['preuve'] else 'valeurs lues'
+        o.append(f'| {e["id"]} | {cellule(e["fonction"])} | {cellule(e["attendu"])} | {cellule(e["obtenu"])} | {e["statut"]} | {preuve} |')
+    if rapport.get('film'):
+        o.append('')
+        o.append(f'Film d\'une série complète, de l\'accueil à la fiche de résultat : `{rapport["film"]}`.')
+    o.append('')
+    o.append('## Tests du code pur')
+    o.append('')
+    o.append('| Test | Résultat |')
+    o.append('| --- | --- |')
+    for ok, nom in tests:
+        o.append(f'| {cellule(nom)} | {"réussi" if ok else "échoué"} |')
+    o.append('')
+    o.append('## Banc d\'essai du détecteur')
+    o.append('')
+    o.append('Cible simulée, cinq tirages aléatoires par scénario, vérité terrain connue.')
+    o.append('')
+    o.append(tableau_banc)
+    o.append('')
+    o.append('## Défauts trouvés et corrigés')
+    o.append('')
+    o.append('La colonne « Testeur » renvoie au numéro du défaut dans le rapport du testeur indépendant.')
+    o.append('')
+    o.append('| N° | Version | Testeur | Défaut | Cause | Trouvé par | Correction | Revérifié par |')
+    o.append('| --- | --- | --- | --- | --- | --- | --- | --- |')
+    for d in journal:
+        o.append(f'| {d["id"]} | {d.get("version", "")} | {d.get("testeur", "") or "—"} | {cellule(d["defaut"])} | {cellule(d["cause"])} | {cellule(d["trouve_par"])} | {cellule(d["correction"])} | {cellule(d["reverifie_par"])} |')
+    o.append('')
+    o.append('## Testeur indépendant')
+    o.append('')
+    o.append('Un agent qui n\'a pas écrit le code a cherché à casser la version 0.1.0 avec ses propres essais : 0 défaut bloquant, 9 gênants, 16 mineurs. Son rapport complet : `essais/rapport-testeur-0.1.0.md`.')
+    o.append('')
+    traites = {d['testeur']: d['id'] for d in journal if d.get('testeur')}
+    o.append('| Défaut du testeur | Suite donnée |')
+    o.append('| --- | --- |')
+    for n in range(1, 26):
+        ids = [d['id'] for d in journal if d.get('testeur') == str(n)]
+        o.append(f'| {n} | corrigé : {", ".join(ids)} |' if ids else f'| {n} | NON TRAITÉ |')
+    for n, texte in ((1, 'cause du défaut 1 : confirmée, corrigée par D08'), (2, 'cause du défaut 2 : c\'était le bord du trou sur le trait, pas la secousse ; corrigé par D09'),
+                     (3, 'confirmé, corrigé par D34'), (4, 'geste désactivé par D14 ; à vérifier sur le téléphone (T12)'),
+                     (5, 'couvert par D23 : la nouvelle série reprend une référence'), (6, 'confirmé, corrigé par D35'), (7, 'confirmé, corrigé par D36')):
+        o.append(f'| soupçon {n} | {texte} |')
+    o.append('')
+    o.append('Essais que le testeur n\'avait pas pu lancer, et ce qui les couvre maintenant :')
+    o.append('')
+    o.append('| Essai du testeur | Couvert par |')
+    o.append('| --- | --- |')
+    for a, b in (('B7, lisibilité de la fiche à 30 tirs', 'F33 (capture `essais/captures/F33_trente_tirs_fiche.png`)'),
+                 ('C14, marquage des impacts ajoutés à la main', 'F56'), ('C23, justesse dans une zone réduite et déplacée', 'F57'),
+                 ('C24, page en arrière-plan', 'non lancé : impossible sans téléphone'), ('E5, formulaire d\'échelle sur petit écran et en paysage', 'F58'),
+                 ('F6, lecteur d\'écran réel', 'non lancé : pas d\'outil'), ('G9, refus de la caméra', 'F22 et F52'),
+                 ('G10, zoom et choix de caméra', 'non lancé : la caméra d\'essai n\'en propose pas'), ('H5, mise à jour du cache', 'F55'), ('I7, stockage qui se remplit', 'F51')):
+        o.append(f'| {a} | {b} |')
+    revue = RACINE / 'essais' / f'rapport-testeur-{VERSION}.md'
+    if revue.exists():
+        o.append('')
+        o.append(f'Le même testeur a ensuite rejoué ses propres essais sur la version {VERSION} : voir `essais/rapport-testeur-{VERSION}.md`.')
+    interrompu = RACINE / 'essais' / f'contre-essai-{VERSION}' / 'LISEZ-MOI.md'
+    if interrompu.exists() and not revue.exists():
+        o.append('')
+        o.append("Contre-essai de la version 0.2.0 : le même testeur a rejoué ses propres scripts, mais il a été interrompu avant d'écrire son verdict (crédits d'usage épuisés). Il n'y a donc pas de rapport signé du testeur pour cette version. Ses sorties brutes et la lecture qui en est faite sont dans `essais/contre-essai-0.2.0/LISEZ-MOI.md` ; elles ont révélé deux défauts de plus, corrigés (D42 et D43).")
+    o.append('')
+    o.append('## Limites connues, non corrigées')
+    o.append('')
+    for l in ['Trou peu contrasté dans le visuel noir : peut ne pas être compté (banc : scénario « trous peu contrastés »).',
+              'Second tir dans le même trou, ou à moins de 1 mm du premier : invisible ou mal placé.',
+              'Deux trous qui se touchent, tirés à moins de 0,4 s d\'écart : peuvent être comptés comme un seul (banc : « Trois tirs par seconde »).',
+              'Groupement serré : les cercles et numéros se recouvrent sur l\'image.']:
+        o.append(f'- {l}')
+    o.append('')
+    o.append('## Non testé ici')
+    o.append('')
+    for l in ['Safari sur iPhone et appli installée sur l\'écran d\'accueil : seul Chromium est disponible dans l\'atelier.',
+              'Vraie caméra, vraie optique, vrais trous, lumière du stand.',
+              'Zoom et choix de la caméra : la caméra d\'essai de Chromium n\'en propose pas.',
+              'Geste « tirer vers le bas pour rafraîchir », fermeture puis réouverture de l\'appli, mise en arrière-plan, verrouillage de l\'écran.',
+              'Lecteur d\'écran réel et texte agrandi.',
+              'Maintien de l\'écran allumé pendant la série.',
+              'Rotation du téléphone en cours de série.',
+              'Publication GitHub Pages et intégration continue : le dépôt n\'existe pas encore.']:
+        o.append(f'- {l}')
+    o.append('')
+    sortie = RACINE / 'docs' / f'preuve-de-test-{VERSION}.md'
+    sortie.write_text('\n'.join(o))
+    print(f'{sortie.relative_to(RACINE)} écrit : navigateur {rapport["reussis"]}/{rapport["total"]}, code pur {ok_node}/{len(tests)}, {len(journal)} défauts corrigés')
+    sys.exit(0 if code == 0 and rapport['reussis'] == rapport['total'] else 1)
+
+
+if __name__ == '__main__':
+    main()

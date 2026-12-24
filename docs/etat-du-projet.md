@@ -1,0 +1,46 @@
+# État du projet
+
+Version 0.2.0, 23 décembre 2026.
+
+## Fait et testé
+
+Le parcours complet : caméra ou cible simulée, zone, référence, détection en direct, retrait d'un tir au choix, ajout manuel, échelle, centre, fiche de résultat avec correction en clics, enregistrement des séries, texte pour le coach, diagnostic, usage hors ligne, téléphone debout ou couché, reprise d'une série après un rechargement.
+
+La version 0.2.0 corrige les 25 défauts relevés par le testeur indépendant sur la version 0.1.0, plus 3 de ses soupçons et 7 défauts trouvés pendant la campagne (36 corrections en tout). Le contre-essai du testeur sur la 0.2.0 a été interrompu avant son verdict (voir `essais/contre-essai-0.2.0/LISEZ-MOI.md`). La preuve est dans `docs/preuve-de-test-0.2.0.md`.
+
+## Où l'essayer aujourd'hui
+
+Un aperçu privé de l'appli est enregistré dans Claude. Il marche avec la cible simulée seulement : l'aperçu bloque la caméra, et l'appli le dit dès l'accueil. La caméra en direct demande la version publiée en https.
+
+## Pas encore prouvé
+
+Tout ce qui dépend du vrai téléphone : caméra de l'iPhone dans Safari, optique, lumière, vrais trous. Le protocole est dans `docs/essai-terrain.md`. C'est la porte de la phase 1 du plan : tant qu'elle n'est pas passée, le reste n'avance pas.
+
+## Limites connues
+
+| Limite | Conséquence | Parade |
+| --- | --- | --- |
+| Trou peu contrasté dans le visuel noir | Peut ne pas être compté | Ajouter l'impact à la main |
+| Second tir dans le même trou, ou à moins de 1 mm | Invisible, ou mal placé | Ajouter l'impact à la main |
+| Deux trous qui se touchent, tirés à moins de 0,4 s d'écart | Peuvent être comptés comme un seul | Ajouter l'impact à la main |
+| Groupement serré | Les cercles et numéros se recouvrent sur l'image | Lire la bande de tirs et la fiche |
+| Lecteur d'écran, texte agrandi | Non essayés | Aucune pour l'instant |
+
+## Pas encore fait
+
+| Sujet | Pourquoi pas maintenant |
+| --- | --- |
+| Publication en https sur ton téléphone | Attend un dépôt GitHub public sous ton compte |
+| Inventaire des fonctions attendues, à partir d'une appli de référence | Attend les captures d'écran |
+| Coach IA dans l'appli | Attend la décision : accès payant à l'API, ou texte collé dans Claude (déjà possible avec « Copier pour le coach ») |
+| Réglage de la détection sur de vraies images | Attend les vidéos du stand |
+| Carnet de tir, statistiques par arme, munitions, mode IPSC, communauté | Après la phase 1 |
+| Version App Store | Demande un Mac et un compte Apple Developer |
+
+## Décisions en attente
+
+1. Dépôt GitHub public sous ton compte personnel, pour publier l'appli en https.
+2. Montage optique : comment le téléphone voit la cible.
+3. Coach IA : API payante ou texte collé dans Claude.
+4. Nom définitif de l'appli.
+5. Périmètre de la V1.

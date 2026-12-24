@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Appli Tir</title>
+<meta name="claude:search" content="Appli de tir sportif pour téléphone. Elle filme une cible papier, repère chaque nouvel impact en direct, mesure le groupement en millimètres et garde l'historique des séries. Écran sombre de visée avec une bande de tirs numérotés, puis une fiche de résultat. Aussi appelée compteur d'impacts ou carnet de tir.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Appli Tir">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icone-180.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="appli" data-phase="accueil">
+
+  <!-- Alerte : visible depuis tous les écrans, fiche de résultat comprise. -->
+  <div id="bandeau" class="bandeau" role="alert" hidden>
+    <p id="bandeau-texte"></p>
+    <button id="bandeau-fermer" type="button" class="lien">Fermer</button>
+  </div>
+
+  <main id="onglet-tir" class="onglet tir">
+    <div class="colonne-image">
+      <div id="viseur" class="viseur">
+        <div id="cadre" class="cadre">
+          <video id="video" playsinline muted></video>
+          <canvas id="demo" width="480" height="480" hidden></canvas>
+          <canvas id="calque" tabindex="0" aria-label="Image de la cible. Les impacts détectés y sont numérotés. Pour pointer sans toucher l'écran : flèches du clavier, puis Entrée." aria-describedby="consigne"></canvas>
+        </div>
+        <div id="accueil" class="accueil">
+          <h1>Pose le téléphone face à la cible</h1>
+          <p>L'appli compte chaque nouvel impact pendant que tu tires, puis mesure ton groupement.</p>
+          <div id="reprise" class="reprise" hidden>
+            <p id="reprise-texte"></p>
+            <button id="btn-reprendre" class="principal" type="button">Reprendre cette série</button>
+            <button id="btn-oublier" class="lien clair" type="button">Effacer cette série</button>
+          </div>
+          <button id="btn-camera" class="principal" type="button">Ouvrir la caméra</button>
+          <button id="btn-demo" class="secondaire sombre" type="button">Essayer sur une cible simulée</button>
+          <p id="accueil-note" class="note-apercu" hidden>Aperçu : ici, le navigateur bloque la caméra. Utilise la cible simulée. La caméra en direct marche sur l'appli ouverte à son adresse https.</p>
+        </div>
+      </div>
+      <p id="consigne" class="consigne" role="status" hidden></p>
+    </div>
+
+    <div class="colonne-fiche">
+      <div id="panneau" class="panneau" hidden>
+        <div class="etat-ligne">
+          <p id="etat-signal" class="etat-signal" role="status"></p>
+          <button id="btn-arreter" type="button" class="lien">Arrêter</button>
+        </div>
+
+        <div id="serie-entete" class="serie-entete" hidden>
+          <p id="compteur" class="compteur" aria-live="polite">0 tir</p>
+          <ol id="bande" class="bande" aria-label="Tirs de la série. Touche un numéro pour pouvoir retirer ce tir."></ol>
+        </div>
+
+        <div id="cadrage-outils" class="champs" hidden>
+          <p id="etat-source" class="aide"></p>
+          <label for="zone-taille">Taille de la zone surveillée</label>
+          <input id="zone-taille" type="range" min="20" max="100" step="1" value="70">
+          <p class="aide">Fais glisser le cadre sur l'image pour le centrer sur la cible.</p>
+          <div id="zoom-bloc" hidden>
+            <label for="zoom">Zoom de la caméra</label>
+            <input id="zoom" type="range" min="1" max="2" step="0.1" value="1">
+          </div>
+          <div id="camera-bloc" hidden>
+            <label for="camera-choix">Caméra</label>
+            <select id="camera-choix"></select>
+          </div>
+        </div>
+
+        <div id="outils" class="outils" hidden>
+          <button id="btn-echelle" type="button" class="secondaire">Étalonner l'échelle</button>
+          <button id="btn-centre" type="button" class="secondaire">Pointer le centre</button>
+          <button id="btn-ajouter" type="button" class="secondaire">Ajouter un impact</button>
+          <button id="btn-annuler" type="button" class="secondaire">Annuler le dernier</button>
+        </div>
+        <p id="reperes" class="aide"></p>
+
+        <form id="form-echelle" class="champs" novalidate hidden>
+          <label for="echelle-mm">Distance réelle entre les deux repères, en millimètres</label>
+          <input id="echelle-mm" type="text" inputmode="decimal" autocomplete="off" aria-describedby="echelle-erreur">
+          <p id="echelle-erreur" class="erreur" role="alert" hidden></p>
+          <div class="rangee">
+            <button id="echelle-valider" type="submit" class="secondaire plein">Valider l'échelle</button>
+            <button id="echelle-abandon" type="button" class="lien">Abandonner</button>
+          </div>
+        </form>
+
+        <button id="btn-principal" class="principal" type="button">Prendre la référence</button>
+      </div>
+    </div>
+  </main>
+
+  <section id="resultat" class="feuille" aria-labelledby="resultat-titre" hidden>
+    <h2 id="resultat-titre" tabindex="-1">Série terminée</h2>
+    <div id="resultat-corps"></div>
+    <label for="resultat-notes">Notes sur la série</label>
+    <textarea id="resultat-notes" rows="2" placeholder="Vent, position, munition…"></textarea>
+    <button id="btn-enregistrer" class="principal" type="button">Enregistrer la série</button>
+    <button id="btn-copier" class="secondaire plein" type="button">Copier pour le coach</button>
+    <details>
+      <summary>Voir le texte copié</summary>
+      <textarea id="resultat-texte" rows="9" readonly aria-label="Texte de la série, à copier pour le coach"></textarea>
+    </details>
+    <div class="rangee">
+      <button id="btn-meme-cible" class="secondaire" type="button">Nouvelle série, même cible</button>
+      <button id="btn-autre-cible" class="secondaire" type="button">Changer de cible</button>
+      <button id="btn-accueil" class="secondaire" type="button" hidden>Revenir à l'accueil</button>
+    </div>
+  </section>
+
+  <main id="onglet-series" class="onglet page" hidden>
+    <h2 id="series-titre" tabindex="-1">Séries enregistrées</h2>
+    <p id="series-vide" class="aide">Aucune série enregistrée. Termine une série, puis enregistre-la : elle apparaîtra ici.</p>
+    <ul id="series-liste" class="liste"></ul>
+    <section id="serie-detail" hidden>
+      <button id="detail-retour" type="button" class="lien">Retour à la liste</button>
+      <h3 id="detail-titre" tabindex="-1"></h3>
+      <div id="detail-corps"></div>
+      <p id="detail-notes" class="notes" hidden></p>
+      <button id="detail-copier" class="secondaire plein" type="button">Copier pour le coach</button>
+      <textarea id="detail-texte" rows="9" readonly aria-label="Texte de la série, à copier pour le coach"></textarea>
+      <button id="detail-supprimer" class="secondaire plein danger" type="button">Supprimer la série</button>
+    </section>
+  </main>
+
+  <main id="onglet-reglages" class="onglet page" hidden>
+    <h2>Réglages</h2>
+    <form id="form-reglages" class="champs">
+      <label for="reg-arme">Arme</label>
+      <input id="reg-arme" type="text" autocomplete="off" placeholder="CZ 457, Walther PDP…">
+      <label for="reg-calibre">Calibre</label>
+      <select id="reg-calibre">
+        <option value=".22 LR" data-mm="5.6">.22 LR (5,6 mm)</option>
+        <option value="9 mm" data-mm="9">9 mm (9,0 mm)</option>
+        <option value="Autre">Autre</option>
+      </select>
+      <label for="reg-diametre">Diamètre du projectile, en millimètres</label>
+      <input id="reg-diametre" type="text" inputmode="decimal" autocomplete="off">
+      <label for="reg-distance">Distance de tir, en mètres</label>
+      <input id="reg-distance" type="text" inputmode="decimal" autocomplete="off">
+      <label for="reg-clic">Valeur d'un clic de la lunette</label>
+      <div class="rangee">
+        <input id="reg-clic" type="text" inputmode="decimal" autocomplete="off">
+        <select id="reg-unite" aria-label="Unité du clic">
+          <option value="moa">MOA</option>
+          <option value="mrad">MRAD</option>
+        </select>
+      </div>
+      <p id="reg-erreur" class="erreur" role="alert" hidden></p>
+      <p id="reg-clic-mm" class="aide"></p>
+    </form>
+
+    <h2>Diagnostic</h2>
+    <p class="aide">À copier et envoyer après un essai au stand : ces lignes disent ce que le téléphone a vraiment fourni.</p>
+    <dl id="diagnostic" class="diagnostic"></dl>
+    <button id="btn-diagnostic" class="secondaire plein" type="button">Copier le diagnostic</button>
+    <textarea id="diagnostic-texte" rows="8" readonly aria-label="Texte du diagnostic, à copier"></textarea>
+  </main>
+
+  <nav class="onglets" aria-label="Sections de l'appli">
+    <button type="button" data-onglet="tir" aria-current="page">Tir</button>
+    <button type="button" data-onglet="series">Séries</button>
+    <button type="button" data-onglet="reglages">Réglages</button>
+  </nav>
+
+  <p id="message" class="message" role="status" hidden></p>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

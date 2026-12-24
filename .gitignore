@@ -1,0 +1,6 @@
+node_modules/
+*.webm
+*.y4m
+*.gray
+__pycache__/
+.DS_Store

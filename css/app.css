@@ -1,0 +1,189 @@
+/* Appli Tir. Principes : viseur noir, fiche blanche lisible en plein soleil, rose pour les impacts,
+   bleu pour ce qui se touche. Polices du système seulement : l'appli doit s'ouvrir sans réseau. */
+:root {
+  color-scheme: light;
+  --noir: #000;
+  --papier: #fff;
+  --encre: #000;
+  --gris: #555b62;
+  --trait: #d5d9dd;
+  --rose: #ff2e88;
+  --bleu: #1f4fff;
+  --alerte: #b00020;
+  --texte: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cadran: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bas: env(safe-area-inset-bottom, 0px);
+  --haut: env(safe-area-inset-top, 0px);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overscroll-behavior-y: contain; /* pas de rechargement en tirant la page vers le bas */ }
+body {
+  background: var(--papier); color: var(--encre);
+  font: 17px/1.4 var(--texte);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+[hidden] { display: none !important; }
+
+#appli { min-height: 100%; display: flex; flex-direction: column; padding-bottom: calc(64px + var(--bas)); }
+.onglet { flex: 1; min-width: 0; }
+.page { padding: calc(16px + var(--haut)) 16px 24px; }
+
+h1 { font: 700 26px/1.15 var(--cadran); margin: 0 0 8px; }
+h2 { font: 700 22px/1.2 var(--cadran); margin: 0 0 12px; }
+h3 { font: 700 18px/1.25 var(--cadran); margin: 16px 0 8px; }
+p { margin: 0 0 10px; }
+.aide { color: var(--gris); font-size: 15px; }
+
+/* Viseur : bande noire sur toute la largeur ; le cadre garde les proportions exactes de l'image,
+   sans jamais dépasser la hauteur qui laisse la fiche et l'action principale à l'écran. */
+.viseur {
+  position: relative; background: var(--noir); color: #fff;
+  display: flex; justify-content: center; touch-action: none;
+  padding-top: var(--haut);
+  /* 390 px : hauteur de la fiche en cours de série (état, compteur, quatre outils, action principale, onglets). */
+  --hmax: max(180px, min(58dvh, calc(100dvh - 390px - var(--haut) - var(--bas))));
+}
+.cadre {
+  position: relative; overflow: hidden;
+  aspect-ratio: var(--ratio, 1 / 1);
+  width: min(100%, calc(var(--hmax) * var(--rn, 1)));
+}
+#appli[data-phase="accueil"] .viseur { min-height: calc(100dvh - 64px - var(--bas)); }
+#appli[data-phase="accueil"] .cadre { display: none; }
+.cadre video, .cadre canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cadre video { object-fit: fill; }
+#calque { touch-action: none; }
+.viseur.eclair .cadre { box-shadow: inset 0 0 0 6px var(--rose); }
+.viseur.eclair { box-shadow: inset 0 0 0 6px var(--rose); }
+.accueil { position: relative; z-index: 1; margin: auto; padding: 24px 20px; max-width: 420px; }
+.accueil p { color: #d7dade; }
+/* L'image reste en haut de l'écran pendant que la fiche défile dessous : on peut toujours pointer et voir le cadre. */
+.colonne-image { position: sticky; top: 0; z-index: 2; }
+#appli[data-phase="accueil"] .colonne-image { position: static; }
+/* La consigne de pointage est sous l'image, jamais dessus : toute l'image reste touchable. */
+.consigne { margin: 0; background: var(--bleu); color: #fff; font-weight: 600; padding: 10px 16px; }
+/* Pendant un pointage, la consigne prend la place de la ligne d'état : la fiche ne s'allonge pas. */
+#appli[data-mode] .etat-ligne { display: none; }
+@media (max-width: 350px) { .consigne { font-size: 15px; padding: 8px 12px; } .outils .secondaire { font-size: 14px; padding: 6px 4px; } }
+.reprise { border: 2px solid #fff; border-radius: 8px; padding: 12px; margin: 0 0 18px; }
+.reprise p { color: #fff; font-weight: 600; margin: 0; }
+.lien.clair { color: #fff; display: block; margin: 4px auto 0; }
+.accueil .note-apercu { margin: 14px 0 0; font-size: 15px; color: #fff; border-left: 4px solid var(--rose); padding-left: 10px; }
+.erreur { color: var(--alerte); font-weight: 600; margin: 0; }
+/* Amené à l'écran, le formulaire d'échelle s'arrête au-dessus de la barre d'onglets. */
+#form-echelle { scroll-margin: 12px 0 calc(76px + var(--bas)); }
+.notes { border-left: 6px solid var(--trait); padding: 8px 12px; margin: 10px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* Fiche sous le viseur */
+.panneau { padding: 10px 16px 16px; }
+.etat-ligne { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.etat-ligne p { margin: 0; color: var(--gris); font-size: 15px; }
+.etat-signal { color: var(--gris); font-size: 15px; min-height: 21px; }
+.etat-signal.attente { color: var(--alerte); font-weight: 600; }
+
+.serie-entete { display: flex; align-items: center; gap: 12px; margin: 0 0 8px; }
+.compteur { font: 700 34px/1 var(--cadran); font-variant-numeric: tabular-nums; margin: 0; white-space: nowrap; }
+.bande { list-style: none; display: flex; gap: 6px; margin: 0; padding: 4px 0; overflow-x: auto; flex: 1; min-width: 0; scrollbar-width: none; }
+.bande li { flex: none; }
+.bande button {
+  width: 44px; height: 44px; border-radius: 50%; padding: 0;
+  border: 2px solid var(--encre); display: grid; place-items: center;
+  font: 700 15px/1 var(--cadran); font-variant-numeric: tabular-nums; color: var(--encre);
+}
+.bande li.manuel button { border-style: dashed; }
+/* Noir sur rose : contraste de 6 pour 1 (le blanc sur ce rose n'atteint que 3,5 pour 1). */
+.bande li:last-child button { background: var(--rose); border-color: var(--rose); }
+.bande button[aria-pressed="true"] { background: var(--encre); border-color: var(--encre); color: #fff; }
+
+.outils { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0; }
+.outils .secondaire { font-size: 15px; padding: 8px 6px; }
+.champs { display: grid; gap: 6px; margin: 8px 0 12px; }
+.champs label, .feuille label { font-weight: 600; margin-top: 6px; }
+.rangee { display: flex; gap: 8px; align-items: center; }
+.rangee > * { flex: 1; min-width: 0; }
+.rangee > .lien { flex: none; }
+
+input, select, textarea, button { font: inherit; color: inherit; }
+input[type="text"], input[type="number"], select, textarea {
+  width: 100%; min-height: 48px; padding: 10px 12px; background: var(--papier);
+  border: 2px solid var(--encre); border-radius: 6px;
+}
+textarea { min-height: 0; resize: vertical; }
+textarea[readonly] { border-color: var(--trait); color: var(--gris); font-size: 14px; margin-top: 8px; }
+input[type="range"] { width: 100%; height: 44px; accent-color: var(--bleu); }
+
+button { cursor: pointer; border: 0; background: none; }
+.principal {
+  display: block; width: 100%; min-height: 58px; padding: 12px 16px; margin-top: 10px;
+  background: var(--bleu); color: #fff; font: 700 19px/1.2 var(--cadran); border-radius: 8px;
+}
+.principal:disabled { background: var(--gris); }
+/* L'action principale reste sous le pouce, au-dessus des onglets, même quand la fiche dépasse l'écran. */
+#btn-principal { position: sticky; bottom: calc(72px + var(--bas)); z-index: 3; box-shadow: 0 0 0 8px var(--papier), 0 14px 0 8px var(--papier); }
+.secondaire {
+  min-height: 48px; padding: 10px 12px; border: 2px solid var(--encre); border-radius: 8px;
+  background: var(--papier); color: var(--encre); font-weight: 600; line-height: 1.2;
+}
+.secondaire.sombre { background: transparent; border-color: #fff; color: #fff; display: block; width: 100%; margin-top: 10px; }
+.secondaire.plein { display: block; width: 100%; margin-top: 10px; }
+.secondaire[aria-pressed="true"] { background: var(--encre); color: #fff; }
+.secondaire:disabled { border-color: var(--trait); color: var(--gris); }
+.secondaire.danger { border-color: var(--alerte); color: var(--alerte); }
+.secondaire[data-arme] { background: var(--alerte); border-color: var(--alerte); color: #fff; }
+input[aria-invalid="true"] { border-color: var(--alerte); }
+.lien { min-height: 44px; padding: 8px 4px; color: var(--bleu); font-weight: 600; text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
+
+.bandeau { background: var(--alerte); color: #fff; padding: calc(12px + var(--haut)) 16px 12px; display: flex; gap: 12px; align-items: center; position: sticky; top: 0; z-index: 4; }
+.bandeau p { margin: 0; flex: 1; font-weight: 600; }
+.bandeau .lien { color: #fff; }
+
+/* Fiche de résultat */
+.feuille { padding: calc(16px + var(--haut)) 16px 24px; }
+.chiffres { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 2px solid var(--encre); margin: 8px 0 12px; }
+.chiffres div { padding: 10px 8px 10px 0; border-bottom: 1px solid var(--trait); }
+.chiffres dt { color: var(--gris); font-size: 15px; }
+.chiffres dd { margin: 2px 0 0; font: 700 26px/1.1 var(--cadran); font-variant-numeric: tabular-nums; }
+.chiffres dd small { font: 600 15px var(--texte); color: var(--gris); }
+.trace { display: block; width: 100%; max-width: 360px; height: auto; margin: 8px auto; border: 2px solid var(--encre); border-radius: 4px; background: var(--papier); }
+.correction { border-left: 6px solid var(--bleu); padding: 8px 12px; margin: 10px 0; font-weight: 600; }
+.avis { border-left: 6px solid var(--gris); padding: 8px 12px; margin: 10px 0; color: var(--gris); }
+details { margin-top: 10px; }
+summary { min-height: 44px; display: flex; align-items: center; color: var(--bleu); font-weight: 600; cursor: pointer; }
+
+.liste { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--encre); }
+.liste li { border-bottom: 1px solid var(--trait); }
+.liste button { width: 100%; text-align: left; padding: 12px 0; min-height: 56px; }
+.liste strong { display: block; font: 700 18px/1.2 var(--cadran); }
+.liste span { color: var(--gris); font-size: 15px; }
+
+.diagnostic { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 8px 0; font-size: 15px; }
+.diagnostic dt { color: var(--gris); }
+.diagnostic dd { margin: 0; overflow-wrap: anywhere; }
+
+/* Onglets du bas */
+.onglets {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; display: flex;
+  background: var(--papier); border-top: 2px solid var(--encre); padding-bottom: var(--bas);
+}
+.onglets button { flex: 1; min-height: 60px; font: 700 16px/1 var(--cadran); color: var(--gris); }
+.onglets button[aria-current="page"] { color: var(--encre); box-shadow: inset 0 4px 0 var(--rose); }
+
+.message {
+  position: fixed; left: 12px; right: 12px; top: calc(10px + var(--haut)); z-index: 6; margin: 0;
+  background: var(--encre); color: #fff; padding: 12px 14px; border-radius: 8px; font-weight: 600; text-align: center;
+  border: 2px solid #fff; pointer-events: none; /* un message ne doit jamais bloquer un bouton */
+}
+
+/* Téléphone couché : l'image à gauche sur toute la hauteur, la fiche à droite. */
+@media (orientation: landscape) and (max-height: 540px) {
+  #appli:not([data-phase="accueil"]) .tir { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 44%); align-items: start; }
+  .tir .viseur { --hmax: calc(100dvh - 64px - var(--bas) - var(--haut)); }
+  .tir .colonne-image { position: sticky; top: 0; }
+  .tir .colonne-fiche { max-height: calc(100dvh - 64px - var(--bas)); overflow-y: auto; overscroll-behavior: contain; }
+  .tir #btn-principal { bottom: 0; }
+  .tir .consigne { padding: 6px 12px; font-size: 15px; height: 36px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tir .colonne-image:has(.consigne:not([hidden])) .viseur { --hmax: calc(100dvh - 100px - var(--bas) - var(--haut)); }
+}

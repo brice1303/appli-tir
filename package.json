@@ -1,0 +1,14 @@
+{
+  "name": "appli-tir",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Appli web de suivi de tir sportif : détection des impacts en direct par la caméra, mesures de groupement, séries.",
+  "scripts": {
+    "test": "node --test essais/node/detecteur.test.mjs essais/node/mesures.test.mjs essais/node/stockage.test.mjs",
+    "banc": "node essais/banc.mjs --ecrire",
+    "servir": "python3 -m http.server 8080",
+    "test:navigateur": "python3 essais/navigateur/test_appli.py"
+  },
+  "license": "UNLICENSED"
+}
