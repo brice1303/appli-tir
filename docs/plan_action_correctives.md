@@ -9,7 +9,8 @@ Règle suivie : ce qui peut être fait tout de suite est fait tout de suite. Une
 | MD | Dette traitée | Action | Acteur | Décision | Statut |
 | --- | --- | --- | --- | --- | --- |
 | MD1a | Publication jamais exécutée | Préparer le premier envoi vers `brice1303/appli-tir` | Claude | Exécuter maintenant | FAIT |
-| MD1b | Publication jamais exécutée | Envoyer le code, lancer les tests automatiques et la mise en ligne, tester l'adresse réelle | Claude | Différer | DIFFÉRÉ |
+| MD1b | Publication jamais exécutée | Envoyer le code et lancer les tests automatiques sur GitHub | Claude | Exécuter maintenant | FAIT |
+| MD1d | Publication jamais exécutée | Mettre en ligne, puis tester l'appli à son adresse réelle | Utilisateur (un réglage), puis Claude | Différer | DIFFÉRÉ |
 | MD1c | iPhone réel non testé | Dérouler `docs/essai-terrain.md` au stand | Utilisateur | Différer | DIFFÉRÉ |
 | MD2 | Contre-essai indépendant interrompu | Relancer un testeur indépendant sur la version 0.2.0 | Claude | Exécuter maintenant | FAIT |
 | MD5 | Constats du contre-essai (4 nouveaux défauts, 4 restes) | Corriger, ajouter les essais, tout relancer : version 0.2.1 | Claude | Exécuter maintenant | FAIT |
@@ -23,13 +24,17 @@ Règle suivie : ce qui peut être fait tout de suite est fait tout de suite. Une
 
 Le dépôt `brice1303/appli-tir` existe, public et vide (clonage du 24 décembre 2026). Le premier envoi est prêt en local sur la branche `main` : l'appli, les essais, la preuve de test. Avant mise en public, deux mentions d'une appli tierce et le lien de l'aperçu privé ont été retirés des documents ; la recherche de données personnelles dans les fichiers n'a rien trouvé.
 
-### MD1b, DIFFÉRÉ
+### MD1b, FAIT
 
-Justification : l'envoi est refusé par GitHub. Réponse reçue à l'essai d'envoi à blanc du 24 décembre 2026 :
+L'accès en écriture a été ouvert le 24 décembre 2026. Le code est sur la branche `main` de `brice1303/appli-tir` (version 0.2.1). Sur GitHub, l'exécution n° 51534869807 du flux « Tests et publication » a réussi son étape de tests : les tests du code pur passent aussi sur une machine de GitHub.
 
-`remote: Claude doesn't have GitHub access to brice1303/appli-tir for your organization.`
+### MD1d, DIFFÉRÉ
 
-Ce qui débloque : installer l'appli GitHub « Claude » sur le compte `brice1303` avec accès au dépôt `appli-tir`. Acteur : utilisateur. Dès que c'est fait : envoi, tests automatiques, mise en ligne, puis essai de l'appli à son adresse réelle dans un navigateur avant de la communiquer.
+Justification : dans la même exécution, l'étape de mise en ligne a échoué à `actions/configure-pages@v5`, parce que l'hébergement GitHub Pages n'est pas encore activé pour ce dépôt. L'atelier ne peut pas l'activer lui-même ; réponse reçue à la tentative :
+
+`Access to this GitHub API path is not permitted through this proxy.`
+
+Ce qui débloque, une fois : dans le dépôt, Settings, puis Pages, puis Source = « GitHub Actions ». Acteur : utilisateur. Ensuite : relance du flux, puis essai de l'appli à son adresse réelle dans un navigateur avant de la communiquer.
 
 ### MD1c, DIFFÉRÉ
 

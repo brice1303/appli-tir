@@ -30,7 +30,7 @@ Tout ce qui dépend du vrai téléphone : caméra de l'iPhone dans Safari, optiq
 
 | Sujet | Pourquoi pas maintenant |
 | --- | --- |
-| Publication en https sur ton téléphone | Attend un dépôt GitHub public sous ton compte |
+| Publication en https sur ton téléphone | Code envoyé sur `brice1303/appli-tir`, tests réussis sur GitHub ; attend un réglage du dépôt : Settings, Pages, Source = « GitHub Actions » |
 | Inventaire des fonctions attendues, à partir d'une appli de référence | Attend les captures d'écran |
 | Coach IA dans l'appli | Attend la décision : accès payant à l'API, ou texte collé dans Claude (déjà possible avec « Copier pour le coach ») |
 | Réglage de la détection sur de vraies images | Attend les vidéos du stand |
@@ -39,7 +39,7 @@ Tout ce qui dépend du vrai téléphone : caméra de l'iPhone dans Safari, optiq
 
 ## Décisions en attente
 
-1. Dépôt GitHub public sous ton compte personnel, pour publier l'appli en https.
+1. Activer GitHub Pages dans le dépôt (Settings, Pages, Source = « GitHub Actions »), pour publier l'appli en https.
 2. Montage optique : comment le téléphone voit la cible.
 3. Coach IA : API payante ou texte collé dans Claude.
 4. Nom définitif de l'appli.
