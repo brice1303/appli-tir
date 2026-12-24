@@ -1,0 +1,97 @@
+{
+ "focus_apres_cible_simulee": [
+  "BUTTON#btn-principal « Prendre la référence »",
+  "BUTTON#btn-principal « Prendre la référence »"
+ ],
+ "a1_focus_apres_second_repere": [
+  "INPUT#echelle-mm «  »"
+ ],
+ "a1_focus_apres_Entree_dans_le_champ": [
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »"
+ ],
+ "a1_echelle": {
+  "mmParPixel": 0.5,
+  "points": [
+   {
+    "x": 240,
+    "y": 240
+   },
+   {
+    "x": 336,
+    "y": 240
+   }
+  ],
+  "bouton": "Échelle : 0,50 mm par pixel",
+  "formulaire_cache": true
+ },
+ "a2_mode_apres_Entree_sans_bouger_le_focus": "echelle1",
+ "a2_focus_apres_bouton_Valider": [
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »"
+ ],
+ "a2_echelle": 0.5,
+ "a3_mode_apres_Entree_sans_bouger_le_focus": "echelle1",
+ "a3_focus_apres_Abandonner": [
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »"
+ ],
+ "focus_en_serie": [
+  "BUTTON#btn-principal « Terminer la série »"
+ ],
+ "a4_focus_apres_Valider_en_serie": [
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »",
+  "BUTTON#btn-echelle « Échelle : 0,50 mm par pixel »"
+ ],
+ "b1_focus_apres_choix_tir2_Entree": [
+  "BUTTON# « 2 » [puce de #bande, pressée=true]",
+  "BUTTON# « 2 » [puce de #bande, pressée=true]",
+  "BUTTON# « 2 » [puce de #bande, pressée=true]"
+ ],
+ "b1_bouton_retrait": "Retirer le tir n° 2",
+ "b1_selection": 2,
+ "b2_focus_apres_choix_tir3_Espace": [
+  "BUTTON# « 3 » [puce de #bande, pressée=true]",
+  "BUTTON# « 3 » [puce de #bande, pressée=true]",
+  "BUTTON# « 3 » [puce de #bande, pressée=true]"
+ ],
+ "b2_bouton_retrait": "Retirer le tir n° 3",
+ "b3_focus_apres_dechoix_tir3": [
+  "BUTTON# « 3 » [puce de #bande, pressée=false]",
+  "BUTTON# « 3 » [puce de #bande, pressée=false]",
+  "BUTTON# « 3 » [puce de #bande, pressée=false]"
+ ],
+ "b3_bouton_retrait": "Annuler le dernier",
+ "b4_focus_apres_choix_tir1": [
+  "BUTTON# « 1 » [puce de #bande, pressée=true]",
+  "BUTTON# « 1 » [puce de #bande, pressée=true]",
+  "BUTTON# « 1 » [puce de #bande, pressée=true]"
+ ],
+ "b4_bouton_retrait": "Retirer le tir n° 1",
+ "c1_focus_apres_retrait_tir1": [
+  "BUTTON#btn-annuler « Annuler le dernier »",
+  "BUTTON#btn-annuler « Annuler le dernier »",
+  "BUTTON#btn-annuler « Annuler le dernier »"
+ ],
+ "c1_tirs": 2,
+ "c1_message": "Tir n° 1 retiré. Les suivants sont renumérotés.",
+ "c2_focus_apres_retrait_dernier": [
+  "BUTTON#btn-annuler « Annuler le dernier »",
+  "BUTTON#btn-annuler « Annuler le dernier »",
+  "BUTTON#btn-annuler « Annuler le dernier »"
+ ],
+ "c2_tirs": 1,
+ "c3_focus_quand_plus_rien_a_retirer": [
+  "BUTTON#btn-ajouter « Ajouter un impact »",
+  "BUTTON#btn-ajouter « Ajouter un impact »",
+  "BUTTON#btn-ajouter « Ajouter un impact »"
+ ],
+ "c3_tirs": 0,
+ "c3_bouton_retrait_desactive": true,
+ "c4_tirs_4s_apres": 0,
+ "journal_console": []
+}

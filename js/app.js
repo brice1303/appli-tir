@@ -5,7 +5,7 @@ import { bilanSerie, echelleDepuisPoints, texteSerie, mmParClic, ecrireNombre, l
 import { Stockage } from './stockage.js';
 import { ouvrirCamera, fermerCamera, listerCameras, plageZoom, reglerZoom, infosFlux, cameraPossible } from './camera.js';
 
-export const VERSION = '0.2.1';
+export const VERSION = '0.2.2';
 const IPS = 8;                 // images analysées par seconde
 const LARGEUR_TRAVAIL = 480;   // côté maximal de la zone analysée, en pixels
 const IMAGES_REFERENCE = 8;    // images moyennées pour la référence
@@ -134,7 +134,9 @@ function rangerBrouillon() {
   const b = stockage.lireBrouillon();
   if (!b) return true;
   const n = b.impacts.length;
-  const notes = [b.notes, 'Série interrompue, rangée automatiquement.'].filter(Boolean).join(' ');
+  // La note du tireur est close par un point avant d'y ajouter la mention de rangement.
+  const note = String(b.notes || '').trim();
+  const notes = [note && (/[.!?…]$/.test(note) ? note : `${note}.`), 'Série interrompue, rangée automatiquement.'].filter(Boolean).join(' ');
   const id = stockage.enregistrerSerie({ ...b, id: null, notes });
   if (!id) {
     alerter('Une série interrompue attend et n\'a pas pu être rangée dans les séries : reprends-la ou efface-la avant d\'en commencer une autre.');
@@ -147,11 +149,14 @@ function rangerBrouillon() {
 
 async function demarrerCamera(deviceId = null) {
   if (etat.occupe) return;
-  if (etat.phase === 'accueil' && !rangerBrouillon()) return;
+  const depuisAccueil = etat.phase === 'accueil';
   etat.occupe = true;
   try {
     if (etat.source) arreterSource(false);
     const flux = await ouvrirCamera(video, { deviceId });
+    // La série interrompue n'est rangée qu'une fois la caméra ouverte : si la caméra ne s'ouvre pas,
+    // aucune série ne commence et la reprise reste proposée. Si le rangement échoue, la caméra est relâchée.
+    if (depuisAccueil && !rangerBrouillon()) { fermerCamera(flux); video.srcObject = null; return; }
     video.hidden = false;
     demo.hidden = true;
     installerSource({ type: 'camera', el: video, largeur: video.videoWidth || 1280, hauteur: video.videoHeight || 720, flux });
@@ -411,7 +416,8 @@ function dessiner() {
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   // Les numéros partent vers l'extérieur du groupement et s'écartent entre eux : lisibles même sur un groupement serré.
   const r = 11 * k;
-  const etiquettes = placerEtiquettes(etat.impacts, r * 1.9, 19.5 * k);
+  const bord = 10 * k; // une pastille fait 9 px d'écran de rayon : elle reste entière dans l'image
+  const etiquettes = placerEtiquettes(etat.impacts, r * 1.9, 19.5 * k, { x0: bord, y0: bord, x1: calque.width - bord, y1: calque.height - bord });
   etat.etiquettes = etiquettes;
   etat.impacts.forEach((m, i) => {
     const choisi = m.id === etat.selection;
@@ -807,6 +813,7 @@ function ecrireReprise() {
   $('reprise-texte').textContent = `Une série${quand} n'a pas été enregistrée : ${n} tir${n > 1 ? 's' : ''}.`;
 }
 $('btn-reprendre').addEventListener('click', () => {
+  desarmer($('btn-oublier')); // « Effacer cette série » ne reste pas armé une fois la série reprise
   const b = stockage.lireBrouillon();
   if (!b) { rafraichir(); return; }
   etat.impacts = b.impacts.map((m, i) => ({ id: `r${i}`, x: m.x, y: m.y, t: m.t, manuel: !!m.manuel }));
@@ -911,9 +918,21 @@ function tracer(serie, b) {
   trait({ t: 'line', x1: T / 2, y1: 8, x2: T / 2, y2: T - 8, stroke: '#000', 'stroke-width': 1 });
   const legende = trait({ t: 'text', x: T - 10, y: T - 10, 'text-anchor': 'end', 'font-size': 12, fill: '#555b62' });
   legende.textContent = `anneaux tous les ${pas >= 1 ? pas : nombre(pas, Math.max(0, -Math.floor(Math.log10(pas))))} ${b.unite}`;
-  pts.forEach((p, i) => {
-    trait({ t: 'circle', cx: X(p.x), cy: Y(p.y), r: 9, fill: '#ff2e88', stroke: '#fff', 'stroke-width': 1.5, 'stroke-dasharray': p.manuel ? '3 2' : '' });
-    const n = trait({ t: 'text', x: X(p.x), y: Y(p.y) + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#000' });
+  // Chaque impact : un point à sa vraie place, et son numéro à côté. Sur un groupement serré, les numéros
+  // s'écartent comme sur l'image, au lieu de s'empiler ; un trait relie ceux qui ont dû s'éloigner.
+  const places = pts.map((p) => ({ x: X(p.x), y: Y(p.y) }));
+  // Dégagement de 15 : pastille de 9 de rayon, point de 5, 1 de jour. Les numéros entourent le groupement sans le cacher.
+  const numeros = placerEtiquettes(places, 15, 19, { x0: 11, y0: 11, x1: T - 11, y1: T - 11 }, 15);
+  places.forEach((p, i) => {
+    const q = numeros[i];
+    if (Math.hypot(q.x - p.x, q.y - p.y) > 15.5) trait({ t: 'line', class: 'rappel', x1: p.x, y1: p.y, x2: q.x, y2: q.y, stroke: '#ff2e88', 'stroke-width': 1.5 });
+  });
+  places.forEach((p, i) => {
+    trait({ t: 'circle', class: 'impact', cx: p.x, cy: p.y, r: 5, fill: '#ff2e88', stroke: '#000', 'stroke-width': 1.5, 'stroke-dasharray': pts[i].manuel ? '3 2' : '' });
+  });
+  numeros.forEach((q, i) => {
+    trait({ t: 'circle', class: 'numero', cx: q.x, cy: q.y, r: 9, fill: '#ff2e88', stroke: '#fff', 'stroke-width': 1.5 });
+    const n = trait({ t: 'text', x: q.x, y: q.y + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, fill: '#000' });
     n.textContent = String(i + 1);
   });
   trait({ t: 'path', d: `M${X(g.x) - 9} ${Y(g.y)}H${X(g.x) + 9}M${X(g.x)} ${Y(g.y) - 9}V${Y(g.y) + 9}`, stroke: '#1f4fff', 'stroke-width': 3, fill: 'none' });

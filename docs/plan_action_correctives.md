@@ -10,7 +10,7 @@ Règle suivie : ce qui peut être fait tout de suite est fait tout de suite. Une
 | --- | --- | --- | --- | --- | --- |
 | MD1a | Publication jamais exécutée | Préparer le premier envoi vers `brice1303/appli-tir` | Claude | Exécuter maintenant | FAIT |
 | MD1b | Publication jamais exécutée | Envoyer le code et lancer les tests automatiques sur GitHub | Claude | Exécuter maintenant | FAIT |
-| MD1d | Publication jamais exécutée | Mettre en ligne, puis tester l'appli à son adresse réelle | Utilisateur (un réglage), puis Claude | Différer | DIFFÉRÉ |
+| MD1d | Publication jamais exécutée | Mettre en ligne, puis tester l'appli à son adresse réelle | Claude (connexion à GitHub faite par l'utilisateur) | Exécuter maintenant | FAIT |
 | MD1c | iPhone réel non testé | Dérouler `docs/essai-terrain.md` au stand | Utilisateur | Différer | DIFFÉRÉ |
 | MD2 | Contre-essai indépendant interrompu | Relancer un testeur indépendant sur la version 0.2.0 | Claude | Exécuter maintenant | FAIT |
 | MD5 | Constats du contre-essai (4 nouveaux défauts, 4 restes) | Corriger, ajouter les essais, tout relancer : version 0.2.1 | Claude | Exécuter maintenant | FAIT |
@@ -28,17 +28,25 @@ Le dépôt `brice1303/appli-tir` existe, public et vide (clonage du 24 décembre
 
 L'accès en écriture a été ouvert le 24 décembre 2026. Le code est sur la branche `main` de `brice1303/appli-tir` (version 0.2.1). Sur GitHub, l'exécution n° 51534869807 du flux « Tests et publication » a réussi son étape de tests : les tests du code pur passent aussi sur une machine de GitHub.
 
-### MD1d, DIFFÉRÉ
+### MD1d, FAIT
 
-Justification : dans la même exécution, l'étape de mise en ligne a échoué à `actions/configure-pages@v5`, parce que l'hébergement GitHub Pages n'est pas encore activé pour ce dépôt. L'atelier ne peut pas l'activer lui-même ; réponse reçue à la tentative :
+Adresse de l'appli : https://brice1303.github.io/appli-tir/
 
-`Access to this GitHub API path is not permitted through this proxy.`
+Le 24 décembre 2026, l'étape de mise en ligne avait échoué à `actions/configure-pages@v5` : GitHub Pages n'était pas activé, et l'accès de l'atelier à GitHub ne permet pas de l'activer (`Access to this GitHub API path is not permitted through this proxy.`). L'utilisateur s'est connecté lui-même à GitHub dans un navigateur piloté par Claude, sans que son mot de passe ni son code passent par la conversation. Claude a alors réglé Settings, Pages, Source sur « GitHub Actions » ; GitHub a répondu « GitHub Pages source saved. »
 
-Ce qui débloque, une fois : dans le dépôt, Settings, puis Pages, puis Source = « GitHub Actions ». Acteur : utilisateur. Ensuite : relance du flux, puis essai de l'appli à son adresse réelle dans un navigateur avant de la communiquer.
+| Contrôle | Résultat |
+| --- | --- |
+| Exécution n° 51542751370 du flux « Tests et publication », envoi `e7cc9dd` | tests : réussi ; publication : réussi, à 08:12:42 UTC |
+| Les 61 essais du navigateur relancés contre l'adresse réelle, à 08:21 UTC | 61 réussis sur 61 (`essais/rapport-0.2.1-en-ligne.json`, captures dans `essais/captures/en-ligne-0.2.1/`) |
+| Dont usage hors ligne (F24) | cache `appli-tir-0.2.1` de 14 fichiers ; réseau coupé : rechargement, série de 2 tirs détectée et enregistrée |
+| Dont mise à jour depuis un ancien cache (F55) | cache `appli-tir-0.1.0` remplacé par `appli-tir-0.2.1`, appli servie en 0.2.1 |
+| Second navigateur, hors atelier, à la même adresse | cible simulée, référence, 3 tirs comptés |
+
+Limite : ces essais tournent dans Chromium. Safari sur l'iPhone reste à essayer (MD1c).
 
 ### MD1c, DIFFÉRÉ
 
-Justification : demande l'appli en ligne (MD1b) et le téléphone au stand. Acteur : utilisateur. Le protocole est prêt : `docs/essai-terrain.md`, étapes T1 à T17.
+Justification : demande le téléphone au stand ; l'atelier n'a ni iPhone ni Safari. L'appli est maintenant en ligne, donc plus rien d'autre ne bloque. Acteur : utilisateur. Le protocole est prêt : `docs/essai-terrain.md`, étapes T1 à T17. Premier pas possible sans aller au stand : ouvrir https://brice1303.github.io/appli-tir/ dans Safari et dérouler « Avant de partir ».
 
 ### MD2, FAIT
 

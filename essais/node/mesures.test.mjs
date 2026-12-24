@@ -183,3 +183,44 @@ test('étiquettes : un impact seul garde la sienne tout près, deux impacts élo
   assert.deepEqual(deux.map((p) => [Math.round(p.x), Math.round(p.y)]), [[-21, 0], [221, 0]]);
   assert.deepEqual(placerEtiquettes([], 21, 24), []);
 });
+
+// --- Ajouts de la version 0.2.2 ---
+
+test('étiquettes : avec un cadre, aucune ne sort de l\'image, même dans un coin ou contre un bord', () => {
+  const cadre = { x0: 10, y0: 10, x1: 470, y1: 470 }, ecart = 19.5;
+  for (const impacts of [
+    [{ x: 12, y: 10 }, { x: 15, y: 13 }, { x: 10, y: 15 }, { x: 17, y: 9 }, { x: 13, y: 12 }],
+    [{ x: 478, y: 478 }, { x: 478, y: 478 }, { x: 478, y: 478 }, { x: 476, y: 479 }],
+    Array.from({ length: 8 }, (_, i) => ({ x: 2 + (i % 2) * 3, y: 236 + i * 2 })),
+    Array.from({ length: 10 }, (_, i) => ({ x: 240 + (i % 5) * 2, y: 468 + Math.floor(i / 5) * 4 })),
+  ]) {
+    const e = placerEtiquettes(impacts, 21, ecart, cadre);
+    assert.equal(e.length, impacts.length);
+    for (const p of e) assert.ok(p.x >= cadre.x0 && p.x <= cadre.x1 && p.y >= cadre.y0 && p.y <= cadre.y1, `étiquette hors du cadre : ${p.x.toFixed(1)} ; ${p.y.toFixed(1)}`);
+    for (let i = 0; i < e.length; i++) for (let j = i + 1; j < e.length; j++) {
+      const d = Math.hypot(e[i].x - e[j].x, e[i].y - e[j].y);
+      assert.ok(d >= ecart - 0.5, `étiquettes ${i + 1} et ${j + 1} à ${d.toFixed(1)} px pour ${ecart} voulus`);
+    }
+  }
+});
+
+test('étiquettes : loin des bords, le cadre ne change rien au placement', () => {
+  const impacts = [{ x: 240, y: 240 }, { x: 245, y: 243 }, { x: 237, y: 247 }, { x: 247, y: 235 }];
+  assert.deepEqual(placerEtiquettes(impacts, 21, 19.5, { x0: 10, y0: 10, x1: 470, y1: 470 }), placerEtiquettes(impacts, 21, 19.5));
+});
+
+test('étiquettes : avec un dégagement, aucune ne cache un impact, et aucune n\'en recouvre une autre', () => {
+  const cadre = { x0: 11, y0: 11, x1: 289, y1: 289 }, ecart = 19, degagement = 15;
+  for (const impacts of [
+    [{ x: 150, y: 150 }, { x: 153, y: 152 }, { x: 148, y: 154 }, { x: 155, y: 147 }, { x: 151, y: 153 }, { x: 146, y: 149 }, { x: 150, y: 150 }, { x: 152, y: 148 }, { x: 40, y: 260 }],
+    [{ x: 100, y: 100 }, { x: 100, y: 100 }, { x: 100, y: 100 }],
+    Array.from({ length: 12 }, (_, i) => ({ x: 200 + (i % 4) * 3, y: 200 + Math.floor(i / 4) * 3 })),
+  ]) {
+    const e = placerEtiquettes(impacts, 15, ecart, cadre, degagement);
+    for (let i = 0; i < e.length; i++) {
+      for (const m of impacts) assert.ok(Math.hypot(e[i].x - m.x, e[i].y - m.y) >= degagement - 0.5, `étiquette ${i + 1} sur un impact`);
+      for (let j = i + 1; j < e.length; j++) assert.ok(Math.hypot(e[i].x - e[j].x, e[i].y - e[j].y) >= ecart - 0.5, `étiquettes ${i + 1} et ${j + 1} trop proches`);
+      assert.ok(Math.hypot(e[i].x - impacts[i].x, e[i].y - impacts[i].y) < 80, 'étiquette partie trop loin de son impact');
+    }
+  }
+});

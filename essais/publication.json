@@ -1,0 +1,10 @@
+{
+ "adresse": "https://brice1303.github.io/appli-tir/",
+ "reglage": "Source de GitHub Pages réglée sur « GitHub Actions » le 24 décembre 2026, dans un navigateur où le propriétaire du dépôt s'est connecté lui-même",
+ "execution": 51542751370,
+ "commit": "e7cc9dd",
+ "etapes": {"tests": "success", "publication": "success"},
+ "publie_le": "2026-12-24 08:12:42 UTC",
+ "execution_precedente": {"id": 51534869807, "commit": "589ee26", "tests": "success", "publication": "failure", "raison": "GitHub Pages n'était pas encore activé"},
+ "second_navigateur": "Dans un second navigateur (Chrome hébergé, hors atelier), à la même adresse : cible simulée ouverte, référence prise, 3 tirs comptés, analyse en 15 ms par image"
+}

@@ -1,0 +1,28 @@
+{
+ "adresse_nue": {
+  "ouverte": true,
+  "http": 200,
+  "depuis_service_worker": true,
+  "version": "0.2.1",
+  "titre": "Pose le téléphone face à la cible"
+ },
+ "index_avec_parametres": {
+  "ouverte": true,
+  "http": 200,
+  "depuis_service_worker": true,
+  "version": "0.2.1",
+  "titre": "Pose le téléphone face à la cible"
+ },
+ "requete_hors_cache": "réponse 503",
+ "series_listees": [
+  "24/12/2026 08:33 | .22 LR, 25 m — 5 tirs, dispersion 56,5 mm"
+ ],
+ "serie_simulee_tirs": 3,
+ "site_temoin": "inaccessible (Page.goto: net::ERR_PROXY_CONNECTION_FAILED at https://example.com/)",
+ "journal_console": [
+  {
+   "type": "console.error",
+   "texte": "Failed to load resource: the server responded with a status of 503 ()"
+  }
+ ]
+}

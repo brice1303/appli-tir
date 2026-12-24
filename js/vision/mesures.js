@@ -116,9 +116,16 @@ export function ecrireReglage(v) {
 // Place une étiquette numérotée près de chaque impact sans que deux étiquettes se recouvrent :
 // chacune part vers l'extérieur du groupement, puis celles qui se gênent s'écartent.
 // rayon : distance voulue entre l'impact et son étiquette ; ecart : distance minimale entre deux étiquettes.
-export function placerEtiquettes(impacts, rayon, ecart) {
+// cadre (facultatif) : { x0, y0, x1, y1 }, limites que le centre d'une étiquette ne franchit pas,
+// pour qu'un numéro ne sorte jamais de l'image quand l'impact est près du bord.
+// degagement (facultatif) : distance minimale entre une étiquette et n'importe quel impact, pour que les numéros
+// se rangent autour d'un groupement serré sans cacher les impacts eux-mêmes.
+export function placerEtiquettes(impacts, rayon, ecart, cadre = null, degagement = 0) {
   const n = impacts.length;
   if (!n) return [];
+  const borner = cadre
+    ? (p) => { p.x = Math.min(cadre.x1, Math.max(cadre.x0, p.x)); p.y = Math.min(cadre.y1, Math.max(cadre.y0, p.y)); }
+    : () => {};
   const cx = impacts.reduce((a, m) => a + m.x, 0) / n, cy = impacts.reduce((a, m) => a + m.y, 0) / n;
   const pos = impacts.map((m, i) => {
     let dx = m.x - cx, dy = m.y - cy;
@@ -126,8 +133,20 @@ export function placerEtiquettes(impacts, rayon, ecart) {
     if (d < 0.5) { const a = -Math.PI / 4 + i * 2.4; dx = Math.cos(a); dy = Math.sin(a); } else { dx /= d; dy /= d; }
     return { x: m.x + dx * rayon, y: m.y + dy * rayon };
   });
-  for (let tour = 0; tour < 40; tour++) {
+  pos.forEach(borner);
+  // Contre un bord, une étiquette ne peut plus reculer : l'autre fait tout le chemin, d'où davantage de tours.
+  for (let tour = 0; tour < (cadre || degagement ? 240 : 40); tour++) {
     let bouge = false;
+    if (degagement) for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+      let dx = pos[i].x - impacts[j].x, dy = pos[i].y - impacts[j].y;
+      let d = Math.hypot(dx, dy);
+      if (d >= degagement) continue;
+      if (d < 0.01) { dx = pos[i].x - cx || 1; dy = pos[i].y - cy; d = Math.hypot(dx, dy); }
+      const pousse = degagement - d + 0.01;
+      pos[i].x += dx / d * pousse; pos[i].y += dy / d * pousse;
+      borner(pos[i]);
+      bouge = true;
+    }
     for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
       let dx = pos[i].x - pos[j].x, dy = pos[i].y - pos[j].y;
       let d = Math.hypot(dx, dy);
@@ -136,6 +155,7 @@ export function placerEtiquettes(impacts, rayon, ecart) {
       const pousse = (ecart - d) / 2 + 0.01;
       pos[i].x += dx / d * pousse; pos[i].y += dy / d * pousse;
       pos[j].x -= dx / d * pousse; pos[j].y -= dy / d * pousse;
+      borner(pos[i]); borner(pos[j]);
       bouge = true;
     }
     if (!bouge) break;

@@ -5,21 +5,29 @@ Chaque fonction de l'appli a son essai. Le script écrit :
   essais/rapport-<version>.json   résultat brut de chaque essai
   essais/captures/                une capture d'écran par essai
 
-Usage : python3 essais/navigateur/test_appli.py [--base http://127.0.0.1:8080/]
+Usage : python3 essais/navigateur/test_appli.py [--base http://127.0.0.1:8080/] [--suffixe nom]
 Le serveur local doit tourner (npm run servir). ffmpeg et node sont requis pour l'essai de la caméra.
+
+Pour essayer la version publiée : --base https://<compte>.github.io/appli-tir/ --suffixe en-ligne
+Le rapport s'écrit alors dans essais/rapport-<version>-en-ligne.json et les captures, en JPEG, dans
+essais/captures/en-ligne-<version>/, sans toucher au rapport ni aux captures des essais locaux.
 """
 import json, math, os, re, subprocess, sys, tempfile, time, traceback
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 RACINE = Path(__file__).resolve().parents[2]
-CAPTURES = RACINE / 'essais' / 'captures'
+SUFFIXE = sys.argv[sys.argv.index('--suffixe') + 1] if '--suffixe' in sys.argv else ''
 BASE = sys.argv[sys.argv.index('--base') + 1] if '--base' in sys.argv else 'http://127.0.0.1:8080/'
+LOCAL = BASE.startswith(('http://127.0.0.1', 'http://localhost'))
+# Les captures d'une série annexe (--suffixe) doublent celles des essais locaux : elles sont gardées en JPEG, dix fois plus légères.
+IMAGE = dict(ext='jpg', type='jpeg', quality=70) if SUFFIXE else dict(ext='png', type='png')
 IPHONE = dict(
     viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True,
     user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1',
 )
-VERSION = '0.2.1'
+VERSION = '0.2.2'
+CAPTURES = RACINE / 'essais' / 'captures' / f'{SUFFIXE}-{VERSION}' if SUFFIXE else RACINE / 'essais' / 'captures'
 DELAI = 850  # ms : au-delà du délai de confirmation de l'appli (700 ms)
 resultats = []
 
@@ -82,8 +90,9 @@ class Session:
     def capture(self, nom, pleine=False):
         CAPTURES.mkdir(parents=True, exist_ok=True)
         self.page.evaluate('window.scrollTo(0, 0)')
-        self.page.screenshot(path=str(CAPTURES / f'{nom}.png'), full_page=pleine)
-        return f'essais/captures/{nom}.png'
+        options = {'quality': IMAGE['quality']} if 'quality' in IMAGE else {}
+        self.page.screenshot(path=str(CAPTURES / f'{nom}.{IMAGE["ext"]}'), full_page=pleine, type=IMAGE['type'], **options)
+        return str((CAPTURES / f'{nom}.{IMAGE["ext"]}').relative_to(RACINE))
 
     def fermer(self):
         self.ctx.close()
@@ -299,7 +308,7 @@ def f11(nav):
         verifier(abs(nombre(c[nom]) - att[cle]) <= 0.06, f'{nom} : affiché {c[nom]}, calculé {att[cle]:.2f}')
         verifier(abs(nombre(c[nom]) - vrai[cle]) <= 1.5, f'{nom} : affiché {c[nom]}, vérité terrain {vrai[cle]:.2f} mm')
     verifier('mm' in c['Dispersion maximale'], 'unité attendue : mm')
-    verifier(p.locator('#resultat-corps svg.trace circle[fill="#ff2e88"]').count() == 6, 'le tracé doit montrer 6 impacts')
+    verifier(p.locator('#resultat-corps svg.trace circle.impact').count() == 6 and p.locator('#resultat-corps svg.trace circle.numero').count() == 6, 'le tracé doit montrer 6 impacts et 6 numéros')
     preuve = s.capture('F11_resultat', pleine=True); s.fermer()
     return (f'affiché : dispersion {c["Dispersion maximale"]}, rayon {c["Rayon moyen"]}, écart {c["Écart au centre"]} ; '
             f'vérité terrain : {vrai["dispersion"]:.1f} / {vrai["rayon"]:.1f} / {vrai["ecart"]:.1f} mm'), preuve
@@ -814,7 +823,7 @@ def f38(nav):
     s.reference(); s.attendre_impacts(3)
     debut = time.time(); p.tap('#btn-principal'); p.wait_for_selector('#resultat:not([hidden]) svg.trace'); duree = time.time() - debut
     cercles = p.locator('#resultat-corps svg.trace circle').count()
-    verifier(duree < 1.5 and cercles <= 3 + 8, f'fiche en {duree:.2f} s avec {cercles} cercles')
+    verifier(duree < 1.5 and cercles <= 3 * 2 + 8, f'fiche en {duree:.2f} s avec {cercles} cercles')  # 3 impacts, 3 numéros, 8 anneaux au plus
     verifier(not s.erreurs, f'erreurs console : {s.erreurs}')
     preuve = s.capture('F38_echelle_bornee', pleine=True); s.fermer()
     return (f'navigateur en anglais : « 62,25 » -> {mm:.4f} mm/px, « 12,5 » -> {mm2:.4f} mm/px (bouton « {bouton} ») ; refusés : ' + ' | '.join(refus)
@@ -1103,7 +1112,7 @@ def f56(nav):
     bande = p.eval_on_selector_all('#bande li', 'l => l.map(x => x.className)')
     libelle = p.get_attribute('#bande li:nth-child(2) button', 'aria-label')
     p.tap('#btn-principal'); p.wait_for_selector('#resultat:not([hidden])')
-    pointilles = p.eval_on_selector_all('#resultat-corps svg.trace circle[fill="#ff2e88"]', 'l => l.map(x => x.getAttribute("stroke-dasharray"))')
+    pointilles = p.eval_on_selector_all('#resultat-corps svg.trace circle.impact', 'l => l.map(x => x.getAttribute("stroke-dasharray"))')
     texte = p.input_value('#resultat-texte')
     verifier(bande == ['', 'manuel'] and 'ajouté à la main' in libelle, f'bande : {bande} / {libelle}')
     verifier(pointilles == ['', '3 2'], f'tracé : {pointilles}')
@@ -1182,12 +1191,22 @@ def f60(nav):
     s = Session(nav, '?tirs=0'); p = s.ouvrir(); s.demo(); s.reference()
     for x, y in ((200, 200), (230, 215), (250, 260)):
         p.tap('#btn-ajouter'); s.toucher_image(x, y)
+    p.tap('#btn-principal'); p.wait_for_selector('#resultat:not([hidden])'); p.fill('#resultat-notes', 'Vent de gauche')
     s.ouvrir('?tirs=0')
     verifier(p.is_visible('#reprise') and '3 tirs' in p.inner_text('#reprise-texte'), 'préparation : la reprise devrait être proposée')
+    # La caméra ne s'ouvre pas : aucune série ne commence, donc rien n'est rangé et la reprise reste proposée.
+    p.evaluate("() => { navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('essai', 'NotFoundError')); }")
+    p.tap('#btn-camera'); p.wait_for_selector('#bandeau:not([hidden])')
+    alerte_camera = p.inner_text('#bandeau-texte')
+    brouillon = json.loads(p.evaluate("localStorage.getItem('appli-tir.brouillon.v1')") or 'null')
+    verifier('Aucune caméra trouvée' in alerte_camera and brouillon and len(brouillon['impacts']) == 3 and series_stockees(p) == [],
+             f'caméra absente : « {alerte_camera} », brouillon {brouillon and len(brouillon["impacts"])}, séries {len(series_stockees(p))}')
+    verifier(p.is_visible('#reprise') and '3 tirs' in p.inner_text('#reprise-texte') and not p.is_visible('#message'), f'caméra absente : reprise visible {p.is_visible("#reprise")}, message « {p.inner_text("#message")} »')
+    s.capture('F60_camera_absente')
     s.demo()
     message = p.inner_text('#message')
     series = series_stockees(p)
-    verifier(len(series) == 1 and len(series[0]['impacts']) == 3 and 'Série interrompue' in series[0]['notes'], f'série interrompue non rangée : {[(len(x["impacts"]), x.get("notes")) for x in series]}')
+    verifier(len(series) == 1 and len(series[0]['impacts']) == 3 and series[0]['notes'] == 'Vent de gauche. Série interrompue, rangée automatiquement.', f'série interrompue non rangée : {[(len(x["impacts"]), x.get("notes")) for x in series]}')
     verifier('rangée dans l\'onglet Séries' in message and p.evaluate("localStorage.getItem('appli-tir.brouillon.v1')") is None, f'« {message} »')
     s.reference(); p.tap('#btn-ajouter'); s.toucher_image(300, 300)
     s.ouvrir('?tirs=0')
@@ -1201,7 +1220,8 @@ def f60(nav):
     verifier(s.etat('e.phase') == 'accueil' and 'n\'a pas pu être rangée' in alerte and brouillon and len(brouillon['impacts']) == 1, f'phase {s.etat("e.phase")} / « {alerte} » / {brouillon}')
     verifier(not s.erreurs, f'erreurs console : {s.erreurs}')
     preuve = s.capture('F60_serie_rangee'); s.fermer()
-    return f'série de 3 tirs interrompue, puis nouvelle série lancée : « {message} », 3 tirs retrouvés dans Séries ; stockage plein : démarrage refusé, série à reprendre intacte', preuve
+    return (f'série de 3 tirs interrompue, avec une note ; caméra absente : rien n\'est rangé, la reprise reste proposée ; nouvelle série lancée : « {message} », '
+            f'3 tirs retrouvés dans Séries, note « {series[0]["notes"]} » ; stockage plein : démarrage refusé, série à reprendre intacte'), preuve
 
 
 @essai('F61', 'Numéros lisibles sur un groupement serré', 'Les étiquettes numérotées ne se recouvrent pas, même quand les impacts se touchent')
@@ -1215,8 +1235,33 @@ def f61(nav):
     eloignement = max(math.hypot(e['x'] - m['x'], e['y'] - m['y']) / k for e, m in zip(etiquettes, impacts))
     verifier(len(etiquettes) == 6 and min(ecarts) >= 18.5, f'étiquettes trop proches : {min(ecarts):.1f} px d\'écran pour 18 px de diamètre')
     verifier(eloignement <= 70, f'une étiquette part à {eloignement:.0f} px de son impact')
-    preuve = s.capture('F61_groupement_serre'); s.fermer()
-    return f'6 impacts dans un carré de 14 px : écart minimal entre deux étiquettes {min(ecarts):.1f} px d\'écran (diamètre d\'une étiquette : 18 px), étiquette la plus éloignée à {eloignement:.0f} px de son impact', preuve
+    preuve = s.capture('F61_groupement_serre')
+    # Second groupement serré, dans le coin de l'image : les numéros doivent rester entiers dans le cadre.
+    for x, y in ((12, 10), (15, 13), (10, 15), (17, 9), (13, 12)):
+        p.tap('#btn-ajouter'); s.toucher_image(x, y)
+    etiquettes = s.etat('e.etiquettes'); largeur, hauteur = s.etat('e.source.largeur'), s.etat('e.source.hauteur')
+    ecarts_coin = [math.hypot(a['x'] - b['x'], a['y'] - b['y']) / k for i, a in enumerate(etiquettes) for b in etiquettes[i + 1:]]
+    marge = min(min(e['x'], e['y'], largeur - e['x'], hauteur - e['y']) for e in etiquettes) / k
+    verifier(len(etiquettes) == 11 and marge >= 9 and min(ecarts_coin) >= 18.5, f'coin de l\'image : numéro à {marge:.1f} px d\'écran du bord (9 voulus), écart minimal {min(ecarts_coin):.1f} px')
+    s.capture('F61_coin_image')
+    # Tracé de la fiche : 11 points à leur place, 11 numéros qui ne s'empilent pas et restent dans le tracé.
+    p.tap('#btn-principal'); p.wait_for_selector('#resultat:not([hidden]) svg.trace')
+    numeros = p.eval_on_selector_all('#resultat-corps svg.trace circle.numero', 'l => l.map(c => [Number(c.getAttribute("cx")), Number(c.getAttribute("cy"))])')
+    textes = p.eval_on_selector_all('#resultat-corps svg.trace text[font-weight]', 'l => l.map(x => x.textContent)')
+    points = p.locator('#resultat-corps svg.trace circle.impact').count()
+    places = p.eval_on_selector_all('#resultat-corps svg.trace circle.impact', 'l => l.map(c => [Number(c.getAttribute("cx")), Number(c.getAttribute("cy"))])')
+    ecarts_fiche = [math.hypot(a[0] - b[0], a[1] - b[1]) for i, a in enumerate(numeros) for b in numeros[i + 1:]]
+    degagement = min(math.hypot(n[0] - m[0], n[1] - m[1]) for n in numeros for m in places)
+    dans_trace = all(9 <= v <= 291 for n in numeros for v in n)
+    verifier(points == 11 and textes == [str(i) for i in range(1, 12)], f'tracé : {points} points, numéros {textes}')
+    verifier(min(ecarts_fiche) >= 18.5 and dans_trace, f'tracé de la fiche : écart minimal {min(ecarts_fiche):.1f} pour des pastilles de 18, dans le tracé : {dans_trace}')
+    verifier(degagement >= 14.5, f'tracé de la fiche : un numéro est à {degagement:.1f} d\'un impact et le cache (14,5 voulus : pastille de 9, point de 5)')
+    verifier(not s.erreurs, f'erreurs console : {s.erreurs}')
+    p.eval_on_selector('#resultat-corps svg.trace', 'e => e.scrollIntoView({ block: "center" })'); p.screenshot(path=str(CAPTURES / f'F61_trace_fiche.{IMAGE["ext"]}'), type=IMAGE['type'], **({'quality': IMAGE['quality']} if 'quality' in IMAGE else {}))
+    s.fermer()
+    return (f'6 impacts dans un carré de 14 px : écart minimal entre deux étiquettes {min(ecarts):.1f} px d\'écran (diamètre d\'une étiquette : 18 px), étiquette la plus éloignée à {eloignement:.0f} px de son impact ; '
+            f'5 impacts de plus dans le coin de l\'image : numéro le plus proche du bord à {marge:.1f} px, écart minimal {min(ecarts_coin):.1f} px ; '
+            f'tracé de la fiche : 11 points, 11 numéros, écart minimal {min(ecarts_fiche):.1f} pour des pastilles de 18, aucun numéro à moins de {degagement:.1f} d\'un impact'), preuve
 
 
 @essai('F62', 'Clavier : zone, échelle et choix d\'un tir', 'Les flèches déplacent la zone au cadrage ; le focus reste sur un élément utile après l\'échelle, le choix d\'un tir et le dernier retrait')
@@ -1250,6 +1295,29 @@ def f62(nav):
     verifier(s.etat('e.impacts.length') == 0 and focus_fin == 'btn-ajouter', f'{s.etat("e.impacts.length")} impact(s), focus « {focus_fin} »')
     s.fermer()
     return f'zone déplacée aux flèches de ({avant["x"]:.0f} ; {avant["y"]:.0f}) à ({zone["x"]:.0f} ; {zone["y"]:.0f}), butée au bord ; échelle saisie au clavier ({mm:.3f} mm/px), focus rendu à « Étalonner l\'échelle » ; tir choisi à Entrée : focus sur sa puce ; dernier tir retiré : focus sur « Ajouter un impact »', None
+
+
+@essai('F64', 'Reprise après un effacement commencé', 'Toucher « Effacer cette série » puis « Reprendre » reprend la série, et le bouton d\'effacement ne reste pas armé')
+def f64(nav):
+    s = Session(nav, '?tirs=0'); p = s.ouvrir(); s.demo(); s.reference()
+    for x, y in ((200, 200), (260, 230)):
+        p.tap('#btn-ajouter'); s.toucher_image(x, y)
+    s.ouvrir('?tirs=0')
+    libelle = p.inner_text('#btn-oublier')
+    p.tap('#btn-oublier')
+    arme = p.inner_text('#btn-oublier')
+    verifier(arme == 'Confirmer : effacer cette série' and p.get_attribute('#btn-oublier', 'data-arme'), f'préparation : bouton non armé (« {arme} »)')
+    p.tap('#btn-reprendre'); p.wait_for_function("window.appliTir.etat.phase !== 'accueil'")
+    etat_bouton = p.evaluate("(() => { const b = document.getElementById('btn-oublier'); return [b.dataset.arme || null, b.textContent]; })()")
+    verifier(etat_bouton == [None, libelle], f'bouton d\'effacement après la reprise : {etat_bouton}')
+    brouillon = json.loads(p.evaluate("localStorage.getItem('appli-tir.brouillon.v1')") or 'null')
+    verifier(s.etat('e.impacts.length') == 2 and brouillon and len(brouillon['impacts']) == 2, f'{s.etat("e.impacts.length")} impacts repris, brouillon {brouillon and len(brouillon["impacts"])}')
+    p.wait_for_timeout(6500)  # au-delà du délai de désarmement automatique : rien ne doit s'effacer
+    brouillon = json.loads(p.evaluate("localStorage.getItem('appli-tir.brouillon.v1')") or 'null')
+    verifier(s.etat('e.impacts.length') == 2 and brouillon and len(brouillon['impacts']) == 2, 'la série reprise a été abîmée après 6 s')
+    verifier(not s.erreurs, f'erreurs console : {s.erreurs}')
+    s.fermer()
+    return f'« {libelle} » touché (« {arme} »), puis « Reprendre » : série de 2 tirs reprise, bouton revenu à « {etat_bouton[1]} », rien d\'effacé 6,5 s plus tard', None
 
 
 def lancer_camera(jeu, fichier=None):
@@ -1332,6 +1400,8 @@ def camera_f52(jeu):
     nav = lancer_camera(jeu)
     try:
         s = Session(nav, permissions=['camera']); p = s.page
+        if not LOCAL:  # la page-cadre est un outil d'essai, absente du site publié : l'essai la sert lui-même, l'appli dans le cadre reste celle en ligne
+            p.route('**/essais/navigateur/cadre.html', lambda r: r.fulfill(path=str(RACINE / 'essais' / 'navigateur' / 'cadre.html'), content_type='text/html; charset=utf-8'))
         p.goto(BASE + 'essais/navigateur/cadre.html')
         cadre = p.frame_locator('#cadre-essai')
         cadre.locator('#btn-camera').wait_for()
@@ -1349,10 +1419,31 @@ def camera_f52(jeu):
         nav.close()
 
 
+def camera_f63(jeu):
+    nav = lancer_camera(jeu)
+    try:
+        s = Session(nav, '?tirs=0', permissions=['camera']); p = s.ouvrir(); s.demo(); s.reference()
+        for x, y in ((200, 200), (230, 215), (250, 260), (270, 240)):
+            p.tap('#btn-ajouter'); s.toucher_image(x, y)
+        s.ouvrir('?tirs=0')
+        verifier(p.is_visible('#reprise') and '4 tirs' in p.inner_text('#reprise-texte'), 'préparation : la reprise devrait être proposée')
+        p.tap('#btn-camera'); p.wait_for_function("window.appliTir.etat.phase === 'cadrage'", timeout=10000)
+        message = p.inner_text('#message')
+        series = series_stockees(p)
+        verifier(len(series) == 1 and len(series[0]['impacts']) == 4 and series[0]['notes'] == 'Série interrompue, rangée automatiquement.', f'séries : {[(len(x["impacts"]), x.get("notes")) for x in series]}')
+        verifier('rangée dans l\'onglet Séries' in message and p.evaluate("localStorage.getItem('appli-tir.brouillon.v1')") is None and s.etat('e.source.type') == 'camera', f'« {message} », source {s.etat("e.source.type")}')
+        verifier(not p.is_visible('#bandeau') and not s.erreurs, f'alerte ou erreurs : {s.erreurs}')
+        preuve = s.capture('F63_camera_serie_rangee'); s.fermer()
+        return f'série de 4 tirs à reprendre, puis « Ouvrir la caméra » : la caméra s\'ouvre, « {message} », 4 tirs retrouvés dans Séries', preuve
+    finally:
+        nav.close()
+
+
 ESSAIS_CAMERA = [
     ('F28', 'Caméra en direct (flux vidéo d\'essai présenté comme caméra)', 'La caméra s\'ouvre par getUserMedia, l\'image arrive, les tirs filmés sont comptés au bon endroit', camera_f28),
     ('F45', 'Changer de cible avec la caméra', 'L\'échelle et le centre de l\'ancienne cible sont effacés, et l\'appli le dit', camera_f45),
     ('F52', 'Appli affichée dans un cadre qui bloque la caméra', 'L\'appli explique qu\'il faut l\'ouvrir à son adresse https ; la cible simulée reste utilisable', camera_f52),
+    ('F63', 'Série à reprendre, puis caméra', 'La série interrompue est rangée dans les séries quand la caméra s\'ouvre', camera_f63),
 ]
 
 
@@ -1413,10 +1504,10 @@ def main():
         if '--film' in sys.argv:
             video = film(jeu); print('film :', video)
     reussis = sum(1 for r in resultats if r['statut'] == 'réussi')
-    rapport = dict(version=VERSION, date=time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime()), navigateur='Chromium (Playwright), format iPhone 390×844, écran tactile',
+    rapport = dict(version=VERSION, adresse=BASE, date=time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime()), navigateur='Chromium (Playwright), format iPhone 390×844, écran tactile',
                    total=len(resultats), reussis=reussis, echoues=len(resultats) - reussis, film=video, essais=resultats)
     if not seulement:
-        (RACINE / 'essais' / f'rapport-{VERSION}.json').write_text(json.dumps(rapport, ensure_ascii=False, indent=1))
+        (RACINE / 'essais' / f'rapport-{VERSION}{"-" + SUFFIXE if SUFFIXE else ""}.json').write_text(json.dumps(rapport, ensure_ascii=False, indent=1))
     print(f'\n{reussis} essais réussis sur {len(resultats)}')
     sys.exit(0 if reussis == len(resultats) else 1)
 

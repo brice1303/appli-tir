@@ -1,0 +1,119 @@
+{
+ "1_ouvrir": {
+  "resultat": "réussi",
+  "http": 200,
+  "version": "0.2.1",
+  "titre": "Pose le téléphone face à la cible"
+ },
+ "2_cible_simulee": {
+  "resultat": "réussi",
+  "source": "demo",
+  "image": [
+   480,
+   480
+  ]
+ },
+ "3_etalonner": {
+  "resultat": "réussi",
+  "mm_par_pixel": 0.5,
+  "attendu": 0.5,
+  "message": "Échelle réglée : 1 pixel = 0,50 mm.",
+  "centre": {
+   "x": 240,
+   "y": 240
+  },
+  "boutons": [
+   "Échelle : 0,50 mm par pixel",
+   "Centre pointé"
+  ]
+ },
+ "4_reference": {
+  "resultat": "réussi",
+  "phase": "serie",
+  "compteur": "0 tir",
+  "bouton": "Terminer la série"
+ },
+ "5_detection": {
+  "resultat": "réussi",
+  "tirs_simules": 6,
+  "comptes": 6,
+  "ecart_max_px": 1.14,
+  "compteur": "6 tirs",
+  "premier_et_dernier_releve": [
+   [
+    0.0,
+    6,
+    0
+   ],
+   [
+    10.1,
+    6,
+    6
+   ]
+  ]
+ },
+ "6_retirer_un_tir": {
+  "resultat": "réussi",
+  "bouton": "Retirer le tir n° 2",
+  "message": "Tir n° 2 retiré. Les suivants sont renumérotés.",
+  "tirs_apres_3,5_s": 5,
+  "tir_2_parti": true,
+  "puces": "1 2 3 4 5"
+ },
+ "7_terminer": {
+  "resultat": "réussi",
+  "fiche": "Tirs | 5 | Dispersion maximale | 56,5 mm | Rayon moyen | 23,0 mm | Écart au centre | 20,5 mm | anneaux tous les 20 mm | 1 | 2 | 3 | 4 | 5 |  | Centre du groupement : 13,6 mm à droite, 15,4 mm en bas. |  | Correction de lunette : 7 clics vers la gauche, 8 clics vers le haut. Un clic vaut 1,82 mm à 25 m.",
+  "recalcul_dispersion_mm": "56,5",
+  "recalcul_ecart_au_centre_mm": "20,5",
+  "titre": "Série terminée"
+ },
+ "8_enregistrer": {
+  "resultat": "réussi",
+  "message": "Série enregistrée sur ce téléphone.",
+  "bouton": "Série enregistrée",
+  "series_stockees": 1,
+  "tirs": 5,
+  "notes": "Parcours du contre-essai"
+ },
+ "9_retrouver_dans_Series": {
+  "resultat": "réussi",
+  "liste": [
+   "24/12/2026 08:33 | .22 LR, 25 m — 5 tirs, dispersion 56,5 mm"
+  ],
+  "detail": "Tirs | 5 | Dispersion maximale | 56,5 mm | Rayon moyen | 23,0 mm | Écart au centre | 20,5 mm | anneaux tous les 20 mm | 1 | 2 | 3 | 4 | 5 |  | Centre du groupement : 13,6 mm à droite, 15,4 mm en bas. ",
+  "notes": "Notes : Parcours du contre-essai"
+ },
+ "10_recharger_reseau_coupe": {
+  "resultat": "réussi",
+  "service_worker": {
+   "actif": true,
+   "etat": "activated",
+   "portee": "https://brice1303.github.io/appli-tir/"
+  },
+  "caches": {
+   "appli-tir-0.2.1": 14
+  },
+  "version": "0.2.1",
+  "requete_hors_cache": "réponse 503",
+  "series_listees": [
+   "24/12/2026 08:33 | .22 LR, 25 m — 5 tirs, dispersion 56,5 mm"
+  ],
+  "diagnostic": {
+   "v": "0.2.1",
+   "hl": "oui"
+  },
+  "serie_simulee_hors_ligne_tirs": 2,
+  "icone_192_depuis_le_cache": 200,
+  "feuille_de_style_appliquee": "fixed"
+ },
+ "11_relancer_navigateur_sans_reseau": {
+  "resultat": "échoué",
+  "erreur": "Page.goto: Navigation to \"https://brice1303.github.io/appli-tir/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"https://brice1303.github.io/appli-tir/\", waiting until \"load\"\n"
+ },
+ "journal_console": [
+  {
+   "type": "console.error",
+   "texte": "Failed to load resource: the server responded with a status of 503 ()"
+  }
+ ]
+}

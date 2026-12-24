@@ -1,0 +1,11 @@
+{
+ "debut_utc": "2026-12-24T08:23:57.856801",
+ "http": 200,
+ "url_finale": "https://brice1303.github.io/appli-tir/",
+ "version_js": "0.2.1",
+ "navigateur": "158.0.8127.107",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.107 Safari/537.36",
+ "diagnostic": "Version\n0.2.1\nAdresse sécurisée (https)\noui\nCaméra accessible au navigateur\noui\nSource\naucune\nCaméra\nsans objet\nImage reçue\nsans objet\nCadence annoncée\nsans objet\nZone surveillée\nsans objet\nTemps d'analyse\npas encore mesuré\nÉchelle\nnon étalonnée\nRestes de bord écartés\nsans objet\nDernière erreur de caméra\naucune\nBruit mesuré\nsans objet\nStockage durable\noui\nUtilisable hors ligne\npas encore (première visite ou navigateur sans prise en charge)\nÉcran\n390 × 844 px, densité 2\nNavigateur\nMozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.107 Safari/537.36",
+ "sw_js": "appli-tir-0.2.1",
+ "journal_console": []
+}

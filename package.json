@@ -1,6 +1,6 @@
 {
   "name": "appli-tir",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "private": true,
   "type": "module",
   "description": "Appli web de suivi de tir sportif : détection des impacts en direct par la caméra, mesures de groupement, séries.",

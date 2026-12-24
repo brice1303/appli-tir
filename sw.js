@@ -1,6 +1,6 @@
 // Service worker : garde l'appli en cache pour qu'elle s'ouvre sans réseau au stand.
 // À chaque nouvelle version de l'appli, changer VERSION : l'ancien cache est alors supprimé.
-const VERSION = 'appli-tir-0.2.1';
+const VERSION = 'appli-tir-0.2.2';
 const FICHIERS = [
   './',
   'index.html',

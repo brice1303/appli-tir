@@ -4,7 +4,7 @@ Les essais automatiques tournent dans Chromium, avec une vidéo d'essai à la pl
 
 ## Avant de partir
 
-1. Ouvre l'adresse https de l'appli dans Safari, réseau disponible.
+1. Ouvre https://brice1303.github.io/appli-tir/ dans Safari, réseau disponible.
 2. Touche « Essayer sur une cible simulée » : vérifie que la démonstration marche sur ton téléphone.
 3. Partage > « Sur l'écran d'accueil » pour l'installer.
 4. Coupe le réseau (mode avion), rouvre l'appli : elle doit s'ouvrir.

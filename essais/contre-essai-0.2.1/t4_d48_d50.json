@@ -1,0 +1,387 @@
+{
+ "D48": {
+  "zone_au_depart": {
+   "x": 0,
+   "y": 0,
+   "c": 480
+  },
+  "source": [
+   480,
+   480
+  ],
+  "zone_apres_reglage_taille_40pc": {
+   "x": 148,
+   "y": 148,
+   "c": 192
+  },
+  "contour_du_focus_sur_l_image": "solid 3px rgb(255, 46, 136)",
+  "apres_6_droite_3_bas": {
+   "x": 176.8,
+   "y": 162.4,
+   "c": 192
+  },
+  "puis_1_gauche_1_haut": {
+   "x": 172.0,
+   "y": 157.6,
+   "c": 192
+  },
+  "puis_Maj_droite": {
+   "x": 196.0,
+   "y": 157.6,
+   "c": 192
+  },
+  "butee_haut_gauche": {
+   "x": 0,
+   "y": 0,
+   "c": 192
+  },
+  "butee_bas_droite": {
+   "x": 288,
+   "y": 288,
+   "c": 192
+  },
+  "butee_apres_200_petits_pas": {
+   "x": 288,
+   "y": 288,
+   "c": 192
+  },
+  "defilement_page_avant_apres": [
+   0,
+   0
+  ],
+  "en_pointage_zone_inchangee": true,
+  "en_pointage_curseur": {
+   "x": 359.99999999999994,
+   "y": 384
+  },
+  "mode_apres_Echap": "centre",
+  "zone_pour_la_serie": {
+   "x": 96,
+   "y": 86.4,
+   "c": 384
+  },
+  "en_serie_zone_inchangee": true,
+  "serie": {
+   "tirs_programmes": 6,
+   "dans_la_zone_a_8px_du_bord": 6,
+   "comptes": 6,
+   "ecart_max_px": 0.72
+  }
+ },
+ "D50": {
+  "cible_simulee_au_repos": {
+   "ecran": [
+    320,
+    568
+   ],
+   "defilement": 0,
+   "hauteur_page": 750,
+   "calque": {
+    "haut": 0,
+    "bas": 180,
+    "gauche": 70,
+    "droite": 250,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "calque",
+     "calque",
+     "calque",
+     "calque",
+     "calque"
+    ],
+    "texte": ""
+   },
+   "btn-echelle": {
+    "haut": 242,
+    "bas": 298,
+    "gauche": 16,
+    "droite": 156,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle"
+    ],
+    "texte": "Étalonner l'échelle"
+   },
+   "btn-centre": {
+    "haut": 242,
+    "bas": 298,
+    "gauche": 164,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-centre",
+     "btn-centre",
+     "btn-centre",
+     "btn-centre",
+     "btn-centre"
+    ],
+    "texte": "Pointer le centre"
+   },
+   "btn-principal": {
+    "haut": 438,
+    "bas": 496,
+    "gauche": 16,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "btn-principal"
+    ],
+    "texte": "Prendre la référence"
+   },
+   "zone-taille": {
+    "haut": 495.8,
+    "bas": 539.8,
+    "gauche": 18,
+    "droite": 306,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "BUTTON",
+     "zone-taille",
+     "zone-taille",
+     "BUTTON",
+     "BUTTON"
+    ],
+    "texte": ""
+   },
+   "reperes": {
+    "haut": 306,
+    "bas": 411,
+    "gauche": 16,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "reperes",
+     "reperes",
+     "reperes",
+     "reperes",
+     "reperes"
+    ],
+    "texte": "Échelle non étalonnée : les mesures sero"
+   },
+   "barre_onglets_haut": 506
+  },
+  "appui_brut_sur_Pointer_le_centre": {
+   "mode": "centre",
+   "defilement": 0
+  },
+  "appui_brut_sur_Etalonner": {
+   "mode": "echelle1",
+   "defilement": 0
+  },
+  "cible_simulee_reperes_regles": {
+   "ecran": [
+    320,
+    568
+   ],
+   "defilement": 0,
+   "hauteur_page": 729,
+   "calque": {
+    "haut": 0,
+    "bas": 180,
+    "gauche": 70,
+    "droite": 250,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "calque",
+     "calque",
+     "calque",
+     "calque",
+     "calque"
+    ],
+    "texte": ""
+   },
+   "btn-echelle": {
+    "haut": 242,
+    "bas": 298,
+    "gauche": 16,
+    "droite": 156,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle"
+    ],
+    "texte": "Échelle : 0,050 mm par pixel"
+   },
+   "btn-centre": {
+    "haut": 242,
+    "bas": 298,
+    "gauche": 164,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-centre",
+     "btn-centre",
+     "btn-centre",
+     "btn-centre",
+     "btn-centre"
+    ],
+    "texte": "Centre pointé"
+   },
+   "btn-principal": {
+    "haut": 438,
+    "bas": 496,
+    "gauche": 16,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "btn-principal"
+    ],
+    "texte": "Prendre la référence"
+   },
+   "zone-taille": {
+    "haut": 474.8,
+    "bas": 518.8,
+    "gauche": 18,
+    "droite": 306,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "zone-taille",
+     "btn-principal",
+     "btn-principal",
+     "BUTTON",
+     "BUTTON"
+    ],
+    "texte": ""
+   },
+   "reperes": {
+    "haut": 306,
+    "bas": 390,
+    "gauche": 16,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "reperes",
+     "reperes",
+     "reperes",
+     "reperes",
+     "reperes"
+    ],
+    "texte": "Échelle : 1 pixel = 0,050 mm. Centre de "
+   },
+   "barre_onglets_haut": 506
+  },
+  "camera_factice_au_repos": {
+   "ecran": [
+    320,
+    568
+   ],
+   "defilement": 0,
+   "hauteur_page": 708,
+   "calque": {
+    "haut": 0,
+    "bas": 180,
+    "gauche": 0,
+    "droite": 320,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "calque",
+     "calque",
+     "calque",
+     "calque",
+     "calque"
+    ],
+    "texte": ""
+   },
+   "btn-echelle": {
+    "haut": 242,
+    "bas": 298,
+    "gauche": 16,
+    "droite": 156,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle",
+     "btn-echelle"
+    ],
+    "texte": "Étalonner l'échelle"
+   },
+   "btn-centre": {
+    "haut": 242,
+    "bas": 298,
+    "gauche": 164,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-centre",
+     "btn-centre",
+     "btn-centre",
+     "btn-centre",
+     "btn-centre"
+    ],
+    "texte": "Pointer le centre"
+   },
+   "btn-principal": {
+    "haut": 438,
+    "bas": 496,
+    "gauche": 16,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "btn-principal"
+    ],
+    "texte": "Prendre la référence"
+   },
+   "zone-taille": {
+    "haut": 453.8,
+    "bas": 497.8,
+    "gauche": 18,
+    "droite": 306,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "btn-principal",
+     "zone-taille"
+    ],
+    "texte": ""
+   },
+   "reperes": {
+    "haut": 306,
+    "bas": 369,
+    "gauche": 16,
+    "droite": 304,
+    "dans_l_ecran": true,
+    "au_dessus_aux_5_points": [
+     "reperes",
+     "reperes",
+     "reperes",
+     "reperes",
+     "reperes"
+    ],
+    "texte": "Échelle non étalonnée : les mesures sero"
+   },
+   "barre_onglets_haut": 506
+  },
+  "camera_factice_source": [
+   1920,
+   1080
+  ]
+ },
+ "journal_console": {
+  "d48": [],
+  "d50_simulee": [],
+  "d50_camera": []
+ }
+}

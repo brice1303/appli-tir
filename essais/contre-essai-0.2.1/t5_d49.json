@@ -1,0 +1,263 @@
+{
+ "portrait_390x844": {
+  "A_serre_au_centre": {
+   "numeros_ecrits": 8,
+   "impacts": 8,
+   "etendue_du_groupement_px_ecran": 12.0,
+   "px_source_par_px_ecran": 1.231,
+   "ecart_min_entre_numeros_px_ecran": 19.51,
+   "paire_la_plus_proche": [
+    "5",
+    "7"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 16px system-ui, sans-serif",
+   "taille_image_ecran": [
+    390,
+    390
+   ]
+  },
+  "A_avec_tir_3_choisi": {
+   "numeros_ecrits": 8,
+   "impacts": 8,
+   "etendue_du_groupement_px_ecran": 12.0,
+   "px_source_par_px_ecran": 1.231,
+   "ecart_min_entre_numeros_px_ecran": 19.51,
+   "paire_la_plus_proche": [
+    "5",
+    "7"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 16px system-ui, sans-serif",
+   "taille_image_ecran": [
+    390,
+    390
+   ]
+  },
+  "B_serre_dans_le_coin": {
+   "numeros_ecrits": 5,
+   "impacts": 5,
+   "etendue_du_groupement_px_ecran": 10.3,
+   "px_source_par_px_ecran": 1.231,
+   "ecart_min_entre_numeros_px_ecran": 19.52,
+   "paire_la_plus_proche": [
+    "1",
+    "4"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "police": "bold 16px system-ui, sans-serif",
+   "taille_image_ecran": [
+    390,
+    390
+   ]
+  },
+  "fiche_trace": {
+   "numeros": 9,
+   "ecart_min_px_ecran": 0,
+   "diametre_pastille_px_ecran": 21.5,
+   "paire": [
+    "1",
+    "7"
+   ],
+   "paires_qui_se_recouvrent": 28
+  },
+  "C_simulee_apres_4_a_6_tirs": {
+   "numeros_ecrits": 1,
+   "impacts": 1,
+   "etendue_du_groupement_px_ecran": 0,
+   "px_source_par_px_ecran": 1.231,
+   "ecart_min_entre_numeros_px_ecran": null,
+   "paire_la_plus_proche": null,
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 16px system-ui, sans-serif",
+   "taille_image_ecran": [
+    390,
+    390
+   ]
+  },
+  "C_simulee_20_tirs": {
+   "numeros_ecrits": 19,
+   "impacts": 19,
+   "etendue_du_groupement_px_ecran": 97.6,
+   "px_source_par_px_ecran": 1.231,
+   "ecart_min_entre_numeros_px_ecran": 19.5,
+   "paire_la_plus_proche": [
+    "15",
+    "17"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 16px system-ui, sans-serif",
+   "taille_image_ecran": [
+    390,
+    390
+   ]
+  }
+ },
+ "paysage_844x390": {
+  "A_serre_au_centre": {
+   "numeros_ecrits": 8,
+   "impacts": 8,
+   "etendue_du_groupement_px_ecran": 9.7,
+   "px_source_par_px_ecran": 1.472,
+   "ecart_min_entre_numeros_px_ecran": 19.5,
+   "paire_la_plus_proche": [
+    "5",
+    "7"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 19.1411px system-ui, sans-serif",
+   "taille_image_ecran": [
+    326,
+    326
+   ]
+  },
+  "B_serre_dans_le_coin": {
+   "numeros_ecrits": 5,
+   "impacts": 5,
+   "etendue_du_groupement_px_ecran": 9.1,
+   "px_source_par_px_ecran": 1.472,
+   "ecart_min_entre_numeros_px_ecran": 19.51,
+   "paire_la_plus_proche": [
+    "1",
+    "2"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "police": "bold 19.1411px system-ui, sans-serif",
+   "taille_image_ecran": [
+    326,
+    326
+   ]
+  },
+  "C_simulee_apres_4_a_6_tirs": {
+   "numeros_ecrits": 1,
+   "impacts": 1,
+   "etendue_du_groupement_px_ecran": 0,
+   "px_source_par_px_ecran": 1.472,
+   "ecart_min_entre_numeros_px_ecran": null,
+   "paire_la_plus_proche": null,
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 19.1411px system-ui, sans-serif",
+   "taille_image_ecran": [
+    326,
+    326
+   ]
+  },
+  "C_simulee_20_tirs": {
+   "numeros_ecrits": 19,
+   "impacts": 19,
+   "etendue_du_groupement_px_ecran": 81.5,
+   "px_source_par_px_ecran": 1.472,
+   "ecart_min_entre_numeros_px_ecran": 19.5,
+   "paire_la_plus_proche": [
+    "7",
+    "16"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 19.1411px system-ui, sans-serif",
+   "taille_image_ecran": [
+    326,
+    326
+   ]
+  }
+ },
+ "petit_320x568": {
+  "A_serre_au_centre": {
+   "numeros_ecrits": 8,
+   "impacts": 8,
+   "etendue_du_groupement_px_ecran": 5.1,
+   "px_source_par_px_ecran": 2.667,
+   "ecart_min_entre_numeros_px_ecran": 19.5,
+   "paire_la_plus_proche": [
+    "1",
+    "4"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 34.6667px system-ui, sans-serif",
+   "taille_image_ecran": [
+    180,
+    180
+   ]
+  },
+  "B_serre_dans_le_coin": {
+   "numeros_ecrits": 5,
+   "impacts": 5,
+   "etendue_du_groupement_px_ecran": 5.0,
+   "px_source_par_px_ecran": 2.667,
+   "ecart_min_entre_numeros_px_ecran": 19.5,
+   "paire_la_plus_proche": [
+    "1",
+    "2"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "police": "bold 34.6667px system-ui, sans-serif",
+   "taille_image_ecran": [
+    180,
+    180
+   ]
+  },
+  "C_simulee_apres_4_a_6_tirs": {
+   "numeros_ecrits": 1,
+   "impacts": 1,
+   "etendue_du_groupement_px_ecran": 0,
+   "px_source_par_px_ecran": 2.667,
+   "ecart_min_entre_numeros_px_ecran": null,
+   "paire_la_plus_proche": null,
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 34.6667px system-ui, sans-serif",
+   "taille_image_ecran": [
+    180,
+    180
+   ]
+  },
+  "C_simulee_20_tirs": {
+   "numeros_ecrits": 19,
+   "impacts": 19,
+   "etendue_du_groupement_px_ecran": 45.0,
+   "px_source_par_px_ecran": 2.667,
+   "ecart_min_entre_numeros_px_ecran": 19.5,
+   "paire_la_plus_proche": [
+    "8",
+    "12"
+   ],
+   "paires_a_moins_de_18_px": [],
+   "numeros_coupes_par_le_bord": [],
+   "police": "bold 34.6667px system-ui, sans-serif",
+   "taille_image_ecran": [
+    180,
+    180
+   ]
+  }
+ },
+ "journal_console": {
+  "portrait_390x844": [],
+  "paysage_844x390": [],
+  "petit_320x568": []
+ }
+}

@@ -498,5 +498,55 @@
   "trouve_par": "Contre-essai indépendant de la 0.2.0",
   "correction": "Au cadrage, les deux outils passent avant le réglage de la zone.",
   "reverifie_par": "Essai F58 (touchables au repos, sans défiler)"
+ },
+ {
+  "id": "D51",
+  "version": "0.2.2",
+  "testeur": "N5",
+  "defaut": "Près du bord de l'image, les numéros d'un groupement étaient repoussés hors du cadre : 4 numéros sur 5 illisibles.",
+  "cause": "Le placement des numéros les écartait du groupement sans tenir compte des limites de l'image.",
+  "trouve_par": "Troisième testeur indépendant, contre-essai de la version 0.2.1 publiée",
+  "correction": "Le placement reçoit les limites de l'image : aucun numéro ne s'approche à moins de 10 px d'écran du bord, et ceux qui sont bloqués par le bord laissent les autres s'écarter.",
+  "reverifie_par": "Essai F61 (coin de l'image), tests « étiquettes : avec un cadre » ; contrôle négatif : F61 échoue sur la 0.2.1 en ligne (numéro à −21,2 px du bord)"
+ },
+ {
+  "id": "D52",
+  "version": "0.2.2",
+  "testeur": "N6",
+  "defaut": "Sur le tracé de la fiche de résultat, les numéros d'un groupement serré s'empilaient : un seul lisible sur huit.",
+  "cause": "Le tracé dessinait une pastille numérotée à la place exacte de chaque impact, sans écarter les pastilles.",
+  "trouve_par": "Troisième testeur indépendant, contre-essai de la version 0.2.1 publiée",
+  "correction": "Sur le tracé, chaque impact est un point à sa vraie place ; son numéro est posé à côté, avec le même placement que sur l'image, sans recouvrir un autre numéro ni cacher un impact ; un trait relie les numéros qui ont dû s'éloigner.",
+  "reverifie_par": "Essai F61 (tracé de la fiche : 11 points, 11 numéros), essais F11, F38 et F56 adaptés au nouveau tracé, test « étiquettes : avec un dégagement »"
+ },
+ {
+  "id": "D53",
+  "version": "0.2.2",
+  "testeur": "N7",
+  "defaut": "La mention de rangement était collée à la note du tireur, sans ponctuation : « Vent de gauche Série interrompue, rangée automatiquement. »",
+  "cause": "Les deux textes étaient joints par une simple espace.",
+  "trouve_par": "Troisième testeur indépendant, contre-essai de la version 0.2.1 publiée",
+  "correction": "La note du tireur est close par un point si elle n'a pas déjà une ponctuation finale : « Vent de gauche. Série interrompue, rangée automatiquement. »",
+  "reverifie_par": "Essai F60 (note relue dans le stockage)"
+ },
+ {
+  "id": "D54",
+  "version": "0.2.2",
+  "testeur": "N8",
+  "defaut": "Avec une série à reprendre, toucher « Ouvrir la caméra » rangeait la série même quand la caméra ne s'ouvrait pas : la reprise disparaissait sans qu'une série commence, et le message de rangement recouvrait l'alerte caméra.",
+  "cause": "Le rangement était fait avant la demande d'ouverture de la caméra.",
+  "trouve_par": "Troisième testeur indépendant, contre-essai de la version 0.2.1 publiée",
+  "correction": "La série interrompue n'est rangée qu'une fois la caméra ouverte. Si la caméra ne s'ouvre pas, rien n'est rangé et la reprise reste proposée. Si le rangement échoue, la caméra est relâchée.",
+  "reverifie_par": "Essai F60 (caméra absente), essai F63 (caméra qui s'ouvre) ; contrôle négatif : F60 échoue sur la 0.2.1 en ligne"
+ },
+ {
+  "id": "D55",
+  "version": "0.2.2",
+  "testeur": "remarque sur D47",
+  "defaut": "« Effacer cette série » touché une fois, puis « Reprendre » : le bouton d'effacement restait armé 6 s, caché. Aucun effet constaté.",
+  "cause": "La reprise ne désarmait pas la confirmation en cours.",
+  "trouve_par": "Troisième testeur indépendant, contre-essai de la version 0.2.1 publiée",
+  "correction": "La reprise désarme le bouton d'effacement.",
+  "reverifie_par": "Essai F64 ; contrôle négatif : F64 échoue sur la 0.2.1 en ligne"
  }
 ]

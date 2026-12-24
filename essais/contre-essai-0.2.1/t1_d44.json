@@ -1,0 +1,69 @@
+{
+ "A_cible_simulee": {
+  "brouillon_avant": {
+   "tirs": 5,
+   "notes": "Vent de gauche"
+  },
+  "reprise_visible": true,
+  "reprise_texte": "Une série du 24/12 08:24 n'a pas été enregistrée : 5 tirs.",
+  "series_avant": 0,
+  "message_apres_appui": "La série interrompue (5 tirs) est rangée dans l'onglet Séries.",
+  "phase_apres_appui": "cadrage",
+  "series_apres_appui": [
+   {
+    "tirs": 5,
+    "notes": "Vent de gauche Série interrompue, rangée automatiquement.",
+    "date": "2026-12-24T08:24:52.406Z"
+   }
+  ],
+  "impacts_identiques_au_brouillon": true,
+  "brouillon_apres_appui": null,
+  "brouillon_pendant_nouvelle_serie": {
+   "tirs": 2,
+   "notes": ""
+  },
+  "series_pendant_nouvelle_serie": [
+   {
+    "tirs": 5,
+    "notes": "Vent de gauche Série interrompue, rangée automatiquement."
+   }
+  ],
+  "liste_series": [
+   "24/12/2026 08:24\n.22 LR, 25 m — 5 tirs, dispersion 113,1 px"
+  ],
+  "detail_titre": "24/12/2026 08:24",
+  "detail_notes": "Notes : Vent de gauche Série interrompue, rangée automatiquement.",
+  "detail_tirs": "5",
+  "nouvelle_serie_toujours_en_cours": {
+   "phase": "serie",
+   "tirs": 3
+  }
+ },
+ "B_camera_absente": {
+  "reprise_texte": "Une série du 24/12 08:25 n'a pas été enregistrée : 5 tirs.",
+  "phase": "accueil",
+  "bandeau": "Aucune caméra trouvée sur cet appareil. Tu peux essayer l'appli sur une cible simulée en attendant.",
+  "reprise_encore_visible": false,
+  "series": [
+   {
+    "tirs": 5,
+    "notes": "Note B Série interrompue, rangée automatiquement."
+   }
+  ],
+  "brouillon": null
+ },
+ "C_stockage_plein": {
+  "remplissage": {
+   "mo": 4,
+   "ko": 1015,
+   "petits": 11
+  },
+  "phase": "accueil",
+  "bandeau": "Une série interrompue attend et n'a pas pu être rangée dans les séries : reprends-la ou efface-la avant d'en commencer une autre.",
+  "message": null,
+  "brouillon_tirs": 5,
+  "series": 0,
+  "reprise_visible": true
+ },
+ "journal_console": []
+}

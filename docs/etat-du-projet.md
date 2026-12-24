@@ -10,7 +10,19 @@ La version 0.2.0 a corrigé les 25 défauts relevés par le testeur indépendant
 
 ## Où l'essayer aujourd'hui
 
-Un aperçu privé de l'appli est enregistré dans Claude. Il marche avec la cible simulée seulement : l'aperçu bloque la caméra, et l'appli le dit dès l'accueil. La caméra en direct demande la version publiée en https.
+L'appli est en ligne depuis le 24 décembre 2026 : https://brice1303.github.io/appli-tir/
+
+À ouvrir dans Safari sur l'iPhone. C'est la seule version qui peut ouvrir la caméra. Les 61 essais du navigateur ont été relancés contre cette adresse : 61 réussis (`essais/rapport-0.2.1-en-ligne.json`), dont l'usage hors ligne et la mise à jour du cache. Ces essais tournent dans Chromium, pas dans Safari.
+
+Un aperçu privé de l'appli reste enregistré dans Claude. Il marche avec la cible simulée seulement : l'aperçu bloque la caméra, et l'appli le dit dès l'accueil.
+
+## Qui fait quoi sur GitHub
+
+| Geste | Qui |
+| --- | --- |
+| Envoyer du code, lancer les tests, publier une nouvelle version | Claude, seul : chaque envoi sur `main` teste puis publie |
+| Relancer les essais contre l'adresse publiée | Claude, seul |
+| Changer un réglage du dépôt (visibilité, Pages, accès) | Claude, dans un navigateur, après que tu t'es connecté toi-même à GitHub ; jamais de mot de passe dans la conversation |
 
 ## Pas encore prouvé
 
@@ -30,7 +42,6 @@ Tout ce qui dépend du vrai téléphone : caméra de l'iPhone dans Safari, optiq
 
 | Sujet | Pourquoi pas maintenant |
 | --- | --- |
-| Publication en https sur ton téléphone | Code envoyé sur `brice1303/appli-tir`, tests réussis sur GitHub ; attend un réglage du dépôt : Settings, Pages, Source = « GitHub Actions » |
 | Inventaire des fonctions attendues, à partir d'une appli de référence | Attend les captures d'écran |
 | Coach IA dans l'appli | Attend la décision : accès payant à l'API, ou texte collé dans Claude (déjà possible avec « Copier pour le coach ») |
 | Réglage de la détection sur de vraies images | Attend les vidéos du stand |
@@ -39,8 +50,7 @@ Tout ce qui dépend du vrai téléphone : caméra de l'iPhone dans Safari, optiq
 
 ## Décisions en attente
 
-1. Activer GitHub Pages dans le dépôt (Settings, Pages, Source = « GitHub Actions »), pour publier l'appli en https.
-2. Montage optique : comment le téléphone voit la cible.
-3. Coach IA : API payante ou texte collé dans Claude.
-4. Nom définitif de l'appli.
-5. Périmètre de la V1.
+1. Montage optique : comment le téléphone voit la cible.
+2. Coach IA : API payante ou texte collé dans Claude.
+3. Nom définitif de l'appli.
+4. Périmètre de la V1.

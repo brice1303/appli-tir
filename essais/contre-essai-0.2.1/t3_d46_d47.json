@@ -1,0 +1,221 @@
+{
+ "D47_fiche": {
+  "au_repos": [
+   {
+    "id": "btn-meme-cible",
+    "texte": "Nouvelle série, même cible",
+    "arme": false,
+    "cache": false,
+    "l": 16,
+    "r": 191,
+    "t": 691,
+    "b": 756,
+    "deborde": false
+   },
+   {
+    "id": "btn-autre-cible",
+    "texte": "Changer de cible",
+    "arme": false,
+    "cache": false,
+    "l": 199,
+    "r": 374,
+    "t": 699,
+    "b": 747,
+    "deborde": false
+   }
+  ],
+  "apres_appui_meme_cible": [
+   {
+    "id": "btn-meme-cible",
+    "texte": "Abandonner cette série et en refaire une ?",
+    "arme": true,
+    "cache": false,
+    "l": 16,
+    "r": 191,
+    "t": 691,
+    "b": 776,
+    "deborde": false
+   },
+   {
+    "id": "btn-autre-cible",
+    "texte": "Changer de cible",
+    "arme": false,
+    "cache": false,
+    "l": 199,
+    "r": 374,
+    "t": 709,
+    "b": 757,
+    "deborde": false
+   }
+  ],
+  "puis_appui_autre_cible": [
+   {
+    "id": "btn-meme-cible",
+    "texte": "Nouvelle série, même cible",
+    "arme": false,
+    "cache": false,
+    "l": 16,
+    "r": 191,
+    "t": 691,
+    "b": 756,
+    "deborde": false
+   },
+   {
+    "id": "btn-autre-cible",
+    "texte": "Abandonner cette série et changer de cible ?",
+    "arme": true,
+    "cache": false,
+    "l": 199,
+    "r": 374,
+    "t": 671,
+    "b": 776,
+    "deborde": false
+   }
+  ],
+  "largeur_page": 390,
+  "puis_appui_meme_cible": [
+   {
+    "id": "btn-meme-cible",
+    "texte": "Abandonner cette série et en refaire une ?",
+    "arme": true,
+    "cache": false,
+    "l": 16,
+    "r": 191,
+    "t": 671,
+    "b": 756,
+    "deborde": false
+   },
+   {
+    "id": "btn-autre-cible",
+    "texte": "Changer de cible",
+    "arme": false,
+    "cache": false,
+    "l": 199,
+    "r": 374,
+    "t": 689,
+    "b": 737,
+    "deborde": false
+   }
+  ],
+  "phase_apres_ces_trois_appuis": "resultat",
+  "tirs_gardes": 4
+ },
+ "D46_fr": {
+  "reglages_12,5": {
+   "phrase_clic": "Un clic déplace l'impact de 0,91 mm à 12,5 m.",
+   "champ_distance": "12,5",
+   "champ_clic": "0,25",
+   "erreur": null,
+   "stocke": 12.5
+  },
+  "reglages_points_affiches": [],
+  "fiche": "Tirs\n4\nDispersion maximale\n39,9 mm\nRayon moyen\n16,5 mm\nÉcart au centre\n19,7 mm\nanneaux tous les 20 mm\n1\n2\n3\n4\n\nCentre du groupement : 17,9 mm à droite, 8,2 mm en bas.\n\nCorrection de lunette : 20 clics vers la gauche, 9 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.",
+  "fiche_phrase_correction": "Correction de lunette : 20 clics vers la gauche, 9 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.",
+  "texte_coach": "Série de tir du 24/12/2026\n.22 LR, 12,5 m\nTirs : 4\nDispersion maximale : 39,9 mm\nRayon moyen : 16,5 mm\nÉcart au centre : 19,7 mm\nCentre du groupement : 17,9 mm à droite, 8,2 mm en bas\nCorrection de lunette : 20 clics vers la gauche, 9 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.\nImpacts en mm depuis le centre (x vers la droite, y vers le haut), dans l'ordre des tirs :\n1:(25,6 ; −15,9) 2:(14,2 ; 6,0) 3:(35,4 ; −15,3) 4:(−3,7 ; −7,5)",
+  "presse_papiers": "Série de tir du 24/12/2026\n.22 LR, 12,5 m\nTirs : 4\nDispersion maximale : 39,9 mm\nRayon moyen : 16,5 mm\nÉcart au centre : 19,7 mm\nCentre du groupement : 17,9 mm à droite, 8,2 mm en bas\nCorrection de lunette : 20 clics vers la gauche, 9 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.\nImpacts en mm depuis le centre (x vers la droite, y vers le haut), dans l'ordre des tirs :\n1:(25,6 ; −15,9) 2:(14,2 ; 6,0) 3:(35,4 ; −15,3) 4:(−3,7 ; −7,5)",
+  "presse_papiers_identique_au_texte": true,
+  "fiche_points_affiches": [],
+  "liste_series": [
+   "24/12/2026 08:27\n.22 LR, 12,5 m — 4 tirs, dispersion 39,9 mm"
+  ],
+  "detail_correction": "Correction de lunette : 20 clics vers la gauche, 9 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.",
+  "detail_texte": "Série de tir du 24/12/2026\n.22 LR, 12,5 m\nTirs : 4\nDispersion maximale : 39,9 mm\nRayon moyen : 16,5 mm\nÉcart au centre : 19,7 mm\nCentre du groupement : 17,9 mm à droite, 8,2 mm en bas\nCorrection de lunette : 20 clics vers la gauche, 9 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.\nImpacts en mm depuis le centre (x vers la droite, y vers le haut), dans l'ordre des tirs :\n1:(25,6 ; −15,9) 2:(14,2 ; 6,0) 3:(35,4 ; −15,3) 4:(−3,7 ; −7,5)",
+  "detail_points_affiches": [],
+  "apres_rechargement": {
+   "champ_distance": "12,5",
+   "phrase_clic": "Un clic déplace l'impact de 0,91 mm à 12,5 m.",
+   "points": []
+  },
+  "saisie_avec_point_12.5": {
+   "phrase_clic": "Un clic déplace l'impact de 0,91 mm à 12,5 m.",
+   "champ_distance": "12.5",
+   "champ_clic": "0,25",
+   "erreur": null,
+   "stocke": 12.5
+  },
+  "saisie_7,25": {
+   "phrase_clic": "Un clic déplace l'impact de 0,21 mm à 7,25 m.",
+   "champ_distance": "7,25",
+   "champ_clic": "0,1",
+   "erreur": null,
+   "stocke": 7.25
+  },
+  "saisie_entiere_25": {
+   "phrase_clic": "Un clic déplace l'impact de 1,82 mm à 25 m.",
+   "champ_distance": "25",
+   "champ_clic": "0,25",
+   "erreur": null,
+   "stocke": 25
+  },
+  "saisie_100,5_mrad": {
+   "phrase_clic": "Un clic déplace l'impact de 2,92 mm à 100,5 m.",
+   "champ_distance": "100,5",
+   "champ_clic": "0,1",
+   "erreur": null,
+   "stocke": 100.5
+  }
+ },
+ "D47_autres": {
+  "arreter_repos": "Arrêter",
+  "arreter_arme": "Abandonner la série ?",
+  "arreter_phase": "serie",
+  "oublier_repos": "Effacer cette série",
+  "oublier_arme": "Confirmer : effacer cette série",
+  "armes_a_l_accueil": [
+   "btn-oublier"
+  ],
+  "fiche_reprise_repos": [
+   {
+    "id": "btn-accueil",
+    "texte": "Revenir à l'accueil",
+    "arme": false,
+    "cache": false,
+    "l": 16,
+    "r": 374,
+    "t": 1157,
+    "b": 1205,
+    "deborde": false
+   }
+  ],
+  "fiche_reprise_arme": [
+   {
+    "id": "btn-accueil",
+    "texte": "Abandonner cette série et revenir à l'accueil ?",
+    "arme": true,
+    "cache": false,
+    "l": 16,
+    "r": 374,
+    "t": 708,
+    "b": 773,
+    "deborde": false
+   }
+  ],
+  "armes_sur_fiche_reprise": [
+   "btn-oublier : Confirmer : effacer cette série",
+   "btn-accueil : Abandonner cette série et revenir à l'accueil ?"
+  ],
+  "apres_confirmation_accueil": {
+   "phase": "accueil",
+   "reprise_visible": false
+  },
+  "supprimer_repos": "Supprimer la série",
+  "supprimer_arme": "Confirmer la suppression définitive"
+ },
+ "D46_en": {
+  "langue": "en-US",
+  "reglages_12.5": {
+   "phrase_clic": "Un clic déplace l'impact de 0,91 mm à 12,5 m.",
+   "champ_distance": "12.5",
+   "champ_clic": "0.25",
+   "erreur": null,
+   "stocke": 12.5
+  },
+  "fiche_phrase_correction": "Correction de lunette : 23 clics vers la gauche, 12 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.",
+  "texte_coach": "Série de tir du 24/12/2026\n.22 LR, 12,5 m\nTirs : 3\nDispersion maximale : 62,2 mm\nRayon moyen : 27,6 mm\nÉcart au centre : 23,4 mm\nCentre du groupement : 20,9 mm à droite, 10,5 mm en bas\nCorrection de lunette : 23 clics vers la gauche, 12 clics vers le haut. Un clic vaut 0,91 mm à 12,5 m.\nImpacts en mm depuis le centre (x vers la droite, y vers le haut), dans l'ordre des tirs :\n1:(−15,4 ; 7,2) 2:(40,6 ; −13,1) 3:(37,4 ; −25,7)",
+  "points_affiches": []
+ },
+ "journal_console": {
+  "fr": [],
+  "en": []
+ }
+}

@@ -30,6 +30,11 @@ def main():
     banc = (RACINE / 'essais' / 'resultats.md').read_text()
     tableau_banc = '\n'.join(l for l in banc.splitlines() if l.startswith('|'))
     tests, code = tests_node()
+    chemin_ligne = RACINE / 'essais' / f'rapport-{VERSION}-en-ligne.json'
+    en_ligne = json.loads(chemin_ligne.read_text()) if chemin_ligne.exists() else None
+    chemin_publication = RACINE / 'essais' / 'publication.json'
+    publication = json.loads(chemin_publication.read_text()) if chemin_publication.exists() else None
+    contres = [json.loads(c.read_text()) for c in sorted((RACINE / 'essais').glob('contre-essai-*.json'))]
     chromium = subprocess.run([sys.executable, '-c', 'from playwright.sync_api import sync_playwright as s\nwith s() as p:\n b=p.chromium.launch(); print(b.version); b.close()'], capture_output=True, text=True).stdout.strip()
     node = subprocess.run(['node', '-v'], capture_output=True, text=True).stdout.strip()
     ok_node = sum(1 for t in tests if t[0])
@@ -48,7 +53,9 @@ def main():
     o.append('')
     o.append('| Série d\'essais | Réussis | Total |')
     o.append('| --- | --- | --- |')
-    o.append(f'| Fonctions de l\'appli dans le navigateur | {rapport["reussis"]} | {rapport["total"]} |')
+    o.append(f'| Fonctions de l\'appli dans le navigateur, copie locale | {rapport["reussis"]} | {rapport["total"]} |')
+    if en_ligne:
+        o.append(f'| Les mêmes essais, sur la version publiée ({en_ligne["adresse"]}) | {en_ligne["reussis"]} | {en_ligne["total"]} |')
     o.append(f'| Code pur : détecteur, mesures, stockage | {ok_node} | {len(tests)} |')
     o.append(f'| Défauts trouvés puis corrigés et revérifiés (dont {sum(1 for d in journal if d.get("version") == VERSION)} dans cette version) | {len(journal)} | {len(journal)} |')
     nouveaux = [e for e in rapport['essais'] if int(e['id'][1:]) >= 31 or e['id'] == 'F29' or e['id'] == 'F30']
@@ -64,6 +71,42 @@ def main():
     if rapport.get('film'):
         o.append('')
         o.append(f'Film d\'une série complète, de l\'accueil à la fiche de résultat : `{rapport["film"]}`.')
+    if en_ligne:
+        o.append('')
+        o.append('## Version publiée')
+        o.append('')
+        if publication:
+            o.append(f'{publication["reglage"]}. Sur GitHub, l\'exécution n° {publication["execution"]} du flux « Tests et publication » (envoi {publication["commit"]}, version {publication["version"]}) a réussi ses deux étapes : tests, puis publication, terminée le {publication["publie_le"]}.')
+            o.append('')
+            if publication.get('historique'):
+                o.append('Publications précédentes :')
+                o.append('')
+                for h in publication['historique']:
+                    o.append(f'- {h}')
+                o.append('')
+        o.append(f'Les {en_ligne["total"]} essais du navigateur ont ensuite été relancés contre l\'adresse réelle, {en_ligne["adresse"]}, le {en_ligne["date"]} : {en_ligne["reussis"]} réussis sur {en_ligne["total"]}. Résultat brut : `essais/rapport-{VERSION}-en-ligne.json`. Captures : `essais/captures/en-ligne-{VERSION}/`.')
+        o.append('')
+        echecs = [e for e in en_ligne['essais'] if e['statut'] != 'réussi']
+        if echecs:
+            o.append('| N° | Fonction | Obtenu sur la version publiée | Résultat |')
+            o.append('| --- | --- | --- | --- |')
+            for e in echecs:
+                o.append(f'| {e["id"]} | {cellule(e["fonction"])} | {cellule(e["obtenu"])} | {e["statut"]} |')
+            o.append('')
+        o.append('Ce que seule la version publiée pouvait montrer :')
+        o.append('')
+        o.append('| N° | Fonction | Obtenu à l\'adresse réelle | Résultat |')
+        o.append('| --- | --- | --- | --- |')
+        for e in en_ligne['essais']:
+            if e['id'] in ('F01', 'F24', 'F27', 'F28', 'F52', 'F55'):
+                o.append(f'| {e["id"]} | {cellule(e["fonction"])} | {cellule(e["obtenu"])} | {e["statut"]} |')
+        o.append('')
+        o.append('Pour F52, la page-cadre qui bloque la caméra est un outil d\'essai, absent du site publié : l\'essai la fournit lui-même à la même adresse ; l\'appli affichée dans le cadre est bien celle en ligne.')
+        if publication and publication.get('second_navigateur'):
+            o.append('')
+            o.append(publication['second_navigateur'] + '.')
+        o.append('')
+        o.append('Limite : ces essais tournent dans Chromium, avec une vidéo d\'essai à la place de la caméra. Ils ne disent rien de Safari sur iPhone.')
     o.append('')
     o.append('## Tests du code pur')
     o.append('')
@@ -142,14 +185,38 @@ def main():
         ):
             o.append(f'| {constat} | {suite} |')
         o.append('')
-        o.append('Les corrections D44 à D50 sont postérieures à ce contre-essai : elles sont vérifiées par la suite de l\'auteur, pas encore par un testeur indépendant.')
+        for contre in contres:
+            o.append(f'### Contre-essai indépendant de la version {contre["version"]} publiée')
+            o.append('')
+            o.append(contre['resume'])
+            o.append('')
+            o.append('| Correction | Verdict du testeur | Constat |')
+            o.append('| --- | --- | --- |')
+            for v in contre['verdicts']:
+                o.append(f'| {v["id"]} | {v["verdict"]} | {cellule(v["constat"])} |')
+            if contre.get('nouveaux'):
+                o.append('')
+                o.append('Défauts nouveaux relevés par ce contre-essai :')
+                o.append('')
+                o.append('| Gravité | Défaut | Suite donnée |')
+                o.append('| --- | --- | --- |')
+                for n in contre['nouveaux']:
+                    o.append(f'| {n["gravite"]} | {cellule(n["defaut"])} | {cellule(n["suite"])} |')
+            if contre.get('non_verifie'):
+                o.append('')
+                o.append('Non vérifié par le testeur : ' + contre['non_verifie'])
+            o.append('')
+        recentes = [d['id'] for d in journal if d.get('version') == VERSION]
+        if recentes and not any(c['version'] == VERSION for c in contres):
+            o.append(f'Les corrections {recentes[0]} à {recentes[-1]} de la version {VERSION} sont postérieures au dernier contre-essai : elles sont vérifiées par la suite de l\'auteur et par un contrôle négatif (les essais concernés échouent sur la version précédente), pas encore par un testeur indépendant.')
     o.append('')
     o.append('## Limites connues, non corrigées')
     o.append('')
     for l in ['Trou peu contrasté dans le visuel noir : peut ne pas être compté (banc : scénario « trous peu contrastés »).',
               'Second tir dans le même trou, ou à moins de 1 mm du premier : invisible ou mal placé.',
               'Deux trous dont les bords sont à moins de 3 mm, tirés à moins de 0,4 s d\'écart : peuvent être comptés comme un seul (banc : « Trois tirs par seconde » ; contre-essai : 9 tirs sur 10 à 0,15 s).',
-              'Groupement serré : les cercles se recouvrent sur l\'image ; les numéros, eux, sont écartés.']:
+              'Groupement serré : les cercles se recouvrent sur l\'image ; les numéros, eux, sont écartés.',
+              'Écran de 320 × 568 px, au cadrage : la réglette « Taille de la zone » est en partie sous le bouton principal, il faut faire défiler pour l\'atteindre.']:
         o.append(f'- {l}')
     o.append('')
     o.append('## Aperçu enregistré dans Claude')
@@ -165,8 +232,10 @@ def main():
               'Lecteur d\'écran réel et texte agrandi.',
               'Maintien de l\'écran allumé pendant la série.',
               'Rotation du téléphone en cours de série.',
-              'Publication GitHub Pages et intégration continue : le dépôt n\'existe pas encore.']:
+              ]:
         o.append(f'- {l}')
+    if not en_ligne:
+        o.append('- Version publiée : pas encore essayée à son adresse réelle.')
     o.append('')
     sortie = RACINE / 'docs' / f'preuve-de-test-{VERSION}.md'
     sortie.write_text('\n'.join(o))

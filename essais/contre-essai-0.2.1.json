@@ -1,0 +1,81 @@
+{
+ "version": "0.2.1",
+ "rapport": "essais/rapport-testeur-0.2.1.md",
+ "resume": "Le 24 décembre 2026, de 08:23 à 08:34 UTC, un troisième testeur indépendant a vérifié les corrections D44 à D50 sur la version publiée, à son adresse réelle, avec ses propres scripts (Chromium 158, format iPhone). Il n'a ni lu ni lancé la suite de l'auteur. Son rapport signé : `essais/rapport-testeur-0.2.1.md` ; ses scripts, ses relevés et 6 de ses 44 captures : `essais/contre-essai-0.2.1/`. Verdict : 7 corrections confirmées sur 7, parcours complet réussi (11 étapes, dont deux ouvertures sans réseau), aucune erreur de console, 4 défauts nouveaux, tous mineurs.",
+ "verdicts": [
+  {
+   "id": "D44",
+   "verdict": "corrigé",
+   "constat": "Série interrompue de 5 tirs rangée dans Séries avec sa note ; la nouvelle série (2 tirs) ne l'écrase pas ; stockage plein : la nouvelle série est refusée et le brouillon reste intact"
+  },
+  {
+   "id": "D45",
+   "verdict": "corrigé",
+   "constat": "Focus sur « Étalonner l'échelle » aux 12 relevés, sur la puce du tir choisi, puis sur « Ajouter un impact » à 0 tir ; aucun relevé sur la page"
+  },
+  {
+   "id": "D46",
+   "verdict": "corrigé",
+   "constat": "« 12,5 m » dans les réglages, la fiche, le texte du coach et la liste des séries, en navigateur français comme anglais"
+  },
+  {
+   "id": "D47",
+   "verdict": "corrigé",
+   "constat": "Six libellés de confirmation distincts ; un seul bouton armé à chacun des 3 relevés"
+  },
+  {
+   "id": "D48",
+   "verdict": "corrigé",
+   "constat": "4,8 px par appui, 24 px avec Maj ; butées en (0 ; 0) et (288 ; 288) ; série sur zone placée au clavier : 6 comptés sur 6"
+  },
+  {
+   "id": "D49",
+   "verdict": "corrigé sur l'image",
+   "constat": "Écart minimal entre deux numéros : 19,5 px pour des pastilles de 18 px, aux 7 relevés et aux 3 tailles d'écran ; réserves N5 et N6"
+  },
+  {
+   "id": "D50",
+   "verdict": "corrigé",
+   "constat": "En 320 × 568, les deux outils sont entre 242 et 298 px, visibles sans défiler, dans les 3 cas essayés"
+  }
+ ],
+ "nouveaux": [
+  {
+   "n": "N5",
+   "gravite": "mineur",
+   "defaut": "Près du bord de l'image, les numéros sont repoussés hors du cadre et coupés",
+   "suite": "corrigé : D51"
+  },
+  {
+   "n": "N6",
+   "gravite": "mineur",
+   "defaut": "Sur le tracé de la fiche de résultat, les numéros d'un groupement serré s'empilent",
+   "suite": "corrigé : D52"
+  },
+  {
+   "n": "N7",
+   "gravite": "mineur",
+   "defaut": "La note de rangement est collée à la note du tireur, sans ponctuation",
+   "suite": "corrigé : D53"
+  },
+  {
+   "n": "N8",
+   "gravite": "mineur",
+   "defaut": "La série à reprendre est rangée même quand la caméra ne s'ouvre pas, et le message de rangement recouvre l'alerte caméra",
+   "suite": "corrigé : D54"
+  },
+  {
+   "n": "remarque",
+   "gravite": "remarque",
+   "defaut": "« Effacer cette série » armé puis « Reprendre » : le bouton reste armé 6 s, caché, sans effet constaté",
+   "suite": "corrigé : D55"
+  },
+  {
+   "n": "remarque",
+   "gravite": "remarque",
+   "defaut": "En 320 × 568, la réglette « Taille de la zone » reste en partie sous le bouton principal : il faut faire défiler",
+   "suite": "non corrigé : ajouté aux limites connues"
+  }
+ ],
+ "non_verifie": "D44 avec une caméra qui s'ouvre ; D48 sur une image de caméra non carrée ; D49 sur des groupements serrés détectés (impacts posés à la main) ; passage d'un téléphone déjà en 0.2.0 vers la 0.2.1 ; et tout ce qui demande un iPhone."
+}
