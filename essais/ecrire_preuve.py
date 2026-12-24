@@ -112,22 +112,49 @@ def main():
                  ('F6, lecteur d\'écran réel', 'non lancé : pas d\'outil'), ('G9, refus de la caméra', 'F22 et F52'),
                  ('G10, zoom et choix de caméra', 'non lancé : la caméra d\'essai n\'en propose pas'), ('H5, mise à jour du cache', 'F55'), ('I7, stockage qui se remplit', 'F51')):
         o.append(f'| {a} | {b} |')
-    revue = RACINE / 'essais' / f'rapport-testeur-{VERSION}.md'
-    if revue.exists():
+    if (RACINE / 'essais' / 'rapport-testeur-0.2.0.md').exists():
         o.append('')
-        o.append(f'Le même testeur a ensuite rejoué ses propres essais sur la version {VERSION} : voir `essais/rapport-testeur-{VERSION}.md`.')
-    interrompu = RACINE / 'essais' / f'contre-essai-{VERSION}' / 'LISEZ-MOI.md'
-    if interrompu.exists() and not revue.exists():
+        o.append('### Contre-essai indépendant de la version 0.2.0')
         o.append('')
-        o.append("Contre-essai de la version 0.2.0 : le même testeur a rejoué ses propres scripts, mais il a été interrompu avant d'écrire son verdict (crédits d'usage épuisés). Il n'y a donc pas de rapport signé du testeur pour cette version. Ses sorties brutes et la lecture qui en est faite sont dans `essais/contre-essai-0.2.0/LISEZ-MOI.md` ; elles ont révélé deux défauts de plus, corrigés (D42 et D43).")
+        o.append('Le 24 décembre 2026, un second testeur indépendant a rejoué les scripts du premier sur la version 0.2.0, puis ses propres essais. Son rapport signé : `essais/rapport-testeur-0.2.0.md`. Il n\'a ni lu ni lancé la suite de l\'auteur.')
+        o.append('')
+        o.append('| Verdict du testeur | Défauts (25) | Soupçons (7) |')
+        o.append('| --- | --- | --- |')
+        o.append('| corrigé | 21 | 4 |')
+        o.append('| partiellement corrigé | 4 | 1 |')
+        o.append('| non corrigé | 0 | 0 |')
+        o.append('| non revérifié | 0 | 2 |')
+        o.append('')
+        o.append('Suite donnée dans la version 0.2.1 :')
+        o.append('')
+        o.append('| Constat du contre-essai | Suite |')
+        o.append('| --- | --- |')
+        for constat, suite in (
+            ('Défaut 1, partiel : à 0,15 s d\'écart, deux trous dont les bords sont à 2,5 mm comptent pour un seul', 'non corrigé ; la limite connue est réécrite pour dire exactement cela'),
+            ('Défaut 9, partiel : en 320 × 568, outils d\'échelle et de centre sous le bouton principal au cadrage', 'corrigé : D50'),
+            ('Défaut 22, partiel : zone non déplaçable au clavier', 'corrigé : D48'),
+            ('Défaut 25, partiel : numéros qui se recouvrent sur un groupement serré', 'corrigé : D49'),
+            ('N1, gênant : série à reprendre écrasée par la suivante', 'corrigé : D44'),
+            ('N2, mineur : deux pertes de focus au clavier', 'corrigé : D45'),
+            ('N3, mineur : distance décimale écrite avec un point', 'corrigé : D46'),
+            ('N4, mineur : deux confirmations au libellé identique', 'corrigé : D47'),
+            ('Soupçons S2 et S5, non revérifiés', 'restent ouverts : S5 demande une vraie caméra'),
+        ):
+            o.append(f'| {constat} | {suite} |')
+        o.append('')
+        o.append('Les corrections D44 à D50 sont postérieures à ce contre-essai : elles sont vérifiées par la suite de l\'auteur, pas encore par un testeur indépendant.')
     o.append('')
     o.append('## Limites connues, non corrigées')
     o.append('')
     for l in ['Trou peu contrasté dans le visuel noir : peut ne pas être compté (banc : scénario « trous peu contrastés »).',
               'Second tir dans le même trou, ou à moins de 1 mm du premier : invisible ou mal placé.',
-              'Deux trous qui se touchent, tirés à moins de 0,4 s d\'écart : peuvent être comptés comme un seul (banc : « Trois tirs par seconde »).',
-              'Groupement serré : les cercles et numéros se recouvrent sur l\'image.']:
+              'Deux trous dont les bords sont à moins de 3 mm, tirés à moins de 0,4 s d\'écart : peuvent être comptés comme un seul (banc : « Trois tirs par seconde » ; contre-essai : 9 tirs sur 10 à 0,15 s).',
+              'Groupement serré : les cercles se recouvrent sur l\'image ; les numéros, eux, sont écartés.']:
         o.append(f'- {l}')
+    o.append('')
+    o.append('## Aperçu enregistré dans Claude')
+    o.append('')
+    o.append('L\'appli est aussi enregistrée comme aperçu privé dans Claude, pour l\'essayer sur la cible simulée. Contrôle dans le visualiseur d\'essai, en fenêtre large puis au format téléphone (390 × 657 px) : la page démarre, la note « Aperçu : ici, le navigateur bloque la caméra » s\'affiche, une série sur cible simulée compte ses tirs, la fiche s\'ouvre et la série s\'enregistre. Captures : `essais/captures/apercu-heberge.png` et `essais/captures/apercu-heberge-telephone.png`. Deux refus attendus dans la console, sans effet : le mode hors ligne et le maintien de l\'écran allumé. Non vérifié : cet aperçu dans l\'appli Claude du téléphone.')
     o.append('')
     o.append('## Non testé ici')
     o.append('')

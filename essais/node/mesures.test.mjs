@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   echelleDepuisPoints, centreGroupement, dispersionMax, rayonMoyen, mmParClic, bilanSerie,
-  impactsEnMm, texteSerie, MM_PAR_MOA_A_100M, lireNombre, ecrireNombre, phraseCorrection,
+  impactsEnMm, texteSerie, MM_PAR_MOA_A_100M, lireNombre, ecrireNombre, phraseCorrection, ecrireReglage, placerEtiquettes,
   ECHELLE_MIN, ECHELLE_MAX, DISTANCE_REPERES_MAX,
 } from '../../js/vision/mesures.js';
 
@@ -145,4 +145,41 @@ test('correction : même phrase pour la fiche et le texte, y compris sans correc
   const b = bilanSerie([{ x: 100, y: 100 }, { x: 101, y: 100 }], { mmParPixel: 0.5, centreCible: { x: 100, y: 100 }, clic: { valeur: 0.25, unite: 'moa' }, distanceM: 25 });
   assert.match(phraseCorrection(b.correction, 25), /Pas de correction : le groupement est centré à moins d'un demi-clic \(1,82 mm par clic\)\./);
   assert.equal(phraseCorrection(null, 25), null);
+});
+
+// --- Ajouts de la version 0.2.1 ---
+
+test('distance décimale : écrite avec une virgule dans la correction et dans le texte', () => {
+  assert.equal(ecrireReglage(25), '25');
+  assert.equal(ecrireReglage(12.5), '12,5');
+  const serie = { reglages: { calibre: '.22 LR', distanceM: 12.5, clicValeur: 0.25, clicUnite: 'moa' }, mmParPixel: 0.5, centreCible: { x: 100, y: 100 }, impacts: [{ x: 130, y: 100 }, { x: 134, y: 104 }] };
+  const t = texteSerie(serie);
+  assert.match(t, /\.22 LR, 12,5 m/);
+  assert.match(t, /Un clic vaut 0,91 mm à 12,5 m\./);
+  assert.doesNotMatch(t, /12\.5/);
+});
+
+test('étiquettes : aucune ne recouvre une autre, même sur des impacts confondus', () => {
+  const ecart = 24;
+  for (const impacts of [
+    [{ x: 240, y: 240 }, { x: 245, y: 243 }, { x: 237, y: 247 }, { x: 247, y: 235 }, { x: 241, y: 244 }, { x: 233, y: 238 }],
+    [{ x: 100, y: 100 }, { x: 100, y: 100 }, { x: 100, y: 100 }],
+    Array.from({ length: 12 }, (_, i) => ({ x: 200 + (i % 4) * 3, y: 200 + Math.floor(i / 4) * 3 })),
+  ]) {
+    const e = placerEtiquettes(impacts, 21, ecart);
+    assert.equal(e.length, impacts.length);
+    for (let i = 0; i < e.length; i++) for (let j = i + 1; j < e.length; j++) {
+      const d = Math.hypot(e[i].x - e[j].x, e[i].y - e[j].y);
+      assert.ok(d >= ecart - 0.5, `étiquettes ${i + 1} et ${j + 1} à ${d.toFixed(1)} px pour ${ecart} voulus`);
+    }
+    for (let i = 0; i < e.length; i++) assert.ok(Math.hypot(e[i].x - impacts[i].x, e[i].y - impacts[i].y) < 110, 'étiquette partie trop loin de son impact');
+  }
+});
+
+test('étiquettes : un impact seul garde la sienne tout près, deux impacts éloignés ne bougent pas', () => {
+  const [seule] = placerEtiquettes([{ x: 50, y: 50 }], 21, 24);
+  assert.ok(Math.abs(Math.hypot(seule.x - 50, seule.y - 50) - 21) < 0.01);
+  const deux = placerEtiquettes([{ x: 0, y: 0 }, { x: 200, y: 0 }], 21, 24);
+  assert.deepEqual(deux.map((p) => [Math.round(p.x), Math.round(p.y)]), [[-21, 0], [221, 0]]);
+  assert.deepEqual(placerEtiquettes([], 21, 24), []);
 });

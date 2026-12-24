@@ -108,6 +108,41 @@ export function ecrireNombre(v, decimales = 1) {
   return arrondi(v, decimales).toFixed(decimales).replace('.', ',').replace('-', '−');
 }
 
+// Nombre tel que le tireur l'a réglé : « 25 », ou « 12,5 » s'il a des décimales.
+export function ecrireReglage(v) {
+  return String(v).replace('.', ',');
+}
+
+// Place une étiquette numérotée près de chaque impact sans que deux étiquettes se recouvrent :
+// chacune part vers l'extérieur du groupement, puis celles qui se gênent s'écartent.
+// rayon : distance voulue entre l'impact et son étiquette ; ecart : distance minimale entre deux étiquettes.
+export function placerEtiquettes(impacts, rayon, ecart) {
+  const n = impacts.length;
+  if (!n) return [];
+  const cx = impacts.reduce((a, m) => a + m.x, 0) / n, cy = impacts.reduce((a, m) => a + m.y, 0) / n;
+  const pos = impacts.map((m, i) => {
+    let dx = m.x - cx, dy = m.y - cy;
+    const d = Math.hypot(dx, dy);
+    if (d < 0.5) { const a = -Math.PI / 4 + i * 2.4; dx = Math.cos(a); dy = Math.sin(a); } else { dx /= d; dy /= d; }
+    return { x: m.x + dx * rayon, y: m.y + dy * rayon };
+  });
+  for (let tour = 0; tour < 40; tour++) {
+    let bouge = false;
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+      let dx = pos[i].x - pos[j].x, dy = pos[i].y - pos[j].y;
+      let d = Math.hypot(dx, dy);
+      if (d >= ecart) continue;
+      if (d < 0.01) { const a = (i * 7 + j * 3) % 6; dx = Math.cos(a); dy = Math.sin(a); d = 1; }
+      const pousse = (ecart - d) / 2 + 0.01;
+      pos[i].x += dx / d * pousse; pos[i].y += dy / d * pousse;
+      pos[j].x -= dx / d * pousse; pos[j].y -= dy / d * pousse;
+      bouge = true;
+    }
+    if (!bouge) break;
+  }
+  return pos;
+}
+
 // Lit un nombre saisi au clavier, avec une virgule ou un point. Renvoie NaN si la saisie n'est pas un nombre.
 export function lireNombre(texte) {
   const t = String(texte ?? '').trim().replace(/\s+/g, '').replace(',', '.');
@@ -122,7 +157,7 @@ export function phraseCorrection(correction, distanceM) {
   const parts = [part(correction.horizontal), part(correction.vertical)].filter(Boolean);
   const clic = ecrireNombre(correction.mmParClic, 2);
   return parts.length
-    ? `Correction de lunette : ${parts.join(', ')}. Un clic vaut ${clic} mm à ${distanceM} m.`
+    ? `Correction de lunette : ${parts.join(', ')}. Un clic vaut ${clic} mm à ${ecrireReglage(distanceM)} m.`
     : `Pas de correction : le groupement est centré à moins d'un demi-clic (${clic} mm par clic).`;
 }
 
@@ -138,7 +173,7 @@ export function texteSerie(serie) {
   const lignes = [];
   const date = serie.date ? new Date(serie.date).toLocaleDateString('fr-FR') : '';
   lignes.push(`Série de tir${date ? ' du ' + date : ''}`);
-  const contexte = [reglages.arme, reglages.calibre, reglages.distanceM ? reglages.distanceM + ' m' : null].filter(Boolean);
+  const contexte = [reglages.arme, reglages.calibre, reglages.distanceM ? ecrireReglage(reglages.distanceM) + ' m' : null].filter(Boolean);
   if (contexte.length) lignes.push(contexte.join(', '));
   lignes.push(`Tirs : ${b.tirs}`);
   if (b.tirs) {

@@ -1,4 +1,6 @@
-# Contre-essai de la version 0.2.0 : interrompu
+# Premier contre-essai de la version 0.2.0 : interrompu
+
+Un contre-essai complet a été mené ensuite, le 24 décembre 2026 : voir `essais/rapport-testeur-0.2.0.md`. Ce dossier garde la trace du premier, resté sans verdict.
 
 Le testeur indépendant a rejoué ses propres scripts sur la version 0.2.0 le 22 décembre 2026. Il a été interrompu avant d'écrire son verdict : les crédits d'usage étaient épuisés. Il n'existe donc **pas** de rapport signé du testeur pour la version 0.2.0.
 

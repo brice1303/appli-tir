@@ -428,5 +428,75 @@
   "trouve_par": "Sorties brutes du contre-essai du testeur (interrompu)",
   "correction": "Focus replacé sur le bouton principal après la référence, sur « Copier pour le coach » après l'enregistrement.",
   "reverifie_par": "Essai F47"
+ },
+ {
+  "id": "D44",
+  "version": "0.2.1",
+  "testeur": "N1",
+  "defaut": "Une série interrompue, proposée à la reprise, était écrasée sans avertissement dès qu'on commençait une autre série.",
+  "cause": "Le brouillon de la nouvelle série remplaçait l'ancien.",
+  "trouve_par": "Contre-essai indépendant de la 0.2.0",
+  "correction": "Avant toute nouvelle série, la série interrompue est rangée dans les séries enregistrées, avec une note. Si le rangement échoue, la nouvelle série ne démarre pas.",
+  "reverifie_par": "Essai F60"
+ },
+ {
+  "id": "D45",
+  "version": "0.2.1",
+  "testeur": "N2",
+  "defaut": "Au clavier, le focus retombait sur la page après « Valider l'échelle » et après le choix d'un tir dans la bande.",
+  "cause": "Le formulaire se referme et la bande est redessinée : l'élément qui avait le focus disparaît.",
+  "trouve_par": "Contre-essai indépendant de la 0.2.0",
+  "correction": "Focus rendu à « Étalonner l'échelle », à la puce du tir choisi, et à « Ajouter un impact » quand il n'y a plus rien à retirer.",
+  "reverifie_par": "Essai F62"
+ },
+ {
+  "id": "D46",
+  "version": "0.2.1",
+  "testeur": "N3",
+  "defaut": "Une distance de tir décimale s'écrivait avec un point (« à 12.5 m »).",
+  "cause": "La valeur était recopiée telle quelle.",
+  "trouve_par": "Contre-essai indépendant de la 0.2.0",
+  "correction": "Distance écrite avec une virgule dans les réglages, la fiche et le texte pour le coach.",
+  "reverifie_par": "Essai F40, test « distance décimale »"
+ },
+ {
+  "id": "D47",
+  "version": "0.2.1",
+  "testeur": "N4",
+  "defaut": "Deux boutons de confirmation affichaient le même libellé.",
+  "cause": "Libellé commun aux trois sorties de la fiche.",
+  "trouve_par": "Contre-essai indépendant de la 0.2.0",
+  "correction": "Chaque confirmation nomme son action ; un seul bouton armé à la fois.",
+  "reverifie_par": "Essai F43"
+ },
+ {
+  "id": "D48",
+  "version": "0.2.1",
+  "testeur": "22",
+  "defaut": "Au clavier, la zone surveillée ne pouvait pas être déplacée (reste du défaut 22).",
+  "cause": "Seul le glissement au doigt déplaçait le cadre.",
+  "trouve_par": "Contre-essai indépendant de la 0.2.0",
+  "correction": "Au cadrage, hors pointage, les flèches déplacent le cadre, avec butée aux bords.",
+  "reverifie_par": "Essai F62"
+ },
+ {
+  "id": "D49",
+  "version": "0.2.1",
+  "testeur": "25",
+  "defaut": "Sur un groupement serré, les numéros se recouvraient sur l'image (reste du défaut 25).",
+  "cause": "Chaque numéro était posé au même endroit par rapport à son impact.",
+  "trouve_par": "Contre-essai indépendant de la 0.2.0",
+  "correction": "Les numéros partent vers l'extérieur du groupement et s'écartent entre eux ; un trait les relie à leur impact quand ils s'en éloignent.",
+  "reverifie_par": "Essai F61, tests « étiquettes »"
+ },
+ {
+  "id": "D50",
+  "version": "0.2.1",
+  "testeur": "9",
+  "defaut": "En 320 × 568, au cadrage, « Étalonner l'échelle » et « Pointer le centre » étaient sous le bouton principal tant qu'on ne faisait pas défiler (reste du défaut 9).",
+  "cause": "Ces deux outils venaient après le réglage de la zone.",
+  "trouve_par": "Contre-essai indépendant de la 0.2.0",
+  "correction": "Au cadrage, les deux outils passent avant le réglage de la zone.",
+  "reverifie_par": "Essai F58 (touchables au repos, sans défiler)"
  }
 ]

@@ -1,12 +1,12 @@
 # État du projet
 
-Version 0.2.0, 23 décembre 2026.
+Version 0.2.1, 24 décembre 2026.
 
 ## Fait et testé
 
 Le parcours complet : caméra ou cible simulée, zone, référence, détection en direct, retrait d'un tir au choix, ajout manuel, échelle, centre, fiche de résultat avec correction en clics, enregistrement des séries, texte pour le coach, diagnostic, usage hors ligne, téléphone debout ou couché, reprise d'une série après un rechargement.
 
-La version 0.2.0 corrige les 25 défauts relevés par le testeur indépendant sur la version 0.1.0, plus 3 de ses soupçons et 7 défauts trouvés pendant la campagne (36 corrections en tout). Le contre-essai du testeur sur la 0.2.0 a été interrompu avant son verdict (voir `essais/contre-essai-0.2.0/LISEZ-MOI.md`). La preuve est dans `docs/preuve-de-test-0.2.0.md`.
+La version 0.2.0 a corrigé les 25 défauts relevés par le testeur indépendant sur la version 0.1.0. Un second testeur indépendant l'a contre-essayée le 24 décembre 2026 : 21 défauts corrigés, 4 partiellement, aucun non corrigé, et 4 nouveaux défauts (`essais/rapport-testeur-0.2.0.md`). La version 0.2.1 corrige ces 4 nouveaux défauts et 3 des 4 restes. La preuve est dans `docs/preuve-de-test-0.2.1.md`, le suivi des actions dans `docs/plan_action_correctives.md`.
 
 ## Où l'essayer aujourd'hui
 
@@ -22,8 +22,8 @@ Tout ce qui dépend du vrai téléphone : caméra de l'iPhone dans Safari, optiq
 | --- | --- | --- |
 | Trou peu contrasté dans le visuel noir | Peut ne pas être compté | Ajouter l'impact à la main |
 | Second tir dans le même trou, ou à moins de 1 mm | Invisible, ou mal placé | Ajouter l'impact à la main |
-| Deux trous qui se touchent, tirés à moins de 0,4 s d'écart | Peuvent être comptés comme un seul | Ajouter l'impact à la main |
-| Groupement serré | Les cercles et numéros se recouvrent sur l'image | Lire la bande de tirs et la fiche |
+| Deux trous dont les bords sont à moins de 3 mm, tirés à moins de 0,4 s d'écart | Peuvent être comptés comme un seul | Ajouter l'impact à la main |
+| Groupement serré | Les cercles se recouvrent sur l'image ; les numéros restent lisibles | Lire aussi la fiche |
 | Lecteur d'écran, texte agrandi | Non essayés | Aucune pour l'instant |
 
 ## Pas encore fait

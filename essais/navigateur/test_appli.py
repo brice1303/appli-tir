@@ -19,7 +19,7 @@ IPHONE = dict(
     viewport={'width': 390, 'height': 844}, device_scale_factor=2, is_mobile=True, has_touch=True,
     user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1',
 )
-VERSION = '0.2.0'
+VERSION = '0.2.1'
 DELAI = 850  # ms : au-delà du délai de confirmation de l'appli (700 ms)
 resultats = []
 
@@ -506,7 +506,7 @@ def f24(nav):
         p.reload()
         p.wait_for_function('navigator.serviceWorker.controller !== null', timeout=15000)
     caches = p.evaluate('caches.keys()')
-    nb = p.evaluate("caches.open('appli-tir-0.2.0').then(c => c.keys()).then(k => k.length)")
+    nb = p.evaluate("caches.open('appli-tir-" + VERSION + "').then(c => c.keys()).then(k => k.length)")
     s.ctx.set_offline(True)
     p.reload()
     p.wait_for_function('window.appliTir && window.appliTir.version')
@@ -856,7 +856,8 @@ def f40(nav):
     stocke = saisir('#reg-clic', '0,25')
     verifier(stocke['clicValeur'] == 0.25 and '1,82 mm à 25 m' in p.inner_text('#reg-clic-mm') and p.is_hidden('#reg-erreur'), f'virgule : {stocke} / {p.inner_text("#reg-clic-mm")}')
     stocke = saisir('#reg-distance', '50,5')
-    verifier(stocke['distanceM'] == 50.5, f'{stocke}')
+    aide = p.inner_text('#reg-clic-mm')
+    verifier(stocke['distanceM'] == 50.5 and 'à 50,5 m' in aide and '50.5' not in aide, f'{stocke} / « {aide} »')
     stocke = saisir('#reg-distance', '')
     message = p.inner_text('#message')
     verifier(stocke['distanceM'] is None and 'n\'est plus renseigné' in message, f'champ vidé : {stocke} / « {message} »')
@@ -900,9 +901,12 @@ def f43(nav):
     p.tap('#btn-arreter')
     verifier(s.etat('e.phase') == 'serie' and p.inner_text('#btn-arreter') == 'Abandonner la série ?', '« Arrêter » abandonne sans confirmer')
     p.tap('#btn-principal'); p.wait_for_selector('#resultat:not([hidden])')
+    p.tap('#btn-meme-cible')
+    libelle_meme = p.inner_text('#btn-meme-cible')
     p.tap('#btn-autre-cible'); p.tap('#btn-autre-cible')
     libelle = p.inner_text('#btn-autre-cible')
-    verifier(s.etat('e.phase') == 'resultat' and 'abandonner' in libelle, f'série abandonnée sans confirmation : {s.etat("e.phase")} / {libelle}')
+    verifier(s.etat('e.phase') == 'resultat' and libelle == 'Abandonner cette série et changer de cible ?', f'série abandonnée sans confirmation : {s.etat("e.phase")} / {libelle}')
+    verifier(libelle_meme == 'Abandonner cette série et en refaire une ?' and p.inner_text('#btn-meme-cible') == 'Nouvelle série, même cible', f'deux confirmations confondues : « {libelle_meme} » / « {p.inner_text("#btn-meme-cible")} »')
     preuve = s.capture('F43_abandon_a_confirmer', pleine=True)
     p.tap('#btn-enregistrer'); p.tap('#btn-autre-cible')
     verifier(s.etat('e.phase') == 'cadrage', 'une série enregistrée se quitte sans confirmation')
@@ -910,7 +914,7 @@ def f43(nav):
     p.tap('#btn-arreter'); p.wait_for_timeout(DELAI); p.tap('#btn-arreter')
     verifier(s.etat('e.phase') == 'accueil' and p.is_hidden('#reprise'), 'abandon confirmé : retour à l\'accueil sans série à reprendre')
     s.fermer()
-    return f'« Arrêter » en série : « Abandonner la série ? » ; « Changer de cible » : « {libelle} », double appui ignoré ; après enregistrement, sortie directe', preuve
+    return f'« Arrêter » en série : « Abandonner la série ? » ; « Changer de cible » : « {libelle} », double appui ignoré ; « Nouvelle série » : « {libelle_meme} », désarmé quand l\'autre est armé ; après enregistrement, sortie directe', preuve
 
 
 @essai('F44', 'Stockage abîmé', 'Des entrées illisibles dans la liste des séries sont ignorées : les séries valides s\'affichent et l\'enregistrement marche')
@@ -1083,11 +1087,11 @@ def f55(nav):
     p.evaluate("caches.open('appli-tir-0.1.0').then((c) => c.put('index.html', new Response('ancienne version')))")
     verifier(p.evaluate('caches.keys()') == ['appli-tir-0.1.0'], 'préparation : ancien cache absent')
     s.ouvrir()
-    p.wait_for_function("navigator.serviceWorker.ready.then(() => caches.keys()).then((k) => k.length === 1 && k[0] === 'appli-tir-0.2.0')", timeout=15000)
+    p.wait_for_function("navigator.serviceWorker.ready.then(() => caches.keys()).then((k) => k.length === 1 && k[0] === 'appli-tir-" + VERSION + "')", timeout=15000)
     cles = p.evaluate('caches.keys()')
     p.reload(); p.wait_for_function('window.appliTir && window.appliTir.version')
     version = p.evaluate('window.appliTir.version')
-    verifier(cles == ['appli-tir-0.2.0'] and version == VERSION, f'{cles} / {version}')
+    verifier(cles == ['appli-tir-' + VERSION] and version == VERSION, f'{cles} / {version}')
     s.fermer()
     return f'cache « appli-tir-0.1.0 » présent avant l\'ouverture ; après installation : {cles}, appli servie en version {version}', None
 
@@ -1126,11 +1130,14 @@ def f57(nav):
     return f'zone de 240 px placée en ({zone["x"]}, {zone["y"]}) : 5 tirs sur 5, écart maximal {max(ecarts):.1f} px', preuve
 
 
-@essai('F58', 'Étalonner l\'échelle sur petit écran et téléphone couché', 'L\'image reste à l\'écran quand on fait défiler la fiche ; les repères se posent au bon endroit et le formulaire est utilisable')
+@essai('F58', 'Étalonner l\'échelle sur petit écran et téléphone couché', 'Au repos, les outils d\'échelle et de centre sont touchables sans défiler ; l\'image reste à l\'écran ; les repères se posent au bon endroit et le formulaire est utilisable')
 def f58(nav):
     obtenus = []
     for largeur, hauteur in ((320, 568), (844, 390)):
         s = Session(nav, '?tirs=0', viewport={'width': largeur, 'height': hauteur}); p = s.ouvrir(); s.demo()
+        au_repos = p.evaluate('''() => ['btn-echelle', 'btn-centre', 'btn-principal'].map((id) => { const b = document.getElementById(id).getBoundingClientRect();
+            const e = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); return e ? e.id : 'hors écran'; }).concat([String(window.scrollY)])''')
+        verifier(au_repos == ['btn-echelle', 'btn-centre', 'btn-principal', '0'], f'{largeur}×{hauteur} : au repos, outils recouverts ou hors écran {au_repos}')
         p.tap('#btn-echelle')
         g = geometrie(p, 'cadre')['cadre']
         verifier(g['h'] >= -0.5 and g['b'] <= hauteur, f'{largeur}×{hauteur} : image sortie de l\'écran après défilement vers les outils {g}')
@@ -1168,6 +1175,81 @@ def f59(nav):
     verifier(nombre(chiffres(p)['Tirs']) == 2 and not s.erreurs, f'{chiffres(p)} / {s.erreurs}')
     s.fermer()
     return 'stockage du navigateur interdit, page rechargée : « 2 tirs » proposés à la reprise, fiche rouverte avec ses 2 tirs', None
+
+
+@essai('F60', 'Série à reprendre et nouvelle série', 'Commencer une autre série ne détruit pas la série interrompue : elle est rangée dans les séries enregistrées')
+def f60(nav):
+    s = Session(nav, '?tirs=0'); p = s.ouvrir(); s.demo(); s.reference()
+    for x, y in ((200, 200), (230, 215), (250, 260)):
+        p.tap('#btn-ajouter'); s.toucher_image(x, y)
+    s.ouvrir('?tirs=0')
+    verifier(p.is_visible('#reprise') and '3 tirs' in p.inner_text('#reprise-texte'), 'préparation : la reprise devrait être proposée')
+    s.demo()
+    message = p.inner_text('#message')
+    series = series_stockees(p)
+    verifier(len(series) == 1 and len(series[0]['impacts']) == 3 and 'Série interrompue' in series[0]['notes'], f'série interrompue non rangée : {[(len(x["impacts"]), x.get("notes")) for x in series]}')
+    verifier('rangée dans l\'onglet Séries' in message and p.evaluate("localStorage.getItem('appli-tir.brouillon.v1')") is None, f'« {message} »')
+    s.reference(); p.tap('#btn-ajouter'); s.toucher_image(300, 300)
+    s.ouvrir('?tirs=0')
+    series = series_stockees(p)
+    verifier('1 tir' in p.inner_text('#reprise-texte') and len(series) == 1 and len(series[0]['impacts']) == 3, 'la nouvelle série a abîmé l\'ancienne')
+    # Stockage plein au moment de ranger : on ne commence pas, et la série à reprendre reste intacte.
+    p.evaluate("() => { Storage.prototype.setItem = function () { throw new DOMException('plein', 'QuotaExceededError'); }; }")
+    p.tap('#btn-demo')
+    alerte = p.inner_text('#bandeau-texte') if p.is_visible('#bandeau') else ''
+    brouillon = json.loads(p.evaluate("localStorage.getItem('appli-tir.brouillon.v1')") or 'null')
+    verifier(s.etat('e.phase') == 'accueil' and 'n\'a pas pu être rangée' in alerte and brouillon and len(brouillon['impacts']) == 1, f'phase {s.etat("e.phase")} / « {alerte} » / {brouillon}')
+    verifier(not s.erreurs, f'erreurs console : {s.erreurs}')
+    preuve = s.capture('F60_serie_rangee'); s.fermer()
+    return f'série de 3 tirs interrompue, puis nouvelle série lancée : « {message} », 3 tirs retrouvés dans Séries ; stockage plein : démarrage refusé, série à reprendre intacte', preuve
+
+
+@essai('F61', 'Numéros lisibles sur un groupement serré', 'Les étiquettes numérotées ne se recouvrent pas, même quand les impacts se touchent')
+def f61(nav):
+    s = Session(nav, '?tirs=0'); p = s.ouvrir(); s.demo(); s.reference()
+    for x, y in ((240, 240), (245, 243), (237, 247), (247, 235), (241, 244), (233, 238)):
+        p.tap('#btn-ajouter'); s.toucher_image(x, y)
+    etiquettes = s.etat('e.etiquettes'); impacts = s.etat('e.impacts')
+    k = s.etat('e.source.largeur') / p.evaluate("document.getElementById('cadre').getBoundingClientRect().width")
+    ecarts = [math.hypot(a['x'] - b['x'], a['y'] - b['y']) / k for i, a in enumerate(etiquettes) for b in etiquettes[i + 1:]]
+    eloignement = max(math.hypot(e['x'] - m['x'], e['y'] - m['y']) / k for e, m in zip(etiquettes, impacts))
+    verifier(len(etiquettes) == 6 and min(ecarts) >= 18.5, f'étiquettes trop proches : {min(ecarts):.1f} px d\'écran pour 18 px de diamètre')
+    verifier(eloignement <= 70, f'une étiquette part à {eloignement:.0f} px de son impact')
+    preuve = s.capture('F61_groupement_serre'); s.fermer()
+    return f'6 impacts dans un carré de 14 px : écart minimal entre deux étiquettes {min(ecarts):.1f} px d\'écran (diamètre d\'une étiquette : 18 px), étiquette la plus éloignée à {eloignement:.0f} px de son impact', preuve
+
+
+@essai('F62', 'Clavier : zone, échelle et choix d\'un tir', 'Les flèches déplacent la zone au cadrage ; le focus reste sur un élément utile après l\'échelle, le choix d\'un tir et le dernier retrait')
+def f62(nav):
+    s = Session(nav, '?tirs=2&intervalle=1300'); p = s.ouvrir(); s.demo()
+    p.eval_on_selector('#zone-taille', "e => { e.value = 60; e.dispatchEvent(new Event('input', { bubbles: true })); }")
+    avant = s.etat('e.zone')
+    p.focus('#calque')
+    for _ in range(5): p.keyboard.press('ArrowRight')
+    for _ in range(2): p.keyboard.press('ArrowDown')
+    zone = s.etat('e.zone')
+    verifier(abs(zone['x'] - avant['x'] - 24) < 0.6 and abs(zone['y'] - avant['y'] - 9.6) < 0.6 and zone['c'] == avant['c'], f'zone au clavier : {avant} -> {zone}')
+    for _ in range(40): p.keyboard.press('Shift+ArrowLeft')
+    verifier(s.etat('e.zone.x') == 0, 'la zone doit s\'arrêter au bord de l\'image')
+    for _ in range(4): p.keyboard.press('Shift+ArrowRight')   # zone ramenée sur la cible pour la suite
+    # Échelle entièrement au clavier.
+    p.focus('#btn-echelle'); p.keyboard.press('Enter'); p.focus('#calque'); p.keyboard.press('Enter')
+    for _ in range(20): p.keyboard.press('ArrowRight')
+    p.keyboard.press('Enter')
+    verifier(p.evaluate('document.activeElement.id') == 'echelle-mm', 'le champ de distance devrait avoir le focus')
+    p.keyboard.type('48'); p.keyboard.press('Enter')
+    mm = s.etat('e.mmParPixel'); focus_echelle = p.evaluate('document.activeElement.id')
+    verifier(mm and abs(mm - 0.5) < 0.01 and focus_echelle == 'btn-echelle', f'échelle {mm}, focus « {focus_echelle} »')
+    p.focus('#btn-principal'); p.keyboard.press('Enter'); p.wait_for_function("window.appliTir.etat.phase === 'serie'", timeout=8000)
+    s.attendre_impacts(2); p.wait_for_timeout(1200)
+    p.focus('#bande li:nth-child(1) button'); p.keyboard.press('Enter')
+    focus_puce = p.evaluate("(() => { const e = document.activeElement; return [e.tagName, e.getAttribute('aria-pressed'), e.textContent, e.closest('#bande') ? 'bande' : 'ailleurs']; })()")
+    verifier(focus_puce == ['BUTTON', 'true', '1', 'bande'] and p.inner_text('#btn-annuler') == 'Retirer le tir n° 1', f'focus après le choix d\'un tir : {focus_puce}')
+    p.focus('#btn-annuler'); p.keyboard.press('Enter'); p.keyboard.press('Enter')
+    focus_fin = p.evaluate('document.activeElement.id')
+    verifier(s.etat('e.impacts.length') == 0 and focus_fin == 'btn-ajouter', f'{s.etat("e.impacts.length")} impact(s), focus « {focus_fin} »')
+    s.fermer()
+    return f'zone déplacée aux flèches de ({avant["x"]:.0f} ; {avant["y"]:.0f}) à ({zone["x"]:.0f} ; {zone["y"]:.0f}), butée au bord ; échelle saisie au clavier ({mm:.3f} mm/px), focus rendu à « Étalonner l\'échelle » ; tir choisi à Entrée : focus sur sa puce ; dernier tir retiré : focus sur « Ajouter un impact »', None
 
 
 def lancer_camera(jeu, fichier=None):

@@ -1,11 +1,11 @@
 // Appli Tir : chef d'orchestre de l'interface.
 import { Detecteur, versGris } from './vision/detecteur.js';
 import { Simulateur } from './vision/simulateur.js';
-import { bilanSerie, echelleDepuisPoints, texteSerie, mmParClic, ecrireNombre, lireNombre, phraseCorrection } from './vision/mesures.js';
+import { bilanSerie, echelleDepuisPoints, texteSerie, mmParClic, ecrireNombre, lireNombre, phraseCorrection, ecrireReglage, placerEtiquettes } from './vision/mesures.js';
 import { Stockage } from './stockage.js';
 import { ouvrirCamera, fermerCamera, listerCameras, plageZoom, reglerZoom, infosFlux, cameraPossible } from './camera.js';
 
-export const VERSION = '0.2.0';
+export const VERSION = '0.2.1';
 const IPS = 8;                 // images analysées par seconde
 const LARGEUR_TRAVAIL = 480;   // côté maximal de la zone analysée, en pixels
 const IMAGES_REFERENCE = 8;    // images moyennées pour la référence
@@ -128,8 +128,26 @@ function installerSource(source) {
   mettreFocus($('btn-principal'));
 }
 
+// Une série interrompue qui attend à l'accueil n'est jamais écrasée : avant d'en commencer une autre,
+// elle est rangée dans les séries enregistrées, avec une note qui le dit.
+function rangerBrouillon() {
+  const b = stockage.lireBrouillon();
+  if (!b) return true;
+  const n = b.impacts.length;
+  const notes = [b.notes, 'Série interrompue, rangée automatiquement.'].filter(Boolean).join(' ');
+  const id = stockage.enregistrerSerie({ ...b, id: null, notes });
+  if (!id) {
+    alerter('Une série interrompue attend et n\'a pas pu être rangée dans les séries : reprends-la ou efface-la avant d\'en commencer une autre.');
+    return false;
+  }
+  stockage.effacerBrouillon();
+  dire(`La série interrompue (${n} tir${n > 1 ? 's' : ''}) est rangée dans l'onglet Séries.`);
+  return true;
+}
+
 async function demarrerCamera(deviceId = null) {
   if (etat.occupe) return;
+  if (etat.phase === 'accueil' && !rangerBrouillon()) return;
   etat.occupe = true;
   try {
     if (etat.source) arreterSource(false);
@@ -173,6 +191,7 @@ async function preparerReglagesCamera(choisie) {
 }
 
 function demarrerDemo() {
+  if (etat.phase === 'accueil' && !rangerBrouillon()) return;
   if (etat.source) arreterSource(false);
   const graine = Number(options.get('graine')) || 3;
   // Option d'essai : image en hauteur, comme un téléphone tenu debout.
@@ -390,19 +409,30 @@ function dessiner() {
   // Impacts numérotés. Chiffre noir sur pastille rose : lisible sur le papier comme sur le visuel noir.
   ctx.font = `700 ${13 * k}px system-ui, sans-serif`;
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  // Les numéros partent vers l'extérieur du groupement et s'écartent entre eux : lisibles même sur un groupement serré.
+  const r = 11 * k;
+  const etiquettes = placerEtiquettes(etat.impacts, r * 1.9, 19.5 * k);
+  etat.etiquettes = etiquettes;
   etat.impacts.forEach((m, i) => {
     const choisi = m.id === etat.selection;
-    const r = 11 * k;
     ctx.lineWidth = (choisi ? 5 : 3) * k;
     ctx.strokeStyle = choisi ? '#1f4fff' : '#ff2e88';
     ctx.setLineDash(m.manuel ? [5 * k, 4 * k] : []);
     ctx.beginPath(); ctx.arc(m.x, m.y, r, 0, Math.PI * 2); ctx.stroke();
     ctx.setLineDash([]);
-    const tx = m.x + r * 1.45, ty = m.y - r * 1.25;
+    // Trait de rappel quand l'étiquette a dû s'éloigner de son impact.
+    const e = etiquettes[i], d = Math.hypot(e.x - m.x, e.y - m.y);
+    if (d > r * 2.4) {
+      ctx.lineWidth = 2 * k;
+      ctx.beginPath(); ctx.moveTo(m.x + (e.x - m.x) / d * r, m.y + (e.y - m.y) / d * r); ctx.lineTo(e.x, e.y); ctx.stroke();
+    }
+  });
+  etat.impacts.forEach((m, i) => {
+    const choisi = m.id === etat.selection, e = etiquettes[i];
     ctx.fillStyle = choisi ? '#1f4fff' : '#ff2e88';
-    ctx.beginPath(); ctx.arc(tx, ty, 9 * k, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(e.x, e.y, 9 * k, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = choisi ? '#fff' : '#000';
-    ctx.fillText(String(i + 1), tx, ty + k);
+    ctx.fillText(String(i + 1), e.x, e.y + k);
   });
 
   // Curseur du pointage au clavier.
@@ -436,9 +466,20 @@ calque.addEventListener('click', (ev) => {
   pointer(versSource(ev));
 });
 calque.addEventListener('keydown', (ev) => {
-  if (!etat.source || !etat.mode) return;
+  if (!etat.source) return;
   const s = etat.source;
   const pas = (ev.shiftKey ? 0.05 : 0.01) * Math.min(s.largeur, s.hauteur);
+  if (!etat.mode) {
+    // Pas de pointage en cours : au cadrage, les flèches déplacent le cadre de la zone surveillée.
+    const sens = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[ev.key];
+    if (!sens || etat.phase !== 'cadrage') return;
+    ev.preventDefault();
+    const z = etat.zone;
+    z.x = Math.max(0, Math.min(s.largeur - z.c, z.x + sens[0] * pas));
+    z.y = Math.max(0, Math.min(s.hauteur - z.c, z.y + sens[1] * pas));
+    dessiner();
+    return;
+  }
   const c = etat.curseur || { x: etat.zone.x + etat.zone.c / 2, y: etat.zone.y + etat.zone.c / 2 };
   if (ev.key === 'ArrowLeft') c.x -= pas;
   else if (ev.key === 'ArrowRight') c.x += pas;
@@ -546,6 +587,7 @@ $('btn-annuler').addEventListener('click', () => {
   ecrireSerie();
   dessiner();
   dire(choisi ? `Tir n° ${i + 1} retiré. Les suivants sont renumérotés.` : 'Dernier impact retiré.');
+  if ($('btn-annuler').disabled) mettreFocus($('btn-ajouter')); // plus rien à retirer : le bouton désactivé perdrait le focus
 });
 
 function erreurEchelle(texte) {
@@ -574,12 +616,14 @@ $('form-echelle').addEventListener('submit', (ev) => {
   garderBrouillon();
   dire(`Échelle réglée : 1 pixel = ${echelleEnClair(etat.mmParPixel)} mm.`);
   rafraichir();
+  mettreFocus($('btn-echelle'));
 });
 $('echelle-abandon').addEventListener('click', () => {
   etat.pointsEchelle = [];
   $('form-echelle').hidden = true;
   erreurEchelle('');
   rafraichir();
+  mettreFocus($('btn-echelle'));
 });
 
 // --- Série en cours ------------------------------------------------------------
@@ -623,6 +667,9 @@ function ecrireSerie() {
       etat.selection = etat.selection === m.id ? null : m.id;
       ecrireSerie();
       dessiner();
+      // La bande vient d'être redessinée : le focus revient sur la puce du même tir.
+      const puce = $('bande').children[i] && $('bande').children[i].querySelector('button');
+      if (puce) mettreFocus(puce);
     });
     const li = document.createElement('li');
     if (m.manuel) { li.className = 'manuel'; li.title = 'Ajouté à la main'; }
@@ -706,10 +753,17 @@ async function copier(texte, zoneTexte) {
 $('btn-copier').addEventListener('click', () => copier($('resultat-texte').value, $('resultat-texte')));
 
 // Quitter la fiche : si la série n'est pas enregistrée et contient des tirs, il faut confirmer.
+const CONFIRMATIONS = {
+  'btn-meme-cible': 'Abandonner cette série et en refaire une ?',
+  'btn-autre-cible': 'Abandonner cette série et changer de cible ?',
+  'btn-accueil': 'Abandonner cette série et revenir à l\'accueil ?',
+};
 function quitterFiche(bouton, action) {
   const aPerdre = etat.impacts.length > 0 && !etat.enregistree;
   if (!aPerdre) { action(); return; }
-  deuxTemps(bouton, 'Série non enregistrée : l\'abandonner ?', () => { stockage.effacerBrouillon(); action(); });
+  // Un seul bouton armé à la fois, et chacun dit ce qu'il fera.
+  for (const id of Object.keys(CONFIRMATIONS)) if (id !== bouton.id) desarmer($(id));
+  deuxTemps(bouton, CONFIRMATIONS[bouton.id], () => { stockage.effacerBrouillon(); action(); });
 }
 $('btn-meme-cible').addEventListener('click', (ev) => quitterFiche(ev.currentTarget, () => {
   if (!etat.source) { versAccueil(); return; }
@@ -882,7 +936,7 @@ function ecrireSeries() {
   liste.replaceChildren(...series.map((s) => {
     const b = bilanDe(s);
     const r = s.reglages || {};
-    const contexte = [r.arme, r.calibre, r.distanceM ? r.distanceM + ' m' : null].filter(Boolean).join(', ');
+    const contexte = [r.arme, r.calibre, r.distanceM ? ecrireReglage(r.distanceM) + ' m' : null].filter(Boolean).join(', ');
     const mesure = b.tirs ? `${b.tirs} tir${b.tirs > 1 ? 's' : ''}, dispersion ${nombre(b.dispersionMax)} ${b.unite}` : 'aucun tir';
     const bouton = el('button', { type: 'button', 'data-serie': s.id }, el('strong', { text: titreSerie(s) }), el('span', { text: [contexte, mesure].filter(Boolean).join(' — ') }));
     bouton.addEventListener('click', () => { etat.detailId = s.id; ecrireSeries(); window.scrollTo(0, 0); mettreFocus($('detail-titre')); });
@@ -928,7 +982,7 @@ function ecrireReglages() {
 function ecrireClic() {
   const r = etat.reglages;
   const mm = mmParClic(r.clicValeur, r.clicUnite, r.distanceM);
-  $('reg-clic-mm').textContent = mm ? `Un clic déplace l'impact de ${nombre(mm, 2)} mm à ${r.distanceM} m.` : 'Renseigne le clic et la distance pour obtenir la correction en clics.';
+  $('reg-clic-mm').textContent = mm ? `Un clic déplace l'impact de ${nombre(mm, 2)} mm à ${ecrireReglage(r.distanceM)} m.` : 'Renseigne le clic et la distance pour obtenir la correction en clics.';
 }
 $('form-reglages').addEventListener('submit', (ev) => ev.preventDefault());
 // Bornes des réglages chiffrés. Une valeur hors bornes est refusée et l'ancienne est rétablie.
