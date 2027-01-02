@@ -1,0 +1,4 @@
+V3a RÉUSSI Tir simulé, 2 impacts ; l'écriture de la série est refusée (après 1,2 s d'attente) : l'appli le dit, rien n'est écrit à moitié, les 2 impacts restent, et « Annuler » touché pendant l'attente n'a rien retiré — feuille « La série n'a pas pu être gardée » : La série n'a pas pu être gardée /  / Écriture refusée (testeur) /  / Tes impacts sont toujours là. Libère un peu de place sur le téléphone, puis touche de nouveau « Terminer ». /  / Compris ; séries [] ; série interrompue : 2 impacts ; à l'écran : 2 impacts
+V3 ÉCHEC  enregistrement refusé — TimeoutError : Page.tap: Timeout 30000ms exceeded.
+
+P5-A18-serie-figee-NEGC : 2 contrôles, 1 réussis, 1 échecs, 0 non lancés — P5-A18-serie-figee-NEGC.json

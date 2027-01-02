@@ -1,0 +1,1 @@
+{"calibreAnnonceMm":5.6,"largeurAnnonceePx":4.297944425464568,"graines":18,"passages":162,"tirs":1620,"b6":{"manques":29,"enTrop":12,"ecarteesSurTrait":0},"b5":{"manques":29,"enTrop":12},"passagesAvecManqueEnPlus":0,"passagesDifferents":0}

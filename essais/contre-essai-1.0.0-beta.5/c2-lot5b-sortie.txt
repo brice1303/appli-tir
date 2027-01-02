@@ -1,0 +1,22 @@
+OK      pause pendant « tirez » : écran sombre, temps figé 45 s ; reprise au même temps, écran vert, pas de second son | reste avant 119958, en pause 119499, après 119433 ms ; 1 bip long
+OK      après la pause, « stop » arrive à la fin du temps restant | STOP, 5 coups
+OK      « Passer cette attente » : préparation et chargement seulement ; sur « stop », ni pause ni passer | {'PRÉPARATION': True, 'CHARGEZ': True, 'ATTENTION': False, 'TIREZ': False, 'STOP': False} ; ['Série suivante', 'Arrêter']
+OK      arrêt après les essais (10 coups, aucune série sur gongs) : résultat « arrêté avant la fin » | Résultat du match Épreuve 821 · Carabine semi-automatique 22 LR · match arrêté avant la fin 0 sur 400 Gongs : 0 tombé sur 0 noté (l'épreuve en compte 40), soit 0 point. Aucune série sur gongs notée. G
+OK      « Ne pas garder » (deux touchers) : aucun match, rien en attente, annonce, adresse du minuteur | Match non gardé.
+OK      arrêt avant le premier coup : retour à la liste, rien de gardé, rien en attente | Minuteur arrêté.
+OK      arrêt après des séries (20 coups) : résultat « arrêté avant la fin », gardé tel quel, précision à compléter | 830 · 10 sur 200, précision à compléter 29 décembre 2026 · match arrêté avant la fin
+OK      précision fausse refusée avec un message (101, abc, -5, 12.5, 12,5, 1e2, 999), rien de gardé | Indique un nombre entier de points, de 0 à 100, ou laisse vide.
+OK      précision vide : « 60 sur 200, précision à compléter » | 830 · 60 sur 200, précision à compléter 29 décembre 2026
+OK      précision plus tard, dans « Mes matchs » : 0 (60), 100 (160), « 50 » avec espaces (110), vide (60) acceptés ; 101 refusé sans rien changer | (True, None, 0, 60) (True, None, 100, 160) (False, 'Indique un nombre entier de points, de 0 à 100, ou laisse vide.', 100, 160) (True, None, 50, 110) (True, None, None, 60)
+OK      supprimer un match : deux touchers, annonce, liste vide | Match 830 du 29 décembre 2026 supprimé.
+OK      précision, suppression : console | []
+OK      match sans arme : gardé, aucune cartouche sortie, aucune phrase de stock | Match gardé : 0 sur 200, précision à compléter.
+OK      match avec une arme sans lot : gardé, arme notée, aucune cartouche sortie | Match gardé : 0 sur 200, précision à compléter.
+OK      match 830 avec un lot de 100 : 35 cartouches sorties, il en reste 65 | 35 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 35 cartouches sorties du lot « Lot essai », il en reste 65.
+OK      carnet : le match gardé compte comme pratique du jour |  en faut 3, espacées d'au moins deux mois. Dernière pratique : 29 décembre 2026.
+OK      match supprimé : le stock reste à 65, comme la fiche l'annonce | du lot « Lot essai ». Points de la précision sur la cible en carton, sur 100 Enregistrer Supprimer ce match Supprimer un match ne change pas le stock de munitions. Fermer
+OK      match 821 (50 cartouches, reste 15), puis 830 avec un lot trop petit : 15 sorties pour 35 coups, stock à 0, phrase juste | 15 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 15 cartouches sorties du lot « Lot essai », il en reste 0.
+OK      corriger les gongs pendant le match : la saisie revient telle quelle, la série est notée une fois ; rangée de 50 m en haut, gongs nommés | [0, 1, 7] → [0, 7, 9]
+OK      cartouches, carnet, gongs : console | []
+
+20 réussis, 0 échecs, 0 non faits, 0 constats / 20

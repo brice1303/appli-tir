@@ -1,0 +1,4 @@
+384c384
+<     if (C === moi) moi.verrou = verrou; else { try { verrou.release(); } catch { /* déjà rendu */ } }
+---
+>     moi.verrou = verrou;   // contrôle négatif du testeur

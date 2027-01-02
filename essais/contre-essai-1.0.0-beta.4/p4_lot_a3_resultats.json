@@ -1,0 +1,184 @@
+[
+ {
+  "lot": "A",
+  "code": "A50 l'accueil nomme l'arme en cours et, avec deux armes, propose d'en changer",
+  "resultat": "réussi",
+  "detail": "« Arme : Pistolet 9 » ; bouton « Changer d'arme »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A51 l'écran photo dit pour quelle arme la série sera comptée",
+  "resultat": "réussi",
+  "detail": "« Taille reprise de ton arme « Pistolet 9 ». Une autre arme ? Tu la choisiras sur le résultat. » ; taille préremplie 9 ; 12 impacts proposés pour 15 balles ; alerte de taille : None",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A52 la série validée est comptée pour l'arme par défaut, son lot baisse",
+  "resultat": "réussi",
+  "detail": "« Calculé pour : Pistolet 9 · 1/4 de minute d'angle, 25 m, 9 mm. » ; score 95sur 120 ; stocks {'Lot 22': 100, 'Lot 9': 88}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A53 « Changer l'arme ou la distance de cette série » ouvre la feuille « Arme de cette série » avec les deux fiches",
+  "resultat": "réussi",
+  "detail": "Arme de cette série : [\"Pistolet 9 1/4 de minute d'angle, 25 m, 9 mm Arme de cette série\", \"Carabine 22 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm)\", 'Autre distance ou autre réglage, pour cette série', 'Annuler']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A54 (défaut I1) toucher « Carabine 22 » ne change que cette série : aucune fiche n'est réécrite, l'arme par défaut reste « Pistolet 9 »",
+  "resultat": "réussi",
+  "detail": "fiches : Pistolet 9 (0.25, 'moa', 25, 9), Carabine 22 (0.125, 'moa', 50, 5.6) ; arme par défaut : Pistolet 9",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A55 la série est recalculée avec la fiche choisie : réglage et score égaux à mon recalcul",
+  "resultat": "réussi",
+  "detail": "« Calculé pour : Carabine 22 · 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm). » ; score 94sur 120 (mon calcul 94 ; il valait 95 en 9 mm) ; réglage ['Dérive : 7 clics vers la droite', 'Hausse : 1 clic vers le bas'] (mon calcul ['Dérive : 7 clics vers la droite', 'Hausse : 1 clic vers le bas'])",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A56 les cartouches passent de l'ancien lot au nouveau",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 88, 'Lot 9': 100} ; « 12 cartouches sorties du lot « Lot 22 ». Il en restait 88 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A57 retour à l'arme d'origine : résultat et stocks reviennent exactement",
+  "resultat": "réussi",
+  "detail": "95sur 120, Calculé pour : Pistolet 9 · 1/4 de minute d'angle, 25 m, 9 mm. ; stocks {'Lot 22': 100, 'Lot 9': 88}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A58 deux armes, dernière série, « Autre distance ou autre réglage, pour cette série » : la case nomme la fiche et n'est pas cochée ; seule la série change",
+  "resultat": "réussi",
+  "detail": "feuille ('Réglage de cette série', 'Garder aussi pour les prochaines séries (fiche « Pistolet 9 »)', False) ; série « Calculé pour : Pistolet 9 · 1/4 de minute d'angle, 50 m, 9 mm. », ['Dérive : 4 clics vers la droite', 'Hausse : 1 clic vers le bas'] ; fiche Pistolet 9 : 25 m",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A59 la même, case cochée : la fiche « Pistolet 9 » et l'arme par défaut prennent 30 m, sans doublon ni changement de stock",
+  "resultat": "réussi",
+  "detail": "fiche Pistolet 9 : 30 m ; série « Calculé pour : Pistolet 9 · 1/4 de minute d'angle, 30 m, 9 mm. »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A60 dernière série passée sur une arme qui n'est pas par défaut : pas de case, seule la série change",
+  "resultat": "réussi",
+  "detail": "feuille ('Réglage de cette série', None, None) ; série « Calculé pour : Carabine 22 · 1/8 de minute d'angle, 100 m, .22 LR (5,6 mm). » ; fiche Carabine 22 : 50 m ; stocks {'Lot 22': 88, 'Lot 9': 100}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A61 nouveau lot trop court (5 cartouches pour la série) : il tombe à 0, l'ancien lot retrouve tout, l'écran le dit",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 0, 'Lot 9': 100} ; « 12 coups, mais le lot « Lot 22 » n'avait plus que 5 cartouches : il est à 0. Corrige le stock dans l'onglet Matériel s'il est faux. » ; « None »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A62 retour à l'arme d'origine après ce lot trop court : 5 cartouches rendues (pas plus), l'ancien lot rebaisse",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 5, 'Lot 9': 88}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A63 deux touchers dans le même instant sur une arme de la feuille : les cartouches ne passent qu'une fois",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 88, 'Lot 9': 100} (attendu Lot 22 : 88, Lot 9 : 100)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A63b après ces deux touchers, retour à l'arme d'origine : stocks exacts",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 100, 'Lot 9': 88}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A64 série à 20 coups annoncés : ce sont 20 cartouches qui passent d'un lot à l'autre",
+  "resultat": "réussi",
+  "detail": "avant {'Lot 22': 100, 'Lot 9': 68} ; après {'Lot 22': 80, 'Lot 9': 88} ; « 20 cartouches sorties du lot « Lot 22 ». Il en restait 80 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A65 série passée sur une arme sans lot : les cartouches sont rendues, plus de ligne de stock",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 100, 'Lot 9': 88} ; rubrique : Munitions 20 coups annoncés, 12 impacts retenus.",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A66 puis de nouveau sur une arme avec lot : les 20 coups annoncés ressortent du lot",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 100, 'Lot 9': 68}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A67 série simulée : changer son arme recalcule réglage et score, sans toucher aux stocks",
+  "resultat": "réussi",
+  "detail": "stocks {'Lot 22': 100, 'Lot 9': 68} ; 26sur 30 (mon calcul 26), ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'] (mon calcul ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'])",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A68 série ancienne (ce n'est plus la dernière) : on peut lui donner une autre arme, le stock suit ; le réglage à la main n'offre pas la case",
+  "resultat": "réussi",
+  "detail": "avant {'Lot 22': 100, 'Lot 9': 68} ; après {'Lot 22': 88, 'Lot 9': 80} ; feuille ('Réglage de cette série', None, None) ; « Calculé pour : Carabine 22 · 1/8 de minute d'angle, 75 m, .22 LR (5,6 mm). »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A69 accueil, « Changer d'arme » : feuille des armes, l'arme en cours marquée ; l'arme touchée devient celle des prochaines séries",
+  "resultat": "réussi",
+  "detail": "Ton arme pour les prochaines séries : [\"Pistolet 9 1/4 de minute d'angle, 30 m, 9 mm En cours\", \"Carabine 22 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm)\", \"Sans lot 1 minute d'angle, 10 m, 4,5 mm (plomb)\", 'Annuler'] ; puis « Arme : Carabine 22 »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A70 le choix fait depuis l'accueil est gardé après rechargement et se lit dans le Matériel",
+  "resultat": "réussi",
+  "detail": "[\"Pistolet 9 1/4 de minute d'angle, 30 m, 9 mm\", \"Carabine 22 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm) Par défaut\", \"Sans lot 1 minute d'angle, 10 m, 4,5 mm (plomb)\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A71 la série suivante est comptée pour l'arme choisie depuis l'accueil",
+  "resultat": "réussi",
+  "detail": "Calculé pour : Carabine 22 · 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm).",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A72 arme de la série supprimée entre-temps : la série garde son résultat ; la feuille propose les armes restantes, sans en marquer une ; en choisir une rend les cartouches à l'ancien lot",
+  "resultat": "réussi",
+  "detail": "annonce : Arme « Carabine 22 » supprimée. « Pistolet 9 » devient ton arme par défaut. Les séries déjà tirées gardent leur réglage. ; avant : « Calculé pour : Carabine 22 · 1/8 de minute d'angle, 75 m, .22 LR (5,6 mm). », {'Lot 22': 88, 'Lot 9': 80} ; feuille [\"Pistolet 9 1/4 de minute d'angle, 30 m, 9 mm\", \"Sans lot 1 minute d'angle, 10 m, 4,5 mm (plomb)\", 'Autre distance ou autre réglage, pour cette série', 'Annuler'] ; après : « Calculé pour : Pistolet 9 · 1/4 de minute d'angle, 30 m, 9 mm. », {'Lot 22': 100, 'Lot 9': 68}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A73 lot de la série supprimé entre-temps : la série garde sa ligne de stock ; changer d'arme ne plante pas et ne touche à aucun autre lot",
+  "resultat": "réussi",
+  "detail": "annonce : Lot « Lot 9 » supprimé. « Pistolet 9 » ne suit plus de stock. ; avant : « 12 cartouches sorties du lot « Lot 9 ». Il en restait 68 après cette série. » ; stocks {'Lot 22': 100} ; après : rubrique None",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A74 console et requêtes hors de l'appli sur tout le script",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ }
+]

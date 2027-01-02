@@ -1,0 +1,499 @@
+[
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Démarrer l'épreuve » : un seul déroulement, étape 1, ni pause ni arrêt armé, aucune feuille rouverte",
+  "resultat": "réussi",
+  "detail": "étape 1 PRÉPARATION, pause False, arrêt armé False, boutons ['Pause', 'Passer cette attente', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Passer cette attente » (préparation) : on arrive au chargement, le chargement n'est pas passé lui aussi",
+  "resultat": "échec",
+  "detail": "étape 3 ATTENTION, reste 6545 ms",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Pause » puis sur « Reprendre » : en pause après le premier, reparti après le second",
+  "resultat": "réussi",
+  "detail": "en pause True, reparti True",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Valider » : série notée une fois, toujours sur ce « stop », ni arrêt armé ni série suivante",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée True, séries 1, arrêt armé False, boutons ['Série suivante', 'Corriger les gongs', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Corriger les gongs » : retour à la saisie, rien d'autre",
+  "resultat": "échec",
+  "detail": "validée False, arrêt armé False, boutons ['Valider : 2 gongs, 20 points', 'Arrêter'] [reclassé par le testeur : trois gongs étaient notés, il n'en reste que deux après le toucher double ; mon contrôle ne regardait pas les gongs. Voir le lot 1d.]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Série suivante » : chargement de la série suivante, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ, pause False, arrêt armé False, reste 59530 ms, boutons ['Pause', 'Passer cette attente', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Arrêter » : la confirmation est demandée, le match n'est pas arrêté",
+  "resultat": "réussi",
+  "detail": "écran : plein écran, boutons ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 « Confirmer l'arrêt » se désarme seul au bout de 4 s environ (toucher double (collé))",
+  "resultat": "réussi",
+  "detail": "désarmé après 4.1 s environ",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 « Confirmer l'arrêt » armé 1,5 s avant un changement d'étape : désarmé à l'étape suivante (toucher double (collé))",
+  "resultat": "réussi",
+  "detail": "armé True ; à l'étape ATTENTION : armé False, boutons ['Pause', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Voir le résultat » : résultat affiché, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "écran : résultat, matchs 0, bouton du bas : Ne pas garder",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) sur « Garder ce match » : un seul match, retour à la liste, aucune feuille ouverte par le second toucher",
+  "resultat": "réussi",
+  "detail": "1 match(s), écran : liste, adresse #/minuteur",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (collé) : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Démarrer l'épreuve » : un seul déroulement, étape 1, ni pause ni arrêt armé, aucune feuille rouverte",
+  "resultat": "réussi",
+  "detail": "étape 1 PRÉPARATION, pause False, arrêt armé False, boutons ['Pause', 'Passer cette attente', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Passer cette attente » (préparation) : on arrive au chargement, le chargement n'est pas passé lui aussi",
+  "resultat": "échec",
+  "detail": "étape 3 ATTENTION, reste 6545 ms",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Pause » puis sur « Reprendre » : en pause après le premier, reparti après le second",
+  "resultat": "réussi",
+  "detail": "en pause True, reparti True",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Valider » : série notée une fois, toujours sur ce « stop », ni arrêt armé ni série suivante",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée True, séries 1, arrêt armé False, boutons ['Série suivante', 'Corriger les gongs', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Corriger les gongs » : retour à la saisie, rien d'autre",
+  "resultat": "échec",
+  "detail": "validée False, arrêt armé False, boutons ['Valider : 2 gongs, 20 points', 'Arrêter'] [reclassé par le testeur : trois gongs étaient notés, il n'en reste que deux après le toucher double ; mon contrôle ne regardait pas les gongs. Voir le lot 1d.]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Série suivante » : chargement de la série suivante, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ, pause False, arrêt armé False, reste 59391 ms, boutons ['Pause', 'Passer cette attente', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Arrêter » : la confirmation est demandée, le match n'est pas arrêté",
+  "resultat": "réussi",
+  "detail": "écran : plein écran, boutons ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 « Confirmer l'arrêt » se désarme seul au bout de 4 s environ (toucher double (à 150 ms))",
+  "resultat": "réussi",
+  "detail": "désarmé après 3.9 s environ",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 « Confirmer l'arrêt » armé 1,5 s avant un changement d'étape : désarmé à l'étape suivante (toucher double (à 150 ms))",
+  "resultat": "réussi",
+  "detail": "armé True ; à l'étape ATTENTION : armé False, boutons ['Pause', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Voir le résultat » : résultat affiché, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "écran : résultat, matchs 0, bouton du bas : Ne pas garder",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) sur « Garder ce match » : un seul match, retour à la liste, aucune feuille ouverte par le second toucher",
+  "resultat": "réussi",
+  "detail": "1 match(s), écran : liste, adresse #/minuteur",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 150 ms) : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Démarrer l'épreuve » : un seul déroulement, étape 1, ni pause ni arrêt armé, aucune feuille rouverte",
+  "resultat": "réussi",
+  "detail": "étape 1 PRÉPARATION, pause False, arrêt armé False, boutons ['Pause', 'Passer cette attente', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Passer cette attente » (préparation) : on arrive au chargement, le chargement n'est pas passé lui aussi",
+  "resultat": "échec",
+  "detail": "étape 3 ATTENTION, reste 6545 ms",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Pause » puis sur « Reprendre » : en pause après le premier, reparti après le second",
+  "resultat": "réussi",
+  "detail": "en pause True, reparti True",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Valider » : série notée une fois, toujours sur ce « stop », ni arrêt armé ni série suivante",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée True, séries 1, arrêt armé False, boutons ['Série suivante', 'Corriger les gongs', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Corriger les gongs » : retour à la saisie, rien d'autre",
+  "resultat": "échec",
+  "detail": "validée False, arrêt armé False, boutons ['Valider : 2 gongs, 20 points', 'Arrêter'] [reclassé par le testeur : trois gongs étaient notés, il n'en reste que deux après le toucher double ; mon contrôle ne regardait pas les gongs. Voir le lot 1d.]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Série suivante » : chargement de la série suivante, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ, pause False, arrêt armé False, reste 59241 ms, boutons ['Pause', 'Passer cette attente', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Arrêter » : la confirmation est demandée, le match n'est pas arrêté",
+  "resultat": "réussi",
+  "detail": "écran : plein écran, boutons ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 « Confirmer l'arrêt » se désarme seul au bout de 4 s environ (toucher double (à 300 ms))",
+  "resultat": "réussi",
+  "detail": "désarmé après 3.9 s environ",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 « Confirmer l'arrêt » armé 1,5 s avant un changement d'étape : désarmé à l'étape suivante (toucher double (à 300 ms))",
+  "resultat": "réussi",
+  "detail": "armé True ; à l'étape ATTENTION : armé False, boutons ['Pause', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Voir le résultat » : résultat affiché, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "écran : résultat, matchs 0, bouton du bas : Ne pas garder",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) sur « Garder ce match » : un seul match, retour à la liste, aucune feuille ouverte par le second toucher",
+  "resultat": "réussi",
+  "detail": "1 match(s), écran : liste, adresse #/minuteur",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 toucher double (à 300 ms) : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 trois touchers à 110 ms sur « Série suivante » : chargement, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape CHARGEZ, pause False, arrêt armé False",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "I1 trois touchers à 110 ms sur « Arrêter » : confirmation demandée, match toujours en cours",
+  "resultat": "réussi",
+  "detail": "plein écran",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "arrêt voulu : « Arrêter », puis « Confirmer l'arrêt » une demi-seconde plus tard : le match s'arrête (résultat, arrêté avant la fin)",
+  "resultat": "réussi",
+  "detail": "Résultat du match Épreuve 821 · Carabine semi-automatique 22 LR · match arrêté avant la fin 0 sur 400 Gongs : 0 tombé sur 10 notés (l'épreuve en compte 40), soi",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "second toucher 450 ms après « Série suivante » (voulu, hors garde) : il tombe sur « Pause »",
+  "resultat": "constat",
+  "detail": "pause False, écran : mot « CHARGEZ », détail « Précision 30 s, série 2 sur 2 : 10 coups en 30 s »",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 « Abandonner ce match » : deux touchers (le premier demande « Confirmer l'abandon »)",
+  "resultat": "réussi",
+  "detail": "après le premier : « Confirmer l'abandon », match encore là : True ; après le second : Match abandonné.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 toucher double (collé) sur « Abandonner ce match » : le match (1 série notée) est-il encore là ?",
+  "resultat": "échec",
+  "detail": "match en attente encore là : False ; écran : Match abandonné.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 toucher double (à 150 ms) sur « Abandonner ce match » : le match (1 série notée) est-il encore là ?",
+  "resultat": "échec",
+  "detail": "match en attente encore là : False ; écran : Match abandonné.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 toucher double (collé) sur « Ne pas garder » : le résultat (4 séries notées) est-il encore à l'écran ?",
+  "resultat": "échec",
+  "detail": "écran : liste ; Match non gardé.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 toucher double (à 150 ms) sur « Ne pas garder » : le résultat (4 séries notées) est-il encore à l'écran ?",
+  "resultat": "échec",
+  "detail": "écran : liste ; Match non gardé.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 « Ne pas garder » : deux touchers (le premier demande « Confirmer : ne pas garder »)",
+  "resultat": "réussi",
+  "detail": "« Confirmer : ne pas garder » puis « Match non gardé. »",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 suppression d'un son importé : deux touchers (le premier demande « Confirmer »)",
+  "resultat": "réussi",
+  "detail": "« Confirmer », sons après le premier : 1, après le second : 0",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 toucher double (collé) sur « Supprimer » un son : le son est-il encore là ?",
+  "resultat": "échec",
+  "detail": "0 son(s) restant(s)",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 toucher double (à 150 ms) sur « Supprimer » un son : le son est-il encore là ?",
+  "resultat": "échec",
+  "detail": "0 son(s) restant(s)",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M9 : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité : un bip au début de la préparation",
+  "resultat": "réussi",
+  "detail": "audio : [(880, 'running')] ; journal : [{'son': 'bip-court', 'ok': True, 'pourquoi': '', 't': 239}]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité : la ligne du haut dit « préparation » puis « série 3 sur 6 », plus « étape 9 sur 23 »",
+  "resultat": "réussi",
+  "detail": "{0: 'Épreuve 830 · préparation', 1: 'Épreuve 830 · série 1 sur 6', 2: 'Épreuve 830 · série 1 sur 6', 3: 'Épreuve 830 · série 1 sur 6', 4: 'Épreuve 830 · série 2 sur 6', 5: 'Épreuve 830 · série 2 sur 6', 6: 'Épreuve 830 · série 2 sur 6', 7: 'Épreuve 830 · série 3 sur 6', 8: 'Épreuve 830 · série 3 sur 6', 9: 'Épreuve 830 · série 3 sur 6', 10: 'Épreuve 830 · série 3 sur 6'}",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité : en pause, l'écran dit de ne pas tirer",
+  "resultat": "réussi",
+  "detail": "{'mot': 'PAUSE', 'detail': 'Minuteur en pause : ne tire pas.', 'cl': 'minuteur-cours pause', 'temps': '0:15'}",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité : à la reprise, le détail de la série revient",
+  "resultat": "réussi",
+  "detail": "Vitesse 20 s, série 2 sur 2 : 5 coups en 20 s",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité : le total se lit avant « Garder ce match » (45 sur 200, précision à saisir)",
+  "resultat": "réussi",
+  "detail": "45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité : le total suit la précision saisie (87 → 132 sur 200) ; une saisie fausse (101) n'entre pas dans le total",
+  "resultat": "réussi",
+  "detail": "132 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : 87 sur 100. || avec 101 : 45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité : phrases du résultat (plus de « Score de l'épreuve : sur 200. » ni de « gongs tombés sur 20 notés »)",
+  "resultat": "réussi",
+  "detail": "Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes 45 sur 200 Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100. Vitesse 20 s, série 1 sur 2 − 3 gongs sur 5, 15 points + Vitesse 20 s, série 2 sur 2 − 2 gongs sur 5, 10 points + Vitesse 10 s, série 1 sur 2 − 2 gongs sur 5, 10 points + Vitesse",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M13 résultat : « moins » et « plus » par série, bornés de 0 à 5, le total suit",
+  "resultat": "réussi",
+  "detail": "2 gongs sur 5, 10 points (127 sur 200) → 0 gong sur 5, 0 point ; série 3 : 5 gongs sur 5, 25 points ; total 132 sur 200 ; Gongs : 9 tombés sur 20, soit 45 points. Précision : 87 sur 100. ; boutons de 56 px au moins ; noms : ['Un gong de moins : Vitesse 20 s, série 1 sur 2', 'Un gong de plus : Vitesse 20 s, série 1 sur 2']",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M13 page rechargée sur le résultat après correction des gongs : la correction est-elle encore là ?",
+  "resultat": "échec",
+  "detail": "['3 gongs sur 5, 15 points', '2 gongs sur 5, 10 points', '2 gongs sur 5, 10 points', '2 gongs sur 5, 10 points'] ; bannière : Un match 830 du 29 décembre 2026 n'est pas fini : 4 séries sur gongs notées. Le tir est fini : il reste à garder le résultat. Voir le résultat Abandonner ce match",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M13 match gardé après correction : séries 0, 2, 5, 2 gongs, total 132, 35 coups",
+  "resultat": "réussi",
+  "detail": "[0, 2, 5, 2] total 132 | Match gardé : 132 sur 200.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M13 « Mes matchs » : gongs corrigés série par série, total à jour avant d'enregistrer ; « Fermer » sans enregistrer ne change rien",
+  "resultat": "réussi",
+  "detail": "132 sur 200 → 137 sur 200 (['2 gongs sur 5, 10 points', '2 gongs sur 5, 10 points', '5 gongs sur 5, 25 points', '1 gong sur 5, 5 points']) ; fermé sans enregistrer : [0, 2, 5, 2], rouvert : 132 sur 200",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M13 « Mes matchs » : enregistré, séries 2, 2, 5, 1 gongs et précision 90 = 140 sur 200",
+  "resultat": "réussi",
+  "detail": "[2, 2, 5, 1] précision 90 total 140 | Match 830 : 140 sur 200.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "M13 la correction garde le nombre de gongs, pas lesquels (les premiers de la série sont cochés)",
+  "resultat": "constat",
+  "detail": "série 1 après correction : [True, True, False, False, False]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "simplicité et M13 : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "bouton retour pendant la préparation (aucun coup tiré) : on arrive sur la liste du minuteur, rien à reprendre, plus aucun son",
+  "resultat": "réussi",
+  "detail": "adresse du plein écran #/minuteur/cours ; après retour : #/minuteur, bannière : None, annonce : None, sons ensuite : 0",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "bouton retour en plein match (20 coups, 1 série notée) : liste du minuteur, le match attend, on sait où il reprendra",
+  "resultat": "réussi",
+  "detail": "Un match 821 du 29 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprise au chargement : Précision 30 s, série 2 sur 2 : 10 coups en 30 s. Reprendre le match Abandonner ce match | annonce : None",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "bouton « suivant » ensuite : on reste sur la liste (pas d'écran vide)",
+  "resultat": "réussi",
+  "detail": "route #/minuteur, adresse #/minuteur",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "reprise après le bouton retour : chargement de la série suivante, 20 coups, gongs gardés",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ (Précision 30 s, série 2 sur 2 : 10 coups en 30 s), 20 coups",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "après « Garder », retour sur la liste à l'adresse du minuteur ; le bouton retour ramène ensuite à l'onglet d'avant (Tir), pas dans le match",
+  "resultat": "échec",
+  "detail": "après garder : #/minuteur ; après retour : #/minuteur",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "bouton retour pendant un programme libre : liste du minuteur, « Minuteur arrêté. »",
+  "resultat": "réussi",
+  "detail": "Minuteur arrêté.",
+  "preuve": ""
+ },
+ {
+  "lot": "1a",
+  "code": "bouton retour : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

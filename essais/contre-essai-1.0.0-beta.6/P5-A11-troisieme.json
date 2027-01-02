@@ -1,0 +1,39 @@
+{
+ "nom": "P5-A11-troisieme",
+ "date": "2026-12-30T15:00:47+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 12.2,
+ "faits": 3,
+ "reussis": 3,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "S11a",
+   "quoi": "Tir simulé, « Terminer » (écritures lentes, 2,5 s), retour 0,3 s après : l'accueil ne présente pas la série comme « interrompue »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "bloc « Série interrompue » : False ; bouton « Essayer sans caméra » : True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S11b",
+   "quoi": "Suite : « Essayer sans caméra » touché pendant que la série s'enregistre encore : un tir démarre, ou l'écran dit pourquoi il attend",
+   "resultat": "réussi",
+   "attendu": "écran du tir, ou un message",
+   "obtenu": "1,5 s après le toucher : adresse #/essai, écran « Cible trouvée. Ne touche plus au téléphone. », message « aucun »",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 1 tir compté ; écritures retardées de 2,5 s ; « Terminer » ; 0,3 s : retour ; toucher « Essayer sans caméra »"
+  },
+  {
+   "id": "S11c",
+   "quoi": "L'enregistrement fini, le tir simulé démarre, et la série précédente est gardée une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "tir démarré : True ; séries gardées : [{'n': 1, 'mode': 'direct', 'simule': True, 'arme': None, 'coups': None, 'lot': None, 'sorties': None, 'cartouches': None}] ; série interrompue en base : None",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

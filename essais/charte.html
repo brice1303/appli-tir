@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charte : composants isolés</title>
+<link rel="stylesheet" href="../app/css/jetons.css"><link rel="stylesheet" href="../app/css/appli.css">
+<style>.nuancier{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--e-2)}.nuancier div{height:var(--touche-min);border-radius:var(--r-sm);border:1px solid var(--c-border);font:var(--t-xs);display:flex;align-items:flex-end;padding:var(--e-1)}</style></head>
+<body><main class="page" id="charte">
+<header><h1>Charte</h1></header>
+<section class="bloc"><h2>Couleurs</h2><div class="nuancier" id="nuancier"></div></section>
+<section class="bloc"><h2>Boutons</h2><button class="bouton">Tirer en direct</button><button class="bouton secondaire">Essayer sans caméra</button><button class="bouton discret">Changer de cible</button><button class="bouton danger">Supprimer cette série</button><button class="bouton" disabled>Terminer</button><button class="bouton compact" style="align-self:flex-start">Compact</button></section>
+<section class="bloc"><h2>Lignes</h2><ul class="liste"><li><button class="ligne" aria-pressed="true"><span class="vignette" id="v1"></span><span class="texte"><span class="titre">Cible choisie</span><span class="muet">Rond noir de 200 mm</span></span></button></li><li><button class="ligne"><span class="vignette" id="v2"></span><span class="texte"><span class="titre">Cible à plaques</span><span class="muet">5 gongs à 25 m et 5 à 50 m</span><span class="etiquette">Dimensions à confirmer</span></span></button></li></ul></section>
+<section class="bloc"><h2>Messages</h2><p class="message">Série supprimée.</p><p class="message alerte">Tir simulé : ce n'est pas un résultat de stand.</p><p class="message erreur">Accès à la caméra refusé. Autorise la caméra pour ce site, puis réessaie.</p></section>
+<section class="bloc"><h2>Mesures</h2><div class="mesures"><div class="mesure large"><span class="muet">Groupement</span><span class="valeur chiffres">38<small>mm</small></span></div><div class="mesure"><span class="muet">Impacts</span><span class="valeur chiffres">5</span></div><div class="mesure"><span class="muet">Score estimé</span><span class="valeur chiffres">47<small>sur 50</small></span></div></div><div class="reglage"><p class="consigne" id="c1"></p><p class="consigne" id="c2"></p></div></section>
+<section class="bloc"><h2>Champ</h2><div class="champ"><label for="d">Distance de tir, en mètres</label><input id="d" value="25"></div><div class="champ" data-erreur="1"><label for="d2">Distance de tir, en mètres</label><input id="d2" value="0"><p class="erreur">Indique une distance entre 1 et 1000 mètres.</p></div></section>
+<section class="bloc"><h2>Tir permis, tir interdit</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--e-2)"><div style="background:var(--c-permis);color:var(--c-on-permis);padding:var(--e-5);border-radius:var(--r-md);font:var(--t-xl);text-align:center">TIREZ</div><div style="background:var(--c-interdit);color:var(--c-on-interdit);padding:var(--e-5);border-radius:var(--r-md);font:var(--t-xl);text-align:center">STOP</div></div></section>
+<section class="bloc"><h2>Tracé</h2><div class="trace" id="trace"></div></section>
+</main>
+<script type="module">
+import { icone } from '../app/js/icones.js';
+import { dessinCible } from '../app/js/dessin-cible.js';
+const cibles = (await (await fetch('../app/donnees/cibles.json')).json()).cibles;
+const c50 = cibles.find((c) => c.id === 'c50'), gongs = cibles.find((c) => c.id === 'biathlon-tar');
+document.getElementById('v1').innerHTML = dessinCible(c50); document.getElementById('v2').innerHTML = dessinCible(gongs);
+document.getElementById('c1').innerHTML = icone('gauche') + '<span><strong>Dérive</strong> : 3 clics vers la gauche</span>';
+document.getElementById('c2').innerHTML = icone('bas') + '<span><strong>Hausse</strong> : 2 clics vers le bas</span>';
+document.getElementById('trace').innerHTML = dessinCible(c50, { impacts: [{ n: 1, xMm: 22, yMm: -14 }, { n: 2, xMm: 34, yMm: -30 }, { n: 3, xMm: 12, yMm: -32 }], calibreMm: 5.6, groupe: { xMm: 22.7, yMm: -25.3 } });
+for (const n of ['bg', 'surface', 'surface-creux', 'border', 'text', 'text-muted', 'accent', 'danger', 'success', 'warning', 'permis', 'interdit', 'camera', 'cadre-ok', 'impact', 'cible-carton'])
+  document.getElementById('nuancier').insertAdjacentHTML('beforeend', `<div style="background:var(--c-${n});color:${['bg', 'surface', 'surface-creux', 'border', 'cadre-ok', 'cible-carton'].includes(n) ? 'var(--c-text)' : 'var(--c-surface)'}">${n}</div>`);
+document.body.dataset.pret = '1';
+</script></body></html>

@@ -1,0 +1,86 @@
+[
+ {
+  "lot": "G",
+  "code": "G01 nom d'une autre appli de tir : aucune occurrence dans les fichiers publics",
+  "resultat": "réussi",
+  "detail": "512 fichiers de texte lus ; trouvé dans : rien",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G02 modèle ou marque d'arme réelle : aucune occurrence dans les fichiers publics",
+  "resultat": "réussi",
+  "detail": "58 motifs cherchés ; trouvé dans : rien",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G03 constat : prénom du propriétaire et autres noms privés connus de moi",
+  "resultat": "constat",
+  "detail": "trouvé dans (fichier : lignes) : {'README.md': [5, 48], 'essais/rapport-testeur-1.0.0-beta.2.md': [5, 186, 188, 193], 'essais/rapport-1.0.0-beta.3-en-ligne.json': [3], 'essais/contre-essai-1.0.0-beta.2/outils.py': [5], 'essais/contre-essai-1.0.0-beta.2/lot4_resultats.json': [111], 'essais/contre-essai-1.0.0-beta.2/lot4_sortie.txt': [16], 'essais/contre-essai-1.0.0-beta.2/lot2_sortie.txt': [8, 10], 'essais/contre-essai-1.0.0-beta.2/lot2_resultats.json': [55, 69], 'docs/preuve-de-test-1.0.0-beta.3.md': [11]}",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G04 aucun fichier du dossier privé n'est recopié ailleurs dans le projet (empreintes), hors les deux fichiers faits pour être livrés",
+  "resultat": "réussi",
+  "detail": "82 fichiers privés, 1128 fichiers publics comparés ; copies inattendues : aucune ; identiques à leur source, par construction : ['app/css/jetons.css', 'app/donnees/cibles.json']",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G05 aucune photo (JPEG, HEIC) hors du dossier privé",
+  "resultat": "réussi",
+  "detail": "aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G06 .gitignore écarte le dossier privé et les captures PNG des contre-essais",
+  "resultat": "réussi",
+  "detail": "# Cahier des charges et captures privées : jamais dans un dépôt public. | replica/ | node_modules/ | __pycache__/ | *.webm | *.y4m | *.gray | .DS_Store | # Images du contre-essai du testeur : trop lourdes, gardées hors dépôt. | essais/contre-essai-*/**/*.png | essais/contre-essai-*/*.png | ",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G07 même version partout : package.json, app.js, sw.js, README",
+  "resultat": "réussi",
+  "detail": "{'package.json': '1.0.0-beta.4', 'app/js/app.js': '1.0.0-beta.4', 'app/sw.js': 'mouche-1.0.0-beta.4', 'README.md': '1.0.0-beta.4'}",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G08 aucune mention d'une bêta précédente oubliée dans l'appli, le README, CLAUDE.md",
+  "resultat": "réussi",
+  "detail": "aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G09 à faire avant mise en ligne (annoncé) : docs/preuve-de-test-1.0.0-beta.4.md",
+  "resultat": "constat",
+  "detail": "présent : False ; docs/ contient : ['essai-analyse-photos.md', 'essai-photos-reelles.md', 'essai-terrain.md', 'plan_action_correctives.md', 'preuve-de-test-1.0.0-beta.3.md'] ; le README y renvoie",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G10 la liste de app/sw.js contient tous les fichiers de l'appli, et rien qui n'existe pas",
+  "resultat": "réussi",
+  "detail": "28 entrées, 27 fichiers ; manquants : [] ; en trop : []",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G11 tout fichier cité par index.html et par le manifeste existe ; aucune adresse extérieure dans l'appli",
+  "resultat": "réussi",
+  "detail": "['manifest.webmanifest', 'icones/icone.svg', 'icones/icone-180.png', 'css/jetons.css', 'css/appli.css', 'js/app.js', 'icones/icone-192.png', 'icones/icone-512.png', 'icones/icone.svg']",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G12 P2 : la balise « claude:search » n'est plus dans la page publique",
+  "resultat": "réussi",
+  "detail": "balises : ['viewport', 'description', 'theme-color', 'apple-mobile-web-app-capable', 'mobile-web-app-capable', 'apple-mobile-web-app-title']",
+  "preuve": ""
+ }
+]

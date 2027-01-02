@@ -1,0 +1,111 @@
+{
+ "nom": "P2-A1-ecran-en-retard-NEGA",
+ "date": "2026-12-30T10:29:50+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 38.0,
+ "faits": 11,
+ "reussis": 4,
+ "echecs": 7,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "R00a",
+   "quoi": "Préparation : série d'après photo, gardée avec ses munitions",
+   "resultat": "réussi",
+   "attendu": "ligne « cartouches sorties du lot »",
+   "obtenu": "1 impacts proposés ; 1 cartouche sortie du lot « Lot A ». Il en restait 199 après cette série.",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R00b",
+   "quoi": "Préparation : série simulée gardée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "#/serie/ff4fb8a7-c94c-47fc-9ecf-bb93593527c8",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R01-1",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis onglet Tir 0,25 s après",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "adresse #/tir mais titre « Résultat » ; adresse #/tir mais onglet signalé #/progression ; adresse #/tir mais titre de page « Résultat · Mouche » ; 1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R01-1.png",
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : onglet Tir ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-2",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis onglet Minuteur 0,25 s après",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "adresse #/minuteur mais titre « Résultat » ; adresse #/minuteur mais onglet signalé #/progression ; adresse #/minuteur mais titre de page « Résultat · Mouche » ; 1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R01-2.png",
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : onglet Minuteur ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-3",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis onglet Matériel 0,25 s après",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "preuve": null,
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : onglet Matériel ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-4",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis bouton retour du navigateur 0,25 s après",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/progression, seul",
+   "obtenu": "adresse #/progression mais titre « Résultat » ; adresse #/progression mais titre de page « Résultat · Mouche » ; 1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R01-4.png",
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : bouton retour du navigateur ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-5",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis adresse #/cible tapée 0,25 s après",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/cible, seul",
+   "obtenu": "adresse #/cible mais titre « Résultat » ; adresse #/cible mais onglet signalé #/progression ; adresse #/cible mais titre de page « Résultat · Mouche » ; 1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R01-5.png",
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : adresse #/cible tapée ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-T",
+   "quoi": "Témoin sans retard : même série ouverte, puis onglet Tir dès que l'écran obéit (le résultat s'affiche tout de suite et reste sourd un tiers de seconde)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "mêmes gestes que R01-1, aucun retard posé ; le toucher sur l'onglet attend la fin du tiers de seconde sourd"
+  },
+  {
+   "id": "R01-7",
+   "quoi": "Suite de R01-1 : le résultat est affiché sous l'adresse #/tir ; l'onglet Tir touché de nouveau doit ramener l'accueil",
+   "resultat": "réussi",
+   "attendu": "écran « Tir »",
+   "obtenu": "avant : écran « Résultat », adresse #/tir ; après le toucher sur l'onglet Tir : écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "gestes de R01-1 ; attendre 2 s ; toucher l'onglet Tir"
+  },
+  {
+   "id": "R01-6",
+   "quoi": "Même scénario, toutes les lectures lentes (0,4 s chacune), adresse #/cible 0,95 s après",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/cible, seul",
+   "obtenu": "adresse #/cible mais titre « Résultat » ; adresse #/cible mais onglet signalé #/progression ; adresse #/cible mais titre de page « Résultat · Mouche » ; 1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R01-6.png",
+   "etapes": "Progression ; toucher la série d'après photo ; 0,95 s plus tard : adresse #/cible ; attendre 3,2 s"
+  },
+  {
+   "id": "R99",
+   "quoi": "Aucune erreur dans la console pendant ces scénarios",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "error: Failed to load resource: net::ERR_FILE_NOT_FOUND; error: Failed to load resource: net::ERR_FILE_NOT_FOUND; error: Failed to load resource: net::ERR_FILE_NOT_FOUND; error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

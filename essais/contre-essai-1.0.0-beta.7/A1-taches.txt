@@ -1,0 +1,54 @@
+rond noir : centre (584, 814), rayon 202 px, soit 2.02 px par mm ; un trou de 9 mm : 18.2 px de large, 260 px2
+encre : médiane 62 ; papier autour : 205
+dans le noir (plus sombre que 0,62 x encre)
+  centre (578, 836) aire 901 px2, boîte 29 x 82
+  centre (651, 786) aire 497 px2, boîte 22 x 50
+  centre (660, 891) aire 375 px2, boîte 23 x 30
+  centre (543, 724) aire 231 px2, boîte 17 x 24
+  centre (431, 888) aire 204 px2, boîte 16 x 27
+  centre (601, 923) aire 183 px2, boîte 32 x 20
+  centre (538, 800) aire 173 px2, boîte 16 x 19
+  centre (528, 986) aire 170 px2, boîte 16 x 23
+  centre (593, 691) aire 168 px2, boîte 15 x 19
+  centre (511, 725) aire 165 px2, boîte 16 x 22
+  centre (480, 738) aire 161 px2, boîte 15 x 18
+  centre (485, 809) aire 145 px2, boîte 15 x 15
+  centre (637, 683) aire 144 px2, boîte 14 x 16
+  centre (519, 889) aire 144 px2, boîte 16 x 20
+  centre (473, 827) aire 129 px2, boîte 14 x 20
+  centre (615, 850) aire 128 px2, boîte 14 x 19
+  centre (599, 900) aire 119 px2, boîte 15 x 22
+  centre (634, 1001) aire 114 px2, boîte 15 x 15
+  centre (547, 907) aire 105 px2, boîte 14 x 13
+  centre (536, 856) aire 104 px2, boîte 14 x 17
+  centre (609, 982) aire 103 px2, boîte 11 x 13
+  centre (623, 885) aire 97 px2, boîte 15 x 10
+  centre (535, 758) aire 92 px2, boîte 12 x 15
+  centre (527, 964) aire 91 px2, boîte 11 x 14
+  centre (602, 816) aire 89 px2, boîte 17 x 15
+  centre (666, 826) aire 86 px2, boîte 13 x 12
+  centre (700, 916) aire 49 px2, boîte 35 x 40
+  centre (582, 953) aire 27 px2, boîte 15 x 14
+  centre (611, 892) aire 25 px2, boîte 10 x 5
+hors du noir, sur le carton (sous 70)
+  centre (590, 840) aire 9707 px2, boîte 416 x 410
+  centre (596, 522) aire 176 px2, boîte 14 x 24
+  centre (404, 982) aire 124 px2, boîte 16 x 14
+  centre (595, 368) aire 75 px2, boîte 13 x 21
+  centre (595, 421) aire 65 px2, boîte 13 x 22
+  centre (581, 1143) aire 54 px2, boîte 12 x 17
+  centre (578, 1236) aire 53 px2, boîte 12 x 18
+  centre (580, 1189) aire 51 px2, boîte 12 x 18
+  centre (818, 823) aire 50 px2, boîte 12 x 19
+  centre (582, 1047) aire 50 px2, boîte 11 x 19
+  centre (594, 476) aire 49 px2, boîte 13 x 19
+  centre (350, 819) aire 48 px2, boîte 12 x 20
+  centre (968, 822) aire 47 px2, boîte 12 x 20
+  centre (582, 1095) aire 47 px2, boîte 12 x 19
+  centre (187, 815) aire 46 px2, boîte 13 x 21
+  centre (869, 821) aire 46 px2, boîte 12 x 19
+  centre (591, 585) aire 45 px2, boîte 12 x 21
+  centre (295, 816) aire 45 px2, boîte 12 x 20
+  centre (242, 816) aire 44 px2, boîte 12 x 19
+  centre (1016, 822) aire 43 px2, boîte 12 x 19
+  centre (919, 822) aire 42 px2, boîte 12 x 18

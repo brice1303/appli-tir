@@ -1,0 +1,59 @@
+cas | attendus | bêta 6 avec 9 mm / sans taille | bêta 7 avec 9 mm / sans taille   (proposés : trouvés + en trop)
+C50 neuve, ombre dure sur la moitié droite, 20 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, ombre dure sur la moitié droite, 30 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, ombre dure sur la moitié droite, 32 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, ombre dure sur la moitié droite, 40 % plus sombre | 0 | 0 : 0+0 / 3 : 0+3 | 0 : 0+0 / 3 : 0+3
+C50 neuve, ombre dure sur la moitié droite, 50 % plus sombre | 0 | 22 : 0+22 / 53 : 0+53 | 22 : 0+22 / 53 : 0+53
+C50 neuve, ombre dure sur la moitié droite, 60 % plus sombre | 0 | refusée (coupee) | refusée (coupee)
+C50 neuve, ombre dure sur la moitié droite, 70 % plus sombre | 0 | refusée (coupee) | refusée (coupee)
+C50 neuve, ombre dure en biais (coin d'auvent), 40 % plus sombre | 0 | 5 : 0+5 / 12 : 0+12 | 5 : 0+5 / 12 : 0+12
+C50 neuve, ombre dure en biais (coin d'auvent), 50 % plus sombre | 0 | 10 : 0+10 / 18 : 0+18 | 10 : 0+10 / 18 : 0+18
+C50 neuve, ombre dure en biais (coin d'auvent), 60 % plus sombre | 0 | refusée (coupee) | refusée (coupee)
+C50 neuve, ombre à bord doux (20 mm), 40 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, ombre à bord doux (20 mm), 50 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, ombre à bord doux (20 mm), 60 % plus sombre | 0 | refusée (coupee) | refusée (coupee)
+C50 neuve, ombre en bande de 4 mm (fil, agrafeuse), 50 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 17 : 0+17
+C50 neuve, ombre en bande de 8 mm (fil, agrafeuse), 50 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 17 : 0+17 / 38 : 0+38
+C50 neuve, ombre en bande de 12 mm (fil, agrafeuse), 50 % plus sombre | 0 | 28 : 0+28 / 62 : 0+62 | 51 : 0+51 / 114 : 0+114
+C50 neuve, ombre en bande de 8 mm (fil, agrafeuse), 65 % plus sombre | 0 | 1 : 0+1 / 2 : 0+2 | 18 : 0+18 / 42 : 0+42
+C50 neuve, ombre en bande de 20 mm (fil, agrafeuse), 50 % plus sombre | 0 | 30 : 0+30 / 30 : 0+30 | 56 : 0+56 / 91 : 0+91
+C50 neuve, ombre ronde de 30 mm (tête, main), 50 % plus sombre | 0 | 1 : 0+1 / 2 : 0+2 | 9 : 0+9 / 21 : 0+21
+C50 neuve, ombre ronde de 10 mm, 50 % plus sombre | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 2 : 0+2
+C50 neuve, photo sous-exposée (50 % de la lumière) | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, photo sous-exposée (30 % de la lumière) | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, photo à gros grain (bruit 6) | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, photo à gros grain (bruit 10) | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, photo à gros grain (bruit 16) | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, encre très noire (15) et grain 6 | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, encre grise (95) | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50 neuve, 4 gommettes noires plus sombres que l'encre (20 contre 62) | 0 | 0 : 0+0 / 0 : 0+0 | 4 : 0+4 / 20 : 0+20
+C50 neuve, 4 gommettes noires un peu plus sombres (45 contre 62) | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50, 6 trous sombres avec bord déchiré | 6 | 0 : 0+0 / 0 : 0+0 | 7 : 6+1 / 7 : 6+1
+C50, 6 trous sombres, ombre dure 40 % sur la moitié droite | 6 | 0 : 0+0 / 2 : 0+2 | 9 : 6+3 / 9 : 6+3
+C50, 6 trous sombres, photo sous-exposée (30 %) | 6 | 0 : 0+0 / 0 : 0+0 | 6 : 6+0 / 6 : 6+0
+C50, 6 trous sombres, encre très noire (25) | 6 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+C50, 6 trous clairs (témoin de la bêta 6) | 6 | 6 : 6+0 / 6 : 6+0 | 6 : 6+0 / 6 : 6+0
+C50, 6 trous bruns (témoin de la bêta 6) | 6 | 6 : 6+0 / 6 : 6+0 | 6 : 6+0 / 6 : 6+0
+C50, 3 trous clairs et 3 sombres | 6 | 3 : 3+0 / 3 : 3+0 | 6 : 6+0 / 6 : 6+0
+Carabine 10 m neuve | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+Carabine 10 m neuve, rond noir de 300 points | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+Carabine 10 m, 2 trous clairs | 2 | 2 : 2+0 / 2 : 2+0 | 2 : 2+0 / 2 : 2+0
+Carabine 10 m, 2 trous clairs, rond noir de 300 points | 2 | 2 : 2+0 / 2 : 2+0 | 2 : 2+0 / 2 : 2+0
+Pistolet 10 m neuve | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+Pistolet 10 m neuve, rond noir de 300 points | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+Pistolet 10 m, 2 trous clairs | 2 | 2 : 2+0 / 2 : 2+0 | 2 : 2+0 / 2 : 2+0
+Pistolet 10 m, 2 trous clairs, rond noir de 300 points | 2 | 2 : 2+0 / 2 : 2+0 | 2 : 2+0 / 2 : 2+0
+Carabine 50 m neuve | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+Carabine 50 m neuve, rond noir de 300 points | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+Carabine 50 m, 2 trous clairs | 2 | 2 : 2+0 / 2 : 2+0 | 2 : 2+0 / 2 : 2+0
+Carabine 50 m, 2 trous clairs, rond noir de 300 points | 2 | 2 : 2+0 / 2 : 2+0 | 2 : 2+0 / 2 : 2+0
+Pistolet vitesse 25 m neuve | 0 | 0 : 0+0 / 0 : 0+0 | 114 : 0+114 / 114 : 0+114
+Pistolet vitesse 25 m neuve, rond noir de 300 points | 0 | 0 : 0+0 / 0 : 0+0 | 0 : 0+0 / 0 : 0+0
+Pistolet vitesse 25 m, 2 trous clairs | 2 | 0 : 0+0 / 0 : 0+0 | 2 : 2+0 / 169 : 2+167
+Pistolet vitesse 25 m, 2 trous clairs, rond noir de 300 points | 2 | 0 : 0+0 / 0 : 0+0 | 2 : 2+0 / 2 : 2+0
+Carabine 300 m neuve | 0 | 120 : 0+120 / 120 : 0+120 | 120 : 0+120 / 120 : 0+120
+Carabine 300 m neuve, rond noir de 300 points | 0 | 155 : 0+155 / 155 : 0+155 | 155 : 0+155 / 155 : 0+155
+Carabine 300 m, 2 trous clairs | 2 | 122 : 2+120 / 122 : 2+120 | 122 : 2+120 / 122 : 2+120
+Carabine 300 m, 2 trous clairs, rond noir de 300 points | 2 | 134 : 2+132 / 137 : 2+135 | 134 : 2+132 / 137 : 2+135
+
+Impacts en trop, tous cas réunis : bêta 6 624 avec taille, 714 sans ; bêta 7 837 avec taille, 1246 sans.

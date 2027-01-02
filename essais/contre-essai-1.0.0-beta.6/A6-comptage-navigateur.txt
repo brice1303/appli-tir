@@ -1,0 +1,30 @@
+D01 ÉCHEC  carabine-10m, graine 11 : 10 tirs à des instants variés — 5 tirs partis, 5 impacts comptés, 0 manqué(s), 0 en trop ; « Tirer un coup » sans effet après le tir n° 5 (3 touchers posés à 0,8 s d'écart)
+D02 ÉCHEC  carabine-10m, graine 23 : 10 tirs à des instants variés — 5 tirs partis, 5 impacts comptés, 0 manqué(s), 0 en trop ; « Tirer un coup » sans effet après le tir n° 5 (3 touchers posés à 0,8 s d'écart)
+D03 ÉCHEC  carabine-10m, graine 37 : 10 tirs à des instants variés — 5 tirs partis, 5 impacts comptés, 0 manqué(s), 0 en trop ; « Tirer un coup » sans effet après le tir n° 5 (3 touchers posés à 0,8 s d'écart)
+D04 RÉUSSI pistolet-10m, graine 11 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D05 RÉUSSI pistolet-10m, graine 23 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D06 RÉUSSI pistolet-10m, graine 37 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D07 RÉUSSI c50, graine 11 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D08 RÉUSSI c50, graine 23 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D09 RÉUSSI c50, graine 37 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D10 RÉUSSI pistolet-vitesse-25m, graine 11 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D11 RÉUSSI pistolet-vitesse-25m, graine 23 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D12 RÉUSSI pistolet-vitesse-25m, graine 37 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D13 RÉUSSI carabine-50m, graine 11 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D14 RÉUSSI carabine-50m, graine 23 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D15 RÉUSSI carabine-50m, graine 37 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D16 RÉUSSI carabine-300m, graine 11 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D17 RÉUSSI carabine-300m, graine 23 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D18 RÉUSSI carabine-300m, graine 37 : 10 tirs à des instants variés — 10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop
+D30 RÉUSSI c50, graine 53 : 30 tirs au plus serré (un toutes les 0,7 s environ) — 30 tirs, 30 impacts, 0 manqué(s), 0 en trop ; écart entre deux tirs : 800 à 933 ms
+D31 RÉUSSI pistolet-vitesse-25m, graine 53 : 30 tirs au plus serré (un toutes les 0,7 s environ) — 30 tirs, 30 impacts, 0 manqué(s), 0 en trop ; écart entre deux tirs : 800 à 933 ms
+D32 RÉUSSI carabine-300m, graine 53 : 30 tirs au plus serré (un toutes les 0,7 s environ) — 30 tirs, 30 impacts, 0 manqué(s), 0 en trop ; écart entre deux tirs : 800 à 933 ms
+D40 RÉUSSI C50 : 4 tirs, « Annuler » : 3 impacts, et le trou annulé n'est pas recompté dans les 2,5 s qui suivent — 4 impacts, puis 3, puis 3 après 2,5 s
+D41 RÉUSSI Puis 3 tirs : 6 impacts (7 tirs, un annulé), numérotés de 1 à 6 — 7 tirs, impacts [1, 2, 3, 4, 5, 6]
+D42 RÉUSSI Page rechargée en pleine série : les 6 impacts sont proposés, pas de bouton pour tirer une autre série par-dessus — Série interrompue : 6 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  / Garder et voir le résultat / Effacer
+D43 RÉUSSI « Garder et voir le résultat » : 6 impacts au résultat — 6
+D44 RÉUSSI « Nouvelle série » ensuite : 3 tirs, 3 impacts — 3 impacts, 0 manqué(s), 0 en trop
+D45 RÉUSSI Console sans erreur sur ce parcours — aucune
+D99 RÉUSSI Bilan du comptage en tir simulé dans le navigateur — 21 séries, 255 tirs, 0 manqué(s), 0 en trop
+
+A6-comptage-navigateur : 28 contrôles, 25 réussis, 3 échecs, 0 non lancés — A6-comptage-navigateur.json

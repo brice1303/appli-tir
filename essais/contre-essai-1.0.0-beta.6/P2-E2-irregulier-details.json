@@ -1,0 +1,108 @@
+{
+ "total": {
+  "series": 36,
+  "reels": 360,
+  "m6": 0,
+  "f6": 4,
+  "m5": 0,
+  "f5": 4,
+  "ex6": 34,
+  "ex5": 34
+ },
+ "details": [
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "irregulier",
+   "graine": 31003,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 13,
+    "manques": [],
+    "enTrop": [
+     {
+      "xMm": 169.1,
+      "yMm": -15.4,
+      "t": 2439
+     },
+     {
+      "xMm": 209.4,
+      "yMm": -11.7,
+      "t": 2439
+     },
+     {
+      "xMm": -210,
+      "yMm": 12.5,
+      "t": 2439
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 13,
+    "manques": [],
+    "enTrop": [
+     {
+      "xMm": 169.1,
+      "yMm": -15.4,
+      "t": 2439
+     },
+     {
+      "xMm": 209.4,
+      "yMm": -11.7,
+      "t": 2439
+     },
+     {
+      "xMm": -210,
+      "yMm": 12.5,
+      "t": 2439
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "irregulier",
+   "graine": 31003,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "enTrop": [
+     {
+      "xMm": -198.7,
+      "yMm": -25,
+      "t": 2439
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "enTrop": [
+     {
+      "xMm": -198.7,
+      "yMm": -25,
+      "t": 2439
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  }
+ ]
+}

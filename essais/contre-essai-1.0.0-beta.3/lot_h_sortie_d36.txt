@@ -1,0 +1,8 @@
+OK      D36 photo d'une cible pistolet 10 m, C50 choisie | rappel : « Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est … » ; alerte « beaucoup de marques » : oui ; « les anneaux lus ne collent pas » : non ; redressée True ; 141 impacts proposés
+OK      D36 photo d'une cible carabine 50 m, C50 choisie | rappel : « Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est … » ; alerte « beaucoup de marques » : non ; « les anneaux lus ne collent pas » : oui ; redressée False ; 18 impacts proposés
+OK      D36 photo d'une cible carabine 300 m, C50 choisie | refusée : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »
+ECHEC   D36 photo d'une C50, pistolet 10 m choisie | rappel : « Cible : Pistolet 10 m. Le haut de l'image est pris pour le haut de la … » ; alerte « beaucoup de marques » : non ; « les anneaux lus ne collent pas » : non ; redressée True ; 0 impacts proposés ; RIEN ne prévient : reste non détecté
+OK      D36 photo d'une C50, carabine 50 m choisie | rappel : « Cible : Carabine 50 m. Le haut de l'image est pris pour le haut de la … » ; alerte « beaucoup de marques » : non ; « les anneaux lus ne collent pas » : oui ; redressée False ; 6 impacts proposés
+OK      D36 photo d'une C50, carabine 300 m choisie | rappel : « Cible : Carabine 300 m. Le haut de l'image est pris pour le haut de la… » ; alerte « beaucoup de marques » : oui ; « les anneaux lus ne collent pas » : oui ; redressée False ; 140 impacts proposés
+
+5 réussis, 1 échecs, 0 non faits, 0 constats / 6

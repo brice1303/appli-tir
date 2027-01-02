@@ -1,0 +1,39 @@
+OK      toucher double (collé) sur « Démarrer l'épreuve » : un seul déroulement, à l'étape 1 | étape 1 PRÉPARATION, pause : False, boutons : ['Pause', 'Passer cette attente', "Confirmer l'arrêt"], entrées : 1
+OK      toucher double (collé) sur « Valider » les gongs : la série reste à l'écran, validée, corrigeable | étape 9 STOP, validée : True, séries notées : 1, pause : False, boutons : ['Corriger les gongs', 'Série suivante', "Confirmer l'arrêt"]
+ECHEC   toucher double (collé) sur « Série suivante » : chargement de la série suivante, ni en pause ni passé | étape 10 CHARGEZ, pause : True, reste 59983, boutons : ['Reprendre', 'Arrêter']
+OK      toucher double (collé) sur « Voir le résultat » : on arrive sur le résultat, rien n'est gardé ni jeté sans le dire | écran : résultat, matchs gardés : 0, annonce : None
+OK      toucher double (collé) sur « Garder ce match » : un seul match gardé | 1 match(s) ; écran : liste
+OK      toucher double (collé) sur « Enregistrer » un programme : un seul programme créé | 1 programme(s) : ['Double'] ; écran : feuille : Nouveau programme
+ECHEC   toucher double (collé) sur « Copier en programme libre » : une seule copie | ['830, à ma façon', '830, à ma façon']
+OK      toucher double (collé) : aucune erreur dans la console | []
+OK      toucher double (à 150 ms) sur « Démarrer l'épreuve » : un seul déroulement, à l'étape 1 | étape 1 PRÉPARATION, pause : False, boutons : ['Pause', 'Passer cette attente', "Confirmer l'arrêt"], entrées : 1
+OK      toucher double (à 150 ms) sur « Valider » les gongs : la série reste à l'écran, validée, corrigeable | étape 9 STOP, validée : True, séries notées : 1, pause : False, boutons : ['Corriger les gongs', 'Série suivante', "Confirmer l'arrêt"]
+ECHEC   toucher double (à 150 ms) sur « Série suivante » : chargement de la série suivante, ni en pause ni passé | étape 10 CHARGEZ, pause : True, reste 59842, boutons : ['Reprendre', 'Arrêter']
+OK      toucher double (à 150 ms) sur « Voir le résultat » : on arrive sur le résultat, rien n'est gardé ni jeté sans le dire | écran : résultat, matchs gardés : 0, annonce : None
+OK      toucher double (à 150 ms) sur « Garder ce match » : un seul match gardé | 1 match(s) ; écran : liste
+OK      toucher double (à 150 ms) sur « Enregistrer » un programme : un seul programme créé | 1 programme(s) : ['Double'] ; écran : feuille : Nouveau programme
+OK      toucher double (à 150 ms) sur « Copier en programme libre » : une seule copie | ['830, à ma façon']
+OK      toucher double (à 150 ms) : aucune erreur dans la console | []
+ECHEC   bouton retour en plein match : l'appli revient à l'écran précédent, le minuteur se tait | route #/cible, plein écran encore là : False, sons demandés ensuite : 0 (aucune demande de confirmation avant de quitter)
+OK      retour sur le minuteur : le match attend, « 1 série sur gongs notée » | Un match 821 du 28 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprendre à la série suivante Abandonner ce match
+OK      reprise après le bouton retour : chargement de la série suivante, 20 coups, gongs gardés | étape 10 CHARGEZ (Précision 30 s, série 2 sur 2 : 10 coups en 30 s), 20 coups
+OK      changement d'adresse en plein « tirez » : écran Matériel affiché, minuteur arrêté sans bruit | 
+OK      reprise après changement d'adresse en plein « tirez » : retour au chargement de cette série, coups non doublés | étape 10 CHARGEZ, 20 coups
+ECHEC   adresse inconnue en plein déroulement : retour à l'accueil sans erreur | #/cible []
+INFO    second onglet pendant un match : il propose de reprendre le match du premier | Un match 821 du 28 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprendre à la série suivante Abandonner ce match
+ECHEC   même match fini et gardé dans les deux onglets : combien de matchs dans « Mes matchs » ? | 2 matchs, même heure de début : True ; totaux [10, 10]
+INFO    deux onglets : le même nom de programme donné dans chacun (liste pas à jour dans le premier) | programmes gardés : ['Depuis B', 'depuis b']
+OK      deux onglets : aucune erreur dans la console | []
+OK      onglet caché 70 s pendant le chargement : au retour l'écran est sur TIREZ avec 27 s, à l'heure | CHARGEZ → TIREZ, reste 26670 ms
+OK      étape découverte en retard : pas de son « tirez » joué après coup | [{'son': 'bip-long', 'ok': False, 'pourquoi': 'étape découverte en retard, son non joué', 't': 107673}] ; audio : []
+OK      après le retour : « stop » à l'heure prévue (pas de décalage) | STOP
+OK      une heure d'un coup pendant un « stop » : l'appli attend toujours | 
+INFO    une heure d'un coup pendant la préparation (téléphone verrouillé) : où en est l'appli ? | étape 4 STOP, 5 coups comptés comme tirés, écran : Déchargez. ; boutons : ['Série suivante', 'Arrêter']
+INFO    après ce saut, « Arrêter » mène au résultat d'un match de 5 coups que personne n'a tirés | Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes · match arrêté avant la fin 0 point sur gongs 0 gong tombé sur 0 noté. Score de l'épreuve : sur 200. Points de la précision sur la cible en carton, sur 100 (facultatif) Tu peux les ajouter pl
+OK      en pause, une heure d'un coup : toujours en pause, même temps restant | 289916 → 289916
+OK      sauts d'horloge : aucune erreur dans la console | []
+ECHEC   sans stockage : l'accueil prévient que rien ne sera gardé | None
+OK      sans stockage : programme créé, match 821 déroulé et gardé (80 sur 400), son importé, le temps de la visite | programme True, match True, son True ; console : []
+INFO    sans stockage : après rechargement tout est parti (annoncé), l'écran du minuteur le redit-il ? | bannière de match : None ; programmes : None ; avertissement sur l'écran Minuteur : None
+
+25 réussis, 7 échecs, 0 non faits, 5 constats / 37

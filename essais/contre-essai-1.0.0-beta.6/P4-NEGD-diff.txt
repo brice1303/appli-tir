@@ -1,0 +1,4 @@
+136c136
+<   const laSienne = (attente, id) => !!attente && (!attente.id || attente.id === id);
+---
+>   const laSienne = (attente, id) => !!attente;   // contrôle négatif du testeur

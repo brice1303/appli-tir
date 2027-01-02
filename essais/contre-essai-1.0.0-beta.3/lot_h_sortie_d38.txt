@@ -1,0 +1,9 @@
+OK      D38 taille « Je ne sais pas », aucune arme : score au centre du trou | affiché 43sur 60 « Compté au centre du trou. » ; recalculé 43
+OK      D38 taille 9 mm choisie sur l'écran photo, aucune arme : le score compte au bord du trou | affiché 45sur 60 «  » ; recalculé 45 avec 9 mm, 43 au centre du trou
+OK      D38 même score après rechargement et dans la liste | détail 45sur 60 ; liste : ['27 déc., 17:36 6 impacts · groupement 229 mm · 45 points Photo', '27 déc., 17:36 6 impacts · groupement 229 mm · 43 points Photo']
+OK      D38 arme indiquée ensuite (5,6 mm) : son calibre l'emporte | affiché 45sur 60 ; recalculé 45 avec 5,6 mm (45 avec 9 mm) ; « Calculé pour : 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). »
+OK      D38 cible minuscule : le message parle de la taille | « Je ne trouve pas le rond noir sur cette photo. Vérifie que la cible est bien « Pistolet précision 25 m et 50 m (C50) », entière, bien éclairée et assez grande sur la photo. »
+INFO    D38 cible petite_60px | acceptée : redressée True, 0 impacts (cible neuve)
+OK      D38 console | []
+
+6 réussis, 0 échecs, 0 non faits, 1 constats / 7

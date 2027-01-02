@@ -1,0 +1,158 @@
+Appli : /home/claude/clone-tir/app
+Lecture : ligne = cible vraie de la photo et variante ; colonnes = cible choisie par le tireur. = juste ; Q question juste ; . pas de question ; FQ fausse question ; MP mauvaise proposition ; R refusée.
+cible vraie | variante | car10   pis10   c50     vit25   car50   car300  
+car10   | de face, cible entière                   | =       Q       Q       Q       Q       Q       
+car10   | petite dans le cadre (rond de 70)        | =       Q       Q       Q       Q       Q       
+car10   | très petite (rond de 45)                 | =       Q       Q       Q       Q       Q       
+car10   | grande photo (1200 x 1600)               | =       Q       Q       Q       Q       Q       
+car10   | de biais (0,03 ; 0,02)                   | =       Q       Q       Q       Q       Q       
+car10   | de biais (0,06 ; -0,04)                  | =       Q       Q       Q       Q       Q       
+car10   | très de biais (0,1 ; 0,06), ovale 1,12   | R       R       R       R       R       R       
+car10   | couchée (quart de tour), décentrée       | =       Q       Q       Q       Q       Q       
+car10   | cadrée serré (1,4 rayon du noir)         | =       Q       Q       Q       Q       Q       
+car10   | cadrée très serré (1,15 rayon)           | =       Q       Q       Q       Q       Q       
+car10   | cadrée au ras du noir (1,05 rayon)       | =       .       .       .       .       .       
+car10   | décentrée, un côté coupé                 | =       Q       Q       Q       Q       Q       
+car10   | floue (rayon 2)                          | =       Q       Q       Q       Q       Q       
+car10   | très floue (rayon 4)                     | =       .       .       .       .       .       
+car10   | sous-exposée (moitié)                    | =       Q       Q       Q       Q       Q       
+car10   | 30 trous sur les anneaux                 | R       R       R       R       R       R       
+car10   | 60 trous sur les anneaux                 | R       R       R       R       R       R       
+car10   | pastille au centre                       | =       Q       Q       Q       Q       Q       
+car10   | traits fins (0,4 fois)                   | =       Q       Q       Q       Q       Q       
+car10   | traits épais (2 fois)                    | =       Q       Q       Q       Q       Q       
+car10   | fond sombre derrière le carton           | =       Q       Q       Q       Q       Q       
+car10   | fond clair derrière le carton            | =       Q       Q       Q       Q       Q       
+car10   | fond rayé derrière le carton             | =       Q       Q       Q       Q       Q       
+pis10   | de face, cible entière                   | Q       =       Q       Q       Q       Q       
+pis10   | petite dans le cadre (rond de 70)        | Q       =       Q       Q       Q       Q       
+pis10   | très petite (rond de 45)                 | Q       =       Q       Q       Q       Q       
+pis10   | grande photo (1200 x 1600)               | Q       =       Q       Q       Q       Q       
+pis10   | de biais (0,03 ; 0,02)                   | Q       =       Q       Q       Q       Q       
+pis10   | de biais (0,06 ; -0,04)                  | Q       =       Q       Q       Q       Q       
+pis10   | très de biais (0,1 ; 0,06), ovale 1,12   | R       R       R       R       R       R       
+pis10   | couchée (quart de tour), décentrée       | Q       =       Q       Q       Q       Q       
+pis10   | cadrée serré (1,4 rayon du noir)         | Q       =       Q       Q       Q       Q       
+pis10   | cadrée très serré (1,15 rayon)           | .       =       .       .       .       .       
+pis10   | cadrée au ras du noir (1,05 rayon)       | .       =       .       .       .       .       
+pis10   | décentrée, un côté coupé                 | Q       =       Q       Q       Q       Q       
+pis10   | floue (rayon 2)                          | Q       =       Q       Q       Q       Q       
+pis10   | très floue (rayon 4)                     | .       =       .       .       .       .       
+pis10   | sous-exposée (moitié)                    | Q       =       Q       Q       Q       Q       
+pis10   | 30 trous sur les anneaux                 | Q       =       Q       Q       Q       Q       
+pis10   | 60 trous sur les anneaux                 | Q       =       Q       Q       Q       Q       
+pis10   | pastille au centre                       | Q       =       Q       Q       Q       Q       
+pis10   | traits fins (0,4 fois)                   | Q       =       Q       Q       Q       Q       
+pis10   | traits épais (2 fois)                    | Q       =       Q       Q       Q       Q       
+pis10   | fond sombre derrière le carton           | Q       =       Q       Q       Q       Q       
+pis10   | fond clair derrière le carton            | Q       =       Q       Q       Q       Q       
+pis10   | fond rayé derrière le carton             | Q       =       Q       Q       Q       Q       
+c50     | de face, cible entière                   | Q       Q       =       Q       Q       Q       
+c50     | petite dans le cadre (rond de 70)        | Q       Q       =       Q       Q       Q       
+c50     | très petite (rond de 45)                 | Q       Q       =       Q       Q       Q       
+c50     | grande photo (1200 x 1600)               | Q       Q       =       Q       Q       Q       
+c50     | de biais (0,03 ; 0,02)                   | Q       Q       =       Q       Q       Q       
+c50     | de biais (0,06 ; -0,04)                  | Q       Q       =       Q       Q       Q       
+c50     | très de biais (0,1 ; 0,06), ovale 1,12   | R       R       R       R       R       R       
+c50     | couchée (quart de tour), décentrée       | Q       Q       =       Q       Q       Q       
+c50     | cadrée serré (1,4 rayon du noir)         | Q       Q       =       Q       Q       Q       
+c50     | cadrée très serré (1,15 rayon)           | .       .       =       .       .       .       
+c50     | cadrée au ras du noir (1,05 rayon)       | .       .       =       .       .       .       
+c50     | décentrée, un côté coupé                 | Q       Q       =       Q       Q       Q       
+c50     | floue (rayon 2)                          | Q       Q       =       Q       Q       Q       
+c50     | très floue (rayon 4)                     | .       .       =       .       .       .       
+c50     | sous-exposée (moitié)                    | Q       Q       =       Q       Q       Q       
+c50     | 30 trous sur les anneaux                 | Q       Q       =       Q       Q       Q       
+c50     | 60 trous sur les anneaux                 | Q       Q       =       Q       Q       Q       
+c50     | pastille au centre                       | Q       Q       =       Q       Q       Q       
+c50     | traits fins (0,4 fois)                   | Q       Q       =       Q       Q       Q       
+c50     | traits épais (2 fois)                    | Q       Q       =       Q       Q       Q       
+c50     | fond sombre derrière le carton           | Q       Q       =       Q       Q       Q       
+c50     | fond clair derrière le carton            | Q       Q       =       Q       Q       Q       
+c50     | fond rayé derrière le carton             | Q       Q       =       Q       Q       Q       
+vit25   | de face, cible entière                   | .       .       .       =       .       .       
+vit25   | petite dans le cadre (rond de 70)        | .       .       .       =       .       .       
+vit25   | très petite (rond de 45)                 | .       .       .       =       .       .       
+vit25   | grande photo (1200 x 1600)               | .       .       .       =       .       .       
+vit25   | de biais (0,03 ; 0,02)                   | .       .       .       =       .       .       
+vit25   | de biais (0,06 ; -0,04)                  | .       .       .       =       .       .       
+vit25   | très de biais (0,1 ; 0,06), ovale 1,12   | R       R       R       R       R       R       
+vit25   | couchée (quart de tour), décentrée       | .       .       .       =       .       .       
+vit25   | cadrée serré (1,4 rayon du noir)         | .       .       .       =       .       .       
+vit25   | cadrée très serré (1,15 rayon)           | .       .       .       =       .       .       
+vit25   | cadrée au ras du noir (1,05 rayon)       | .       .       .       =       .       .       
+vit25   | décentrée, un côté coupé                 | .       .       .       =       .       .       
+vit25   | floue (rayon 2)                          | .       .       .       =       .       .       
+vit25   | très floue (rayon 4)                     | .       .       .       =       .       .       
+vit25   | sous-exposée (moitié)                    | .       .       .       =       .       .       
+vit25   | 30 trous sur les anneaux                 | .       .       .       =       .       .       
+vit25   | 60 trous sur les anneaux                 | .       .       .       =       .       .       
+vit25   | pastille au centre                       | .       .       .       =       .       .       
+vit25   | traits fins (0,4 fois)                   | .       .       .       =       .       .       
+vit25   | traits épais (2 fois)                    | .       .       .       =       .       .       
+vit25   | fond sombre derrière le carton           | .       .       .       =       .       .       
+vit25   | fond clair derrière le carton            | .       .       .       =       .       .       
+vit25   | fond rayé derrière le carton             | .       .       .       =       .       .       
+car50   | de face, cible entière                   | Q       Q       Q       Q       =       Q       
+car50   | petite dans le cadre (rond de 70)        | Q       Q       Q       Q       =       Q       
+car50   | très petite (rond de 45)                 | Q       Q       Q       Q       =       Q       
+car50   | grande photo (1200 x 1600)               | Q       Q       Q       Q       =       Q       
+car50   | de biais (0,03 ; 0,02)                   | Q       Q       Q       Q       =       Q       
+car50   | de biais (0,06 ; -0,04)                  | Q       Q       Q       Q       =       Q       
+car50   | très de biais (0,1 ; 0,06), ovale 1,12   | R       R       R       R       R       R       
+car50   | couchée (quart de tour), décentrée       | Q       Q       Q       Q       =       Q       
+car50   | cadrée serré (1,4 rayon du noir)         | Q       Q       Q       Q       =       Q       
+car50   | cadrée très serré (1,15 rayon)           | Q       Q       Q       Q       =       Q       
+car50   | cadrée au ras du noir (1,05 rayon)       | .       .       .       .       =       .       
+car50   | décentrée, un côté coupé                 | Q       Q       Q       Q       =       Q       
+car50   | floue (rayon 2)                          | Q       Q       Q       Q       =       Q       
+car50   | très floue (rayon 4)                     | .       .       .       .       =       .       
+car50   | sous-exposée (moitié)                    | Q       Q       Q       Q       =       Q       
+car50   | 30 trous sur les anneaux                 | Q       Q       Q       Q       =       Q       
+car50   | 60 trous sur les anneaux                 | Q       Q       Q       Q       =       Q       
+car50   | pastille au centre                       | Q       Q       Q       Q       =       Q       
+car50   | traits fins (0,4 fois)                   | Q       Q       Q       Q       =       Q       
+car50   | traits épais (2 fois)                    | Q       Q       Q       Q       =       Q       
+car50   | fond sombre derrière le carton           | Q       Q       Q       Q       =       Q       
+car50   | fond clair derrière le carton            | Q       Q       Q       Q       =       Q       
+car50   | fond rayé derrière le carton             | Q       Q       Q       Q       =       Q       
+car300  | de face, cible entière                   | Q       Q       Q       Q       Q       =       
+car300  | petite dans le cadre (rond de 70)        | Q       Q       Q       Q       Q       =       
+car300  | très petite (rond de 45)                 | Q       Q       Q       Q       Q       =       
+car300  | grande photo (1200 x 1600)               | Q       Q       Q       Q       Q       =       
+car300  | de biais (0,03 ; 0,02)                   | Q       Q       Q       Q       Q       =       
+car300  | de biais (0,06 ; -0,04)                  | Q       Q       Q       Q       Q       =       
+car300  | très de biais (0,1 ; 0,06), ovale 1,12   | R       R       R       R       R       R       
+car300  | couchée (quart de tour), décentrée       | Q       Q       Q       Q       Q       =       
+car300  | cadrée serré (1,4 rayon du noir)         | Q       Q       Q       Q       Q       =       
+car300  | cadrée très serré (1,15 rayon)           | .       MP      MP      MP      MP      FQ      
+car300  | cadrée au ras du noir (1,05 rayon)       | .       .       .       .       .       =       
+car300  | décentrée, un côté coupé                 | Q       Q       Q       Q       Q       =       
+car300  | floue (rayon 2)                          | Q       Q       Q       Q       Q       =       
+car300  | très floue (rayon 4)                     | .       .       .       .       .       =       
+car300  | sous-exposée (moitié)                    | Q       Q       Q       Q       Q       =       
+car300  | 30 trous sur les anneaux                 | Q       Q       Q       Q       Q       =       
+car300  | 60 trous sur les anneaux                 | Q       Q       Q       Q       Q       =       
+car300  | pastille au centre                       | Q       Q       Q       Q       Q       =       
+car300  | traits fins (0,4 fois)                   | Q       Q       Q       Q       Q       =       
+car300  | traits épais (2 fois)                    | Q       Q       Q       Q       Q       =       
+car300  | fond sombre derrière le carton           | Q       Q       Q       Q       Q       =       
+car300  | fond clair derrière le carton            | Q       Q       Q       Q       Q       =       
+car300  | fond rayé derrière le carton             | Q       Q       Q       Q       Q       =       
+
+Bilan : juste 129 ; FAUSSE QUESTION 1 ; question juste 475 ; MAUVAISE PROPOSITION 4 ; pas de question 171 ; refusée 48
+
+Cas fautifs, et photos refusées avec la bonne cible :
+  refusée | photo car10, très de biais (0,1 ; 0,06), ovale 1,12 | cible choisie car10 | de-travers
+  refusée | photo car10, 30 trous sur les anneaux | cible choisie car10 | coupee
+  refusée | photo car10, 60 trous sur les anneaux | cible choisie car10 | coupee
+  refusée | photo pis10, très de biais (0,1 ; 0,06), ovale 1,12 | cible choisie pis10 | de-travers
+  refusée | photo c50, très de biais (0,1 ; 0,06), ovale 1,12 | cible choisie c50 | de-travers
+  refusée | photo vit25, très de biais (0,1 ; 0,06), ovale 1,12 | cible choisie vit25 | de-travers
+  refusée | photo car50, très de biais (0,1 ; 0,06), ovale 1,12 | cible choisie car50 | de-travers
+  refusée | photo car300, très de biais (0,1 ; 0,06), ovale 1,12 | cible choisie car300 | de-travers
+  MAUVAISE PROPOSITION | photo car300, cadrée très serré (1,15 rayon) | cible choisie pis10 | propose car10 ; car10 colle 0.916px 4/3, pis10 non -px 2/2, c50 non -px 1/2, vit25 non -px 0/0, car50 non -px 2/3, car300 non 0.167px 3/3
+  MAUVAISE PROPOSITION | photo car300, cadrée très serré (1,15 rayon) | cible choisie c50 | propose car10 ; car10 colle 0.916px 4/3, pis10 non -px 2/2, c50 non -px 1/2, vit25 non -px 0/0, car50 non -px 2/3, car300 non 0.167px 3/3
+  MAUVAISE PROPOSITION | photo car300, cadrée très serré (1,15 rayon) | cible choisie vit25 | propose car10 ; car10 colle 0.916px 4/3, pis10 non -px 2/2, c50 non -px 1/2, vit25 non -px 0/0, car50 non -px 2/3, car300 non 0.167px 3/3
+  MAUVAISE PROPOSITION | photo car300, cadrée très serré (1,15 rayon) | cible choisie car50 | propose car10 ; car10 colle 0.916px 4/3, pis10 non -px 2/2, c50 non -px 1/2, vit25 non -px 0/0, car50 non -px 2/3, car300 non 0.167px 3/3
+  FAUSSE QUESTION | photo car300, cadrée très serré (1,15 rayon) | cible choisie car300 | propose car10 ; car10 colle 0.916px 4/3, pis10 non -px 2/2, c50 non -px 1/2, vit25 non -px 0/0, car50 non -px 2/3, car300 non 0.167px 3/3

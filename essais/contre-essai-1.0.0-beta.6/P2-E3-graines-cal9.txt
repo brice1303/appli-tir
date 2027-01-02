@@ -1,0 +1,15 @@
+{"calibreAnnonceMm":9,"largeurAnnonceePx":6.9074106837823415,"graines":18,"passages":162,"tirs":1620,"b6":{"manques":35,"enTrop":0,"ecarteesSurTrait":18},"b5":{"manques":29,"enTrop":12},"passagesAvecManqueEnPlus":6,"passagesDifferents":14}
+  différent : graine 9, rythme 0, phase 47.7 : bêta 6 9 comptés, manqués [1], en trop 0 ; bêta 5 10, manqués [], en trop 0
+  différent : graine 9, rythme 1, phase 47.7 : bêta 6 9 comptés, manqués [1], en trop 0 ; bêta 5 10, manqués [], en trop 0
+  différent : graine 9, rythme 2, phase 47.7 : bêta 6 9 comptés, manqués [1], en trop 0 ; bêta 5 10, manqués [], en trop 0
+  différent : graine 75, rythme 0, phase 3.1 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 14, manqués [], en trop 4
+  différent : graine 75, rythme 1, phase 47.7 : bêta 6 9 comptés, manqués [2], en trop 0 ; bêta 5 10, manqués [], en trop 0
+  différent : graine 104, rythme 0, phase 91.3 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 11, manqués [], en trop 1
+  différent : graine 104, rythme 1, phase 91.3 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 11, manqués [], en trop 1
+  différent : graine 104, rythme 2, phase 91.3 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 11, manqués [], en trop 1
+  différent : graine 123, rythme 2, phase 91.3 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 11, manqués [], en trop 1
+  différent : graine 137, rythme 2, phase 3.1 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 12, manqués [], en trop 2
+  différent : graine 195, rythme 1, phase 3.1 : bêta 6 9 comptés, manqués [6], en trop 0 ; bêta 5 10, manqués [], en trop 0
+  différent : graine 260, rythme 2, phase 91.3 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 11, manqués [], en trop 1
+  différent : graine 261, rythme 2, phase 47.7 : bêta 6 10 comptés, manqués [], en trop 0 ; bêta 5 11, manqués [], en trop 1
+  différent : graine 272, rythme 2, phase 91.3 : bêta 6 9 comptés, manqués [10], en trop 0 ; bêta 5 10, manqués [], en trop 0

@@ -1,0 +1,10 @@
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| pistolet-vitesse-25m | 30 | 300 | 300 | 0 | 1 | 29 | 0 | 1 | 29 |
+| **Total** | 30 | 300 | 300 | 0 | 1 | 29 | 0 | 1 | 29 |
+
+Séries à défaut : pistolet-vitesse-25m tirage 6 (0 manqué, 1 en trop)
+
+Témoin, séries à défaut : pistolet-vitesse-25m tirage 6 (0 manqué, 1 en trop)
+
+30 séries, une image toutes les 133.3 ms, 2 processus, durée : 58 s

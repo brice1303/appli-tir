@@ -1,0 +1,226 @@
+[
+ {
+  "lot": "lot 1",
+  "code": "D22 844×390 (couché) : « Tirer un coup » et « Terminer » ≥ 56 px et visibles sans défiler",
+  "resultat": "réussi",
+  "detail": "Tirer un coup 56 px ; Terminer 56 px (bas à 240 sur 390) ; Annuler 56 px ; image [334, 334] ; accueil : Tirer en direct 56 px, Essayer 56 px ; largeur de page 844 pour 844 ; console : rien",
+  "preuve": "lot1_D22_844x390_tir.png"
+ },
+ {
+  "lot": "lot 1",
+  "code": "D22 568×320 (couché) : « Tirer un coup » et « Terminer » ≥ 56 px et visibles sans défiler",
+  "resultat": "réussi",
+  "detail": "Tirer un coup 56 px ; Terminer 56 px (bas à 240 sur 320) ; Annuler 56 px ; image [264, 264] ; accueil : Tirer en direct 56 px, Essayer 56 px ; largeur de page 568 pour 568 ; console : rien",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D22 667×375 (couché) : « Tirer un coup » et « Terminer » ≥ 56 px et visibles sans défiler",
+  "resultat": "réussi",
+  "detail": "Tirer un coup 56 px ; Terminer 56 px (bas à 240 sur 375) ; Annuler 56 px ; image [319, 319] ; accueil : Tirer en direct 56 px, Essayer 56 px ; largeur de page 667 pour 667 ; console : rien",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D22 932×430 (couché) : « Tirer un coup » et « Terminer » ≥ 56 px et visibles sans défiler",
+  "resultat": "réussi",
+  "detail": "Tirer un coup 56 px ; Terminer 56 px (bas à 240 sur 430) ; Annuler 56 px ; image [374, 374] ; accueil : Tirer en direct 56 px, Essayer 56 px ; largeur de page 932 pour 932 ; console : rien",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D22 390×844 (debout, repère) : « Tirer un coup » et « Terminer » ≥ 56 px et visibles sans défiler",
+  "resultat": "réussi",
+  "detail": "Tirer un coup 56 px ; Terminer 56 px (bas à 730 sur 844) ; Annuler 56 px ; image [390, 390] ; accueil : Tirer en direct 56 px, Essayer 56 px ; largeur de page 390 pour 390 ; console : rien",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 320×568 : l'écran de résultat ne déborde pas en largeur",
+  "resultat": "réussi",
+  "detail": "résultat sans arme : page 320 px pour 320; résultat avec arme : page 320 px pour 320 ; texte courant 34px",
+  "preuve": "lot1_D23_texte200_320x568_resultat.png"
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 320×568 : aucun libellé d'onglet ne dépasse de sa case",
+  "resultat": "réussi",
+  "detail": "[{\"nom\": \"Tir\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": false, \"texte_px\": 34, \"case_px\": 80}, {\"nom\": \"Progression\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 80, \"case_px\": 80}, {\"nom\": \"Matériel\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 80, \"case_px\": 80}, {\"nom\": \"Minuteur\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 80, \"case_px\": 80}]",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 320×568 : complément, les autres écrans (choix, accueil, tir, progression) ne débordent pas en largeur",
+  "resultat": "réussi",
+  "detail": "aucun débordement ; textes coupés relevés : {\"choix\": [\"span « Progression » [contenu 149 px, boîte 80 px]\", \"span « Matériel » [contenu 101 px, boîte 80 px]\", \"span « Minuteur » [contenu 111 px, boîte 80 px]\"], \"accueil\": [\"span « Progression » [contenu 149 px, boîte 80 px]\", \"span « Matériel » [contenu 101 px, boîte 80 px]\", \"span « Minuteur » [contenu 111 px, boîte 80 px]\"], \"résultat sans arme\": [\"span « Progression » [contenu 153 px, boîte 80 px]\", \"span « Matériel » [contenu 101 px, boîte 80 px]\", \"span « Minuteur » [contenu 111 px, boîte 80 px]\"], \"résultat avec arme\": [\"span « Progression » [contenu 153 px, boîte 80 px]\", \"span « Matériel » [contenu 101 px, boîte 80 px]\", \"span « Minuteur » [contenu 111 px, boîte 80 px]\"], \"progression\": [\"span.texte « 27 déc., 14:49 3 impacts · group » [contenu 172 px, boîte 166 px]\", \"span.muet « 3 impacts · groupement 36 mm · 2 » [contenu 172 px, boîte 166 px]\", \"span « Progression » [contenu 153 px, boîte 80 px]\", \"span « Matériel » [contenu 101 px, boîte 80 px]\", \"span « Minuteur » [contenu 111 px, boîte 80 px]\"]}",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 320×568 : console",
+  "resultat": "réussi",
+  "detail": "aucune erreur ni avertissement",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 390×844 : l'écran de résultat ne déborde pas en largeur",
+  "resultat": "réussi",
+  "detail": "résultat sans arme : page 390 px pour 390; résultat avec arme : page 390 px pour 390 ; texte courant 34px",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 390×844 : aucun libellé d'onglet ne dépasse de sa case",
+  "resultat": "réussi",
+  "detail": "[{\"nom\": \"Tir\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": false, \"texte_px\": 34, \"case_px\": 98}, {\"nom\": \"Progression\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 98, \"case_px\": 98}, {\"nom\": \"Matériel\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 98, \"case_px\": 98}, {\"nom\": \"Minuteur\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 98, \"case_px\": 98}]",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 390×844 : complément, les autres écrans (choix, accueil, tir, progression) ne débordent pas en largeur",
+  "resultat": "réussi",
+  "detail": "aucun débordement ; textes coupés relevés : {\"choix\": [\"span « Progression » [contenu 149 px, boîte 98 px]\", \"span « Matériel » [contenu 101 px, boîte 98 px]\", \"span « Minuteur » [contenu 111 px, boîte 98 px]\"], \"accueil\": [\"span « Progression » [contenu 149 px, boîte 98 px]\", \"span « Matériel » [contenu 101 px, boîte 98 px]\", \"span « Minuteur » [contenu 111 px, boîte 98 px]\"], \"résultat sans arme\": [\"span « Progression » [contenu 153 px, boîte 98 px]\", \"span « Matériel » [contenu 101 px, boîte 98 px]\", \"span « Minuteur » [contenu 111 px, boîte 98 px]\"], \"résultat avec arme\": [\"span « Progression » [contenu 153 px, boîte 98 px]\", \"span « Matériel » [contenu 101 px, boîte 98 px]\", \"span « Minuteur » [contenu 111 px, boîte 98 px]\"], \"progression\": [\"span « Progression » [contenu 153 px, boîte 98 px]\", \"span « Matériel » [contenu 101 px, boîte 98 px]\", \"span « Minuteur » [contenu 111 px, boîte 98 px]\"]}",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 texte à 200 %, 390×844 : console",
+  "resultat": "réussi",
+  "detail": "aucune erreur ni avertissement",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 zoom de page à 200 % (écran équivalent 195×422) : l'écran de résultat ne déborde pas en largeur",
+  "resultat": "réussi",
+  "detail": "résultat sans arme : page 195 px pour 195; résultat avec arme : page 195 px pour 195 ; texte courant 17px",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 zoom de page à 200 % (écran équivalent 195×422) : aucun libellé d'onglet ne dépasse de sa case",
+  "resultat": "réussi",
+  "detail": "[{\"nom\": \"Tir\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": false, \"texte_px\": 17, \"case_px\": 49}, {\"nom\": \"Progression\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 49, \"case_px\": 49}, {\"nom\": \"Matériel\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 49, \"case_px\": 49}, {\"nom\": \"Minuteur\", \"depasse_lien\": 0, \"depasse_case\": 0, \"depasse_ecran\": 0, \"coupe\": true, \"texte_px\": 49, \"case_px\": 49}]",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 zoom de page à 200 % (écran équivalent 195×422) : complément, les autres écrans (choix, accueil, tir, progression) ne débordent pas en largeur",
+  "resultat": "réussi",
+  "detail": "aucun débordement ; textes coupés relevés : {\"choix\": [\"button.ligne « Carabine 10 m Rond noir de 30,5  » [contenu 163 px, boîte 161 px]\", \"span.texte « Carabine 10 m Rond noir de 30,5  » [contenu 91 px, boîte 65 px]\", \"button.ligne « Pistolet 10 m Rond noir de 59,5  » [contenu 163 px, boîte 161 px]\", \"span.texte « Pistolet 10 m Rond noir de 59,5  » [contenu 91 px, boîte 65 px]\", \"button.ligne « Carabine 50 m Rond noir de 112,4 » [contenu 163 px, boîte 161 px]\", \"span.texte « Carabine 50 m Rond noir de 112,4 » [contenu 91 px, boîte 65 px]\"], \"accueil\": [\"span « Progression » [contenu 74 px, boîte 49 px]\", \"span « Matériel » [contenu 51 px, boîte 49 px]\", \"span « Minuteur » [contenu 56 px, boîte 49 px]\"], \"résultat sans arme\": [\"span « Progression » [contenu 76 px, boîte 49 px]\", \"span « Matériel » [contenu 51 px, boîte 49 px]\", \"span « Minuteur » [contenu 56 px, boîte 49 px]\"], \"résultat avec arme\": [\"span « Progression » [contenu 76 px, boîte 49 px]\", \"span « Matériel » [contenu 51 px, boîte 49 px]\", \"span « Minuteur » [contenu 56 px, boîte 49 px]\"], \"progression\": [\"span.texte « 27 déc., 14:50 3 impacts · group » [contenu 86 px, boîte 41 px]\", \"span.muet « 3 impacts · groupement 36 mm · 2 » [contenu 86 px, boîte 41 px]\", \"span « Progression » [contenu 76 px, boîte 49 px]\", \"span « Matériel » [contenu 51 px, boîte 49 px]\", \"span « Minuteur » [contenu 56 px, boîte 49 px]\"]}",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D23 zoom de page à 200 % (écran équivalent 195×422) : console",
+  "resultat": "réussi",
+  "detail": "aucune erreur ni avertissement",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 préparation : série A avec arme (1/4 de minute, 25 m, 9 mm), série B tirée ensuite et qui la reprend",
+  "resultat": "réussi",
+  "detail": "A : Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. ; B : Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. ; arme courante : {\"clicValeur\": 0.25, \"clicUnite\": \"moa\", \"distanceM\": 25, \"calibreMm\": 9}",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 la série ancienne A prend bien la correction (0,1 milliradian, 50 m, .45)",
+  "resultat": "réussi",
+  "detail": "A : Calculé pour : 0,1 milliradian, 50 m, .45. ; réglage : Réglage Dérive : 6 clics vers la gauche Hausse : 7 clics vers le bas Calculé pour : 0,1 mi",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 l'arme courante de l'appli n'a pas changé après la correction de A",
+  "resultat": "réussi",
+  "detail": "avant : {\"clicValeur\": 0.25, \"clicUnite\": \"moa\", \"distanceM\": 25, \"calibreMm\": 9} ; après : {\"clicValeur\": 0.25, \"clicUnite\": \"moa\", \"distanceM\": 25, \"calibreMm\": 9}",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 la série C, tirée après la correction de A, garde l'arme d'avant (25 m, 9 mm), pas celle donnée à A",
+  "resultat": "réussi",
+  "detail": "C : Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.",
+  "preuve": "lot1_D24_serie_C_apres_correction_de_A.png"
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 la série B n'a pas bougé",
+  "resultat": "réussi",
+  "detail": "B avant : Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm., score 27sur 30 ; après : Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm., score 27sur 30",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 après rechargement de la page, la série D prend encore l'arme d'avant (25 m, 9 mm)",
+  "resultat": "réussi",
+  "detail": "D : Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 contrôle inverse : l'arme modifiée sur la série la plus récente (D : 1/2 minute, 100 m, .22) devient celle de la suivante (E)",
+  "resultat": "réussi",
+  "detail": "D : Calculé pour : 1/2 minute d'angle, 100 m, .22 LR (5,6 mm). ; E : Calculé pour : 1/2 minute d'angle, 100 m, .22 LR (5,6 mm).",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 la série A garde sa propre arme jusqu'au bout (50 m, .45)",
+  "resultat": "réussi",
+  "detail": "A : Calculé pour : 0,1 milliradian, 50 m, .45., score 27sur 30",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D24 console",
+  "resultat": "réussi",
+  "detail": "aucune erreur ni avertissement",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D25 stockage absent, bouton « Enregistrer » : arme enregistrée, réglage affiché, aucun avertissement du navigateur",
+  "resultat": "réussi",
+  "detail": "bandeau sans stockage : oui ; réglage : « Réglage Dérive : 15 clics vers la gauche Hausse : 17 clics vers le bas Avec moin » ; feuille refermée : True ; messages de console pendant l'enregistrement : aucun ; erreurs et avertissements sur tout le parcours : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D25 stockage absent, touche Entrée : arme enregistrée, réglage affiché, aucun avertissement du navigateur",
+  "resultat": "réussi",
+  "detail": "bandeau sans stockage : oui ; réglage : « Réglage Dérive : 15 clics vers la gauche Hausse : 17 clics vers le bas Avec moin » ; feuille refermée : True ; messages de console pendant l'enregistrement : aucun ; erreurs et avertissements sur tout le parcours : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D25 stockage qui refuse de s'ouvrir, bouton « Enregistrer » : arme enregistrée, réglage affiché, aucun avertissement du navigateur",
+  "resultat": "réussi",
+  "detail": "bandeau sans stockage : oui ; réglage : « Réglage Dérive : 14 clics vers la gauche Hausse : 17 clics vers le bas Avec moin » ; feuille refermée : True ; messages de console pendant l'enregistrement : aucun ; erreurs et avertissements sur tout le parcours : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D25 stockage qui refuse de s'ouvrir, touche Entrée : arme enregistrée, réglage affiché, aucun avertissement du navigateur",
+  "resultat": "réussi",
+  "detail": "bandeau sans stockage : oui ; réglage : « Réglage Dérive : 14 clics vers la gauche Hausse : 17 clics vers le bas Avec moin » ; feuille refermée : True ; messages de console pendant l'enregistrement : aucun ; erreurs et avertissements sur tout le parcours : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D25 stockage normal (repère), bouton « Enregistrer » : arme enregistrée, réglage affiché, aucun avertissement du navigateur",
+  "resultat": "réussi",
+  "detail": "bandeau sans stockage : non ; réglage : « Réglage Dérive : 14 clics vers la gauche Hausse : 17 clics vers le bas Avec moin » ; feuille refermée : True ; messages de console pendant l'enregistrement : aucun ; erreurs et avertissements sur tout le parcours : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 1",
+  "code": "D25 stockage normal (repère), touche Entrée : arme enregistrée, réglage affiché, aucun avertissement du navigateur",
+  "resultat": "réussi",
+  "detail": "bandeau sans stockage : non ; réglage : « Réglage Dérive : 14 clics vers la gauche Hausse : 17 clics vers le bas Avec moin » ; feuille refermée : True ; messages de console pendant l'enregistrement : aucun ; erreurs et avertissements sur tout le parcours : aucun",
+  "preuve": ""
+ }
+]

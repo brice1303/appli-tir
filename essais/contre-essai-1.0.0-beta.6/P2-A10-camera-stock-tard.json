@@ -1,0 +1,48 @@
+{
+ "nom": "P2-A10-camera-stock-tard",
+ "date": "2026-12-30T10:23:11+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 42.5,
+ "faits": 4,
+ "reussis": 2,
+ "echecs": 2,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "G1a",
+   "quoi": "Vraie série de 3 impacts, lot de 200 ; écritures lentes (2,5 s) ; « Terminer » ; 0,3 s : retour du navigateur : la série est gardée une fois, 3 cartouches sorties",
+   "resultat": "réussi",
+   "attendu": "une série, stock 197",
+   "obtenu": "pendant l'enregistrement : accueil « Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  », base {'series': [{'id': '55b04c09-43d3-41b9-abbc-b8c155d384f4', 'n': 3, 'simule': False, 'sorties': None, 'reste': None}], 'brouillon': {'id': '55b04c09-43d3-41b9-abbc-b8c155d384f4', 'n': 3}, 'stock': [200]} ; après : {'series': [{'id': '55b04c09-43d3-41b9-abbc-b8c155d384f4', 'n': 3, 'simule': False, 'sorties': 3, 'reste': 197}], 'brouillon': None, 'stock': [197]}",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G1b",
+   "quoi": "Une fois l'enregistrement fini, l'accueil ne propose plus cette série comme « interrompue »",
+   "resultat": "échec",
+   "attendu": "plus de bloc « Série interrompue » pour une série déjà gardée",
+   "obtenu": "bloc « série interrompue » encore à l'écran : True ; en base : série interrompue None",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-G1b.png",
+   "etapes": "film à la place de la caméra, C50, lot de 200 et arme liée ; tir en direct, 3 impacts ; écritures retardées de 2,5 s ; « Terminer » ; 0,3 s : retour du navigateur ; attendre la fin de l'enregistrement"
+  },
+  {
+   "id": "G1c",
+   "quoi": "Suite : « Garder et voir le résultat » touché sur ce bloc resté à l'écran : les cartouches ne sortent pas une seconde fois",
+   "resultat": "échec",
+   "attendu": "stock 197",
+   "obtenu": "séries [{'id': '55b04c09-43d3-41b9-abbc-b8c155d384f4', 'n': 3, 'simule': False, 'sorties': 3, 'reste': 194}] ; stock [194] (départ 200, 3 coups) ; écran « Résultat »",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-G1c.png",
+   "etapes": null
+  },
+  {
+   "id": "G1d",
+   "quoi": "Console sans erreur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

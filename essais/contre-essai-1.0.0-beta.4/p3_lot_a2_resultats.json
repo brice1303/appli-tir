@@ -1,0 +1,37 @@
+[
+ {
+  "lot": "A",
+  "code": "A40 arme : nom vide refusé, puis nom corrigé et distance 0 : le message du nom corrigé disparaît",
+  "resultat": "réussi",
+  "detail": "après la 1re tentative : [{'champ': \"Nom de l'arme\", 'erreur': 'Donne un nom à cette arme, par exemple « Carabine du club ».', 'invalide': 'true', 'decrit': 'fiche-arme-nom-erreur'}] ; après la 2e (nom rempli, distance 0) : [{'champ': 'Distance de tir habituelle, en mètres', 'erreur': 'Indique une distance entre 1 et 1000 mètres.', 'invalide': 'true', 'decrit': 'fiche-arme-distance-erreur'}]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A41 arme : une fois tout corrigé, la fiche est gardée",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A42 lot : nom vide refusé, puis nom corrigé et stock « abc » : le message du nom corrigé disparaît",
+  "resultat": "réussi",
+  "detail": "après la 1re : [{'champ': 'Nom du lot', 'erreur': 'Donne un nom à ce lot, par exemple la marque et le type.', 'invalide': 'true', 'decrit': 'lot-nom-erreur'}] ; après la 2e : [{'champ': 'Cartouches en stock', 'erreur': 'Indique un nombre entier de cartouches, de 0 à 100 000.', 'invalide': 'true', 'decrit': 'lot-stock-erreur'}]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A43 lot : stock corrigé, seuil « x » : seul le message du seuil reste",
+  "resultat": "réussi",
+  "detail": "[{'champ': 'Me prévenir quand il en reste (facultatif)', 'erreur': 'Indique un nombre entier, ou laisse vide.', 'invalide': 'true', 'decrit': 'lot-seuil-erreur'}]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A44 les champs en erreur sont reliés à leur message pour un lecteur d'écran (aria-describedby)",
+  "resultat": "réussi",
+  "detail": "aria-describedby : ['lot-seuil-erreur']",
+  "preuve": ""
+ }
+]

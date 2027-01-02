@@ -1,0 +1,8 @@
+432c432
+<   if (!ici()) { lancement = false; return; }   // un autre écran a été demandé pendant la lecture : rien ne démarre derrière lui
+---
+>   // contrôle négatif du testeur : protection retirée // un autre écran a été demandé pendant la lecture : rien ne démarre derrière lui
+445c445
+<   if (!ici()) return;   // un autre écran a été demandé pendant la préparation des sons : le minuteur ne démarre pas derrière lui
+---
+>   // contrôle négatif du testeur : protection retirée : le minuteur ne démarre pas derrière lui

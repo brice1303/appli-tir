@@ -1,0 +1,12 @@
+OK    R-I1 rafale (toucher, graine 7, 180 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 2238 ms ; tirs acceptés=3 (au plus 4 attendus) ; écarts entre tirs acceptés=[800, 933] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (toucher, graine 7, 180 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 2279 ms ; tirs acceptés=3 (au plus 4 attendus) ; écarts entre tirs acceptés=[800, 800] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (toucher, graine 7, 180 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 2153 ms ; tirs acceptés=3 (au plus 4 attendus) ; écarts entre tirs acceptés=[933, 800] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (toucher, graine 7, 150 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 2009 ms ; tirs acceptés=3 (au plus 3 attendus) ; écarts entre tirs acceptés=[800, 800] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (clic direct, graine 7, 180 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 1910 ms ; tirs acceptés=3 (au plus 3 attendus) ; écarts entre tirs acceptés=[800, 800] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (toucher, graine 3, 180 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 2315 ms ; tirs acceptés=3 (au plus 4 attendus) ; écarts entre tirs acceptés=[800, 933] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (toucher, graine 11, 180 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 2279 ms ; tirs acceptés=3 (au plus 4 attendus) ; écarts entre tirs acceptés=[800, 800] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (toucher, graine 2040, 180 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 2336 ms ; tirs acceptés=3 (au plus 4 attendus) ; écarts entre tirs acceptés=[933, 933] ms ; impacts comptés=3 ; faux=[]
+OK    R-I1 rafale (toucher, graine 7, 100 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 1461 ms ; tirs acceptés=2 (au plus 3 attendus) ; écarts entre tirs acceptés=[800] ms ; impacts comptés=2 ; faux=[]
+OK    R-I1 rafale (clic direct, graine 7, 60 ms) : un tir au plus toutes les 0,7 s, tous comptés, aucun faux impact | 10 appuis en 699 ms ; tirs acceptés=1 (au plus 1 attendus) ; écarts entre tirs acceptés=[] ms ; impacts comptés=1 ; faux=[]
+
+10 réussis, 0 échecs, 0 constats / 10

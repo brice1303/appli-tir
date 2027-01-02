@@ -1,0 +1,13 @@
+OK      H01 chaque champ des nouveaux écrans a son étiquette | 54 champs relevés sur 21 écrans et feuilles ; sans étiquette : aucun
+OK      H02 chaque bouton a un nom | 138 boutons et liens relevés ; sans nom : aucun
+OK      H03 chaque feuille est annoncée comme une boîte de dialogue, avec son titre | {'feuille Nouveau lot': 'Nouveau lot de munitions', 'feuille lot, erreurs': 'Nouveau lot de munitions', 'feuille Nouvelle arme': 'Nouvelle arme', 'feuille arme, erreurs': 'Nouvelle arme', 'feuille Nouvelle séance': 'Nouvelle séance', 'feuille séance, erreur': 'Nouvelle séance', "feuille Modifier l'arme": "Modifier l'arme", 'feuille arme, confirmation de suppression': "Modifier l'arme", 'feuille Modifier le lot': 'Modifier le lot', 'feuille Modifier la séance': 'Modifier la séance', 'feuille Supprimer la série': 'Supprimer cette série ?'}
+OK      H04 la page est déclarée en français | 
+OK      H05 tutoiement partout, aucun « vous » | 140 textes différents relevés ; avec vouvoiement : aucun
+OK      H06 aucun texte cassé à l'écran (valeur vide du programme affichée telle quelle) | aucun
+OK      H07 aucun mot d'informatique ou d'anglais sur les nouveaux écrans | aucun
+INFO    H08 constat : phrases de plus de 22 mots | 1 : 42 mots : « Règle lue le 27 décembre 2026 dans : arrêté du 28 avril 2020 relatif aux avis favorables et aux attestations délivrés par les fédérations de tir, arti »
+ECHEC   H09 accord du nombre : « 1 coup » annoncé pour 0 impact | « Tu annonces 1 coups, je compte 0 impact : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. »
+INFO    H10 constat : le premier du mois s'écrit « 1 » et non « 1er » | ['1 décembre 2026', '1 février 2027', '1 octobre 2025']
+INFO    H11 constat : mots du métier ou de l'administration gardés tels quels | ['Calibre', 'Contrôlée', 'Désignation', 'Lot', 'calibre', 'contrôlée', 'doublé', 'lot', 'milliradian', "minute d'angle"]
+
+7 réussis, 1 échecs, 0 non faits, 3 constats / 11

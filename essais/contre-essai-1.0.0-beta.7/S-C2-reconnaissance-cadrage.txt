@@ -1,0 +1,292 @@
+Appli : /home/claude/clone-tir/app
+Lecture : ligne = cible vraie de la photo et variante ; colonnes = cible choisie par le tireur. = juste ; Q question juste ; . pas de question ; FQ fausse question ; MP mauvaise proposition ; R refusée.
+cible vraie | variante | car10   pis10   c50     vit25   car50   car300  
+car10   | carré, cadre à 1.02 rayon                | R       R       R       R       R       R       
+car10   | en hauteur, cadre à 1.02 rayon           | R       R       R       R       R       R       
+car10   | carré décentré, cadre à 1.02 rayon       | =       .       .       .       .       .       
+car10   | carré, cadre à 1.06 rayon                | R       R       R       R       R       R       
+car10   | en hauteur, cadre à 1.06 rayon           | =       .       .       .       .       .       
+car10   | carré décentré, cadre à 1.06 rayon       | =       .       .       .       .       .       
+car10   | carré, cadre à 1.1 rayon                 | =       .       .       .       .       .       
+car10   | en hauteur, cadre à 1.1 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.1 rayon        | =       .       .       .       .       .       
+car10   | carré, cadre à 1.15 rayon                | =       .       .       .       .       .       
+car10   | en hauteur, cadre à 1.15 rayon           | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.15 rayon       | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 1.2 rayon                 | =       .       .       .       .       .       
+car10   | en hauteur, cadre à 1.2 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.2 rayon        | =       .       .       .       .       .       
+car10   | carré, cadre à 1.25 rayon                | =       .       .       .       .       .       
+car10   | en hauteur, cadre à 1.25 rayon           | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.25 rayon       | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 1.3 rayon                 | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 1.3 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.3 rayon        | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 1.35 rayon                | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 1.35 rayon           | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.35 rayon       | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 1.4 rayon                 | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 1.4 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.4 rayon        | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 1.5 rayon                 | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 1.5 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.5 rayon        | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 1.6 rayon                 | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 1.6 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.6 rayon        | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 1.8 rayon                 | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 1.8 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 1.8 rayon        | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 2 rayon                   | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 2 rayon              | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 2 rayon          | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 2.5 rayon                 | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 2.5 rayon            | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 2.5 rayon        | =       Q       Q       Q       Q       Q       
+car10   | carré, cadre à 3 rayon                   | =       Q       Q       Q       Q       Q       
+car10   | en hauteur, cadre à 3 rayon              | =       Q       Q       Q       Q       Q       
+car10   | carré décentré, cadre à 3 rayon          | =       Q       Q       Q       Q       Q       
+pis10   | carré, cadre à 1.02 rayon                | R       R       R       R       R       R       
+pis10   | en hauteur, cadre à 1.02 rayon           | .       =       .       .       .       .       
+pis10   | carré décentré, cadre à 1.02 rayon       | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.06 rayon                | R       R       R       R       R       R       
+pis10   | en hauteur, cadre à 1.06 rayon           | .       =       .       .       .       .       
+pis10   | carré décentré, cadre à 1.06 rayon       | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.1 rayon                 | R       R       R       R       R       R       
+pis10   | en hauteur, cadre à 1.1 rayon            | .       =       .       .       .       .       
+pis10   | carré décentré, cadre à 1.1 rayon        | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.15 rayon                | .       =       .       .       .       .       
+pis10   | en hauteur, cadre à 1.15 rayon           | .       =       .       .       .       .       
+pis10   | carré décentré, cadre à 1.15 rayon       | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.2 rayon                 | .       =       .       .       .       .       
+pis10   | en hauteur, cadre à 1.2 rayon            | .       =       .       .       .       .       
+pis10   | carré décentré, cadre à 1.2 rayon        | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.25 rayon                | .       =       .       .       .       .       
+pis10   | en hauteur, cadre à 1.25 rayon           | .       =       .       .       .       .       
+pis10   | carré décentré, cadre à 1.25 rayon       | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.3 rayon                 | .       =       .       .       .       .       
+pis10   | en hauteur, cadre à 1.3 rayon            | .       =       .       .       .       .       
+pis10   | carré décentré, cadre à 1.3 rayon        | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.35 rayon                | .       =       .       .       .       .       
+pis10   | en hauteur, cadre à 1.35 rayon           | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 1.35 rayon       | .       =       .       .       .       .       
+pis10   | carré, cadre à 1.4 rayon                 | .       =       .       .       .       .       
+pis10   | en hauteur, cadre à 1.4 rayon            | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 1.4 rayon        | Q       =       Q       Q       Q       Q       
+pis10   | carré, cadre à 1.5 rayon                 | .       =       .       .       .       .       
+pis10   | en hauteur, cadre à 1.5 rayon            | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 1.5 rayon        | Q       =       Q       Q       Q       Q       
+pis10   | carré, cadre à 1.6 rayon                 | Q       =       Q       Q       Q       Q       
+pis10   | en hauteur, cadre à 1.6 rayon            | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 1.6 rayon        | Q       =       Q       Q       Q       Q       
+pis10   | carré, cadre à 1.8 rayon                 | Q       =       Q       Q       Q       Q       
+pis10   | en hauteur, cadre à 1.8 rayon            | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 1.8 rayon        | Q       =       Q       Q       Q       Q       
+pis10   | carré, cadre à 2 rayon                   | Q       =       Q       Q       Q       Q       
+pis10   | en hauteur, cadre à 2 rayon              | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 2 rayon          | Q       =       Q       Q       Q       Q       
+pis10   | carré, cadre à 2.5 rayon                 | Q       =       Q       Q       Q       Q       
+pis10   | en hauteur, cadre à 2.5 rayon            | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 2.5 rayon        | Q       =       Q       Q       Q       Q       
+pis10   | carré, cadre à 3 rayon                   | Q       =       Q       Q       Q       Q       
+pis10   | en hauteur, cadre à 3 rayon              | Q       =       Q       Q       Q       Q       
+pis10   | carré décentré, cadre à 3 rayon          | Q       =       Q       Q       Q       Q       
+c50     | carré, cadre à 1.02 rayon                | R       R       R       R       R       R       
+c50     | en hauteur, cadre à 1.02 rayon           | .       .       =       .       .       .       
+c50     | carré décentré, cadre à 1.02 rayon       | .       .       =       .       .       .       
+c50     | carré, cadre à 1.06 rayon                | R       R       R       R       R       R       
+c50     | en hauteur, cadre à 1.06 rayon           | .       .       =       .       .       .       
+c50     | carré décentré, cadre à 1.06 rayon       | .       .       =       .       .       .       
+c50     | carré, cadre à 1.1 rayon                 | R       R       R       R       R       R       
+c50     | en hauteur, cadre à 1.1 rayon            | .       .       =       .       .       .       
+c50     | carré décentré, cadre à 1.1 rayon        | .       .       =       .       .       .       
+c50     | carré, cadre à 1.15 rayon                | .       .       =       .       .       .       
+c50     | en hauteur, cadre à 1.15 rayon           | .       .       =       .       .       .       
+c50     | carré décentré, cadre à 1.15 rayon       | .       .       =       .       .       .       
+c50     | carré, cadre à 1.2 rayon                 | .       .       =       .       .       .       
+c50     | en hauteur, cadre à 1.2 rayon            | .       .       =       .       .       .       
+c50     | carré décentré, cadre à 1.2 rayon        | .       .       =       .       .       .       
+c50     | carré, cadre à 1.25 rayon                | .       .       =       .       .       .       
+c50     | en hauteur, cadre à 1.25 rayon           | .       .       =       .       .       .       
+c50     | carré décentré, cadre à 1.25 rayon       | .       .       =       .       .       .       
+c50     | carré, cadre à 1.3 rayon                 | .       .       =       .       .       .       
+c50     | en hauteur, cadre à 1.3 rayon            | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 1.3 rayon        | .       .       =       .       .       .       
+c50     | carré, cadre à 1.35 rayon                | .       .       =       .       .       .       
+c50     | en hauteur, cadre à 1.35 rayon           | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 1.35 rayon       | Q       Q       =       Q       Q       Q       
+c50     | carré, cadre à 1.4 rayon                 | .       .       =       .       .       .       
+c50     | en hauteur, cadre à 1.4 rayon            | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 1.4 rayon        | Q       Q       =       Q       Q       Q       
+c50     | carré, cadre à 1.5 rayon                 | .       .       =       .       .       .       
+c50     | en hauteur, cadre à 1.5 rayon            | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 1.5 rayon        | Q       Q       =       Q       Q       Q       
+c50     | carré, cadre à 1.6 rayon                 | Q       Q       =       Q       Q       Q       
+c50     | en hauteur, cadre à 1.6 rayon            | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 1.6 rayon        | Q       Q       =       Q       Q       Q       
+c50     | carré, cadre à 1.8 rayon                 | Q       Q       =       Q       Q       Q       
+c50     | en hauteur, cadre à 1.8 rayon            | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 1.8 rayon        | Q       Q       =       Q       Q       Q       
+c50     | carré, cadre à 2 rayon                   | Q       Q       =       Q       Q       Q       
+c50     | en hauteur, cadre à 2 rayon              | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 2 rayon          | Q       Q       =       Q       Q       Q       
+c50     | carré, cadre à 2.5 rayon                 | Q       Q       =       Q       Q       Q       
+c50     | en hauteur, cadre à 2.5 rayon            | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 2.5 rayon        | Q       Q       =       Q       Q       Q       
+c50     | carré, cadre à 3 rayon                   | Q       Q       =       Q       Q       Q       
+c50     | en hauteur, cadre à 3 rayon              | Q       Q       =       Q       Q       Q       
+c50     | carré décentré, cadre à 3 rayon          | Q       Q       =       Q       Q       Q       
+vit25   | carré, cadre à 1.02 rayon                | R       R       R       R       R       R       
+vit25   | en hauteur, cadre à 1.02 rayon           | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.02 rayon       | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.06 rayon                | R       R       R       R       R       R       
+vit25   | en hauteur, cadre à 1.06 rayon           | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.06 rayon       | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.1 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.1 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.1 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.15 rayon                | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.15 rayon           | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.15 rayon       | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.2 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.2 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.2 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.25 rayon                | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.25 rayon           | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.25 rayon       | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.3 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.3 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.3 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.35 rayon                | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.35 rayon           | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.35 rayon       | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.4 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.4 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.4 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.5 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.5 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.5 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.6 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.6 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.6 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 1.8 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 1.8 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 1.8 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 2 rayon                   | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 2 rayon              | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 2 rayon          | .       .       .       =       .       .       
+vit25   | carré, cadre à 2.5 rayon                 | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 2.5 rayon            | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 2.5 rayon        | .       .       .       =       .       .       
+vit25   | carré, cadre à 3 rayon                   | .       .       .       =       .       .       
+vit25   | en hauteur, cadre à 3 rayon              | .       .       .       =       .       .       
+vit25   | carré décentré, cadre à 3 rayon          | .       .       .       =       .       .       
+car50   | carré, cadre à 1.02 rayon                | R       R       R       R       R       R       
+car50   | en hauteur, cadre à 1.02 rayon           | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.02 rayon       | .       .       .       .       =       .       
+car50   | carré, cadre à 1.06 rayon                | R       R       R       R       R       R       
+car50   | en hauteur, cadre à 1.06 rayon           | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.06 rayon       | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.1 rayon                 | .       .       .       .       =       .       
+car50   | en hauteur, cadre à 1.1 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.1 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.15 rayon                | .       .       .       .       =       .       
+car50   | en hauteur, cadre à 1.15 rayon           | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.15 rayon       | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.2 rayon                 | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.2 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.2 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.25 rayon                | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.25 rayon           | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.25 rayon       | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.3 rayon                 | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.3 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.3 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.35 rayon                | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.35 rayon           | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.35 rayon       | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.4 rayon                 | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.4 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.4 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.5 rayon                 | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.5 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.5 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.6 rayon                 | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.6 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.6 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 1.8 rayon                 | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 1.8 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 1.8 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 2 rayon                   | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 2 rayon              | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 2 rayon          | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 2.5 rayon                 | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 2.5 rayon            | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 2.5 rayon        | Q       Q       Q       Q       =       Q       
+car50   | carré, cadre à 3 rayon                   | Q       Q       Q       Q       =       Q       
+car50   | en hauteur, cadre à 3 rayon              | Q       Q       Q       Q       =       Q       
+car50   | carré décentré, cadre à 3 rayon          | Q       Q       Q       Q       =       Q       
+car300  | carré, cadre à 1.02 rayon                | R       R       R       R       R       R       
+car300  | en hauteur, cadre à 1.02 rayon           | .       .       .       .       .       =       
+car300  | carré décentré, cadre à 1.02 rayon       | .       .       .       .       .       =       
+car300  | carré, cadre à 1.06 rayon                | R       R       R       R       R       R       
+car300  | en hauteur, cadre à 1.06 rayon           | .       .       .       .       .       =       
+car300  | carré décentré, cadre à 1.06 rayon       | .       .       .       .       .       =       
+car300  | carré, cadre à 1.1 rayon                 | .       .       .       .       .       =       
+car300  | en hauteur, cadre à 1.1 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.1 rayon        | .       .       .       .       .       =       
+car300  | carré, cadre à 1.15 rayon                | .       .       .       .       .       =       
+car300  | en hauteur, cadre à 1.15 rayon           | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.15 rayon       | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.2 rayon                 | .       .       .       .       .       =       
+car300  | en hauteur, cadre à 1.2 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.2 rayon        | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.25 rayon                | .       .       .       .       .       =       
+car300  | en hauteur, cadre à 1.25 rayon           | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.25 rayon       | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.3 rayon                 | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 1.3 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.3 rayon        | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.35 rayon                | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 1.35 rayon           | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.35 rayon       | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.4 rayon                 | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 1.4 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.4 rayon        | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.5 rayon                 | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 1.5 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.5 rayon        | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.6 rayon                 | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 1.6 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.6 rayon        | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 1.8 rayon                 | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 1.8 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 1.8 rayon        | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 2 rayon                   | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 2 rayon              | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 2 rayon          | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 2.5 rayon                 | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 2.5 rayon            | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 2.5 rayon        | Q       Q       Q       Q       Q       =       
+car300  | carré, cadre à 3 rayon                   | Q       Q       Q       Q       Q       =       
+car300  | en hauteur, cadre à 3 rayon              | Q       Q       Q       Q       Q       =       
+car300  | carré décentré, cadre à 3 rayon          | Q       Q       Q       Q       Q       =       
+
+Bilan : juste 255 ; FAUSSE QUESTION 0 ; question juste 745 ; MAUVAISE PROPOSITION 0 ; pas de question 530 ; refusée 90
+
+Cas fautifs, et photos refusées avec la bonne cible :
+  refusée | photo car10, carré, cadre à 1.02 rayon | cible choisie car10 | coupee
+  refusée | photo car10, en hauteur, cadre à 1.02 rayon | cible choisie car10 | floue
+  refusée | photo car10, carré, cadre à 1.06 rayon | cible choisie car10 | coupee
+  refusée | photo pis10, carré, cadre à 1.02 rayon | cible choisie pis10 | coupee
+  refusée | photo pis10, carré, cadre à 1.06 rayon | cible choisie pis10 | coupee
+  refusée | photo pis10, carré, cadre à 1.1 rayon | cible choisie pis10 | coupee
+  refusée | photo c50, carré, cadre à 1.02 rayon | cible choisie c50 | coupee
+  refusée | photo c50, carré, cadre à 1.06 rayon | cible choisie c50 | coupee
+  refusée | photo c50, carré, cadre à 1.1 rayon | cible choisie c50 | coupee
+  refusée | photo vit25, carré, cadre à 1.02 rayon | cible choisie vit25 | coupee
+  refusée | photo vit25, carré, cadre à 1.06 rayon | cible choisie vit25 | coupee
+  refusée | photo car50, carré, cadre à 1.02 rayon | cible choisie car50 | coupee
+  refusée | photo car50, carré, cadre à 1.06 rayon | cible choisie car50 | coupee
+  refusée | photo car300, carré, cadre à 1.02 rayon | cible choisie car300 | coupee
+  refusée | photo car300, carré, cadre à 1.06 rayon | cible choisie car300 | coupee

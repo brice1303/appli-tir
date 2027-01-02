@@ -1,0 +1,568 @@
+{
+ "version": 6,
+ "unite": "mm",
+ "note": "Les zones de chaque cible ont été comparées à leur règlement, page ouverte. Aucune n'est marquée officielle : l'appli donne des dimensions, pas une homologation.",
+ "cibles": [
+  {
+   "id": "carabine-10m",
+   "nom": "Carabine 10 m",
+   "usages": [
+    "carabine à air 10 m"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 0.5
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 5.5
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 10.5
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 15.5
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 20.5
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 25.5
+    },
+    {
+     "valeur": 4,
+     "diametre_mm": 30.5
+    },
+    {
+     "valeur": 3,
+     "diametre_mm": 35.5
+    },
+    {
+     "valeur": 2,
+     "diametre_mm": 40.5
+    },
+    {
+     "valeur": 1,
+     "diametre_mm": 45.5
+    }
+   ],
+   "mouche_mm": 0.5,
+   "mouche_regle": "point-emporte",
+   "visuel_mm": 30.5,
+   "visuel_zones": "4 à 9",
+   "source": "Règles techniques générales ISSF, édition FFTir de juillet 2026, règle 6.3.4.3",
+   "etat": "zones vérifiées page ouverte",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-27",
+   "famille": "zones",
+   "version": "V1",
+   "verification": "page 20 du document FFTir « Règles techniques générales ISSF » de décembre 2020, lue le 2026-12-28 : zones et visuel identiques ; la mouche y est définie par le point blanc du 10 enlevé en entier, règle appliquée depuis la 1.0 bêta 5"
+  },
+  {
+   "id": "pistolet-10m",
+   "nom": "Pistolet 10 m",
+   "usages": [
+    "pistolet à air 10 m"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 11.5
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 27.5
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 43.5
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 59.5
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 75.5
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 91.5
+    },
+    {
+     "valeur": 4,
+     "diametre_mm": 107.5
+    },
+    {
+     "valeur": 3,
+     "diametre_mm": 123.5
+    },
+    {
+     "valeur": 2,
+     "diametre_mm": 139.5
+    },
+    {
+     "valeur": 1,
+     "diametre_mm": 155.5
+    }
+   ],
+   "mouche_mm": 5,
+   "visuel_mm": 59.5,
+   "visuel_zones": "7 à 10",
+   "source": "Règles techniques générales ISSF, édition FFTir de juillet 2026, règle 6.3.4.6",
+   "etat": "zones vérifiées page ouverte",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-27",
+   "famille": "zones",
+   "version": "V1",
+   "verification": "page 23 du document FFTir « Règles techniques générales ISSF » de décembre 2020, lue le 2026-12-28 : zones, mouche et visuel identiques"
+  },
+  {
+   "id": "c50",
+   "nom": "Pistolet précision 25 m et 50 m (C50)",
+   "usages": [
+    "pistolet 25 m",
+    "pistolet 50 m",
+    "TAR 830",
+    "TAR 832",
+    "TAR 820",
+    "TAR 822",
+    "TAR 823"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 50
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 100
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 150
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 200
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 250
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 300
+    },
+    {
+     "valeur": 4,
+     "diametre_mm": 350
+    },
+    {
+     "valeur": 3,
+     "diametre_mm": 400
+    },
+    {
+     "valeur": 2,
+     "diametre_mm": 450
+    },
+    {
+     "valeur": 1,
+     "diametre_mm": 500
+    }
+   ],
+   "mouche_mm": 25,
+   "visuel_mm": 200,
+   "visuel_zones": "7 à 10",
+   "source": "Règles techniques générales ISSF, édition FFTir de juillet 2026, règle 6.3.4.5 ; Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, chapitre VII.1, pages 44-45",
+   "etat": "zones vérifiées page ouverte",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-27",
+   "verification": "Règlement TAR 2025-2026, page 45, lue le 2026-12-27 (capture : sources/reglement-tar-2025-2026-page-45.jpg)",
+   "carton_mm": [
+    550,
+    520
+   ],
+   "famille": "zones",
+   "version": "V1"
+  },
+  {
+   "id": "pistolet-vitesse-25m",
+   "nom": "Pistolet vitesse 25 m",
+   "usages": [
+    "pistolet vitesse 25 m",
+    "TAR 831"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 100
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 180
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 260
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 340
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 420
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 500
+    }
+   ],
+   "mouche_mm": 50,
+   "visuel_mm": 500,
+   "visuel_zones": "5 à 10",
+   "source": "Règles techniques générales ISSF, édition FFTir de juillet 2026, règle 6.3.4.4 ; Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, chapitre VII.1, pages 44-45",
+   "etat": "zones vérifiées page ouverte",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-27",
+   "famille": "zones",
+   "version": "V1",
+   "carton_mm": [
+    550,
+    520
+   ],
+   "verification": "Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, page 45, lue le 2026-12-27"
+  },
+  {
+   "id": "carabine-50m",
+   "nom": "Carabine 50 m",
+   "usages": [
+    "carabine 22 LR 50 m"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 10.4
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 26.4
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 42.4
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 58.4
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 74.4
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 90.4
+    },
+    {
+     "valeur": 4,
+     "diametre_mm": 106.4
+    },
+    {
+     "valeur": 3,
+     "diametre_mm": 122.4
+    },
+    {
+     "valeur": 2,
+     "diametre_mm": 138.4
+    },
+    {
+     "valeur": 1,
+     "diametre_mm": 154.4
+    }
+   ],
+   "mouche_mm": 5,
+   "visuel_mm": 112.4,
+   "visuel_zones": "3 à 10",
+   "source": "Règles techniques générales ISSF, édition FFTir de juillet 2026, règle 6.3.4.2",
+   "etat": "zones vérifiées page ouverte",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-27",
+   "famille": "zones",
+   "version": "V1",
+   "verification": "page 19 du document FFTir « Règles techniques générales ISSF » de décembre 2020, lue le 2026-12-28 : zones, mouche et visuel identiques"
+  },
+  {
+   "id": "carabine-300m",
+   "nom": "Carabine 300 m",
+   "usages": [
+    "carabine 300 m"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 100
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 200
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 300
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 400
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 500
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 600
+    },
+    {
+     "valeur": 4,
+     "diametre_mm": 700
+    },
+    {
+     "valeur": 3,
+     "diametre_mm": 800
+    },
+    {
+     "valeur": 2,
+     "diametre_mm": 900
+    },
+    {
+     "valeur": 1,
+     "diametre_mm": 1000
+    }
+   ],
+   "mouche_mm": 50,
+   "visuel_mm": 600,
+   "visuel_zones": "5 à 10",
+   "source": "Règles techniques générales ISSF, édition FFTir de juillet 2026, règle 6.3.4.1",
+   "etat": "zones vérifiées page ouverte",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-27",
+   "famille": "zones",
+   "version": "V1",
+   "verification": "page 18 du document FFTir « Règles techniques générales ISSF » de décembre 2020, lue le 2026-12-28 : zones, mouche et visuel identiques",
+   "choix": false,
+   "note_choix": "Retirée du choix des cibles le 2026-12-31 (demande du propriétaire du projet) : la carabine 100 m la remplace. Ses dimensions restent ici pour les séries déjà gardées et pour qui l'a pour cible."
+  },
+  {
+   "id": "c200",
+   "nom": "C200 modèle 75",
+   "usages": [
+    "TAR 810 à 816, 200 m"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 80
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 160
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 240
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 320
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 400
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 480
+    },
+    {
+     "valeur": 4,
+     "diametre_mm": 560
+    },
+    {
+     "valeur": 3,
+     "diametre_mm": 640
+    },
+    {
+     "valeur": 2,
+     "diametre_mm": 720
+    },
+    {
+     "valeur": 1,
+     "diametre_mm": 800
+    }
+   ],
+   "mouche_mm": null,
+   "visuel_mm": null,
+   "visuel_zones": null,
+   "source": "Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, chapitre VII.1, pages 44-45",
+   "etat": "zones vérifiées page ouverte, visuel absent du règlement",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-27",
+   "verification": "Règlement TAR 2025-2026, page 45, lue le 2026-12-27 (capture : sources/reglement-tar-2025-2026-page-45.jpg)",
+   "cordon_mm": 3,
+   "carton_mm": [
+    850,
+    850
+   ],
+   "famille": "zones",
+   "version": "V2"
+  },
+  {
+   "id": "c200-50",
+   "nom": "Carabine 100 m (C200 à 50 %)",
+   "usages": [
+    "TAR 810 à 816, dérogation à 100 m"
+   ],
+   "zones": [
+    {
+     "valeur": 10,
+     "diametre_mm": 40
+    },
+    {
+     "valeur": 9,
+     "diametre_mm": 80
+    },
+    {
+     "valeur": 8,
+     "diametre_mm": 120
+    },
+    {
+     "valeur": 7,
+     "diametre_mm": 160
+    },
+    {
+     "valeur": 6,
+     "diametre_mm": 200
+    },
+    {
+     "valeur": 5,
+     "diametre_mm": 240
+    },
+    {
+     "valeur": 4,
+     "diametre_mm": 280
+    },
+    {
+     "valeur": 3,
+     "diametre_mm": 320
+    },
+    {
+     "valeur": 2,
+     "diametre_mm": 360
+    },
+    {
+     "valeur": 1,
+     "diametre_mm": 400
+    }
+   ],
+   "mouche_mm": null,
+   "visuel_mm": 200,
+   "visuel_zones": "6 à 10",
+   "source": "Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, chapitre VII.1, page 45 (dimensions) ; pages 26 à 36 et 65 (dérogation à 100 m des épreuves 810 à 816)",
+   "etat": "zones vérifiées page ouverte ; visuel lu sur le dessin du règlement et recoupé",
+   "origine": "fournie",
+   "officielle": false,
+   "releve_le": "2026-12-31",
+   "verification": "Règlement TAR 2025-2026 : zones, cordon et carton lus page 45 le 2026-12-27 (capture : sources/reglement-tar-2025-2026-page-45.jpg) ; mention « dérogation 100 m sur C200 50 % (Dx uniquement) » des épreuves 810 à 816 relue le 2026-12-31. Le règlement n'écrit pas le diamètre du rond noir : sur son dessin de la C200 et de la C200 50 %, le noir fait la moitié du dernier anneau (zones 6 à 10). Recoupé le 2026-12-31 pour la C200 entière : noir de 400 mm, zones 6 à 10, chez trois vendeurs et dans le règlement des armes anciennes cité sur un forum ; une fiche de vendeur dit 600 mm, contredite par les autres et par le dessin. La C200 à 50 % a donc un noir de 200 mm.",
+   "cordon_mm": 1.5,
+   "carton_mm": [
+    520,
+    530
+   ],
+   "famille": "zones",
+   "version": "V1"
+  },
+  {
+   "id": "gongs-tar",
+   "nom": "Gongs du TAR",
+   "famille": "plaques",
+   "version": "V1",
+   "origine": "fournie",
+   "officielle": false,
+   "usages": [
+    "TAR 830, vitesse",
+    "TAR 832, vitesse"
+   ],
+   "plaques": {
+    "nombre": 5,
+    "forme": "carré",
+    "cote_mm": 200,
+    "epaisseur_mm": 12,
+    "espacement_mm": 200,
+    "couleur": "blanc",
+    "jeux": [
+     {
+      "distance_m": 25,
+      "nombre": 5,
+      "hauteur_centre_m": 1.4,
+      "tolerance_m": 0.1
+     }
+    ]
+   },
+   "points_par_plaque": 5,
+   "source": "Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 45, 50 et 57",
+   "etat": "vérifié page ouverte",
+   "verification": "pages 45, 50 et 57 lues le 2026-12-27",
+   "releve_le": "2026-12-27"
+  },
+  {
+   "id": "biathlon-tar",
+   "nom": "Plaques de type biathlon du TAR",
+   "famille": "plaques",
+   "version": "V1",
+   "origine": "fournie",
+   "officielle": false,
+   "usages": [
+    "TAR 821"
+   ],
+   "plaques": {
+    "nombre": 10,
+    "forme": "rond",
+    "diametre_mm": 115,
+    "couleur": "blanc",
+    "jeux": [
+     {
+      "distance_m": 25,
+      "nombre": 5,
+      "hauteur_centre_m": 1.0,
+      "tolerance_m": 0.1
+     },
+     {
+      "distance_m": 50,
+      "nombre": 5,
+      "hauteur_centre_m": 1.4,
+      "tolerance_m": 0.1
+     }
+    ]
+   },
+   "points_par_plaque": 10,
+   "source": "Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 18, 45, 50 et 62",
+   "etat": "vérifié page ouverte",
+   "verification": "pages 18, 45, 50 et 62 lues le 2026-12-27",
+   "releve_le": "2026-12-27"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+OK      pause pendant TIREZ : écran sombre, mot PAUSE, temps figé 45 s | {'cl': 'minuteur-cours pause', 'fond': 'rgb(13, 27, 46)', 'mot': 'PAUSE', 'temps': '2:00', 'boutons': ['Reprendre', 'Arrêter']} ; reste avant 119957 ms, après 45 s de pause 119903 ms
+INFO    en pause : l'écran n'est ni vert ni rouge, et le mot « TIREZ » a disparu (le tireur ne sait plus si le tir est permis) | mot affiché : PAUSE ; détail : Essais : 5 coups en 3 min ; boutons : ['Reprendre', 'Arrêter']
+OK      reprise : même temps restant, écran vert de nouveau | reste 119847 ms
+OK      reprise après pause : pas de second son « tirez » | 1 bip long au journal
+OK      « Passer cette attente » : préparation et chargement seulement | {'PRÉPARATION': True, 'CHARGEZ': True, 'ATTENTION': False, 'TIREZ': False, 'STOP': False}
+OK      sur « stop » : ni pause ni passer, la suite attend le tireur | Série suivante Arrêter
+OK      Arrêter : premier toucher = demande de confirmation, une autre action l'annule | Confirmer l'arrêt / Arrêter
+INFO    demande d'arrêt restée armée après un changement d'étape (6 min 40 plus tard) | bouton : « Confirmer l'arrêt » à l'étape TIREZ
+OK      arrêt avant le premier coup : retour à la liste, rien de gardé | Minuteur arrêté.
+OK      arrêt après des séries tirées : résultat « match arrêté avant la fin », 20 coups comptés (5 + 10 + 5) | coups 20 | Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes · match arrêté avant la fin 10 points sur gongs 2 gongs tombés sur 5 notés. Score de l'épreuve : sur 200. Vitesse 20 s, série 1 sur 2 : 2 gongs sur 5, 10 points Points de la précision sur la cible en carton, sur 100 (facultatif) Tu peux les ajouter plus tard, dans « Mes matchs ». Pour compter tes points : onglet Tir, « Analyser u
+OK      match arrêté gardé : complet_tir faux, précision à compléter, 20 coups | 830 · 10 sur 200, précision à compléter 28 décembre 2026 · match arrêté avant la fin
+ECHEC   corriger les gongs : la saisie revient telle quelle, la série n'est notée qu'une fois | Gongs notés : 3 gongs sur 10, 30 points. → Valider : 3 gongs, 30 points → Gongs notés : 3 gongs sur 10, 30 points.
+OK      821 : gongs nommés avec leur distance pour un lecteur d'écran, rangée de 50 m en haut | ['Gong 1 à 50 m', 'Gong 2 à 50 m', 'Gong 3 à 50 m', 'Gong 4 à 50 m', 'Gong 5 à 50 m', 'Gong 1 à 25 m', 'Gong 2 à 25 m', 'Gong 3 à 25 m', 'Gong 4 à 25 m', 'Gong 5 à 25 m']
+INFO    821 : rang des gongs dans la fiche (les cinq premiers = 25 m ?) | ordre à l'écran des numéros internes : [5, 6, 7, 8, 9, 0, 1, 2, 3, 4] ; série notée : rangs [{'distance_m': 25, 'nombre': 5}, {'distance_m': 50, 'nombre': 5}]
+OK      rechargement pendant la préparation | avant : étape 1 PRÉPARATION, 0 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière
+OK      rechargement pendant le premier chargement (essais) | avant : étape 2 CHARGEZ, 0 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière
+OK      rechargement pendant le « tirez » des essais (5 coups peut-être déjà tirés) | avant : étape 3 TIREZ, 0 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière
+OK      rechargement pendant le « stop » des essais (5 coups tirés, aucune trace gardée) | avant : étape 4 STOP, 5 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière
+OK      rechargement pendant le chargement de la précision | avant : étape 5 CHARGEZ, 5 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 5 CHARGEZ (Précision : 10 coups en 7 min), 5 coups, 0 série(s), validée : False
+OK      rechargement pendant « attention » (vitesse 20 s, série 1) | avant : étape 9 ATTENTION, 15 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), validée : False
+OK      rechargement pendant « tirez » (vitesse 20 s, série 1) | avant : étape 10 TIREZ, 15 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), validée : False
+OK      série rejouée après rechargement en plein « tirez » : coups comptés une seule fois (20) | 20
+ECHEC   rechargement pendant « stop » avant validation des gongs (vitesse 20 s, série 1) | avant : étape 11 STOP, 20 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), validée : False
+OK      rechargement pendant « stop » après validation des gongs (vitesse 20 s, série 1) | avant : étape 11 STOP, 20 coups, 1 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 11 STOP (Déchargez.), 20 coups, 1 série(s), validée : True
+OK      reprise sur un « stop » déjà validé : série non redemandée, gongs gardés (3) | Gongs notés : 3 gongs sur 5, 15 points.
+OK      après deux rechargements : correction possible, une seule série notée, 20 coups | 1 série(s), 20 coups, Gongs notés : 1 gong sur 5, 5 points.
+OK      rechargement sur le résultat : bannière « Voir le résultat » | Un match 830 du 28 décembre 2026 n'est pas fini : 4 séries sur gongs notées. Voir le résultat Abandonner ce match
+OK      résultat retrouvé après rechargement puis gardé : 35 coups, 4 séries, match complet | 35 coups, 4 séries, total 5 | Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes 5 points sur gongs 1 gong tombé sur 20 notés. Score de l'épreuve : sur 200. Vitesse 20 s, série 1 sur 2 : 1 gong sur 5, 5 points Vi
+OK      « Abandonner ce match » : un seul toucher, brouillon effacé, annonce | Match abandonné. (pas de confirmation demandée)
+OK      « Ne pas garder » : aucun match, brouillon effacé, annonce | Match non gardé.
+OK      précision fausse refusée avec un message (101, abc, -5, 12.5, 12,5, 1e2, chiffre arabe, 999, 0x10) | message : Indique un nombre entier de points, de 0 à 100, ou laisse vide. ; []
+OK      précision vide : match gardé « 60 sur 200, précision à compléter » | 830 · 60 sur 200, précision à compléter 28 décembre 2026
+OK      précision plus tard : 0 accepté (60 sur 200) | (True, None, 0, 60, '830 · 60 sur 200 28 décembre 2026')
+OK      précision plus tard : 100 accepté (160 sur 200) | (True, None, 100, 160, '830 · 160 sur 200 28 décembre 2026')
+OK      précision plus tard : 101 refusé, rien de changé | (False, 'Indique un nombre entier de points, de 0 à 100, ou laisse vide.', 100, 160, '830 · 160 sur 200 28 décembre 2026')
+OK      précision plus tard : « 50 » avec espaces accepté (110) | (True, None, 50, 110, '830 · 110 sur 200 28 décembre 2026')
+OK      précision plus tard : vidée, le match redevient « à compléter » (60) | (True, None, None, 60, '830 · 60 sur 200, précision à compléter 28 décembre 2026')
+INFO    fiche d'un match : les gongs d'une série ne se corrigent plus après coup | Match 830 du 28 décembre 2026 60 sur 200, précision à compléter Vitesse 20 s, série 1 sur 2 : 3 gongs sur 5, 15 points Vitesse 20 s, série 2 sur 2 : 3 gongs sur 5, 15 points Vitesse 10 s, série 1 sur 2 : 3 gongs sur 5, 15 points Vitesse 10 s, série 2 sur 2 : 3 gongs sur 5, 15 points Points de la précision sur la cible en carton, sur 100 Enregistrer Supprimer ce match Supprimer un match ne change pas le stock de munitions. Fermer
+OK      supprimer un match : deux touchers, annonce, liste vide | Match 830 du 28 décembre 2026 supprimé.
+OK      console du lot (pause, arrêt, précision, suppression) | []
+OK      match sans arme : gardé, aucune cartouche sortie, aucune phrase de stock | Match gardé : 0 sur 200, précision à compléter.
+OK      match avec arme sans lot : gardé, arme notée, aucune cartouche sortie | {'id': '625b7ceb-937f-4f22-b133-a5d9cbcc9dad', 'nom': 'Arme essai'} | Match gardé : 0 sur 200, précision à compléter.
+OK      match 830 avec un lot de 100 : 35 cartouches sorties, il en reste 65 | 35 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 35 cartouches sorties du lot « Lot essai », il en reste 65.
+OK      match supprimé : le stock reste à 65, comme annoncé sur la fiche | les 35 cartouches ne reviennent pas
+OK      match 821 avec le même lot : 50 cartouches sorties, il en reste 15 | Match gardé : 0 sur 400. 50 cartouches sorties du lot « Lot essai », il en reste 15.
+OK      carnet : la phrase change quand un match est gardé (compte comme pratique) | sans match : Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois. || avec un match : Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois. Dernière pratique : 28 décembre 2026.
+OK      lot plus petit que le match (15 pour 35 coups) : 15 sorties, stock à 0, phrase juste | 15 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 15 cartouches sorties du lot « Lot essai », il en reste 0.
+OK      lot supprimé pendant le match (autre onglet) : match gardé sans erreur, aucune cartouche sortie | Match gardé : 0 sur 200, précision à compléter. | []
+
+42 réussis, 2 échecs, 0 non faits, 4 constats / 48

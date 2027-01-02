@@ -1,0 +1,111 @@
+{
+ "nom": "P2-A9-nouveaux-F",
+ "date": "2026-12-30T10:19:45+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 31.1,
+ "faits": 11,
+ "reussis": 10,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "F1-tir",
+   "quoi": "Onglet Tir touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », défilement 0",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-progression",
+   "quoi": "Onglet Progression touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Progression », défilement 0",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-materiel",
+   "quoi": "Onglet Matériel touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », défilement 0 ; #btn-lot-ajouter ouvre « Nouveau lot de munitions »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-minuteur",
+   "quoi": "Onglet Minuteur touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », défilement 0 ; #btn-sons ouvre « Sons »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F2",
+   "quoi": "Onglet Matériel touché deux fois de suite, collé : Matériel, entier",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F3",
+   "quoi": "Stockage lent, onglets touchés en rafale (Minuteur, Minuteur, Matériel, Minuteur) : la liste du minuteur arrive, une épreuve s'ouvre et démarre",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "minuteur : PRÉPARATION ; adresse #/minuteur/cours",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F4",
+   "quoi": "Un démarrage d'épreuve abandonné (onglet touché pendant une lecture lente) ne bloque pas le suivant : l'épreuve démarre au premier toucher, sans match fantôme à abandonner",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "minuteur : PRÉPARATION ; avertissement « un match n'est pas fini » : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F5",
+   "quoi": "Tir simulé d'un impact ; « Terminer » (écritures lentes, 0,9 s), puis retour 0,2 s après ; l'enregistrement fini, l'accueil ne présente pas comme « interrompue » une série déjà gardée, et les boutons pour tirer sont là",
+   "resultat": "échec",
+   "attendu": "série gardée, accueil sans bloc « Série interrompue », boutons de tir présents",
+   "obtenu": "écran « Tir » ; en base : séries gardées [1], série interrompue None ; à l'écran : « Série interrompue : 1 impact gardé. Garde-la ou efface-la avant d'en tirer une autre. /  / Garder et voir le r » ; bouton « Essayer sans caméra » présent : False",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-F5.png",
+   "etapes": "page neuve, C50 ; tir simulé, 1 tir compté ; écritures retardées de 0,9 s ; « Terminer » ; 0,2 s : retour du navigateur ; attendre 3,5 s"
+  },
+  {
+   "id": "F5b",
+   "quoi": "Suite : « Effacer » touché sur ce bloc : la série déjà gardée reste gardée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "message : « Série interrompue effacée. » ; séries gardées : [1]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F5c",
+   "quoi": "Puis un nouveau tir simulé se tire, se termine et se garde",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "nouvelle série : 2 impacts ; séries gardées : [1, 2]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F6",
+   "quoi": "Aucune erreur dans la console sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

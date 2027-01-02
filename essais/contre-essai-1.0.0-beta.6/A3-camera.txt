@@ -1,0 +1,18 @@
+K01 RÉUSSI Témoin : « Tirer en direct » ouvre la caméra factice, une série tourne — écran « Le rond noir sort du cadre. Recule un peu. », adresse #/direct, flux ['live'], verrous rendus [], série {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 8}
+K02 RÉUSSI Retour pendant le tir en direct : caméra fermée, série fermée, écran rendu au repos — écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None
+K03 RÉUSSI La caméra met 1 s à s'ouvrir (et s'ouvre) ; bouton retour du navigateur 0,2 s après « Tirer en direct » : caméra refermée, rien derrière — écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None
+K04 RÉUSSI La caméra met 1 s à s'ouvrir (et s'ouvre) ; croix « Quitter » 0,2 s après « Tirer en direct » : caméra refermée, rien derrière — écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None
+K05 RÉUSSI La caméra met 1 s à s'ouvrir (et s'ouvre) ; adresse #/materiel tapée 0,2 s après « Tirer en direct » : caméra refermée, rien derrière — écran « Matériel », adresse #/materiel, flux ['ended'], verrous rendus [], série None
+K06 RÉUSSI La demande « garder l'écran allumé » met 1,2 s ; retour pendant cette attente : caméra refermée, verrou rendu, pas de série — écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None
+K07 RÉUSSI Caméra lente (0,8 s) : « Tirer en direct », retour, puis « Tirer en direct » de nouveau : une seule caméra ouverte, une série qui tourne — écran « Le rond noir sort du cadre. Recule un peu. », adresse #/direct, flux ['ended', 'live'], verrous rendus [], série {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 15}
+K07b RÉUSSI Suite : l'image continue d'être analysée (la série n'est pas figée) — 15 images, puis 20 après 0,7 s
+K08 RÉUSSI La caméra répond par un refus après 1 s ; adresse #/progression tapée 0,2 s après : pas d'erreur « Caméra » sur Progression — écran « Progression », adresse #/progression, flux [], verrous rendus [], série None
+K09 RÉUSSI Refus affiché quand on reste sur l'écran ; caméra de nouveau permise : « Réessayer » rouvre le tir en direct — message : « Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. » ; après « Réessayer » : série ouverte, 3 images
+K10a RÉUSSI Film à la place de la caméra : cible trouvée seule, comptage prêt avant le premier tir du film (14 s) — prêt en 2.0 s ; géométrie {"x": 242.7, "y": 237.18, "rayon": 124.88, "mmParPixel": 0.8, "rayonCible": 312.21}
+K10b RÉUSSI Les 3 tirs du film sont comptés, ni plus ni moins, chacun à moins de 3 mm de sa place — 3 impacts, écarts [0.23, 0.44, 0.49] mm
+K10c RÉUSSI « Annuler » retire le dernier impact — 2 impacts
+K10d RÉUSSI « Terminer » : résultat à 2 impacts, sans bandeau « tir simulé », caméra refermée — impacts affichés : 2 ; groupement : 75mm ; flux ['ended']
+K10e RÉUSSI La série est dans Progression, encore là après rechargement — 1 série, puis 1 après rechargement ; ligne : « 30 déc., 06:56 / 2 impacts · groupement 75 mm · 18 points »
+K10f RÉUSSI Aucune erreur dans la console pendant ce parcours — aucune
+
+A3-camera : 16 contrôles, 16 réussis, 0 échecs, 0 non lancés — A3-camera.json

@@ -1,0 +1,21 @@
+{
+ "nom": "P5-A18-serie-figee-code-du-4e-controle",
+ "date": "2026-12-30T15:14:34+0000",
+ "base": "http://localhost:8098/app/",
+ "duree_s": 12.0,
+ "faits": 1,
+ "reussis": 0,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "V6",
+   "quoi": "Au clavier : « Terminer » par Entrée, écriture refusée, feuille fermée par Échap : le curseur revient sur « Terminer », et Entrée garde la série une fois l'écriture permise",
+   "resultat": "échec",
+   "attendu": "curseur sur « Terminer »",
+   "obtenu": "curseur dans la feuille : fermer ; après Échap : BODY ; Entrée garde la série : False",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; écriture des séries refusée ; curseur sur « Terminer », Entrée ; Échap ; écriture permise ; Entrée"
+  }
+ ]
+}

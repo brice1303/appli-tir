@@ -1,0 +1,9 @@
+OK    G1 « Placer à la main », bord touché sur le centre : le message d'erreur reste lisible (au moins 2 s) | consignes relevées (ms, texte) : [[15, 'Touche maintenant le bord du rond noir.'], [58, 'Touche le bord du rond noir, pas son centre. Touche de nouveau le bord.']] ; durée d'affichage du message : 1442 ms
+OK    G2 distance « 25,5 » tapée avec une virgule, Chromium lancé en français (--lang=fr-FR) : gardée comme 25,5 m | champ lu=« 25,5 » ; distance gardée=25.5 ; feuille restée ouverte=False ; fr-FR / 1,5
+OK    G2 distance « 25,5 » tapée avec une virgule, Chromium par défaut (interface en anglais, page en fr-FR) : gardée comme 25,5 m | champ lu=« 25,5 » ; distance gardée=25.5 ; feuille restée ouverte=False ; fr-FR / 1,5
+OK    G3a rotation de l'écran en plein tir (portrait -> paysage) : la série continue, impacts gardés, « Terminer » visible | impacts=3 état=compte {'terminer': [172, 216, 390], 'vue': [334, 334], 'deborde': False}
+OK    G3b un tir en paysage puis retour en portrait : 4 impacts, pas de faux impact | impacts=4
+OK    G4a quitter le tir en direct par retour arrière : la caméra est bien relâchée | pistes pendant le tir : ['live'] ; après : ['ended']
+OK    G4b quitter le tir en direct par la croix : la caméra est bien relâchée | ['ended']
+
+7 réussis, 0 échecs, 0 constats / 7

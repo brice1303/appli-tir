@@ -1,0 +1,12 @@
+OK      feuille « Sons » fermée, toucher sur « Régler les sons » (dessous) 100 ms après : ignoré (voulu) | toucher 90 ms après la fermeture ; feuille ouverte : None
+OK      feuille « Sons » fermée, toucher sur « Régler les sons » (dessous) 400 ms après : pris | toucher 392 ms après la fermeture ; feuille ouverte : Sons
+OK      feuille « Sons » fermée, toucher sur « Régler les sons » (dessous) 500 ms après : pris | toucher 491 ms après la fermeture ; feuille ouverte : Sons
+OK      feuille ouverte puis fermée, horloge avancée de 10 minutes à chaque fois : aucun voile ne reste | après ouverture : False ; après fermeture : False
+OK      minuteur : étape passée, horloge avancée de 30 s aussitôt : pas de voile resté, « Pause » obéit | voile : False ; étape CHARGEZ, reste 30 s ; en pause : True
+OK      minuteur : onglet caché pendant qu'une étape arrive, revenu : une demi-seconde après, pas de voile, « Pause » obéit | voile : False ; étape ATTENTION ; en pause : True
+OK      résultat : horloge avancée de 10 minutes aussitôt affiché : pas de voile resté, « plus » obéit | voile : False ; 2 gongs sur 10, 20 points
+OK      page rechargée sur le résultat, « Voir le résultat », « Garder ce match » : à chaque écran le voile part, le match est gardé | voile : False, False, False
+OK      bouton retour pendant la préparation : liste affichée, pas de voile resté, un toucher ouvre « Sons » | voile : False
+OK      voile : console | []
+
+10 réussis, 0 échecs, 0 non faits, 0 constats / 10

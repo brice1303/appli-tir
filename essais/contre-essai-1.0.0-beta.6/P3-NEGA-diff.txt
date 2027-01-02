@@ -1,0 +1,4 @@
+184c184
+<   const brouillon = attente && attente.id && gardes.has(attente.id) ? null : attente;
+---
+>   const brouillon = attente;   // contrôle négatif du testeur

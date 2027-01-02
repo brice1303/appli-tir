@@ -1,0 +1,43 @@
+P01 RÉUSSI Témoin sans retard : photo choisie, l'écran de correction s'ouvre — écran « Vérifie les impacts », adresse #/photo
+P02 RÉUSSI La photo met 1,5 s à se lire ; onglet Progression 0,2 s après le choix : pas d'écran de correction par-dessus — écran « Progression », adresse #/progression
+P03 RÉUSSI La photo met 1,5 s à se lire ; bouton retour du navigateur 0,2 s après le choix : pas d'écran de correction par-dessus — écran « Tir », adresse #/tir
+P04 RÉUSSI La photo met 1,5 s à se lire ; adresse #/materiel tapée 0,2 s après le choix : pas d'écran de correction par-dessus — écran « Matériel », adresse #/materiel
+P05 RÉUSSI Photo lente : choisie, « Retour », puis « Analyser une photo » de nouveau : l'écran Photo neuf, sans analyse fantôme — écran « Photo », adresse #/photo
+P06 RÉUSSI Suite : sur cet écran Photo, choisir une photo marche (bouton avec effet après un retard) — écran de correction ouvert
+P07 RÉUSSI Fichier illisible, lecture lente (1 s), puis onglet Minuteur : pas de message d'erreur de photo sur le minuteur — écran « Minuteur », adresse #/minuteur
+X01 RÉUSSI Tir simulé, 2 impacts : « Terminer » (écriture lente, 0,9 s), puis retour 0,2 s après : l'écran demandé en dernier (celui d'avant le tir) reste — écran « Tir », adresse #/tir
+X01b RÉUSSI Suite : la série n'est ni perdue ni gardée deux fois — séries gardées : [{'id': '52c39d71-6b43-4145-8719-a86770502353', 'n': 2, 'mode': 'direct', 'simule': True}] ; série interrompue en attente : None
+X02 RÉUSSI Série interrompue : « Garder et voir le résultat » (écriture lente), puis onglet Matériel 0,2 s après : Matériel reste — écran « Matériel », adresse #/materiel
+X02b RÉUSSI Suite : la série interrompue est gardée une fois, plus rien en attente — séries : [{'id': '6bb57c28-e163-456e-a5f6-4b5864caa2a9', 'n': 2, 'mode': 'direct', 'simule': True}] ; en attente : None
+X03 RÉUSSI Choix d'une cible (écriture lente), puis onglet Minuteur 0,2 s après : le minuteur reste — écran « Minuteur », adresse #/minuteur
+X03b RÉUSSI Suite : la cible touchée est bien devenue la cible en cours — cible : carabine-50m
+X04 RÉUSSI Photo : « Valider » (écriture lente), puis onglet Matériel 0,25 s après : Matériel reste — écran « Matériel », adresse #/materiel
+X04b RÉUSSI Suite : la série d'après photo est gardée une fois — séries : [{'id': '6ff6412d-1d97-412e-8635-7c1f761d0246', 'n': 1, 'mode': 'photo', 'simule': False}]
+S01 RÉUSSI Règlement du TAR retenu par le réseau : Minuteur, puis Matériel ; Matériel affiché et défilé ; le règlement arrive alors : l'écran périmé ne remonte pas la page et ne la rend pas sourde — écran « Matériel » ; défilement 320 puis 320 ; appels à scrollTo 19 puis 19 ; voiles posés 24 puis 24
+S02 RÉUSSI Même contrôle avec une lecture du stockage lente (Progression, 1,5 s), puis Matériel — écran « Matériel » ; défilement 320 puis 320 ; scrollTo 22 puis 22 ; voiles 26 puis 26
+L01 RÉUSSI Adresse #/tir tapée dans une page neuve (appli rechargée) — écran « Tir », adresse #/tir
+L02 RÉUSSI Adresse #/cible tapée dans une page neuve (appli rechargée) — écran « Ta cible », adresse #/cible
+L03 RÉUSSI Adresse #/progression tapée dans une page neuve (appli rechargée) — écran « Progression », adresse #/progression
+L04 RÉUSSI Adresse #/materiel tapée dans une page neuve (appli rechargée) — écran « Matériel », adresse #/materiel
+L05 RÉUSSI Adresse #/minuteur tapée dans une page neuve (appli rechargée) — écran « Minuteur », adresse #/minuteur
+L06 RÉUSSI Adresse #/photo tapée dans une page neuve (appli rechargée) — écran « Photo », adresse #/photo
+L07 RÉUSSI Adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a tapée dans une page neuve (appli rechargée) — écran « Résultat », adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a
+L08 RÉUSSI Adresse #/essai tapée dans une page neuve (appli rechargée) — écran « Tire quand tu veux. », adresse #/essai
+L09 RÉUSSI Adresse #/minuteur/cours tapée dans une page neuve (appli rechargée) — écran « Minuteur », adresse #/minuteur
+L10 RÉUSSI Adresse #/nimporte/quoi tapée dans une page neuve (appli rechargée) — écran « Tir », adresse #/tir
+L11 RÉUSSI Adresse #/serie/%E0%A4%A tapée dans une page neuve (appli rechargée) — écran « Série », adresse #/serie/%E0%A4%A
+L12 RÉUSSI Adresse #/serie/inconnue tapée dans une page neuve (appli rechargée) — écran « Série », adresse #/serie/inconnue
+L21 RÉUSSI Page rechargée 0,15 s après avoir demandé #/tir, lectures lentes (0,7 s) — écran « Tir », adresse #/tir
+L22 RÉUSSI Page rechargée 0,15 s après avoir demandé #/progression, lectures lentes (0,7 s) — écran « Progression », adresse #/progression
+L23 RÉUSSI Page rechargée 0,15 s après avoir demandé #/materiel, lectures lentes (0,7 s) — écran « Matériel », adresse #/materiel
+L24 RÉUSSI Page rechargée 0,15 s après avoir demandé #/minuteur, lectures lentes (0,7 s) — écran « Minuteur », adresse #/minuteur
+L25 RÉUSSI Page rechargée 0,15 s après avoir demandé #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a, lectures lentes (0,7 s) — écran « Résultat », adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a
+L26 RÉUSSI Page rechargée 0,15 s après avoir demandé #/essai, lectures lentes (0,7 s) — écran « Tire quand tu veux. », adresse #/essai
+N01 RÉUSSI Défaut D95 rejoué par les moyens du testeur (réponse du règlement retenue au niveau du réseau, relâchée une fois Matériel affiché) : Minuteur, puis Matériel — écran « Matériel », adresse #/materiel
+N02 RÉUSSI Règlement retenu : Minuteur, Tir, puis Minuteur de nouveau ; le règlement arrive : la liste du minuteur, complète — écran « Minuteur », adresse #/minuteur
+N03 RÉUSSI Suite : sur cette liste, une épreuve démarre (bouton avec effet après un retard ; 2 demandes du règlement étaient en attente) — PRÉPARATION
+N04 RÉUSSI Règlement qui échoue (réseau coupé) après que Progression a été ouvert : pas d'écran d'erreur par-dessus Progression — écran « Progression », adresse #/progression
+N05 RÉUSSI Règlement injoignable et on reste sur le minuteur : un message en français qui dit quoi faire — écran « Un souci » ; message : « Les épreuves du TAR n'ont pas pu être chargées. Vérifie ta connexion, puis touche de nouveau l'onglet Minuteur. » ; onglet signalé : #/minuteur ; adresse #/minuteur
+N06 RÉUSSI Suite : le réseau revenu, l'onglet Minuteur s'ouvre sans recharger la page — écran « Minuteur »
+
+P3-A4-autres-retards : 41 contrôles, 41 réussis, 0 échecs, 0 non lancés — P3-A4-autres-retards.json

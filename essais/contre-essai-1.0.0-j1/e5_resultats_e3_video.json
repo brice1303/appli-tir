@@ -1,0 +1,57 @@
+[
+ {
+  "code": "E3a vidéo de synthèse injectée à la place de la caméra : cible trouvée sans saisie, comptage démarré seul",
+  "ok": true,
+  "detail": "flux [960, 720] ; « compte » à 1400 ms ; consignes : [None, 'Cadre le rond noir dans le carré.', 'Cible trouvée. Ne touche plus au téléphone.', 'Tire quand tu veux.'] ; rapprochements=0 zone={'x': 120, 'y': 0, 'c': 720}"
+ },
+ {
+  "code": "E3b centre et taille du rond noir retrouvés dans la vidéo (vérité : centre 487;352, rayon 150 px)",
+  "ok": true,
+  "detail": "centre trouvé (486.5;351.6) rayon 150.0 px ; échelle 0.6669 mm par pixel vidéo (vérité 0.6667)"
+ },
+ {
+  "code": "E3c cinq trous apparus dans la vidéo -> cinq impacts comptés",
+  "ok": true,
+  "detail": "comptés=5 hors cible=0 ; consignes vues : ['Tire quand tu veux.']"
+ },
+ {
+  "code": "E3d positions des impacts à moins de 2 mm de la vérité de la vidéo, dans l'ordre d'apparition",
+  "ok": true,
+  "detail": "détectés=[(19.9, -30.1), (-44.5, 9.7), (59.9, 54.9), (-8.1, 3.9), (-112.0, -40.1)] ; vérité=[(20.0, -30.0), (-45.0, 10.0), (60.0, 55.0), (-8.0, 4.0), (-112.0, -40.0)] ; écarts mm=[0.14, 0.57, 0.13, 0.14, 0.13] ; ordre=[1, 2, 3, 4, 5]"
+ },
+ {
+  "code": "E3e côté de chaque impact (droite/gauche, haut/bas) conforme à la vidéo",
+  "ok": true,
+  "detail": "[('droite', 'haut'), ('gauche', 'bas'), ('droite', 'bas'), ('gauche', 'bas'), ('gauche', 'haut')]"
+ },
+ {
+  "code": "E3f « Annuler » en direct : le 5e impact est retiré et n'est pas recompté (le trou reste visible)",
+  "ok": true,
+  "detail": "4 impacts 2,5 s après"
+ },
+ {
+  "code": "E3g résultat d'un tir en direct : pas de mention « simulé »",
+  "ok": true,
+  "detail": "Résultat |  | 27 déc., 12:29 · Pistolet précision 25 m et 50 m (C50) |  | 1 | 2 | 3 | 4 | Groupement | 114mm | Plus gran"
+ },
+ {
+  "code": "E3h résultat = recalcul sur la vérité de la vidéo (4 impacts)",
+  "ok": true,
+  "detail": "groupement affiché 114.0 mm, vérité 114.2 ; score affiché « 35sur 40 », vérité 35 ; écart affiché « 6,8 mm à droite et 9,6 mm en bas », vérité 6.8 mm à droite, -9.8 mm en haut"
+ },
+ {
+  "code": "E3i la série en direct est gardée comme non simulée",
+  "ok": true,
+  "detail": "{\"simule\": false, \"reperage\": \"auto\", \"nb_impacts\": 4, \"echelle_mm_px\": 1.0002767243184036, \"distance_m\": null}"
+ },
+ {
+  "code": "E3j Progression : la série en direct n'a pas l'étiquette « Tir simulé »",
+  "ok": true,
+  "detail": "Progression |  | 1 série gardée sur ce téléphone. Les courbes arrivent dans une prochaine version. |  | 27 déc., 12:29 | 4 impacts · groupement 114 mm · 35 poin"
+ },
+ {
+  "code": "E3 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ }
+]

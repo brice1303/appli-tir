@@ -1,0 +1,219 @@
+{
+ "nom": "P3-A9-nouveaux-N",
+ "date": "2026-12-30T12:45:30+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 108.5,
+ "faits": 23,
+ "reussis": 23,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "E4a",
+   "quoi": "« Garder ce match » (écritures lentes, 4 s chacune), puis retour : pendant l'enregistrement, la liste ne propose pas de reprendre ce match",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "reprise proposée : False ; écran « Minuteur »",
+   "preuve": null,
+   "etapes": "un lot, une arme ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; écritures retardées de 4 s ; « Garder ce match » ; 0,3 s : retour"
+  },
+  {
+   "id": "E2a",
+   "quoi": "Épreuve 821 lancée pendant l'enregistrement du match 830 : quand il finit, le minuteur 821 tourne toujours, son match en cours est gardé, le 830 est gardé une fois, 5 cartouches sorties une fois",
+   "resultat": "réussi",
+   "attendu": "minuteur 821 en préparation, match en cours = 821, un match 830 gardé, stock 195",
+   "obtenu": "adresse #/minuteur/cours ; minuteur PRÉPARATION (reste 286 s) ; match en cours {'id': '1ebc7fa8-431d-4520-9a06-c7e58d99dc49', 'epreuve': '821', 'coups': 0} ; matchs gardés [{'id': '056dc1d3-fe25-444e-8561-ddab54751f24', 'epreuve': '830', 'coups': 5}] ; stock [{'nom': 'Lot M', 'stock': 195}] ; avertissement « un match n'est pas fini » à l'ouverture de la 821 : False ; erreurs aucune",
+   "preuve": null,
+   "etapes": "suite de E4a : épreuve 821, « Démarrer l'épreuve » ; attendre 14 s"
+  },
+  {
+   "id": "E3a",
+   "quoi": "Suite : page rechargée pendant la préparation du 821 : la liste le dit quitté avant le premier coup (rien à reprendre) ou le propose, mais ne propose pas le 830 déjà gardé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Un match 821 du 30 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise à la préparation. /  / Reprendre le match / Abandonn ; matchs gardés : ['830']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "E4b",
+   "quoi": "Page rechargée 1,5 s après « Garder ce match » (écritures lentes) : le match repris et gardé ne sort pas ses cartouches deux fois",
+   "resultat": "réussi",
+   "attendu": "un match gardé, stock 195",
+   "obtenu": "au moment du rechargement : stock [{'nom': 'Lot M', 'stock': 195}], matchs gardés 1, match en cours None ; reprise proposée après rechargement : False («  ») ; à la fin : matchs gardés 1, stock [{'nom': 'Lot M', 'stock': 195}] (départ 200, 5 coups)",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; écritures retardées de 4 s ; « Garder ce match » ; 1,5 s : recharger la page ; « Reprendre le match » ; « Arrêter », « Confirmer l'arrêt » ; « Garder ce match »"
+  },
+  {
+   "id": "E5a",
+   "quoi": "« Garder ce match » (écritures lentes, 2,5 s), puis retour : une fois l'enregistrement fini, la liste affichée montre le match gardé (ou le dit)",
+   "resultat": "réussi",
+   "attendu": "le match gardé visible dans « Mes matchs »",
+   "obtenu": "en base : 1 match gardé, match en cours None ; à l'écran : 1 match dans « Mes matchs », annonce « aucune »",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; écritures retardées de 2,5 s ; « Garder ce match » ; 0,3 s : retour ; attendre 9 s"
+  },
+  {
+   "id": "E5b",
+   "quoi": "Suite : l'onglet Minuteur touché de nouveau montre le match et son annonce",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "1 match dans « Mes matchs » ; annonce « Match gardé : 0 sur 200, précision à compléter. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "C1",
+   "quoi": "Tir simulé, 2 impacts ; « Tirer un coup » puis « Terminer » 0,15 s après, écritures lentes (1,5 s) : la série est gardée, et l'accueil ne propose pas une « série interrompue » pour une série déjà gardée",
+   "resultat": "réussi",
+   "attendu": "pas de série interrompue proposée (ou alors pas pour une série déjà gardée)",
+   "obtenu": "résultat : 2 impacts ; séries gardées [{'id': '66109643-0307-49ad-ba73-fdd167f5efe2', 'n': 2, 'mode': 'direct', 'simule': True, 'munition': None}] ; série interrompue en base None ; accueil : « pas de série interrompue »",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; écritures retardées de 1,5 s ; « Tirer un coup » ; 0,15 s : « Terminer » ; attendre le résultat ; onglet Tir"
+  },
+  {
+   "id": "C2a",
+   "quoi": "« Copier en programme libre » (écriture lente), puis retour 0,2 s après : l'accueil, sans feuille",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Minuteur ; épreuve 830 ; écritures retardées de 0,9 s ; « Copier en programme libre » ; 0,2 s : retour ; attendre 2,6 s"
+  },
+  {
+   "id": "C2b",
+   "quoi": "Suite : le programme est bien créé ; l'onglet Progression, ouvert ensuite, n'affiche pas l'annonce d'un programme du minuteur",
+   "resultat": "réussi",
+   "attendu": "un programme créé ; pas de message de minuteur sur Progression",
+   "obtenu": "programmes créés : ['830, à ma façon'] ; message sur Progression : « aucun »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "C3a",
+   "quoi": "Nouvelle arme « Enregistrer » (écriture lente), puis retour 0,2 s après : l'écran d'avant, sans feuille",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Matériel ; « Ajouter une arme », nom et distance ; écritures retardées de 0,9 s ; « Enregistrer » ; 0,2 s : retour ; attendre 2,6 s"
+  },
+  {
+   "id": "C3b",
+   "quoi": "Suite : l'arme est enregistrée une fois, elle est l'arme en cours, et Matériel la montre",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "armes en base : ['Arme lente'] ; arme en cours : Arme lente ; listée sur Matériel : True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "C4a",
+   "quoi": "« Supprimer cette série » confirmé (écriture lente), puis onglet Matériel : Matériel reste",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "tir simulé d'un impact gardé ; écritures retardées de 0,9 s ; « Supprimer cette série », « Supprimer » ; dès que l'écran obéit : onglet Matériel ; attendre 2,6 s"
+  },
+  {
+   "id": "C4b",
+   "quoi": "Suite : la série est bien supprimée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries en base : []",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-tir",
+   "quoi": "Onglet Tir touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », défilement 0",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-progression",
+   "quoi": "Onglet Progression touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Progression », défilement 0",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-materiel",
+   "quoi": "Onglet Matériel touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », défilement 0 ; #btn-lot-ajouter ouvre « Nouveau lot de munitions »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-minuteur",
+   "quoi": "Onglet Minuteur touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », défilement 0 ; #btn-sons ouvre « Sons »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F2",
+   "quoi": "Onglet Matériel touché deux fois de suite, collé : Matériel, entier",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F3",
+   "quoi": "Stockage lent, onglets touchés en rafale (Minuteur, Minuteur, Matériel, Minuteur) : la liste du minuteur arrive, une épreuve s'ouvre et démarre",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "minuteur : PRÉPARATION ; adresse #/minuteur/cours",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F4",
+   "quoi": "Un démarrage d'épreuve abandonné (onglet touché pendant une lecture lente) ne bloque pas le suivant : l'épreuve démarre au premier toucher, sans match fantôme à abandonner",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "minuteur : PRÉPARATION ; avertissement « un match n'est pas fini » : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F5",
+   "quoi": "Tir simulé d'un impact ; « Terminer » (écritures lentes, 0,9 s), puis retour 0,2 s après ; l'enregistrement fini, l'accueil ne présente pas comme « interrompue » une série déjà gardée, et les boutons pour tirer sont là",
+   "resultat": "réussi",
+   "attendu": "série gardée, accueil sans bloc « Série interrompue », boutons de tir présents",
+   "obtenu": "écran « Tir » ; en base : séries gardées [1], série interrompue None ; à l'écran : « pas de série interrompue » ; bouton « Essayer sans caméra » présent : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 1 tir compté ; écritures retardées de 0,9 s ; « Terminer » ; 0,2 s : retour du navigateur ; attendre 3,5 s"
+  },
+  {
+   "id": "F5c",
+   "quoi": "Puis un nouveau tir simulé se tire, se termine et se garde",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "nouvelle série : 2 impacts ; séries gardées : [2, 1]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F6",
+   "quoi": "Aucune erreur dans la console sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

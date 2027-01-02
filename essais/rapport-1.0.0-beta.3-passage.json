@@ -1,0 +1,73 @@
+{
+  "version": "1.0.0-beta.3",
+  "passages": [
+    {
+      "depuis": "appli-tir-0.2.2",
+      "vers": "mouche-1.0.0-beta.3",
+      "date": "2026-12-27T17:33:09",
+      "reussis": 5,
+      "total": 5,
+      "etapes": [
+        {
+          "etape": "Ancienne appli ouverte et mise en cache",
+          "reussi": true,
+          "constat": "titre « Appli Tir », caches : ['appli-tir-0.2.2']"
+        },
+        {
+          "etape": "Première ouverture après la mise en ligne",
+          "reussi": true,
+          "constat": "titre affiché « Appli Tir » ; après quelques secondes, caches : ['mouche-1.0.0-beta.3']"
+        },
+        {
+          "etape": "Ouverture suivante : nouvelle appli",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », version chargée : 1.0.0-beta.3, caches : ['mouche-1.0.0-beta.3'], écran : « Ta cible /  / Choisis ta cible. Tu pourras en changer plus tard. /  / Carabine 10 m / Rond noir de 30,5 mm / Dimensions à confirmer / Pistolet 10 m / Rond noir de 59,5 mm / Dimen »"
+        },
+        {
+          "etape": "Sans réseau après le passage (serveur arrêté)",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », version chargée : 1.0.0-beta.3, fichier témoin hors cache : 503"
+        },
+        {
+          "etape": "Données de l'ancienne appli et erreurs",
+          "reussi": true,
+          "constat": "donnée témoin de l'ancienne appli : présent ; erreurs relevées : aucune"
+        }
+      ]
+    },
+    {
+      "depuis": "mouche-1.0.0-beta.2",
+      "vers": "mouche-1.0.0-beta.3",
+      "date": "2026-12-27T17:33:15",
+      "reussis": 5,
+      "total": 5,
+      "etapes": [
+        {
+          "etape": "Ancienne appli ouverte et mise en cache",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », caches : ['mouche-1.0.0-beta.2']"
+        },
+        {
+          "etape": "Première ouverture après la mise en ligne",
+          "reussi": true,
+          "constat": "titre affiché « Mouche » ; après quelques secondes, caches : ['mouche-1.0.0-beta.3']"
+        },
+        {
+          "etape": "Ouverture suivante : nouvelle appli",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », version chargée : 1.0.0-beta.3, caches : ['mouche-1.0.0-beta.3'], écran : « Ta cible /  / Choisis ta cible. Tu pourras en changer plus tard. /  / Carabine 10 m / Rond noir de 30,5 mm / Dimensions à confirmer / Pistolet 10 m / Rond noir de 59,5 mm / Dimen »"
+        },
+        {
+          "etape": "Sans réseau après le passage (serveur arrêté)",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », version chargée : 1.0.0-beta.3, fichier témoin hors cache : 503"
+        },
+        {
+          "etape": "Données de l'ancienne appli et erreurs",
+          "reussi": true,
+          "constat": "donnée témoin de l'ancienne appli : présent ; erreurs relevées : aucune"
+        }
+      ]
+    }
+  ]
+}

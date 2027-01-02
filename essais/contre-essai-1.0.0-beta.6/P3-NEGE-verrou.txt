@@ -1,0 +1,4 @@
+S10a ÉCHEC  Doublure du verrou d'écran, accordée 1,5 s après la demande ; minuteur quitté 0,4 s après son départ : le verrou accordé ensuite est rendu — verrous accordés, rendus ou non : [False]
+S10b RÉUSSI Témoin : minuteur en marche, le verrou est tenu ; minuteur quitté, il est rendu — en marche : [False, False] ; après le retour : [False, True]
+
+P3-A11-troisieme-NEGE : 2 contrôles, 1 réussis, 1 échecs, 0 non lancés — P3-A11-troisieme-NEGE.json

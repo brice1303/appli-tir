@@ -1,0 +1,4 @@
+E1a ÉCHEC  Photo validée (écriture lente, 9 s), puis tir simulé commencé et 2 impacts comptés : quand l'enregistrement de la photo finit, la série interrompue du tir en cours est toujours gardée, et le tir continue — avant la fin de l'enregistrement : série interrompue {'id': 'f1c2288b-19e1-4b4b-a9e6-620f380f118a', 'n': 2}, séries 1 ; après : série interrompue None, photo gardée 1 fois ; écran #/essai, série en cours {'mode': 'essai', 'etat': 'compte', 'n': 2, 'images': 94}
+E1b ÉCHEC  Suite : page rechargée, l'accueil propose la série interrompue de 2 impacts — aucune série interrompue proposée
+
+P2-A9-nouveaux-NEGC : 2 contrôles, 0 réussis, 2 échecs, 0 non lancés — P2-A9-nouveaux-NEGC.json

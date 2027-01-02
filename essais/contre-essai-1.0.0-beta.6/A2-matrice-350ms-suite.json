@@ -1,0 +1,228 @@
+{
+ "nom": "A2-matrice-350ms-suite",
+ "date": "2026-12-30T06:55:53+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 99.9,
+ "faits": 24,
+ "reussis": 24,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "M193",
+   "quoi": "Choix de la cible demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir », seul",
+   "obtenu": "écran « Tir »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/tir ; attendre 2900 ms"
+  },
+  {
+   "id": "M194",
+   "quoi": "Choix de la cible demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir », seul",
+   "obtenu": "écran « Tir »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/tir ; attendre 2900 ms"
+  },
+  {
+   "id": "M195",
+   "quoi": "Choix de la cible demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir », seul",
+   "obtenu": "écran « Tir »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/tir ; attendre 2900 ms"
+  },
+  {
+   "id": "M196",
+   "quoi": "Choix de la cible demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/materiel ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/progression ; attendre 2900 ms"
+  },
+  {
+   "id": "M197",
+   "quoi": "Choix de la cible demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/materiel ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/progression ; attendre 2900 ms"
+  },
+  {
+   "id": "M198",
+   "quoi": "Choix de la cible demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/materiel ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/progression ; attendre 2900 ms"
+  },
+  {
+   "id": "M199",
+   "quoi": "Choix de la cible demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Matériel », seul",
+   "obtenu": "écran « Matériel »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/materiel ; attendre 2900 ms"
+  },
+  {
+   "id": "M200",
+   "quoi": "Choix de la cible demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Matériel », seul",
+   "obtenu": "écran « Matériel »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/materiel ; attendre 2900 ms"
+  },
+  {
+   "id": "M201",
+   "quoi": "Choix de la cible demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Matériel », seul",
+   "obtenu": "écran « Matériel »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/materiel ; attendre 2900 ms"
+  },
+  {
+   "id": "M202",
+   "quoi": "Choix de la cible demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Minuteur », seul",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/minuteur ; attendre 2900 ms"
+  },
+  {
+   "id": "M203",
+   "quoi": "Choix de la cible demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Minuteur », seul",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/minuteur ; attendre 2900 ms"
+  },
+  {
+   "id": "M204",
+   "quoi": "Choix de la cible demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Minuteur », seul",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/minuteur ; attendre 2900 ms"
+  },
+  {
+   "id": "M205",
+   "quoi": "Choix de la cible demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série avec munitions) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/serie/1a2d0d1d-ca06-4e78-847c-13ad1fbe796f ; attendre 2900 ms"
+  },
+  {
+   "id": "M206",
+   "quoi": "Choix de la cible demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série avec munitions) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/serie/1a2d0d1d-ca06-4e78-847c-13ad1fbe796f ; attendre 2900 ms"
+  },
+  {
+   "id": "M207",
+   "quoi": "Choix de la cible demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série avec munitions) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/serie/1a2d0d1d-ca06-4e78-847c-13ad1fbe796f ; attendre 2900 ms"
+  },
+  {
+   "id": "M208",
+   "quoi": "Choix de la cible demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série simulée) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/serie/4e0ac6ed-a0db-4090-acce-e5593461fbb0 ; attendre 2900 ms"
+  },
+  {
+   "id": "M209",
+   "quoi": "Choix de la cible demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série simulée) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/serie/4e0ac6ed-a0db-4090-acce-e5593461fbb0 ; attendre 2900 ms"
+  },
+  {
+   "id": "M210",
+   "quoi": "Choix de la cible demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série simulée) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/serie/4e0ac6ed-a0db-4090-acce-e5593461fbb0 ; attendre 2900 ms"
+  },
+  {
+   "id": "M211",
+   "quoi": "Choix de la cible demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/photo ; attendre 2900 ms"
+  },
+  {
+   "id": "M212",
+   "quoi": "Choix de la cible demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/photo ; attendre 2900 ms"
+  },
+  {
+   "id": "M213",
+   "quoi": "Choix de la cible demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/photo ; attendre 2900 ms"
+  },
+  {
+   "id": "M214",
+   "quoi": "Choix de la cible demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir simulé », seul",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/essai ; attendre 2900 ms"
+  },
+  {
+   "id": "M215",
+   "quoi": "Choix de la cible demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir simulé », seul",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/essai ; attendre 2900 ms"
+  },
+  {
+   "id": "M216",
+   "quoi": "Choix de la cible demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir simulé », seul",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/essai ; attendre 2900 ms"
+  }
+ ]
+}

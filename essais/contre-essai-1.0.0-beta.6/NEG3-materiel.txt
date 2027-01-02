@@ -1,0 +1,11 @@
+M052 RÉUSSI Matériel demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M053 RÉUSSI Matériel demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M054 RÉUSSI Matériel demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M064 ÉCHEC  Matériel demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — adresse #/photo mais titre « Matériel »
+M065 RÉUSSI Matériel demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M066 RÉUSSI Matériel demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M070 ÉCHEC  Matériel demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — adresse #/cible mais titre « Matériel » ; adresse #/cible mais onglet signalé #/materiel ; adresse #/cible mais titre de page « Matériel · Mouche »
+M071 RÉUSSI Matériel demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M072 RÉUSSI Matériel demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+
+A2-matrice-350ms-NEG3 : 9 contrôles, 7 réussis, 2 échecs, 0 non lancés — A2-matrice-350ms-NEG3.json

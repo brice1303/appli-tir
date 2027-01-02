@@ -1,0 +1,226 @@
+[
+ {
+  "lot": "B",
+  "code": "B01 Matériel sans lot : la phrase explique à quoi sert un lot",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B02 désignation vide refusée, message qui dit quoi faire",
+  "resultat": "réussi",
+  "detail": "titre « Nouveau lot de munitions » ; champs : ['Nom du lot', 'Calibre', 'Cartouches en stock', 'Me prévenir quand il en reste (facultatif)'] ; message : ['Donne un nom à ce lot, par exemple la marque et le type.']",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B03 stock refusé (vide, lettres, négatif, décimal, 100001, « 100 001 », 1e3)",
+  "resultat": "réussi",
+  "detail": "{'': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), 'abc': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '-5': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '1,5': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '1.5': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '100001': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '100 001': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '1e3': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.'])}",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B03b P2 : « 12 000 » et « 1 000 », écrits avec une espace, sont compris",
+  "resultat": "réussi",
+  "detail": "gardé : True ; stock 12000, seuil 1000",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B04 seuil d'alerte refusé (lettres, négatif, décimal, 100 001)",
+  "resultat": "réussi",
+  "detail": "{'abc': (False, ['Indique un nombre entier, ou laisse vide.']), '-1': (False, ['Indique un nombre entier, ou laisse vide.']), '2,5': (False, ['Indique un nombre entier, ou laisse vide.']), '100001': (False, ['Indique un nombre entier, ou laisse vide.'])}",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B05 lot ajouté : désignation, calibre et stock dans la liste, pas d'alerte à 50 pour un seuil de 20",
+  "resultat": "réussi",
+  "detail": "Lot A .22 LR (5,6 mm) · 50 cartouches",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B06 la fiche de l'arme propose le lot ; une fois choisi, l'arme par défaut le porte",
+  "resultat": "réussi",
+  "detail": "choix : [\"Aucun lot : le stock n'est pas suivi\", 'Lot A (50 cartouches)']",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B07 tir simulé (3 impacts) : le stock ne bouge pas, pas de rubrique Munitions sur le résultat",
+  "resultat": "réussi",
+  "detail": "stock 50 ; bandeau : Tir simulé : ce n'est pas un résultat de stand.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B08 série d'après une photo : le stock baisse du nombre d'impacts validés, le résultat le dit",
+  "resultat": "réussi",
+  "detail": "10 impacts validés ; stock 40 ; écran : « 10 cartouches sorties du lot « Lot A ». Il en restait 40 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B08b le résultat dit où corriger un chiffre",
+  "resultat": "réussi",
+  "detail": "Munitions 10 cartouches sorties du lot « Lot A ». Il en restait 40 après cette série. Un chiffre à corriger ? Onglet Matériel, puis le lot.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B09 photo avec 15 coups annoncés : le stock baisse de 15, pas du nombre d'impacts",
+  "resultat": "réussi",
+  "detail": "10 impacts validés, 15 annoncés ; stock 25 (attendu 25) ; écran : « 15 coups annoncés, 10 impacts retenus. » « 15 cartouches sorties du lot « Lot A ». Il en restait 25 après cette série. » ; alerte : None",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B10 photo avec 3 coups annoncés pour davantage d'impacts : le stock baisse de 3",
+  "resultat": "réussi",
+  "detail": "10 impacts validés, 3 annoncés ; stock 22 (attendu 22) ; « 3 cartouches sorties du lot « Lot A ». Il en restait 22 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B11 stock à un de plus que seuil + impacts : pas d'étiquette",
+  "resultat": "réussi",
+  "detail": "Lot A .22 LR (5,6 mm) · 31 cartouches",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B12 la série laisse 21 cartouches pour un seuil de 20 : pas d'alerte",
+  "resultat": "réussi",
+  "detail": "stock 21 ; alerte : None",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B13 la série laisse exactement le seuil (20) : alerte sur le résultat et étiquette « Stock bas » dans la liste",
+  "resultat": "réussi",
+  "detail": "résultat : « Stock bas : il reste aujourd'hui 20 cartouches du lot « Lot A ». » ; liste : Lot A .22 LR (5,6 mm) · 20 cartouches Stock bas",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B14 constat : une série plus ancienne affiche aussi l'alerte du jour",
+  "resultat": "constat",
+  "detail": "série qui avait laissé 21 cartouches : « 10 cartouches sorties du lot « Lot A ». Il en restait 21 après cette série. » puis « Stock bas : il reste aujourd'hui 20 cartouches du lot « Lot A ». » (l'alerte suit le stock d'aujourd'hui, la phrase du dessus le stock d'alors)",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B15 supprimer une série : l'écran dit que le stock ne change pas, et il ne change pas",
+  "resultat": "réussi",
+  "detail": "« Elle sera effacée de ce téléphone. Ce n'est pas réversible. Le stock de munitions ne change pas. » ; stock 20",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B16 série plus grande que le stock restant (3) : le stock s'arrête à 0",
+  "resultat": "réussi",
+  "detail": "10 impacts ; stock 0 ; écran : « 10 coups, mais le lot « Lot A » n'avait plus que 3 cartouches : il est à 0. Corrige le stock dans l'onglet Matériel s'il est faux. » ; « Le lot « Lot A » est vide. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B16b P2 : l'écran dit que le lot n'avait plus assez de cartouches, et quoi faire",
+  "resultat": "réussi",
+  "detail": "« 10 coups, mais le lot « Lot A » n'avait plus que 3 cartouches : il est à 0. Corrige le stock dans l'onglet Matériel s'il est faux. » ; « Le lot « Lot A » est vide. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B17 série suivante, stock déjà à 0 : il reste à 0 ; la liste écrit « 0 cartouche » et, P2, l'étiquette « Vide »",
+  "resultat": "réussi",
+  "detail": "liste : Lot A .22 LR (5,6 mm) · 0 cartouche Vide ; résultat : « 10 coups, mais le lot « Lot A » n'avait plus que 0 cartouche : il est à 0. Corrige le stock dans l'onglet Matériel s'il est faux. » ; « Le lot « Lot A » est vide. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B17b P2 : à 0 cartouche, le résultat dit que le lot n'avait plus rien et renvoie au Matériel",
+  "resultat": "réussi",
+  "detail": "« 10 coups, mais le lot « Lot A » n'avait plus que 0 cartouche : il est à 0. Corrige le stock dans l'onglet Matériel s'il est faux. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B18 sans seuil d'alerte : pas d'étiquette « Stock bas » (1 cartouche) ; P2 : à 0, l'étiquette « Vide »",
+  "resultat": "réussi",
+  "detail": "Lot A .22 LR (5,6 mm) · 1 cartouche / Lot A .22 LR (5,6 mm) · 0 cartouche Vide",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B19 seuil à 0 : pas d'alerte à 1 (« 1 cartouche »), « Vide » à 0",
+  "resultat": "réussi",
+  "detail": "Lot A .22 LR (5,6 mm) · 1 cartouche / Lot A .22 LR (5,6 mm) · 0 cartouche Vide",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B20 deux armes, deux lots : seul le lot de l'arme par défaut baisse",
+  "resultat": "réussi",
+  "detail": "Lot A 190, Lot B 80",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B21 arme par défaut changée : c'est son lot (Lot B) qui baisse ; trois « Valider » dans le même instant ne sortent les cartouches qu'une fois",
+  "resultat": "réussi",
+  "detail": "Lot B 70 (attendu 70), Lot A 190 ; « 10 cartouches sorties du lot « Lot B ». Il en restait 70 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B22 constat : lot de 9 mm, trous de 5,6 mm sur la photo",
+  "resultat": "constat",
+  "detail": "P2 : l'écran photo nomme maintenant l'arme, et l'arme de la série se change sur le résultat (lot A, contrôles A50 à A73) ; le lot, lui, n'est toujours pas nommé avant la validation",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B23 supprimer un lot utilisé (deux touchers) : l'arme qui l'utilisait ne suit plus de stock ; P2 : l'annonce la nomme",
+  "resultat": "réussi",
+  "detail": "annonce : Lot « Lot B » supprimé. « Pistolet » ne suit plus de stock. ; arme par défaut : lot None",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B24 série suivante, arme sans lot : gardée, aucune rubrique Munitions, aucun stock touché",
+  "resultat": "réussi",
+  "detail": "Lot A 190",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B25 la série tirée avec le lot supprimé garde sa ligne Munitions",
+  "resultat": "réussi",
+  "detail": "« 10 cartouches sorties du lot « Lot B ». Il en restait 70 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B26 désignation contenant du code de page : affichée comme du texte (liste, choix de l'arme, résultat, alerte)",
+  "resultat": "réussi",
+  "detail": "liste : <img src=x onerror=\"window.__x=1\"> .22 LR (5,6 mm) · 190 car ; résultat : 10 cartouches sorties du lot « <img src=x onerror=\"window.__x=1\"> ». I",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B27 après rechargement : lot, stock et lien avec l'arme gardés",
+  "resultat": "réussi",
+  "detail": "2 LR (5,6 mm) · 180 cartouches Stock bas",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B28 console et requêtes hors de l'appli sur tout le lot",
+  "resultat": "réussi",
+  "detail": "console : [] ; requêtes : []",
+  "preuve": ""
+ }
+]

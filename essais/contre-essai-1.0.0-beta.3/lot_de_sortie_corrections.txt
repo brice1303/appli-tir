@@ -1,0 +1,14 @@
+OK      D27 photo en gros plan (le noir remplit la photo) | « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »
+OK      D27 photo en gros plan (rond coupé par les bords) | « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »
+ECHEC   D28 gros plan (noir plein cadre, traits de 2,5 mm, zones 10 et 9 entières) | ACCEPTÉE : une zone intérieure est prise pour le rond noir ; 0 impacts proposés, redressée False
+ECHEC   D28 gros plan (zone du 10 seule entière, trait de 2,5 mm) | ACCEPTÉE : une zone intérieure est prise pour le rond noir ; 0 impacts proposés, redressée False
+OK      D27/D28 console | []
+OK      D27 caméra (film fixe injecté, le noir remplit l'image) | consignes vues en 7 s : ['Le rond noir sort du cadre. Recule un peu.'] ; état cherche, raison coupee
+OK      D27 caméra (film fixe injecté, rond coupé par les bords) | consignes vues en 7 s : ['Le rond noir sort du cadre. Recule un peu.'] ; état cherche, raison coupee
+OK      D29 onglets à 320 × 568, texte à 200 % | taille de base 32px ; noms : [('Tir', '26px', '1 ligne(s)'), ('Progression', '26px', '3 ligne(s)'), ('Matériel', '26px', '2 ligne(s)'), ('Minuteur', '26px', '2 ligne(s)')] ; coupés : [] ; barre 67 px → 108 px ; débordement : False
+OK      D29 onglets à 390 × 844, texte à 200 % | taille de base 32px ; noms : [('Tir', '26px', '1 ligne(s)'), ('Progression', '26px', '3 ligne(s)'), ('Matériel', '26px', '2 ligne(s)'), ('Minuteur', '26px', '2 ligne(s)')] ; coupés : [] ; barre 67 px → 108 px ; débordement : False
+OK      D30 nom et version sur l'accueil | « Mouche · version 1.0 bêta 3 » ; {'haut': 727, 'bas': 747, 'police': '15px', 'couleur': 'rgb(70, 86, 107)'} ; version du code 1.0.0-beta.3 ; titre de page « Tir · Mouche »
+OK      D31 aucun fichier de app/ ne cite le dossier privé | aucune occurrence de « replica » dans app/
+OK      D32 une page ouverte avec des paramètres n'ajoute rien au cache | caches ['mouche-1.0.0-beta.3'] : 26 fichiers avant, 26 après 5 ouvertures avec paramètres ; entrées avec « ? » : []
+
+10 réussis, 2 échecs, 0 non faits, 0 constats / 12

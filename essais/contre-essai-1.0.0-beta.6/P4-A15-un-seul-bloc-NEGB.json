@@ -1,0 +1,48 @@
+{
+ "nom": "P4-A15-un-seul-bloc-NEGB",
+ "date": "2026-12-30T14:23:58+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 13.1,
+ "faits": 4,
+ "reussis": 2,
+ "echecs": 2,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "Q1-seancesa",
+   "quoi": "Photo, 5 coups annoncés, lot de 200 : page rechargée 0,9 s après « Valider », le bloc d'écriture étant retenu avant toute écriture (lecture de la séance du jour) : rien n'est écrit",
+   "resultat": "réussi",
+   "attendu": "aucune série, stock 200",
+   "obtenu": "séries [] ; stock {'Lot P': 200} ; à l'écran pendant le bloc : « Vérifie les impacts » (#/photo) ; après rechargement : « Photo » (#/photo)",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme liée ; photo analysée, 5 coups annoncés ; lecture du magasin « seances » retardée de 3 s (le bloc reste ouvert) ; « Valider » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "Q1-seancesb",
+   "quoi": "Suite : la photo validée de nouveau : une série, ses 5 coups annoncés, 5 cartouches sorties",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "séries [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme P', 'coups': 5, 'lot': None, 'sorties': None, 'cartouches': None}] ; stock {'Lot P': 200} ; écran : «  » ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "Q1-impactsa",
+   "quoi": "Photo, 5 coups annoncés, lot de 200 : page rechargée 0,9 s après « Valider », le bloc d'écriture étant retenu après que la série et le stock ont été demandés à la base, avant la fin du bloc (lecture des anciens impacts) : rien n'est écrit",
+   "resultat": "réussi",
+   "attendu": "aucune série, stock 200",
+   "obtenu": "séries [] ; stock {'Lot P': 200} ; à l'écran pendant le bloc : « Vérifie les impacts » (#/photo) ; après rechargement : « Photo » (#/photo)",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme liée ; photo analysée, 5 coups annoncés ; lecture du magasin « impacts » retardée de 3 s (le bloc reste ouvert) ; « Valider » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "Q1-impactsb",
+   "quoi": "Suite : la photo validée de nouveau : une série, ses 5 coups annoncés, 5 cartouches sorties",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "séries [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme P', 'coups': 5, 'lot': None, 'sorties': None, 'cartouches': None}] ; stock {'Lot P': 200} ; écran : «  » ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

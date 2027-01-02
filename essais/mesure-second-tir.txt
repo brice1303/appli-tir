@@ -1,0 +1,12 @@
+papier, .22 à 0,5 mm/px | second tir à 1 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans
+papier, .22 à 0,5 mm/px | second tir à 1.5 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans
+papier, .22 à 0,5 mm/px | second tir à 2 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans
+papier, .22 à 0,5 mm/px | second tir à 3 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans
+papier, .22 à 0,5 mm/px | second tir à 4 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans
+papier, .22 à 0,5 mm/px | second tir à 6 mm d'un trou déjà là au départ | compté 14/15 avec le contrôle, 14/15 sans | en trop : 1 avec, 1 sans
+visuel noir, .22 à 0,5 mm/px | second tir à 1 mm d'un trou déjà là au départ | compté 10/15 avec le contrôle, 10/15 sans | en trop : 2 avec, 2 sans
+visuel noir, .22 à 0,5 mm/px | second tir à 1.5 mm d'un trou déjà là au départ | compté 2/15 avec le contrôle, 2/15 sans | en trop : 0 avec, 0 sans
+visuel noir, .22 à 0,5 mm/px | second tir à 2 mm d'un trou déjà là au départ | compté 14/15 avec le contrôle, 14/15 sans | en trop : 0 avec, 0 sans
+visuel noir, .22 à 0,5 mm/px | second tir à 3 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans
+visuel noir, .22 à 0,5 mm/px | second tir à 4 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans
+visuel noir, .22 à 0,5 mm/px | second tir à 6 mm d'un trou déjà là au départ | compté 15/15 avec le contrôle, 15/15 sans | en trop : 0 avec, 0 sans

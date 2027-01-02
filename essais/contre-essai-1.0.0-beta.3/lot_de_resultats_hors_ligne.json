@@ -1,0 +1,30 @@
+[
+ {
+  "lot": "E",
+  "code": "E20 navigateur relancé sans réseau possible : l'appli s'ouvre",
+  "resultat": "réussi",
+  "detail": "témoin hors cache : 503 ; accueil « Mouche · version 1.0 bêta 3 » ; cible choisie avant la coupure retrouvée : c50",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E21 sans réseau : série simulée complète",
+  "resultat": "réussi",
+  "detail": "série de 2 tirs gardée",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E22 sans réseau : écran photo utilisable de bout en bout",
+  "resultat": "réussi",
+  "detail": "photo analysée en 1.0 s, 10 impacts proposés (10 trous), retrait et annulation, validation, photo gardée de 715 px ; 2 séries dans Progression",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E23 sans réseau : rechargement et console",
+  "resultat": "réussi",
+  "detail": "[] (les lignes du témoin sont écartées ; total 1)",
+  "preuve": ""
+ }
+]

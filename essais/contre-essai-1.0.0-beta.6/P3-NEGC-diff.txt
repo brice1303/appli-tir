@@ -1,0 +1,4 @@
+520c520
+<     calibreMm: mode === 'essai' ? source.sim.o.calibreMm : (arme && arme.calibreMm > 0 ? arme.calibreMm : 5.6),
+---
+>     calibreMm: (arme && arme.calibreMm > 0 ? arme.calibreMm : 5.6),   // contrôle négatif du testeur

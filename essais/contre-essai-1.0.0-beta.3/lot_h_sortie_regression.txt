@@ -1,0 +1,5 @@
+OK      NR1 photo de biais normale jusqu'au résultat | 9 trous sur 9, 0 en trop, écart maximal 0.24 mm, en 3.1 s ; résultat 287mm (recalculé 286.8), 68sur 90 (recalculé 68)
+OK      NR2 tir en direct sans caméra, 3 tirs, résultat | écart maximal 1.22 mm ; 35mm (recalculé 35.1), 25sur 30 (recalculé 25) ; bandeau simulé présent ; pas de mention « photo » sous le réglage
+OK      NR3 les deux séries dans Progression, console sans erreur | 2 séries ; console [] ; hors appli []
+
+3 réussis, 0 échecs, 0 non faits, 0 constats / 3

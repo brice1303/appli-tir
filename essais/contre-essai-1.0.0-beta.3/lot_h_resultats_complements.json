@@ -1,0 +1,65 @@
+[
+ {
+  "lot": "H",
+  "code": "D35 tournee_tete_en_bas : 2 quarts de tour (repris)",
+  "resultat": "réussi",
+  "detail": "10 sur 10 à leur vraie place, 0 en trop, écart maximal 0.21 mm ; quarts = 2",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D35 tournee_haut_a_droite : 3 quarts de tour (repris)",
+  "resultat": "réussi",
+  "detail": "10 sur 10 à leur vraie place, 0 en trop, écart maximal 0.20 mm ; quarts = 3",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D35 console pendant rotation, retouche, validation (sans mes sondes de pixels)",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D36, effet de bord : photo un peu floue de la bonne cible, non redressée",
+  "resultat": "constat",
+  "detail": "redressée False ; texte : « Les anneaux lus ne collent pas à la cible « Pistolet précision 25 m et 50 m (C50) » : la photo n'a pas pu être redressée, les positions loin du centre sont moins sûres. Vérifie que c'est la bonne cible. Je propose, tu décides : un »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 pastille de 20 mm posée sur le carton clair, hors du noir (détail)",
+  "resultat": "échec",
+  "detail": "3 impact(s) proposé(s) sur la pastille : [(149.8, -150.2, 'à vérifier'), (157, -152.2, 'à vérifier'), (153, -143.4, 'à vérifier')] ; visibles en vue de près : non (pastille à 212 mm du centre) ; pastille vue par l'appli : False",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 trou au centre de la pastille : ajout à la main",
+  "resultat": "réussi",
+  "detail": "non proposé (6 impacts) ; un toucher à 1,8 mm du centre l'ajoute à 0.00 mm du vrai centre",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 trou au centre de la pastille, taille 9 mm indiquée",
+  "resultat": "échec",
+  "detail": "proposé : NON (6 impacts)",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D38 score avec des tailles qui départagent",
+  "resultat": "réussi",
+  "detail": "mes recalculs selon la taille : {0: 68, 4.5: 69, 5.6: 69, 9: 70, 11.5: 70} ; taille 5,6 choisie sur l'écran photo : affiché 69sur 90 ; arme indiquée ensuite en 9 mm : affiché 70sur 90",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "Compléments : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

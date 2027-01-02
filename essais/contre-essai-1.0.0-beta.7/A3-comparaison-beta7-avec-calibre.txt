@@ -1,0 +1,12 @@
+beta7-avec-calibre
+  IMG_4235 : 2 impacts proposés dont 2 à vérifier ; redressée : True, résidu 0.368 mm
+  IMG_4325 : refusée (coupee)
+  IMG_4331 : 43 impacts proposés dont 27 à vérifier ; redressée : True, résidu 0.378 mm
+  IMG_4425 : 41 impacts proposés dont 29 à vérifier ; redressée : True, résidu 0.32 mm
+  IMG_4434 : 55 impacts proposés dont 37 à vérifier ; redressée : True, résidu 0.481 mm
+  IMG_4451 : 45 impacts proposés dont 33 à vérifier ; redressée : True, résidu 0.333 mm
+  cible-25m-2026-12-30 : 34 impacts proposés dont 13 à vérifier ; redressée : True, résidu 0.347 mm
+    contre mon relevé : 30 trouvés sur 35, 5 manqués, 4 en trop ; manqués : [(535, 758), (599, 900), (584, 862), (654, 786), (663, 883)] ; en trop : [(581, 807), (568, 848), (648, 900), (669, 907)]
+    contre relevé de l'équipe : 31 trouvés sur 35, 4 manqués, 3 en trop ; manqués : [(537, 758), (652, 788), (586, 864), (598, 898)] ; en trop : [(581, 807), (568, 848), (669, 907)]
+    contre mon relevé, tolérance 4.5 mm : 29 trouvés, 6 manqués, 5 en trop
+    contre mon relevé, tolérance 9 mm : 30 trouvés, 5 manqués, 4 en trop

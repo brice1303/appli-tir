@@ -1,0 +1,327 @@
+[
+ {
+  "code": "C1 distance saisie « 25,5 »",
+  "ok": false,
+  "detail": "champ lu={'v': '255', 'valide': True, 'bad': False} ; feuille restée ouverte=False ; message=«  » ; distance gardée=255 ; attendu=25.5"
+ },
+ {
+  "code": "C1 distance saisie «  »",
+  "ok": true,
+  "detail": "champ lu={'v': '', 'valide': True, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « -5 »",
+  "ok": true,
+  "detail": "champ lu={'v': '-5', 'valide': False, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 0 »",
+  "ok": true,
+  "detail": "champ lu={'v': '0', 'valide': False, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 0,5 »",
+  "ok": false,
+  "detail": "champ lu={'v': '05', 'valide': True, 'bad': False} ; feuille restée ouverte=False ; message=«  » ; distance gardée=5 ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 0.99 »",
+  "ok": true,
+  "detail": "champ lu={'v': '0.99', 'valide': False, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 1 »",
+  "ok": true,
+  "detail": "champ lu={'v': '1', 'valide': True, 'bad': False} ; feuille restée ouverte=False ; message=«  » ; distance gardée=1 ; attendu=1"
+ },
+ {
+  "code": "C1 distance saisie « 1000 »",
+  "ok": true,
+  "detail": "champ lu={'v': '1000', 'valide': True, 'bad': False} ; feuille restée ouverte=False ; message=«  » ; distance gardée=1000 ; attendu=1000"
+ },
+ {
+  "code": "C1 distance saisie « 1000,5 »",
+  "ok": true,
+  "detail": "champ lu={'v': '10005', 'valide': False, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 1001 »",
+  "ok": true,
+  "detail": "champ lu={'v': '1001', 'valide': False, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « abc »",
+  "ok": true,
+  "detail": "champ lu={'v': '', 'valide': True, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 1e3 »",
+  "ok": true,
+  "detail": "champ lu={'v': '1e3', 'valide': True, 'bad': False} ; feuille restée ouverte=False ; message=«  » ; distance gardée=1000 ; attendu=1000"
+ },
+ {
+  "code": "C1 distance saisie « 25.5 »",
+  "ok": true,
+  "detail": "champ lu={'v': '25.5', 'valide': True, 'bad': False} ; feuille restée ouverte=False ; message=«  » ; distance gardée=25.5 ; attendu=25.5"
+ },
+ {
+  "code": "C1 distance saisie « 12abc »",
+  "ok": false,
+  "detail": "champ lu={'v': '12', 'valide': True, 'bad': False} ; feuille restée ouverte=False ; message=«  » ; distance gardée=12 ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 99999999999999999999 »",
+  "ok": true,
+  "detail": "champ lu={'v': '99999999999999999999', 'valide': False, 'bad': False} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « --5 »",
+  "ok": true,
+  "detail": "champ lu={'v': '', 'valide': False, 'bad': True} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 distance saisie « 5- »",
+  "ok": true,
+  "detail": "champ lu={'v': '', 'valide': False, 'bad': True} ; feuille restée ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance gardée=None ; attendu=refus avec message"
+ },
+ {
+  "code": "C1 touche Entrée dans le champ distance : enregistre",
+  "ok": false,
+  "detail": "feuille encore ouverte=True ; arme={\"clicValeur\": 0.25, \"clicUnite\": \"moa\", \"distanceM\": 12, \"calibreMm\": 5.6}"
+ },
+ {
+  "code": "C1 touche Échap ferme la feuille de l'arme sans enregistrer",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "C1 toucher hors de la feuille la ferme",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "C2 clics 0.25|moa à 25 m (1 clic = 1.818 mm)",
+  "ok": true,
+  "detail": "écart 29.4 mm à droite, 37.0 mm en haut ; affiché « Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Modifier mon arme » ; attendu ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas']"
+ },
+ {
+  "code": "C2 clics 0.125|moa à 25 m (1 clic = 0.909 mm)",
+  "ok": true,
+  "detail": "écart 29.4 mm à droite, 37.0 mm en haut ; affiché « Réglage Dérive : 32 clics vers la gauche Hausse : 41 clics vers le bas Modifier mon arme » ; attendu ['Dérive : 32 clics vers la gauche', 'Hausse : 41 clics vers le bas']"
+ },
+ {
+  "code": "C2 clics 0.5|moa à 25 m (1 clic = 3.636 mm)",
+  "ok": true,
+  "detail": "écart 29.4 mm à droite, 37.0 mm en haut ; affiché « Réglage Dérive : 8 clics vers la gauche Hausse : 10 clics vers le bas Modifier mon arme » ; attendu ['Dérive : 8 clics vers la gauche', 'Hausse : 10 clics vers le bas']"
+ },
+ {
+  "code": "C2 clics 1|moa à 25 m (1 clic = 7.272 mm)",
+  "ok": true,
+  "detail": "écart 29.4 mm à droite, 37.0 mm en haut ; affiché « Réglage Dérive : 4 clics vers la gauche Hausse : 5 clics vers le bas Modifier mon arme » ; attendu ['Dérive : 4 clics vers la gauche', 'Hausse : 5 clics vers le bas']"
+ },
+ {
+  "code": "C2 clics 0.1|mrad à 25 m (1 clic = 2.500 mm)",
+  "ok": true,
+  "detail": "écart 29.4 mm à droite, 37.0 mm en haut ; affiché « Réglage Dérive : 12 clics vers la gauche Hausse : 15 clics vers le bas Modifier mon arme » ; attendu ['Dérive : 12 clics vers la gauche', 'Hausse : 15 clics vers le bas']"
+ },
+ {
+  "code": "C2 clics 0.05|mrad à 25 m (1 clic = 1.250 mm)",
+  "ok": true,
+  "detail": "écart 29.4 mm à droite, 37.0 mm en haut ; affiché « Réglage Dérive : 23 clics vers la gauche Hausse : 30 clics vers le bas Modifier mon arme » ; attendu ['Dérive : 23 clics vers la gauche', 'Hausse : 30 clics vers le bas']"
+ },
+ {
+  "code": "C2 les 24 combinaisons clic × distance (10, 25, 50, 300 m) ont été recalculées",
+  "ok": true,
+  "detail": "seules les lignes à 25 m et les écarts sont listées ci-dessus"
+ },
+ {
+  "code": "C3 adresse #/serie/inexistante",
+  "ok": true,
+  "detail": "route=#/serie/inexistante ; écran=« Série |  | Cette série n'existe plus. |  | Voir mes séries | Tir | Progression | Matériel | Minuteur » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #/serie/",
+  "ok": true,
+  "detail": "route=#/serie/ ; écran=« Série |  | Cette série n'existe plus. |  | Voir mes séries | Tir | Progression | Matériel | Minuteur » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #/serie",
+  "ok": true,
+  "detail": "route=#/tir ; écran=« Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L' » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #/n-importe-quoi",
+  "ok": true,
+  "detail": "route=#/tir ; écran=« Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L' » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #/SERIE/x",
+  "ok": true,
+  "detail": "route=#/tir ; écran=« Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L' » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #/tir/",
+  "ok": true,
+  "detail": "route=#/tir ; écran=« Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L' » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #tir",
+  "ok": true,
+  "detail": "route=#/tir ; écran=« Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L' » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #/serie/%E0%A4%A",
+  "ok": false,
+  "detail": "route=#/serie/%E0%A4%A ; écran=« Un souci |  | URI malformed |  | Recharger l'appli | Tir | Progression | Matériel | Minuteur » ; console=[('console', 'error', 'URIError: URI malformed\\n    at decodeURIComponent (<anonymous>)\\n    at rendre (http://localhost:8090/app/js/app.js:543:61)')]"
+ },
+ {
+  "code": "C3 adresse #/serie/<img src=x onerror=alert(1)>",
+  "ok": true,
+  "detail": "route=#/serie/%3Cimg%20src=x%20onerror=alert(1)%3E ; écran=« Série |  | Cette série n'existe plus. |  | Voir mes séries | Tir | Progression | Matériel | Minuteur » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #/essai?x=1",
+  "ok": true,
+  "detail": "route=#/tir ; écran=« Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L' » ; console=[]"
+ },
+ {
+  "code": "C3 adresse #",
+  "ok": true,
+  "detail": "route=#/tir ; écran=« Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L' » ; console=[]"
+ },
+ {
+  "code": "C4a « Changer de cible » : la cible en cours est cochée, bouton Retour présent",
+  "ok": true,
+  "detail": "['carabine-10m:false', 'pistolet-10m:false', 'c50:true', 'pistolet-vitesse-25m:false', 'carabine-50m:false', 'carabine-300m:false'] ; consigne=« Choisis la cible sur laquelle tu tires. »"
+ },
+ {
+  "code": "C4b nouvelle cible sur l'accueil, la dernière série (C50) reste listée",
+  "ok": true,
+  "detail": "Tir | Pistolet vitesse 25 m | Changer de cible | Dernière série | 27 déc., 12:14 | 5 impacts · groupement 53 mm · 43 points | Tir simulé | Tirer en direct | Essayer sans caméra |  | L'essai sans caméra simule une cible e"
+ },
+ {
+  "code": "C4c série sur la nouvelle cible : résultat au nom de la nouvelle cible",
+  "ok": true,
+  "detail": "Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 12:14 · Pistolet vitesse 25 m |  | 1 | 2 | 3 | 4 | Groupement | 132mm | Plus grand é"
+ },
+ {
+  "code": "C4d l'ancienne série garde sa cible et ses mesures après le changement",
+  "ok": true,
+  "detail": "avant=53mm,43sur 50 après=53mm,43sur 50"
+ },
+ {
+  "code": "C4e Progression : deux séries, chacune avec le dessin de sa cible, la plus récente en premier",
+  "ok": true,
+  "detail": "[{\"id\": \"4c598f66-5427-45f4-bd83-33629cb0ead3\", \"t\": \"27 déc., 12:14 4 impacts · groupement 132 mm · 32 points Tir simulé\", \"cible\": \"Pistolet vitesse 25 m\"}, {\"id\": \"a35736e7-4c42-475e-858d-b3a58aba85ad\", \"t\": \"27 déc., 12:14 5 impacts · groupement 53 mm · 43 points Tir simulé\", \"cible\": \"Pistolet précision 25 m et 50 m (C50)\"}]"
+ },
+ {
+  "code": "C4f la liste ne dit pas sur quelle cible la série a été tirée (texte)",
+  "ok": null,
+  "detail": "seul le petit dessin distingue les cibles ; le nom n'est pas écrit dans la ligne"
+ },
+ {
+  "code": "C4g après avoir indiqué l'arme (9 mm) : score de la liste = score du détail pour l'ancienne série",
+  "ok": false,
+  "detail": "liste : « 27 déc., 12:14 5 impacts · groupement 53 mm · 43 points Tir simulé » ; détail ouvert juste après : « 46sur 50 » ; (série 2 : 32sur 40 -> 32sur 40)"
+ },
+ {
+  "code": "C4h … et la liste, une fois la série rouverte",
+  "ok": null,
+  "detail": "[\"27 déc., 12:14 4 impacts · groupement 132 mm · 32 points Tir simulé\", \"27 déc., 12:14 5 impacts · groupement 53 mm · 46 points Tir simulé\"]"
+ },
+ {
+  "code": "C4i changer l'arme sur une série change le réglage et le score affichés des autres séries déjà tirées",
+  "ok": null,
+  "detail": "série 2 avant : « Réglage Dérive : 39 clics vers la gauche Hausse : 37 clics vers le bas Modifier mon arme », 32sur 40 ; après changement fait sur la série 1 : « Réglage Dérive : 20 clics vers la gauche Hausse : 19 clics vers le bas Modifier mon arme », 32sur 40 ; distance gardée dans les séries : [None, None]"
+ },
+ {
+  "code": "C5a second onglet pendant un tir : il annonce une « série interrompue » alors qu'elle est en cours ailleurs",
+  "ok": null,
+  "detail": "Tir |  | Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. |  | Voir le résultat | Effacer | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tir | Prog"
+ },
+ {
+  "code": "C5b « Voir le résultat » dans l'onglet 2, puis fin de la série dans l'onglet 1 : une seule série gardée",
+  "ok": false,
+  "detail": "séries gardées=2 ([3, 5] impacts) : les 3 premiers impacts sont en double dans deux séries"
+ },
+ {
+  "code": "C5c arme indiquée dans l'onglet 1 : l'onglet 2 la prend après rechargement",
+  "ok": true,
+  "detail": "avant rechargement : « Réglage Indique ton arme pour avoir le réglage en clics. Indiquer mon arme » ; après : « Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Modifier mon arme »"
+ },
+ {
+  "code": "C5d série supprimée dans l'onglet 2 : absente de la liste de l'onglet 1",
+  "ok": true,
+  "detail": "1 série(s) listée(s)"
+ },
+ {
+  "code": "C5 aucune erreur de console avec deux onglets",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "code": "C6 carabine-10m : cible trouvée seule, 5 tirs comptés, positions justes (tolérance 1.0 mm)",
+  "ok": true,
+  "detail": "« compte » en 1400 ms ; rond noir 30.5 mm, échelle 0.2502 mm/px ; comptés 5/5 (hors cible 0) ; écart max à la vérité 0.27 mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "C6 carabine-10m : groupement et score affichés = recalcul",
+  "ok": true,
+  "detail": "groupement affiché 11.0 mm, vérité 10.73, détecté 10.69 ; score affiché « 34sur 50 », recalcul sur détecté 34, sur vérité 34 ; écart « 5,2 mm à droite et 2,3 mm en haut »"
+ },
+ {
+  "code": "C6 pistolet-10m : cible trouvée seule, 5 tirs comptés, positions justes (tolérance 1.0 mm)",
+  "ok": true,
+  "detail": "« compte » en 1300 ms ; rond noir 59.5 mm, échelle 0.3769 mm/px ; comptés 5/5 (hors cible 0) ; écart max à la vérité 0.38 mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "C6 pistolet-10m : groupement et score affichés = recalcul",
+  "ok": true,
+  "detail": "groupement affiché 16.0 mm, vérité 16.51, détecté 16.47 ; score affiché « 46sur 50 », recalcul sur détecté 46, sur vérité 46 ; écart « 6,4 mm à droite et 3,4 mm en haut »"
+ },
+ {
+  "code": "C6 c50 : cible trouvée seule, 5 tirs comptés, positions justes (tolérance 2.0 mm)",
+  "ok": true,
+  "detail": "« compte » en 1400 ms ; rond noir 200 mm, échelle 0.8001 mm/px ; comptés 5/5 (hors cible 0) ; écart max à la vérité 0.98 mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "C6 c50 : groupement et score affichés = recalcul",
+  "ok": true,
+  "detail": "groupement affiché 53.0 mm, vérité 52.95, détecté 52.78 ; score affiché « 43sur 50 », recalcul sur détecté 43, sur vérité 43 ; écart « 30 mm à droite et 27 mm en haut »"
+ },
+ {
+  "code": "C6 pistolet-vitesse-25m : cible trouvée seule, 5 tirs comptés, positions justes (tolérance 5.0 mm)",
+  "ok": true,
+  "detail": "« compte » en 1500 ms ; rond noir 500 mm, échelle 1.3019 mm/px ; comptés 5/5 (hors cible 0) ; écart max à la vérité 0.87 mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "C6 pistolet-vitesse-25m : groupement et score affichés = recalcul",
+  "ok": true,
+  "detail": "groupement affiché 138.0 mm, vérité 138.42, détecté 137.90 ; score affiché « 39sur 50 », recalcul sur détecté 39, sur vérité 39 ; écart « 73 mm à droite et 81 mm en haut »"
+ },
+ {
+  "code": "C6 carabine-50m : cible trouvée seule, 5 tirs comptés, positions justes (tolérance 1.1 mm)",
+  "ok": true,
+  "detail": "« compte » en 1300 ms ; rond noir 112.4 mm, échelle 0.3740 mm/px ; comptés 5/5 (hors cible 0) ; écart max à la vérité 0.45 mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "C6 carabine-50m : groupement et score affichés = recalcul",
+  "ok": true,
+  "detail": "groupement affiché 29.0 mm, vérité 29.76, détecté 29.14 ; score affiché « 35sur 50 », recalcul sur détecté 35, sur vérité 35 ; écart « 17 mm à droite et 15 mm en haut »"
+ },
+ {
+  "code": "C6 carabine-300m : cible trouvée seule, 5 tirs comptés, positions justes (tolérance 6.0 mm)",
+  "ok": true,
+  "detail": "« compte » en 1300 ms ; rond noir 600 mm, échelle 1.5627 mm/px ; comptés 5/5 (hors cible 0) ; écart max à la vérité 0.98 mm ; consigne=« Tire quand tu veux. Zoome si tu peux : les impacts sont petits à l'image. »"
+ },
+ {
+  "code": "C6 carabine-300m : groupement et score affichés = recalcul",
+  "ok": true,
+  "detail": "groupement affiché 165.0 mm, vérité 166.10, détecté 165.20 ; score affiché « 39sur 50 », recalcul sur détecté 39, sur vérité 39 ; écart « 88 mm à droite et 97 mm en haut »"
+ },
+ {
+  "code": "C6 aucune erreur de console sur les six cibles",
+  "ok": true,
+  "detail": "[]"
+ }
+]

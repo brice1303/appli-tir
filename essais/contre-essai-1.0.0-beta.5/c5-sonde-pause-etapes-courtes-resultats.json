@@ -1,0 +1,23 @@
+[
+ {
+  "lot": "sonde-pause",
+  "code": "C3-D5 étapes de 1 s : « Pause » touché 16 fois à des instants quelconques de l'étape, aucun bouton ne venant de changer : les 16 sont pris",
+  "resultat": "échec",
+  "detail": "pris : 15 sur 16 ; instants dans l'étape (ms) : [11, 568, 997, 145, 665, 361, 227, 1, 520, 997, 761, 496, 351, 12, 402, 393] ; voile posé au moment du toucher : 0 fois",
+  "preuve": ""
+ },
+ {
+  "lot": "sonde-pause",
+  "code": "étapes de 1 s : « Pause » touché 100 à 330 ms après ma propre reprise (les boutons viennent de changer) : combien sont pris ?",
+  "resultat": "constat",
+  "detail": "pris : 3 sur 8 ; délais après la reprise (ms) : [142, 276, 409, 313, 445, 282, 415, 115]",
+  "preuve": ""
+ },
+ {
+  "lot": "sonde-pause",
+  "code": "sonde : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

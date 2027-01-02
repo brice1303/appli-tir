@@ -1,0 +1,191 @@
+[
+ {
+  "fichier": "css/appli.css",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 10863,
+  "cache_control": "max-age=600",
+  "sha256": "ccdc1fb92a404c49"
+ },
+ {
+  "fichier": "css/jetons.css",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 1693,
+  "cache_control": "max-age=600",
+  "sha256": "80a1a7014582ca74"
+ },
+ {
+  "fichier": "donnees/cibles.json",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 10696,
+  "cache_control": "max-age=600",
+  "sha256": "3f07259922419c36"
+ },
+ {
+  "fichier": "icones/icone-180.png",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 19019,
+  "cache_control": "max-age=600",
+  "sha256": "7a7869d53f02fb5d"
+ },
+ {
+  "fichier": "icones/icone-192.png",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 21127,
+  "cache_control": "max-age=600",
+  "sha256": "e30881e2476e9c31"
+ },
+ {
+  "fichier": "icones/icone-512.png",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 65219,
+  "cache_control": "max-age=600",
+  "sha256": "b202033b597c74f6"
+ },
+ {
+  "fichier": "icones/icone.svg",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 565,
+  "cache_control": "max-age=600",
+  "sha256": "e36d12ea69c4d1df"
+ },
+ {
+  "fichier": "index.html",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 1452,
+  "cache_control": "max-age=600",
+  "sha256": "de38786d3d921bb1"
+ },
+ {
+  "fichier": "js/app.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 40560,
+  "cache_control": "max-age=600",
+  "sha256": "90e35e11eaffce0f"
+ },
+ {
+  "fichier": "js/base.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 9082,
+  "cache_control": "max-age=600",
+  "sha256": "2cd4882796935cc9"
+ },
+ {
+  "fichier": "js/camera.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 4351,
+  "cache_control": "max-age=600",
+  "sha256": "f288eb4101881cac"
+ },
+ {
+  "fichier": "js/dessin-cible.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 3875,
+  "cache_control": "max-age=600",
+  "sha256": "096ed375dbdb106f"
+ },
+ {
+  "fichier": "js/icones.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 1882,
+  "cache_control": "max-age=600",
+  "sha256": "5428f6bcae6f04e5"
+ },
+ {
+  "fichier": "js/vision/bilan.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 2194,
+  "cache_control": "max-age=600",
+  "sha256": "c78aa84b9344e247"
+ },
+ {
+  "fichier": "js/vision/cibleur.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 12717,
+  "cache_control": "max-age=600",
+  "sha256": "c10fc234d99f9eff"
+ },
+ {
+  "fichier": "js/vision/detecteur.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 24167,
+  "cache_control": "max-age=600",
+  "sha256": "a9637367f630ae00"
+ },
+ {
+  "fichier": "js/vision/mesures.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 10669,
+  "cache_control": "max-age=600",
+  "sha256": "035c07c612e50046"
+ },
+ {
+  "fichier": "js/vision/scene.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 1593,
+  "cache_control": "max-age=600",
+  "sha256": "643f2b9cdfe25f17"
+ },
+ {
+  "fichier": "js/vision/score.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 1376,
+  "cache_control": "max-age=600",
+  "sha256": "003300da63b39947"
+ },
+ {
+  "fichier": "js/vision/seance.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 8780,
+  "cache_control": "max-age=600",
+  "sha256": "e5a4fbedfd747c5c"
+ },
+ {
+  "fichier": "js/vision/simulateur.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 9659,
+  "cache_control": "max-age=600",
+  "sha256": "eed4c12d13d3051e"
+ },
+ {
+  "fichier": "manifest.webmanifest",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 693,
+  "cache_control": "max-age=600",
+  "sha256": "4630a0a4f5bbe412"
+ },
+ {
+  "fichier": "sw.js",
+  "statut": 200,
+  "identique_au_local": true,
+  "octets": 2411,
+  "cache_control": "max-age=600",
+  "sha256": "d4f164daecb9db49"
+ },
+ {
+  "fichier": "./",
+  "statut": 200,
+  "octets": 1452
+ }
+]

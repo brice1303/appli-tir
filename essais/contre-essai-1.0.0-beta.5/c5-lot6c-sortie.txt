@@ -1,0 +1,10 @@
+OK      reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 250 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé | toucher 248 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False
+OK      reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 280 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé | toucher 291 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False
+OK      reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 310 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé | toucher 315 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False
+OK      reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 250 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé | toucher 254 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False
+OK      reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 280 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé | toucher 283 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False
+OK      reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 310 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé | toucher 304 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False
+INFO    constat 320 × 568 : toucher à l'ancienne place de « Pause », passé le tiers de seconde après l'affichage du « stop » : que touche-t-on ? | toucher 416 ms après l'affichage ; gongs cochés : [2], validé False, arrêt armé False
+
+6 réussis, 0 échecs, 0 non faits, 1 constats / 7
+fini 0

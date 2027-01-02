@@ -1,0 +1,214 @@
+{
+ "source": "Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026",
+ "pages_lues": "10, 14, 18, 19, 45, 50, 57, 62",
+ "lu_le": "2026-12-27",
+ "commandements": [
+  "chargez",
+  "attention",
+  "tirez",
+  "stop",
+  "déchargez"
+ ],
+ "non_releve": [
+  "remise en place des gongs entre deux séries",
+  "gong tombé par ricochet, ou deux gongs tombés par un seul coup"
+ ],
+ "epreuves": [
+  {
+   "id": "830",
+   "nom": "Pistolet et revolver, armes récentes",
+   "distance": "25 m",
+   "pages": [
+    10,
+    57
+   ],
+   "preparation_s": 300,
+   "cartouches_par_chargeur": 5,
+   "phases": [
+    {
+     "nom": "essais",
+     "cible": "c50",
+     "series": 1,
+     "coups_par_serie": 5,
+     "duree_s": 180,
+     "compte": false,
+     "tenue": "1 ou 2 mains",
+     "chargement_s": 60,
+     "attention_s": null,
+     "depart": null,
+     "note": null
+    },
+    {
+     "nom": "précision",
+     "cible": "c50",
+     "series": 1,
+     "coups_par_serie": 10,
+     "duree_s": 420,
+     "compte": true,
+     "tenue": "1 main, bras franc",
+     "chargement_s": 60,
+     "attention_s": null,
+     "depart": null,
+     "note": "une série de 10 coups en 7 minutes : 2 fois 5 coups sur une même C50"
+    },
+    {
+     "nom": "vitesse 20 s",
+     "cible": "gongs-tar",
+     "series": 2,
+     "coups_par_serie": 5,
+     "duree_s": 20,
+     "compte": true,
+     "tenue": "1 ou 2 mains",
+     "chargement_s": 60,
+     "attention_s": 7,
+     "depart": "position « prêt » : bras abaissés à 45° de la verticale, prise dans les 7 secondes après « attention »",
+     "note": null
+    },
+    {
+     "nom": "vitesse 10 s",
+     "cible": "gongs-tar",
+     "series": 2,
+     "coups_par_serie": 5,
+     "duree_s": 10,
+     "compte": true,
+     "tenue": "1 ou 2 mains",
+     "chargement_s": 60,
+     "attention_s": 7,
+     "depart": "position « prêt » : bras abaissés à 45° de la verticale, prise dans les 7 secondes après « attention »",
+     "note": null
+    }
+   ],
+   "coups_reglement": 35,
+   "score_max_reglement": 200,
+   "points_par_gong": 5
+  },
+  {
+   "id": "832",
+   "nom": "Pistolet et revolver, armes authentiques",
+   "distance": "25 m",
+   "pages": [
+    14,
+    57
+   ],
+   "preparation_s": 300,
+   "cartouches_par_chargeur": 5,
+   "phases": [
+    {
+     "nom": "essais",
+     "cible": "c50",
+     "series": 1,
+     "coups_par_serie": 5,
+     "duree_s": 180,
+     "compte": false,
+     "tenue": "1 ou 2 mains",
+     "chargement_s": 60,
+     "attention_s": null,
+     "depart": null,
+     "note": null
+    },
+    {
+     "nom": "précision",
+     "cible": "c50",
+     "series": 1,
+     "coups_par_serie": 10,
+     "duree_s": 420,
+     "compte": true,
+     "tenue": "1 main, bras franc",
+     "chargement_s": 60,
+     "attention_s": null,
+     "depart": null,
+     "note": "une série de 10 coups en 7 minutes : 2 fois 5 coups sur une même C50"
+    },
+    {
+     "nom": "vitesse 20 s",
+     "cible": "gongs-tar",
+     "series": 2,
+     "coups_par_serie": 5,
+     "duree_s": 20,
+     "compte": true,
+     "tenue": "1 ou 2 mains",
+     "chargement_s": 60,
+     "attention_s": 7,
+     "depart": "position « prêt » : bras abaissés à 45° de la verticale, prise dans les 7 secondes après « attention »",
+     "note": null
+    },
+    {
+     "nom": "vitesse 10 s",
+     "cible": "gongs-tar",
+     "series": 2,
+     "coups_par_serie": 5,
+     "duree_s": 10,
+     "compte": true,
+     "tenue": "1 ou 2 mains",
+     "chargement_s": 60,
+     "attention_s": 7,
+     "depart": "position « prêt » : bras abaissés à 45° de la verticale, prise dans les 7 secondes après « attention »",
+     "note": null
+    }
+   ],
+   "coups_reglement": 35,
+   "score_max_reglement": 200,
+   "points_par_gong": 5
+  },
+  {
+   "id": "821",
+   "nom": "Carabine semi-automatique 22 LR",
+   "distance": "25 m et 50 m",
+   "pages": [
+    18,
+    62
+   ],
+   "preparation_s": 300,
+   "cartouches_par_chargeur": 10,
+   "coups_reglement": 50,
+   "score_max_reglement": 400,
+   "points_par_gong": 10,
+   "phases": [
+    {
+     "nom": "essais",
+     "cible": "biathlon-tar",
+     "series": 1,
+     "coups_par_serie": 10,
+     "duree_s": 30,
+     "compte": false,
+     "tenue": "debout, bretelle interdite",
+     "chargement_s": 60,
+     "attention_s": 7,
+     "depart": "debout, position d'attente : fusil tenu horizontalement à hauteur de hanche",
+     "note": null
+    },
+    {
+     "nom": "précision 30 s",
+     "cible": "biathlon-tar",
+     "series": 2,
+     "coups_par_serie": 10,
+     "duree_s": 30,
+     "compte": true,
+     "tenue": "debout, bretelle interdite",
+     "chargement_s": 60,
+     "attention_s": 7,
+     "depart": "debout, position d'attente : fusil tenu horizontalement à hauteur de hanche",
+     "note": null
+    },
+    {
+     "nom": "vitesse 20 s",
+     "cible": "biathlon-tar",
+     "series": 2,
+     "coups_par_serie": 10,
+     "duree_s": 20,
+     "compte": true,
+     "tenue": "debout, bretelle interdite",
+     "chargement_s": 60,
+     "attention_s": 7,
+     "depart": "debout, position d'attente : fusil tenu horizontalement à hauteur de hanche",
+     "note": null
+    }
+   ],
+   "regles_anciennes": {
+    "texte": "Le tireur tire les cibles dans l'ordre qu'il veut et peut tirer plusieurs coups de suite sur la même cible ; la série d'essai se tire à la distance choisie par le tireur.",
+    "source": "FFTir, règlement de l'épreuve au championnat de France 2017 : https://www.fftir.org/images/documents/reg_car_22_semi_auto_2017.pdf",
+    "statut": "non repris dans les pages 18, 19 et 62 du règlement 2025-2026"
+   }
+  }
+ ]
+}

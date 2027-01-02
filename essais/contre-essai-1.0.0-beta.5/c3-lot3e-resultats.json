@@ -1,0 +1,37 @@
+[
+ {
+  "lot": "3e",
+  "code": "tir simulé, 4 impacts, « Annuler » touché deux fois (collé, 150 ms, 300 ms) : un seul impact retiré",
+  "resultat": "échec",
+  "detail": "impacts restants : collé 2, 150 ms 2, 300 ms 2, 600 ms (voulu) 2 ; bêta 4 : [2, 2, 2, 2]",
+  "preuve": ""
+ },
+ {
+  "lot": "3e",
+  "code": "accueil, « Changer de cible » touché deux fois (collé, 150 ms, 300 ms) : la liste des cibles s'ouvre, la cible ne change pas",
+  "resultat": "échec",
+  "detail": "bêta 5 : [('#/tir', 'pistolet-vitesse-25m'), ('#/tir', 'pistolet-vitesse-25m'), ('#/tir', 'pistolet-vitesse-25m')] ; bêta 4 : [('#/tir', 'c50'), ('#/tir', 'c50'), ('#/tir', 'c50')]",
+  "preuve": ""
+ },
+ {
+  "lot": "3e",
+  "code": "premier écran, une cible touchée deux fois à 150 ms : on arrive sur l'accueil du tir, rien ne se lance",
+  "resultat": "échec",
+  "detail": "bêta 5 : {'carabine-10m': '#/tir', 'pistolet-10m': '#/tir', 'c50': '#/tir', 'pistolet-vitesse-25m': '#/direct', 'carabine-50m': '#/photo', 'carabine-300m': '#/essai'} ; bêta 4 : {'carabine-10m': '#/tir', 'pistolet-10m': '#/tir', 'c50': '#/tir', 'pistolet-vitesse-25m': '#/direct', 'carabine-50m': '#/photo', 'carabine-300m': '#/essai'}",
+  "preuve": ""
+ },
+ {
+  "lot": "3e",
+  "code": "photo, endroit libre touché deux fois (collé, 150 ms) : un seul impact ajouté",
+  "resultat": "échec",
+  "detail": "bêta 5 (impacts ajoutés, positions en mm, ronds à l'écran, message) : collé (2, [(91.9, -91.8), (91.9, -61.0)], 14, None) ; 150 ms (2, [(91.9, -91.8), (91.9, -61.0)], 14, None) ; 400 ms (2, [(91.9, -91.8), (91.9, -61.0)], 14, None) ; bêta 4 : [(2, [(91.9, -91.8), (91.9, -61.0)]), (2, [(91.9, -91.8), (91.9, -61.0)]), (2, [(91.9, -91.8), (91.9, -61.0)])]",
+  "preuve": ""
+ },
+ {
+  "lot": "3e",
+  "code": "« Essayer sans caméra » touché deux fois : l'essai est prêt 4 s plus tard, sans tir parti tout seul",
+  "resultat": "réussi",
+  "detail": "un toucher : ('#/essai', 'compte', 0) ; deux collés : ('#/essai', 'compte', 0) ; deux à 150 ms : ('#/essai', 'compte', 0)",
+  "preuve": ""
+ }
+]

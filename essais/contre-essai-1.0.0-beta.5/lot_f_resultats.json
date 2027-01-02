@@ -1,0 +1,317 @@
+[
+ {
+  "lot": "F",
+  "code": "320 × 568 : liste du minuteur sans débordement en largeur",
+  "resultat": "réussi",
+  "detail": "page 320 px ; []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : feuille de l'épreuve, largeur tenue, dernier bouton atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : plein écran « PRÉPARATION 5:00 », rien ne dépasse en largeur, « Arrêter » atteignable",
+  "resultat": "réussi",
+  "detail": "page 320 × 578 (fenêtre 320 × 568) ; hors écran : [] ; coupés : [] ; dernier bouton : {'bas': 554, 'fenetre': 568, 'touche': True} ; défilement : visible/visible/visible 578/578 static",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : plein écran « ATTENTION », largeur tenue, boutons atteignables",
+  "resultat": "réussi",
+  "detail": "hors écran : [] ; {'bas': 493, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : saisie des 10 gongs du 821, tous dans l'écran, assez grands (44 px), « Valider » et « Arrêter » atteignables",
+  "resultat": "échec",
+  "detail": "gongs hors écran : 0 ; plus petit côté : 40 px ; page 320 × 568 ; {'bas': 523, 'fenetre': 568, 'touche': True} ; petits : ['1 40×56', '2 40×56', '3 40×56', '4 40×56']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : plein écran « TIREZ », mot et temps entiers",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : résultat du match, largeur tenue, « Ne pas garder » atteignable",
+  "resultat": "échec",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': False}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : feuille « Sons », largeur tenue, « Fermer » atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : feuille « Nouveau programme », largeur tenue, « Annuler » atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568 : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : liste du minuteur sans débordement en largeur",
+  "resultat": "réussi",
+  "detail": "page 320 px ; []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : feuille de l'épreuve, largeur tenue, dernier bouton atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : plein écran « PRÉPARATION 5:00 », rien ne dépasse en largeur, « Arrêter » atteignable",
+  "resultat": "échec",
+  "detail": "page 440 × 1147 (fenêtre 320 × 568) ; hors écran : [] ; coupés : [] ; dernier bouton : {'bas': 781, 'fenetre': 781, 'touche': True} ; défilement : visible/visible/visible 1147/1147 static",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : plein écran « ATTENTION », largeur tenue, boutons atteignables",
+  "resultat": "réussi",
+  "detail": "hors écran : [] ; {'bas': 568, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : saisie des 10 gongs du 821, tous dans l'écran, assez grands (44 px), « Valider » et « Arrêter » atteignables",
+  "resultat": "échec",
+  "detail": "gongs hors écran : 0 ; plus petit côté : 30 px ; page 320 × 944 ; {'bas': 568, 'fenetre': 568, 'touche': True} ; petits : ['1 30×58', '2 30×58', '3 30×58', '4 30×58']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : plein écran « TIREZ », mot et temps entiers",
+  "resultat": "échec",
+  "detail": "[] []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : résultat du match, largeur tenue, « Ne pas garder » atteignable",
+  "resultat": "échec",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': False}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : feuille « Sons », largeur tenue, « Fermer » atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : feuille « Nouveau programme », largeur tenue, « Annuler » atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 568, 'fenetre': 568, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "320 × 568, texte à 200 % : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : liste du minuteur sans débordement en largeur",
+  "resultat": "réussi",
+  "detail": "page 390 px ; []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : feuille de l'épreuve, largeur tenue, dernier bouton atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 844, 'fenetre': 844, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : plein écran « PRÉPARATION 5:00 », rien ne dépasse en largeur, « Arrêter » atteignable",
+  "resultat": "échec",
+  "detail": "page 441 × 1051 (fenêtre 390 × 844) ; hors écran : [] ; coupés : [] ; dernier bouton : {'bas': 953, 'fenetre': 953, 'touche': True} ; défilement : visible/visible/visible 1051/1051 static",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : plein écran « ATTENTION », largeur tenue, boutons atteignables",
+  "resultat": "réussi",
+  "detail": "hors écran : [] ; {'bas': 816, 'fenetre': 844, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : saisie des 10 gongs du 821, tous dans l'écran, assez grands (44 px), « Valider » et « Arrêter » atteignables",
+  "resultat": "réussi",
+  "detail": "gongs hors écran : 0 ; plus petit côté : 44 px ; page 390 × 892 ; {'bas': 844, 'fenetre': 844, 'touche': True} ; petits : []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : plein écran « TIREZ », mot et temps entiers",
+  "resultat": "échec",
+  "detail": "[] []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : résultat du match, largeur tenue, « Ne pas garder » atteignable",
+  "resultat": "échec",
+  "detail": "[] ; {'bas': 844, 'fenetre': 844, 'touche': False}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : feuille « Sons », largeur tenue, « Fermer » atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 844, 'fenetre': 844, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : feuille « Nouveau programme », largeur tenue, « Annuler » atteignable",
+  "resultat": "réussi",
+  "detail": "[] ; {'bas': 844, 'fenetre': 844, 'touche': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "390 × 844, texte à 200 % : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "clavier : Entrée ouvre la feuille de l'épreuve, le focus y entre et y reste (4 tabulations)",
+  "resultat": "réussi",
+  "detail": "Démarrer l'épreuve → ['Copier en programme libre', 'Fermer', \"Démarrer l'épreuve\", 'Copier en programme libre']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "clavier : Échap ferme la feuille et rend le focus au bouton d'origine",
+  "resultat": "réussi",
+  "detail": "821",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "clavier : en plein écran le focus est sur le mot, puis Tab atteint Pause, Passer, Arrêter",
+  "resultat": "réussi",
+  "detail": "min-mot → ['btn-min-pause', 'btn-min-passer', 'btn-min-arreter', 'BODY']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "clavier : gongs cochés avec Espace et Entrée, validés avec Entrée",
+  "resultat": "réussi",
+  "detail": "['true', 'true', 'false', 'false', 'false', 'false', 'false', 'false', 'false', 'false']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "clavier : où va le focus après chaque geste (passer, passer, fin de tir, série suivante, passer, valider) ?",
+  "resultat": "échec",
+  "detail": "['PERDU (body)', 'PERDU (body)', 'PERDU (body)', 'PERDU (body)', 'PERDU (body)', 'PERDU (body)'] ; focus perdu après : ['btn-min-passer', 'btn-min-passer', 'btn-min-suite', 'btn-min-passer', 'btn-gongs-valider']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "lecteur d'écran : plein écran = un « main », un titre, une annonce vivante (« STOP. Tir interdit. »), aucun bouton sans nom, page en français",
+  "resultat": "réussi",
+  "detail": "{'main': 'MAIN', 'h1': 1, 'annonce': ['status', 'assertive', 'STOP. Tir interdit.'], 'temps_cache': 'true', 'titre': 'Épreuve 821 · Mouche', 'sans_nom': 0, 'lang': 'fr'}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "lecteur d'écran : le temps restant est caché (aria-hidden) et jamais annoncé ; l'annonce ne dit ni la série ni la durée",
+  "resultat": "constat",
+  "detail": "temps aria-hidden = true ; annonce : « STOP. Tir interdit. »",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "lecteur d'écran : les gongs forment un groupe nommé, chaque gong dit son rang, sa distance et son état",
+  "resultat": "réussi",
+  "detail": "{'role': 'group', 'nom': 'Précision 30 s, série 1 sur 2 : touche les gongs tombés.', 'boutons': ['Gong 1 à 50 m true', 'Gong 2 à 50 m true']}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "lecteur d'écran : sur le résultat le focus va au titre, chaque champ a son étiquette",
+  "resultat": "réussi",
+  "detail": "H1 Résultat du match []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "barre d'onglets : quatre onglets, « Minuteur » marqué comme l'onglet courant",
+  "resultat": "réussi",
+  "detail": "['Tir:-', 'Progression:-', 'Matériel:-', 'Minuteur:page']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "feuille « Sons » : dialogue nommé, chaque liste a son étiquette, chaque « Écouter » dit de quel commandement",
+  "resultat": "réussi",
+  "detail": "{'role': 'dialog', 'modal': 'true', 'nom': 'Sons', 'selects': [True, True, True, True], 'ecouter': ['Écouter le son de « Chargez »', 'Écouter le son de « Attention »', 'Écouter le son de « Tirez »', 'Écouter le son de « Stop »'], 'fichier': [-1, 'true']}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "clavier et lecteur d'écran : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "contrastes du texte sur fond rouge, vert et sombre (4,5 pour le texte courant, 3 pour le grand texte)",
+  "resultat": "réussi",
+  "detail": "rouge, préparation : plus faible 6.65 ; vert, tirez : plus faible 5.43 ; sombre, pause : plus faible 7.41 ; rouge, gongs : plus faible 6.65 ; rouge, arrêt à confirmer : plus faible 6.65",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "gong non coché : bord et chiffre lisibles sur le rouge (3 au moins pour le bord)",
+  "resultat": "réussi",
+  "detail": "bord rgb(255, 255, 255) épaisseur 2px, contraste 6.65",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "repère de focus visible sur fond rouge",
+  "resultat": "échec",
+  "detail": "['none', '3px', 'rgb(255, 255, 255)']",
+  "preuve": ""
+ }
+]

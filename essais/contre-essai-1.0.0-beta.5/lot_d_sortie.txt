@@ -1,0 +1,27 @@
+OK      sons par défaut des quatre commandements, sept choix fournis | {'chargez': 'bip-grave', 'attention': 'bip-court', 'tirez': 'bip-long', 'stop': 'double-bip'} ; ['Aucun son', 'Bip court', 'Bip long', 'Bip grave', 'Bip grave long', 'Deux bips', 'Trois bips']
+OK      « Écouter » : chaque bip fourni lance le bon nombre d'oscillateurs, audio actif ; « Aucun son » n'en lance pas | {'bip-court': [(880, 'running')], 'bip-long': [(880, 'running')], 'bip-grave': [(392, 'running')], 'bip-grave-long': [(330, 'running')], 'double-bip': [(880, 'running'), (880, 'running')], 'triple-bip': [(988, 'running'), (988, 'running'), (988, 'running')], 'aucun': []}
+OK      choix d'un son pour « Tirez » gardé tout de suite | {'chargez': 'bip-grave', 'attention': 'bip-court', 'tirez': 'triple-bip', 'stop': 'double-bip'}
+OK      import d'un WAV d'une seconde : listé avec nom et durée, gardé dans « reglages » | [{'id': 'b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'nom': 'sifflet', 'duree_s': 1}] ; sifflet 1 s Supprimer
+OK      import d'un son de 10 s : accepté, annoncé « joué 8 s » | sifflet 1 s Supprimer long dix secondes 10 s, joué 8 s Supprimer
+OK      son de 10 s écouté : lecture demandée pour 8 s au plus | [{'t': 4364, 'quoi': 'fichier', 'duree': 10, 'jouee': 8, 'etat': 'running'}]
+OK      fichier de 2 Mo + 2 octets refusé avec un message | Ce son est trop gros (plus de 2 Mo). Choisis un son court : seules les 8 premières secondes sont jouées.
+OK      fichier de 2 Mo juste accepté | None ; ['sifflet', 'long dix secondes', 'juste 2 Mo']
+OK      fichier texte refusé avec un message | Ce fichier n'est pas un son. Choisis un fichier audio, par exemple un MP3, un M4A ou un WAV.
+OK      faux MP3 (du texte) refusé avec un message | Ce fichier ne se lit pas sur ce téléphone. Essaie un MP3, un M4A ou un WAV.
+OK      fichier audio vide refusé avec un message | Ce fichier ne se lit pas sur ce téléphone. Essaie un MP3, un M4A ou un WAV.
+OK      noms de fichier : balises affichées comme du texte, émoji gardé, 90 lettres coupées à 40, doublon renommé | ['sifflet', 'long dix secondes', 'juste 2 Mo', '<img src=x onerror=window.__xss=1> "a" \'', '🎯 départ été', 'nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn', 'sifflet (2)']
+OK      feuille « Sons » avec un nom de 40 lettres sans espace : largeur de l'écran tenue | {'page': 390, 'fenetre': 390, 'feuille': '390/390'}
+OK      douze sons importés | 12 ; None
+OK      treizième import refusé avec un message | Tu as déjà 12 sons importés. Supprimes-en un pour en ajouter un autre.
+OK      douze fichiers gardés, pas un de plus | 12 fichiers, 2337636 octets
+OK      deux imports coup sur coup : la liste et les fichiers gardés concordent | 12 sons listés (['rapide a', 'rapide b']), 12 fichiers gardés
+OK      programme libre avec un son importé, après rechargement de la page : le fichier est joué à la première étape | Tir : 3 s, tir permis, sifflet Repos : 3 s, tir interdit, deux bips ; journal : {'son': 'son:b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'ok': True, 'pourquoi': '', 't': 17782}
+OK      son supprimé dans un autre onglet pendant qu'il sert : le programme en cours ne plante pas | lectures du fichier : 2 ; journal : {'son': 'son:b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'ok': True, 'pourquoi': '', 't': 23783}
+OK      programme dont le son a été supprimé : « son supprimé » sur la fiche, bip court à la place | Tir : 3 s, tir permis, son supprimé Repos : 3 s, tir interdit, deux bips ; journal : {'son': 'son:b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'ok': False, 'pourquoi': 'son introuvable, bip court à la place', 't': 31731}
+OK      modifier ce programme : le choix affiche « Son supprimé », le programme se réenregistre | Son supprimé
+OK      épreuve avec « Tirez » = trois bips et « Stop » = son importé de 10 s : les deux sont joués | [{'t': 69926, 'quoi': 'fichier', 'duree': 10, 'jouee': 8, 'etat': 'running'}] ; [988, 988, 988]
+OK      son supprimé alors qu'un commandement s'en sert : le commandement reprend son bip d'origine | {'chargez': 'bip-grave', 'attention': 'bip-court', 'tirez': 'triple-bip', 'stop': 'double-bip'}
+INFO    supprimer un son importé : un seul toucher, sans confirmation | les autres suppressions de l'appli (match, programme, arme) demandent deux touchers
+OK      console du lot | []
+
+24 réussis, 0 échecs, 0 non faits, 1 constats / 25

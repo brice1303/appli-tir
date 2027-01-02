@@ -1,0 +1,6 @@
+carabine-300m : 52 graines sur 200 ont un des 10 premiers tirs à moins de 0.45 px d'un trait
+graine 36 (tir 2 à 0.11 px, tir 5 à 0.09 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 4 passage(s) à défaut en tout
+graine 40 (tir 2 à 0.02 px, tir 4 à 0.14 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 2 passage(s) à défaut en tout
+graine 65 (tir 7 à 0.31 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 2 passage(s) à défaut en tout
+Terminated
+Recherche arrêtée par le testeur (processus 27884) à 07:40:33, avant la fin : résultats partiels ci-dessus, pas de fichier JSON.

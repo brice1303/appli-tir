@@ -1,0 +1,660 @@
+{
+ "nom": "P3-A5-regression",
+ "date": "2026-12-30T12:51:19+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 135.2,
+ "faits": 72,
+ "reussis": 72,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "G101",
+   "quoi": "Première ouverture : l'appli demande la cible, 6 cibles proposées, pas d'onglet « retour »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Ta cible », 6 cibles",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G102",
+   "quoi": "Cible choisie : accueil avec son nom et la version 1.0 bêta 6",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Pistolet précision 25 m et 50 m (C50) ; Mouche · version 1.0 bêta 6",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G103",
+   "quoi": "Rechargement : la cible est gardée, pas de nouvelle question",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "c50",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G104",
+   "quoi": "Changer de cible : cible en cours cochée, « Retour » ne change rien, changement pris",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "cochée : true ; puis carabine-50m ; puis c50",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G105",
+   "quoi": "« Essayer sans caméra » : cible trouvée seule, comptage prêt",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "prêt en 2.0 s ; consigne « Tire quand tu veux. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G106",
+   "quoi": "Écran de tir : cohérent, ne déborde pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tire quand tu veux. », adresse #/essai",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G107",
+   "quoi": "5 tirs simulés : 5 impacts, chacun à moins de 2 mm de sa place",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "5 impacts, écart maximal 0.94 mm",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G108",
+   "quoi": "« Annuler » : 4 impacts ; un tir de plus : 5, numérotés 1 à 5",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "4, puis [1, 2, 3, 4, 5]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G109",
+   "quoi": "« Terminer » : résultat, 5 impacts, groupement égal au recalcul du testeur à 1 mm près, bandeau « tir simulé »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "impacts 5 ; groupement affiché 67mm ; recalculé 66.6 mm ; score 44sur 50",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G110",
+   "quoi": "Écran du résultat : cohérent, ne déborde pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Résultat », adresse #/serie/a988ea46-cb0f-4285-815a-39ef2ce215eb",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G111",
+   "quoi": "Rechargement sur le résultat : mêmes valeurs",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "5 ; 67mm",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G112",
+   "quoi": "« Indiquer mon arme » : distance 0 refusée avec la consigne, 25 m acceptés, réglage en clics affiché",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "refus : « Indique une distance entre 1 et 1000 mètres. » ; réglage : Réglage /  / Dérive : 14 clics vers la gauche /  / Hausse : 11 clics vers le bas /  / Calculé pour : Mon arme · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). /  / Changer l'arme ou la distance de cett",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G113",
+   "quoi": "Retour arrière depuis le résultat : accueil, aucun tir relancé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G114",
+   "quoi": "Accueil : « Dernière série » et arme rappelée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Arme : Mon arme",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G115",
+   "quoi": "Quitter avec 2 impacts : trois choix ; « Continuer » garde la série ; « Quitter sans garder » ramène à l'accueil sans série interrompue",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "choix : ['Garder et voir le résultat', 'Quitter sans garder', 'Continuer la série'] ; série continuée : True ; série interrompue proposée : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G116",
+   "quoi": "« Terminer » sans impact : rien n'est gardé, l'appli le dit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Aucun impact compté : rien n'a été gardé.",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G117",
+   "quoi": "Page rechargée en plein tir : 3 impacts proposés, pas de nouveau tir possible (ni bouton ni adresse), « Garder » ouvre un résultat à 3 impacts",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "« Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  » ; boutons de tir absents : True ; adresse #/essai bloquée : True ; résultat : 3 impacts",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G118",
+   "quoi": "Série interrompue effacée : elle n'est pas dans Progression (2 séries gardées jusqu'ici)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "2 séries dans Progression",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G119",
+   "quoi": "Progression : cohérente, ne déborde pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G120",
+   "quoi": "Supprimer une série : « Garder la série » ne supprime rien, « Supprimer » l'efface ; le retour arrière ne rouvre pas la série supprimée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "gardée après refus : True ; séries restantes : 1 ; après retour : écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G121",
+   "quoi": "Aucune erreur dans la console, aucune requête hors de l'appli sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune erreur ; aucune requête dehors",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G201",
+   "quoi": "Lot de munitions : nom vide et stock illisible refusés avec la consigne, lot créé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "« Donne un nom à ce lot, par exemple la marque et le type. » ; « Indique un nombre entier de cartouches, de 0 à 100 000. » ; lot : Lot du testeur / .22 LR (5,6 mm) · 12 cartouches",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G202",
+   "quoi": "Arme créée (par défaut d'office), séance contrôlée ajoutée au carnet, résumé mis à jour",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "arme par défaut : True ; séance : True ; carnet : 1 séance contrôlée compte sur 3. /  / La prochaine comptera à partir du 28 février 2027. /  / Dernière pratique : 30 décembre 2026.",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G203",
+   "quoi": "Matériel : cohérent, ne déborde pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G204",
+   "quoi": "Rechargement sur Matériel : arme, lot et séance toujours là",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "arme True, lot True, séance True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G205",
+   "quoi": "Accueil : l'arme par défaut est rappelée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Arme : Pistolet du testeur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G206",
+   "quoi": "Photo : fichier illisible refusé avec la consigne ; photo de synthèse analysée ; 3 impacts ajoutés du doigt ; « Annuler » en retire un",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "refus : « Je n'arrive pas à lire ce fichier. Choisis une photo. » ; 1 impacts proposés (7 trous sur la photo de synthèse, 6 dans le noir) ; 4 après 3 touchers ; 3 après « Annuler »",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P3-G206.png",
+   "etapes": null
+  },
+  {
+   "id": "G207",
+   "quoi": "Écran de correction de la photo : cohérent, ne déborde pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts », adresse #/photo",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G208",
+   "quoi": "Photo validée : résultat « d'après une photo », coups annoncés gardés, cartouches sorties du lot (pas pour le tir simulé)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "tir simulé sans ligne de munitions : True ; coups annoncés : 5 ; « 5 cartouches sorties du lot « Lot du testeur ». Il en restait 7 après cette série. » ; date : « 30 déc., 12:49 · Pistolet précision 25 m et 50 m (C50) · d'après une photo »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G209",
+   "quoi": "Date du tir corrigée (20 décembre) ; Matériel : stock du lot baissé du nombre de coups, alerte de stock bas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "date : « 20 déc. 2026 · Pistolet précision 25 m et 50 m (C50) · d'après une photo » ; lot : Lot du testeur / .22 LR (5,6 mm) · 7 cartouches / Stock bas",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G210",
+   "quoi": "Progression : 2 séries, étiquettes « Photo » et « Tir simulé »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "30 déc., 12:49 / 2 impacts · groupement 31 mm · 18 points / Tir simulé || 20 déc. 2026 / 3 impacts · groupement 167 mm · 21 points / Photo",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G211",
+   "quoi": "« Changer d'arme » depuis l'accueil ; séance supprimée en deux touchers posés (le premier demande confirmation)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Arme : Carabine du testeur ; confirmation demandée : True ; séance restante : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G212",
+   "quoi": "Aucune erreur dans la console sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G301",
+   "quoi": "Minuteur : liste cohérente, ne déborde pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G302",
+   "quoi": "Épreuves 830, 832, 821 proposées ; la 830 démarre par la préparation (5 minutes), tir interdit, à sa propre adresse",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "épreuves ['830', '832', '821'] ; PRÉPARATION, reste 300 s ; adresse #/minuteur/cours ; source : Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 10 et 57. Lu le 27 décembre 202",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G303",
+   "quoi": "« Passer cette attente » deux fois : « tirez », écran d'une autre couleur que la préparation, tir permis, 3 minutes",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "TIREZ, tir permis : True, reste 180 s ; fond rgb(179, 32, 44) puis rgb(11, 122, 61)",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G304",
+   "quoi": "Pause : le temps ne descend plus (5 s passées), « Reprendre » repart",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "reste 179583 ms puis 179583 ms en pause",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G305",
+   "quoi": "Fin des essais : « stop », 5 coups comptés, attente du tireur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "STOP, 5 coups, attente suite",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G306",
+   "quoi": "Première série sur gongs : « attention » 7 s puis « tirez » 20 s ; 1 gong touché, « Valider : 1 gong, 5 points »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "tirez : 19.7 s ; bouton « Valider : 1 gong, 5 points » ; « Gongs notés : 1 gong sur 5, 5 points. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G307",
+   "quoi": "Épreuve déroulée en entier : 35 coups (5 + 10 + 4 × 5), 4 séries sur gongs ; résultat : 10 gongs, 50 points sur 200",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "35 coups ; « 50 sur 200 » ; « Gongs : 10 tombés sur 20, soit 50 points. Précision : à saisir, sur 100. »",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P3-G307.png",
+   "etapes": null
+  },
+  {
+   "id": "G308",
+   "quoi": "Résultat du match : ne déborde pas, adresse du plein écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Résultat du match », adresse #/minuteur/cours",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G309",
+   "quoi": "« Garder ce match » avec 87 points de précision : 137 sur 200, match dans « Mes matchs »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "annonce : « Match gardé : 137 sur 200. » ; matchs : ['830 · 137 sur 200 / 30 décembre 2026']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G310",
+   "quoi": "Rechargement : le match est toujours là, aucun match « pas fini »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "['830 · 137 sur 200 / 30 décembre 2026']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G311",
+   "quoi": "Programme libre : nom vide refusé ; 2 tours de « Tir » 3 s et « Repos » 2 s se déroulent seuls jusqu'à « terminé »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "refus : « Donne un nom à ce programme. » ; étapes vues : ['TIR', 'REPOS', 'TIR', 'REPOS', 'TERMINÉ']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G312",
+   "quoi": "« Arrêter » en deux touchers posés : le premier arme, le second arrête ; retour à la liste avec « Minuteur arrêté. »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "armé : True ; annonce : « Minuteur arrêté. » ; adresse #/minuteur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G313",
+   "quoi": "Retour arrière pendant un programme : liste du minuteur, plus rien ne tourne",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G314",
+   "quoi": "Sons : « Trois bips » choisi pour « tirez » et gardé après rechargement ; un fichier son importé est listé et gardé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "son de « tirez » après rechargement : triple-bip ; importé : « bip-testeur / 0,3 s / Supprimer » ; encore là : True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G315",
+   "quoi": "Pendant l'épreuve, un son a été demandé à chaque commandement : au moins 23 demandes pour 23 étapes (entendre le son se vérifie sur le téléphone)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "23 demandes ; refusées : 0 ([]) ; exemples : [('bip-court', True, ''), ('bip-grave', True, ''), ('bip-long', True, ''), ('double-bip', True, '')]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G316",
+   "quoi": "Aucune erreur dans la console sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4a-progression",
+   "quoi": "Onglet ou adresse #/progression : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4b-progression",
+   "quoi": "Rechargement sur #/progression : même écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4a-materiel",
+   "quoi": "Onglet ou adresse #/materiel : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4b-materiel",
+   "quoi": "Rechargement sur #/materiel : même écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4a-minuteur",
+   "quoi": "Onglet ou adresse #/minuteur : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4b-minuteur",
+   "quoi": "Rechargement sur #/minuteur : même écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4a-tir",
+   "quoi": "Onglet ou adresse #/tir : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4b-tir",
+   "quoi": "Rechargement sur #/tir : même écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4a-photo",
+   "quoi": "Onglet ou adresse #/photo : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Photo », adresse #/photo",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4b-photo",
+   "quoi": "Rechargement sur #/photo : même écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Photo », adresse #/photo",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4a-cible",
+   "quoi": "Onglet ou adresse #/cible : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Ta cible », adresse #/cible",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4b-cible",
+   "quoi": "Rechargement sur #/cible : même écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Ta cible », adresse #/cible",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4a-materiel",
+   "quoi": "Onglet ou adresse #/materiel : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4b-materiel",
+   "quoi": "Rechargement sur #/materiel : même écran",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4c-1",
+   "quoi": "Retour arrière n° 1 : écran #/cible",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Ta cible », adresse #/cible",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4c-2",
+   "quoi": "Retour arrière n° 2 : écran #/photo",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Photo », adresse #/photo",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4c-3",
+   "quoi": "Retour arrière n° 3 : écran #/tir",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4c-4",
+   "quoi": "Retour arrière n° 4 : écran #/minuteur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4c-5",
+   "quoi": "Retour arrière n° 5 : écran #/materiel",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4c-6",
+   "quoi": "Retour arrière n° 6 : écran #/progression",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4d",
+   "quoi": "Suivant après retour : écran cohérent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G4e",
+   "quoi": "Aucune erreur dans la console sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G501",
+   "quoi": "Sans réseau, après une première visite : l'appli se recharge, une série simulée va jusqu'au résultat, le minuteur s'ouvre (règlement gardé)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "caches : [['mouche-1.0.0-beta.6', 32]] ; version affichée hors ligne : « Mouche · version 1.0 bêta 6 » ; résultat : 2 impacts ; minuteur ouvert : True ; erreurs : aucune",
+   "preuve": null,
+   "etapes": "contexte neuf, service worker permis ; ouvrir l'appli ; attendre 4 s ; choisir la C50 ; couper le réseau du navigateur ; recharger ; tir simulé de 2 tirs ; onglet Minuteur"
+  }
+ ]
+}

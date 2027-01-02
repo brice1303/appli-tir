@@ -1,0 +1,48 @@
+{
+ "nom": "P2-A9-nouveaux-NEGD",
+ "date": "2026-12-30T10:31:14+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 37.2,
+ "faits": 4,
+ "reussis": 2,
+ "echecs": 2,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "E4a",
+   "quoi": "« Garder ce match » (écritures lentes, 4 s chacune), puis retour : pendant l'enregistrement, la liste ne propose pas de reprendre ce match",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "reprise proposée : False ; écran « Minuteur »",
+   "preuve": null,
+   "etapes": "un lot, une arme ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; écritures retardées de 4 s ; « Garder ce match » ; 0,3 s : retour"
+  },
+  {
+   "id": "E2a",
+   "quoi": "Épreuve 821 lancée pendant l'enregistrement du match 830 : quand il finit, le minuteur 821 tourne toujours, son match en cours est gardé, le 830 est gardé une fois, 5 cartouches sorties une fois",
+   "resultat": "échec",
+   "attendu": "minuteur 821 en préparation, match en cours = 821, un match 830 gardé, stock 195",
+   "obtenu": "adresse #/minuteur ; minuteur None (reste None s) ; match en cours {'id': '8cce34e8-1f02-4d1a-a46d-239d4843d8a9', 'epreuve': '821', 'coups': 0} ; matchs gardés [{'id': '25dfb132-ffbe-41d1-afa8-25e6d55d6ad2', 'epreuve': '830', 'coups': 5}] ; stock [{'nom': 'Lot M', 'stock': 195}] ; avertissement « un match n'est pas fini » à l'ouverture de la 821 : False ; erreurs aucune",
+   "preuve": null,
+   "etapes": "suite de E4a : épreuve 821, « Démarrer l'épreuve » ; attendre 14 s"
+  },
+  {
+   "id": "E3a",
+   "quoi": "Suite : page rechargée pendant la préparation du 821 : la liste le dit quitté avant le premier coup (rien à reprendre) ou le propose, mais ne propose pas le 830 déjà gardé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Un match 821 du 30 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise à la préparation. /  / Reprendre le match / Abandonn ; matchs gardés : ['830']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "E4b",
+   "quoi": "Page rechargée 1,5 s après « Garder ce match » (écritures lentes) : le match repris et gardé ne sort pas ses cartouches deux fois",
+   "resultat": "échec",
+   "attendu": "un match gardé, stock 195",
+   "obtenu": "au moment du rechargement : stock [{'nom': 'Lot M', 'stock': 195}], matchs gardés 0, match en cours {'id': 'e2580514-59b9-4057-a57b-3e2df3f5791a', 'epreuve': '830', 'coups': 5} ; reprise proposée après rechargement : True (« Reprendre le match ») ; à la fin : matchs gardés 1, stock [{'nom': 'Lot M', 'stock': 190}] (départ 200, 5 coups)",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; écritures retardées de 4 s ; « Garder ce match » ; 1,5 s : recharger la page ; « Reprendre le match » ; « Arrêter », « Confirmer l'arrêt » ; « Garder ce match »"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+[
+ {
+  "lot": "1b",
+  "code": "I1 (suite) épreuve 830, toucher double (collé) sur « Passer cette attente » pendant la préparation : on doit être au chargement (1 min)",
+  "resultat": "échec",
+  "detail": "étape 3 TIREZ, reste 179.5 s, tir permis : True, fond rgb(11, 122, 61), sons demandés : ['bip-court', 'bip-grave', 'bip-long'] ; boutons avant [['Pause', 479, 535], ['Passer cette attente', 543, 599], ['Arrêter', 607, 663]] ; après [['Pause', 511, 567], ['Arrêter', 575, 631]]",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "I1 (suite) épreuve 830, toucher double (à 150 ms) sur « Passer cette attente » pendant la préparation : on doit être au chargement (1 min)",
+  "resultat": "échec",
+  "detail": "étape 3 TIREZ, reste 179.5 s, tir permis : True, fond rgb(11, 122, 61), sons demandés : ['bip-court', 'bip-grave', 'bip-long'] ; boutons avant [['Pause', 479, 535], ['Passer cette attente', 543, 599], ['Arrêter', 607, 663]] ; après [['Pause', 511, 567], ['Arrêter', 575, 631]]",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "I1 (suite) épreuve 821, toucher double (à 150 ms) sur « Passer cette attente » pendant la préparation : on doit être au chargement (1 min)",
+  "resultat": "échec",
+  "detail": "étape 3 ATTENTION, reste 6.5 s, tir permis : False, fond rgb(179, 32, 44), sons demandés : ['bip-court', 'bip-grave', 'bip-court'] ; boutons avant [['Pause', 479, 535], ['Passer cette attente', 543, 599], ['Arrêter', 607, 663]] ; après [['Pause', 511, 567], ['Arrêter', 575, 631]]",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "I1 (suite) toucher double sur « Passer cette attente » pendant le chargement : « attention », ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape ATTENTION, pause False, arrêt armé False",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée pendant la préparation (20 s écoulées)",
+  "resultat": "réussi",
+  "detail": "avant : étape 1 PRÉPARATION, 0 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise à la préparation. Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 1 PRÉPARATION (5 min avant la première série), 0 coups, 0 série(s), gongs à noter : False, reste 299527",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 préparation reprise : elle repart de 5 minutes entières",
+  "resultat": "constat",
+  "detail": "reste 300 s (20 s avaient déjà passé)",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée pendant le premier chargement (essais)",
+  "resultat": "réussi",
+  "detail": "avant : étape 2 CHARGEZ, 0 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise au chargement : Essais : 5 coups en 3 min. Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 2 CHARGEZ (Essais : 5 coups en 3 min), 0 coups, 0 série(s), gongs à noter : False, reste 59532",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée pendant le « tirez » des essais (100 s écoulées)",
+  "resultat": "réussi",
+  "detail": "avant : étape 3 TIREZ, 0 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise au chargement : Essais : 5 coups en 3 min. Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 2 CHARGEZ (Essais : 5 coups en 3 min), 0 coups, 0 série(s), gongs à noter : False, reste 59531",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée sur le « stop » des essais",
+  "resultat": "réussi",
+  "detail": "avant : étape 4 STOP, 5 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise après « Essais ». Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 4 STOP (Déchargez.), 5 coups, 0 série(s), gongs à noter : False, reste None",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée pendant « attention » (vitesse 20 s, série 1)",
+  "resultat": "réussi",
+  "detail": "avant : étape 9 ATTENTION, 15 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise au chargement : Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s. Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), gongs à noter : False, reste 59527",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée pendant « tirez » (vitesse 20 s, série 1)",
+  "resultat": "réussi",
+  "detail": "avant : étape 10 TIREZ, 15 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise au chargement : Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s. Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), gongs à noter : False, reste 59523",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 série rejouée après un rechargement en plein « tirez » : 20 coups au « stop », comptés une fois",
+  "resultat": "réussi",
+  "detail": "20",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée pendant « tirez », minuteur en pause",
+  "resultat": "réussi",
+  "detail": "avant : étape 10 TIREZ, 15 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprise au chargement : Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s. Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), gongs à noter : False, reste 59525",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée sur un « stop » avant d'avoir noté les gongs (vitesse 20 s, série 1)",
+  "resultat": "réussi",
+  "detail": "avant : étape 11 STOP, 20 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Tu en étais aux gongs de « Vitesse 20 s, série 1 sur 2 ». Reprendre : noter les gongs Abandonner ce match » ; adresse #/minuteur ; reprise : étape 11 STOP (Déchargez.), 20 coups, 0 série(s), gongs à noter : True, reste None",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 reprise sur ce « stop » : les gongs se notent tout de suite, sans rejouer la série ; 20 coups",
+  "resultat": "réussi",
+  "detail": "Gongs notés : 4 gongs sur 5, 20 points.",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 ce match mené au bout après reprise : 1 match, 35 coups, 4 séries, complet",
+  "resultat": "réussi",
+  "detail": "35 coups, gongs [4, 1, 1, 1]",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée deux fois de suite sur un « stop » avant d'avoir noté les gongs",
+  "resultat": "réussi",
+  "detail": "avant : étape 11 STOP, 20 coups, 0 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : aucune série sur gongs notée. Tu en étais aux gongs de « Vitesse 20 s, série 1 sur 2 ». Reprendre : noter les gongs Abandonner ce match » ; adresse #/minuteur ; reprise : étape 11 STOP (Déchargez.), 20 coups, 0 série(s), gongs à noter : True, reste None",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée sur un « stop » après avoir noté les gongs",
+  "resultat": "réussi",
+  "detail": "avant : étape 11 STOP, 20 coups, 1 série(s) notée(s) ; liste : « Un match 830 du 29 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprise après « Vitesse 20 s, série 1 sur 2 ». Reprendre le match Abandonner ce match » ; adresse #/minuteur ; reprise : étape 11 STOP (Déchargez.), 20 coups, 1 série(s), gongs à noter : False, reste None",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 reprise sur un « stop » déjà noté : gongs gardés (3), pas redemandés",
+  "resultat": "réussi",
+  "detail": "Gongs notés : 3 gongs sur 5, 15 points.",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "un match 830 attend (1 série notée) ; on démarre une épreuve 821 puis on l'arrête aussitôt : le match 830 est-il encore proposé ?",
+  "resultat": "échec",
+  "detail": "match en attente : None ; bannière : None ; la feuille de l'épreuve prévenait-elle ? « False »",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 page rechargée sur le résultat : « Voir le résultat », le tir est dit fini",
+  "resultat": "réussi",
+  "detail": "Un match 830 du 29 décembre 2026 n'est pas fini : 4 séries sur gongs notées. Le tir est fini : il reste à garder le résultat. Voir le résultat Abandonner ce match",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 résultat retrouvé puis gardé : 40 sur 200, 35 coups, brouillon effacé",
+  "resultat": "réussi",
+  "detail": "40 sur 200 ; Match gardé : 40 sur 200, précision à compléter.",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "après « Garder » : liste du minuteur ; un seul appui sur le bouton retour ramène à l'onglet Tir (pas dans le match fini)",
+  "resultat": "réussi",
+  "detail": "#/minuteur puis #/tir",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "bouton « suivant » deux fois ensuite : liste du minuteur, jamais le plein écran d'un match fini",
+  "resultat": "réussi",
+  "detail": "#/minuteur puis #/minuteur",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M1 et bouton retour : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "toucher double (150 ms) sur « Supprimer ce match » : le match est-il encore là ?",
+  "resultat": "échec",
+  "detail": "0 match(s) restant(s) (ce comportement existait déjà à la bêta 4 pour les fiches)",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M3 toucher double collé, puis à 60 ms, sur « Copier en programme libre » : une copie à chaque fois, deux noms différents",
+  "resultat": "réussi",
+  "detail": "['830, à ma façon', '830, à ma façon (2)']",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M3 deux onglets : le même nom donné dans le second est refusé avec un message ; deux copies du 821 prennent deux noms",
+  "resultat": "réussi",
+  "detail": "message : Tu as déjà un programme de ce nom. Choisis-en un autre. ; programmes : ['821, à ma façon', '821, à ma façon (2)', '830, à ma façon', '830, à ma façon (2)', 'Depuis B']",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M4 même match fini et gardé dans deux onglets : un seul match, 50 cartouches sorties une seule fois (100 → 50), le second onglet le dit",
+  "resultat": "réussi",
+  "detail": "second onglet : « Match gardé : 70 sur 400. 50 cartouches sorties du lot « Lot c2 », il en reste 50. » ; premier onglet ensuite : « Ce match était déjà gardé. » ; 1 match(s), stock 50",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M4 le résultat du premier onglet annonçait pourtant une sortie de cartouches et un autre score, perdus sans autre explication",
+  "resultat": "constat",
+  "detail": "avant de garder, premier onglet : 100 sur 400, « 50 cartouches sortiront du lot « Lot c2 » pour 50 coups tirés. » ; match gardé : total 70, gongs [1, 2, 2, 2]",
+  "preuve": ""
+ },
+ {
+  "lot": "1b",
+  "code": "M4 : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

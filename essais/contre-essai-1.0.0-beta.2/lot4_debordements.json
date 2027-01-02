@@ -1,0 +1,83 @@
+{
+ "choix de la cible": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "accueil": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "tir, 5 impacts": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "résultat sans arme": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "feuille de l'arme": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "résultat avec arme": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "Progression": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "feuille de suppression": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ },
+ "résultat hors ligne": {
+  "vw": 390,
+  "vh": 844,
+  "page": 390,
+  "deborde": false,
+  "dehors": [],
+  "coupes": [],
+  "depasse": []
+ }
+}

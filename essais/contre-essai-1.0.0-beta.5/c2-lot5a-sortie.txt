@@ -1,0 +1,36 @@
+OK      830 liste : coups et maximum annoncés | 830 · Pistolet et revolver, armes récentes 25 m · 35 coups · sur 200
+INFO    830 feuille : texte | Épreuve 830 Pistolet et revolver, armes récentes. 25 m, 35 coups, score sur 200. Essais : 5 coups en 3 min, hors match Précision : 10 coups en 7 min Vitesse 20 s : 2 séries de 5 coups en 20 s, sur gongs Vitesse 10 s : 2 séries de 5 coups en 10 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 10 et 57. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer
+OK      830 : suite des étapes annoncée par l'appli = lue sur le règlement (23 étapes) | 
+OK      830 : 17 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ) | écart le plus grand : 88 ms ; durées vues : [('PRÉPARATION', 299.995), ('CHARGEZ', 60.0), ('TIREZ', 180.0), ('CHARGEZ', 60.088), ('TIREZ', 420.0), ('CHARGEZ', 60.042), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.009), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.046), ('ATTENTION', 7.0), ('TIREZ', 10.0), ('CHARGEZ', 60.047), ('ATTENTION', 7.0), ('TIREZ', 10.0)]
+OK      830 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur) | 29 bips lancés, 23 lignes au journal
+OK      830 : score sur gongs à l'écran du résultat | 45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100. | Vitesse 20 s, série 1 sur 2 − 3 gongs sur 5, 15 points + Vitesse 20 s, série 2 sur 2 − 5 gongs sur 5, 25 points + Vitesse 10 s, série 1 sur 2 − 0 gong sur 5, 0 point + Vitesse 10 s, série 2 sur 2 − 1 gong sur 5, 5 points +
+OK      830 : champ des points de précision présent | Points de la précision sur la cible en carton, sur 100 (facultatif)
+OK      830 : match gardé, total 132 sur 200, 35 coups | {'epreuve': '830', 'total': 132, 'max': 200, 'coups': 35, 'precision': 87, 'complet_tir': True, 'date_locale': '2026-12-29', 'arme': None, 'munition': None}
+OK      830 : annonce et ligne du match | Match gardé : 132 sur 200. | 830 · 132 sur 200 29 décembre 2026
+OK      830 : brouillon effacé après « Garder », base en version 1 | version 1
+OK      830 : console et requêtes extérieures | [] []
+OK      832 liste : coups et maximum annoncés | 832 · Pistolet et revolver, armes authentiques 25 m · 35 coups · sur 200
+INFO    832 feuille : texte | Épreuve 832 Pistolet et revolver, armes authentiques. 25 m, 35 coups, score sur 200. Essais : 5 coups en 3 min, hors match Précision : 10 coups en 7 min Vitesse 20 s : 2 séries de 5 coups en 20 s, sur gongs Vitesse 10 s : 2 séries de 5 coups en 10 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 14 et 57. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer
+OK      832 : suite des étapes annoncée par l'appli = lue sur le règlement (23 étapes) | 
+OK      832 : 17 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ) | écart le plus grand : 84 ms ; durées vues : [('PRÉPARATION', 299.994), ('CHARGEZ', 60.0), ('TIREZ', 180.0), ('CHARGEZ', 60.084), ('TIREZ', 420.0), ('CHARGEZ', 60.073), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.014), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.02), ('ATTENTION', 7.0), ('TIREZ', 10.0), ('CHARGEZ', 60.017), ('ATTENTION', 7.0), ('TIREZ', 10.0)]
+OK      832 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur) | 29 bips lancés, 23 lignes au journal
+OK      832 : score sur gongs à l'écran du résultat | 45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100. | Vitesse 20 s, série 1 sur 2 − 1 gong sur 5, 5 points + Vitesse 20 s, série 2 sur 2 − 2 gongs sur 5, 10 points + Vitesse 10 s, série 1 sur 2 − 4 gongs sur 5, 20 points + Vitesse 10 s, série 2 sur 2 − 2 gongs sur 5, 10 points +
+OK      832 : champ des points de précision présent | Points de la précision sur la cible en carton, sur 100 (facultatif)
+OK      832 : match gardé, total 132 sur 200, 35 coups | {'epreuve': '832', 'total': 132, 'max': 200, 'coups': 35, 'precision': 87, 'complet_tir': True, 'date_locale': '2026-12-29', 'arme': None, 'munition': None}
+OK      832 : annonce et ligne du match | Match gardé : 132 sur 200. | 832 · 132 sur 200 29 décembre 2026
+OK      832 : brouillon effacé après « Garder », base en version 1 | version 1
+OK      832 : console et requêtes extérieures | [] []
+OK      821 liste : coups et maximum annoncés | 821 · Carabine semi-automatique 22 LR 25 m et 50 m · 50 coups · sur 400
+INFO    821 feuille : texte | Épreuve 821 Carabine semi-automatique 22 LR. 25 m et 50 m, 50 coups, score sur 400. Essais : 10 coups en 30 s, sur gongs, hors match Précision 30 s : 2 séries de 10 coups en 30 s, sur gongs Vitesse 20 s : 2 séries de 10 coups en 20 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 18 et 62. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer
+OK      821 : suite des étapes annoncée par l'appli = lue sur le règlement (21 étapes) | 
+OK      821 : 16 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ) | écart le plus grand : 94 ms ; durées vues : [('PRÉPARATION', 299.995), ('CHARGEZ', 60.0), ('ATTENTION', 7.0), ('TIREZ', 30.0), ('CHARGEZ', 60.094), ('ATTENTION', 7.0), ('TIREZ', 30.0), ('CHARGEZ', 60.04), ('ATTENTION', 7.0), ('TIREZ', 30.0), ('CHARGEZ', 60.055), ('ATTENTION', 6.999), ('TIREZ', 20.0), ('CHARGEZ', 60.053), ('ATTENTION', 7.004), ('TIREZ', 19.993)]
+OK      821 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur) | 26 bips lancés, 21 lignes au journal
+OK      821 : score sur gongs à l'écran du résultat | 150 sur 400 | Gongs : 15 tombés sur 40, soit 150 points. | Précision 30 s, série 1 sur 2 − 10 gongs sur 10, 100 points + Précision 30 s, série 2 sur 2 − 2 gongs sur 10, 20 points + Vitesse 20 s, série 1 sur 2 − 0 gong sur 10, 0 point + Vitesse 20 s, série 2 sur 2 − 3 gongs sur 10, 30 points +
+OK      821 : champ des points de précision absent | aucun champ
+OK      821 : match gardé, total 150 sur 400, 50 coups | {'epreuve': '821', 'total': 150, 'max': 400, 'coups': 50, 'precision': None, 'complet_tir': True, 'date_locale': '2026-12-29', 'arme': None, 'munition': None}
+OK      821 : annonce et ligne du match | Match gardé : 150 sur 400. | 821 · 150 sur 400 29 décembre 2026
+OK      821 : brouillon effacé après « Garder », base en version 1 | version 1
+OK      821 : console et requêtes extérieures | [] []
+
+30 réussis, 0 échecs, 0 non faits, 3 constats / 33
+fini 0

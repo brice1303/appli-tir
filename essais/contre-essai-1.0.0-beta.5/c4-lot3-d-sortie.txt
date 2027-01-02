@@ -1,0 +1,18 @@
+OK      Matériel, « Ajouter une arme » : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/materiel', 'feuille': 'Nouvelle arme', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}
+OK      Matériel, une arme de la liste : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/materiel', 'feuille': "Modifier l'arme", 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}
+OK      Matériel, un lot de la liste : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/materiel', 'feuille': 'Modifier le lot', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}
+OK      Matériel, une séance de la liste : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/materiel', 'feuille': 'Modifier la séance', 'cible': 'c50', 'titre': 'Matériel', 'coche': True, 'series': 0, 'armes': 1}
+OK      Matériel, feuille d'une arme, « Annuler » : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/materiel', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}
+OK      Matériel, feuille d'une arme, « Enregistrer » : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/materiel', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}
+OK      feuille ouverte puis fermée aussitôt (Échap) : le voile sourd est là, puis parti 450 ms plus tard | aussitôt : True ; 450 ms après : False
+OK      douze ouvertures et fermetures collées : aucun voile ne reste, un toucher ouvre la feuille suivante | voile restant : False ; feuille : Nouveau lot de munitions
+OK      feuille tout juste ouverte, « Annuler » touché 100 ms après : ignoré (voulu) | toucher 117 ms après l'ouverture ; feuille fermée : False
+OK      feuille tout juste ouverte, « Annuler » touché 400 ms après : pris | toucher 406 ms après l'ouverture ; feuille fermée : True
+OK      feuille tout juste ouverte, « Annuler » touché 500 ms après : pris | toucher 517 ms après l'ouverture ; feuille fermée : True
+ECHEC   page rechargée pendant que le voile est posé : aucun voile au retour, l'écran répond | voile : True
+OK      bouton retour du navigateur, feuille ouverte : la feuille se ferme avec l'écran, aucun voile ne reste une demi-seconde après | route #/tir, feuille encore là : False, voile sourd : False
+OK      onglet caché juste après la fermeture d'une feuille, revenu 1,5 s plus tard : pas de voile, l'écran répond | voile : False
+OK      voile et feuilles : console | ['warning: Service Worker registration blocked by Playwright', 'warning: Service Worker registration blocked by Playwright']
+
+14 réussis, 1 échecs, 0 non faits, 0 constats / 15
+fini 0

@@ -1,0 +1,21 @@
+{
+ "nom": "A7-graine-pistolet-vitesse-25m-9-0ms",
+ "date": "2026-12-30T07:19:09+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 180.7,
+ "faits": 1,
+ "reussis": 1,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "T9",
+   "quoi": "pistolet-vitesse-25m, ?graine=9, 1 tir(s) simulé(s), 12 essais par version : la bêta 6 ne manque pas plus de tirs que la bêta 5",
+   "resultat": "réussi",
+   "attendu": "1 impact(s) compté(s) à chaque essai, ou pas plus de manques qu'avec la bêta 5",
+   "obtenu": "bêta 6 (1.0.0-beta.6) : un tir manqué dans 0 essai(s) sur 12 ; bêta 5 (1.0.0-beta.5) : dans 0 essai(s) sur 12 ; détail (impacts comptés, tirs manqués, en trop) bêta 6 : [(1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0)] ; bêta 5 : [(1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0)]",
+   "preuve": null,
+   "etapes": "ouvrir l'appli avec ?graine=9 ; choisir la cible pistolet-vitesse-25m ; « Essayer sans caméra » ; attendre « Tire quand tu veux » ; 0 ms plus tard (plus 41 ms par essai) : 1 × « Tirer un coup » ; attendre 3 s ; lire le nombre d'impacts"
+  }
+ ]
+}

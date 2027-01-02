@@ -1,0 +1,218 @@
+M001 RÉUSSI Tir demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M002 RÉUSSI Tir demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M003 RÉUSSI Tir demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M004 RÉUSSI Tir demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M005 RÉUSSI Tir demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M006 RÉUSSI Tir demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M007 RÉUSSI Tir demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M008 RÉUSSI Tir demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M009 RÉUSSI Tir demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M010 RÉUSSI Tir demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M011 RÉUSSI Tir demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M012 RÉUSSI Tir demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M013 RÉUSSI Tir demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M014 RÉUSSI Tir demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M015 RÉUSSI Tir demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M016 RÉUSSI Tir demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M017 RÉUSSI Tir demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M018 RÉUSSI Tir demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M019 RÉUSSI Tir demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M020 RÉUSSI Tir demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M021 RÉUSSI Tir demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M022 RÉUSSI Tir demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M023 RÉUSSI Tir demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M024 RÉUSSI Tir demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M025 RÉUSSI Progression demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M026 RÉUSSI Progression demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M027 RÉUSSI Progression demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M028 RÉUSSI Progression demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M029 RÉUSSI Progression demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M030 RÉUSSI Progression demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M031 RÉUSSI Progression demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M032 RÉUSSI Progression demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M033 RÉUSSI Progression demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M034 RÉUSSI Progression demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M035 RÉUSSI Progression demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M036 RÉUSSI Progression demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M037 RÉUSSI Progression demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M038 RÉUSSI Progression demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M039 RÉUSSI Progression demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M040 RÉUSSI Progression demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M041 RÉUSSI Progression demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M042 RÉUSSI Progression demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M043 RÉUSSI Progression demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M044 RÉUSSI Progression demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M045 RÉUSSI Progression demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M046 RÉUSSI Progression demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M047 RÉUSSI Progression demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M048 RÉUSSI Progression demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M049 RÉUSSI Matériel demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M050 RÉUSSI Matériel demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M051 RÉUSSI Matériel demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M052 RÉUSSI Matériel demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M053 RÉUSSI Matériel demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M054 RÉUSSI Matériel demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M055 RÉUSSI Matériel demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M056 RÉUSSI Matériel demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M057 RÉUSSI Matériel demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M058 RÉUSSI Matériel demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M059 RÉUSSI Matériel demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M060 RÉUSSI Matériel demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M061 RÉUSSI Matériel demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M062 RÉUSSI Matériel demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M063 RÉUSSI Matériel demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M064 RÉUSSI Matériel demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M065 RÉUSSI Matériel demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M066 RÉUSSI Matériel demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M067 RÉUSSI Matériel demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M068 RÉUSSI Matériel demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M069 RÉUSSI Matériel demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M070 RÉUSSI Matériel demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M071 RÉUSSI Matériel demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M072 RÉUSSI Matériel demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M073 RÉUSSI Minuteur demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M074 RÉUSSI Minuteur demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M075 RÉUSSI Minuteur demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M076 RÉUSSI Minuteur demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M077 RÉUSSI Minuteur demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M078 RÉUSSI Minuteur demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M079 RÉUSSI Minuteur demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M080 RÉUSSI Minuteur demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M081 RÉUSSI Minuteur demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M082 RÉUSSI Minuteur demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M083 RÉUSSI Minuteur demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M084 RÉUSSI Minuteur demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M085 RÉUSSI Minuteur demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M086 RÉUSSI Minuteur demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M087 RÉUSSI Minuteur demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M088 RÉUSSI Minuteur demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M089 RÉUSSI Minuteur demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M090 RÉUSSI Minuteur demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M091 RÉUSSI Minuteur demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M092 RÉUSSI Minuteur demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M093 RÉUSSI Minuteur demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M094 RÉUSSI Minuteur demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M095 RÉUSSI Minuteur demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M096 RÉUSSI Minuteur demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M097 RÉUSSI Résultat (série avec munitions) demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M098 RÉUSSI Résultat (série avec munitions) demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M099 RÉUSSI Résultat (série avec munitions) demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M100 RÉUSSI Résultat (série avec munitions) demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M101 RÉUSSI Résultat (série avec munitions) demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M102 RÉUSSI Résultat (série avec munitions) demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M103 RÉUSSI Résultat (série avec munitions) demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M104 RÉUSSI Résultat (série avec munitions) demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M105 RÉUSSI Résultat (série avec munitions) demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M106 RÉUSSI Résultat (série avec munitions) demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M107 RÉUSSI Résultat (série avec munitions) demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M108 RÉUSSI Résultat (série avec munitions) demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M109 RÉUSSI Résultat (série avec munitions) demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M110 RÉUSSI Résultat (série avec munitions) demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M111 RÉUSSI Résultat (série avec munitions) demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M112 RÉUSSI Résultat (série avec munitions) demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M113 RÉUSSI Résultat (série avec munitions) demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M114 RÉUSSI Résultat (série avec munitions) demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M115 RÉUSSI Résultat (série avec munitions) demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M116 RÉUSSI Résultat (série avec munitions) demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M117 RÉUSSI Résultat (série avec munitions) demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M118 RÉUSSI Résultat (série avec munitions) demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M119 RÉUSSI Résultat (série avec munitions) demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M120 RÉUSSI Résultat (série avec munitions) demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M121 RÉUSSI Résultat (série simulée) demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M122 RÉUSSI Résultat (série simulée) demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M123 RÉUSSI Résultat (série simulée) demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M124 RÉUSSI Résultat (série simulée) demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M125 RÉUSSI Résultat (série simulée) demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M126 RÉUSSI Résultat (série simulée) demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M127 RÉUSSI Résultat (série simulée) demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M128 RÉUSSI Résultat (série simulée) demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M129 RÉUSSI Résultat (série simulée) demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M130 RÉUSSI Résultat (série simulée) demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M131 RÉUSSI Résultat (série simulée) demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M132 RÉUSSI Résultat (série simulée) demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M133 RÉUSSI Résultat (série simulée) demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M134 RÉUSSI Résultat (série simulée) demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M135 RÉUSSI Résultat (série simulée) demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M136 RÉUSSI Résultat (série simulée) demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M137 RÉUSSI Résultat (série simulée) demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M138 RÉUSSI Résultat (série simulée) demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M139 RÉUSSI Résultat (série simulée) demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M140 RÉUSSI Résultat (série simulée) demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M141 RÉUSSI Résultat (série simulée) demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M142 RÉUSSI Résultat (série simulée) demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M143 RÉUSSI Résultat (série simulée) demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M144 RÉUSSI Résultat (série simulée) demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M145 RÉUSSI Photo demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M146 RÉUSSI Photo demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M147 RÉUSSI Photo demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M148 RÉUSSI Photo demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M149 RÉUSSI Photo demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M150 RÉUSSI Photo demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M151 RÉUSSI Photo demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M152 RÉUSSI Photo demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M153 RÉUSSI Photo demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M154 RÉUSSI Photo demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M155 RÉUSSI Photo demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M156 RÉUSSI Photo demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M157 RÉUSSI Photo demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M158 RÉUSSI Photo demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M159 RÉUSSI Photo demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M160 RÉUSSI Photo demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M161 RÉUSSI Photo demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M162 RÉUSSI Photo demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M163 RÉUSSI Photo demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M164 RÉUSSI Photo demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M165 RÉUSSI Photo demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M166 RÉUSSI Photo demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M167 RÉUSSI Photo demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M168 RÉUSSI Photo demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M169 RÉUSSI Tir simulé demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M170 RÉUSSI Tir simulé demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M171 RÉUSSI Tir simulé demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M172 RÉUSSI Tir simulé demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M173 RÉUSSI Tir simulé demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M174 RÉUSSI Tir simulé demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M175 RÉUSSI Tir simulé demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M176 RÉUSSI Tir simulé demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M177 RÉUSSI Tir simulé demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M178 RÉUSSI Tir simulé demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M179 RÉUSSI Tir simulé demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M180 RÉUSSI Tir simulé demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M181 RÉUSSI Tir simulé demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M182 RÉUSSI Tir simulé demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M183 RÉUSSI Tir simulé demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M184 RÉUSSI Tir simulé demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M185 RÉUSSI Tir simulé demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M186 RÉUSSI Tir simulé demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M187 RÉUSSI Tir simulé demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M188 RÉUSSI Tir simulé demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M189 RÉUSSI Tir simulé demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M190 RÉUSSI Tir simulé demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M191 RÉUSSI Tir simulé demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M192 RÉUSSI Tir simulé demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms) — écran « Ta cible »
+M193 RÉUSSI Choix de la cible demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M194 RÉUSSI Choix de la cible demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M195 RÉUSSI Choix de la cible demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M196 RÉUSSI Choix de la cible demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M197 RÉUSSI Choix de la cible demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M198 RÉUSSI Choix de la cible demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M199 RÉUSSI Choix de la cible demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M200 RÉUSSI Choix de la cible demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M201 RÉUSSI Choix de la cible demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M202 RÉUSSI Choix de la cible demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M203 RÉUSSI Choix de la cible demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M204 RÉUSSI Choix de la cible demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M205 RÉUSSI Choix de la cible demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M206 RÉUSSI Choix de la cible demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M207 RÉUSSI Choix de la cible demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M208 RÉUSSI Choix de la cible demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M209 RÉUSSI Choix de la cible demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M210 RÉUSSI Choix de la cible demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M211 RÉUSSI Choix de la cible demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M212 RÉUSSI Choix de la cible demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M213 RÉUSSI Choix de la cible demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M214 RÉUSSI Choix de la cible demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M215 RÉUSSI Choix de la cible demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M216 RÉUSSI Choix de la cible demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+
+P2-A2-matrice-350ms : 216 contrôles, 216 réussis, 0 échecs, 0 non lancés — P2-A2-matrice-350ms.json

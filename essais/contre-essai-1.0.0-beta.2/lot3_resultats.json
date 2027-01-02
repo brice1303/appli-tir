@@ -1,0 +1,128 @@
+[
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis l'ancienne appli 0.2.2 [navigateur relancé] deuxième ouverture : version 1.0.0-beta.2, titre « … · Mouche », seul cache « mouche-1.0.0-beta.2 », chaque fichier du cache identique à la bêta 2",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » | ouverture 1, à l'arrivée : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; quelques secondes après : titre « Appli Tir », version chargée 0.2.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; requêtes reçues par le serveur : 24, dont 23 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Ta cible · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » ; fichiers du cache identiques à la bêta 2 : 23 sur 23 ; erreurs : aucune",
+  "preuve": "lot3_a_deuxieme_ouverture_beta2.png"
+ },
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis l'ancienne appli 0.2.2 [navigateur relancé] ce que le navigateur gardait avant la mise à jour n'est pas effacé (témoin posé par moi, pas une donnée de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "clés gardées avant : ['temoin-testeur'] ; après : ['temoin-testeur'] ; bases : ['tir']",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis l'ancienne appli 0.2.2 [navigateur relancé] sans réseau ensuite : l'appli s'ouvre en 1.0.0-beta.2 et une série de 2 tirs va jusqu'au résultat",
+  "resultat": "réussi",
+  "detail": "titre « Ta cible · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » ; navigator.onLine=False ; série : 2 impacts, groupement 58mm ; serveur arrêté (processus terminé) ; sonde d'un fichier hors cache : 503 ; fichiers servis sans réseau identiques à la bêta 2 : 23 sur 23 ; requêtes reçues par le serveur : 0 ; erreurs : [('error', 'Failed to load resource: the server responded with a status of 503 ()')]",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis l'ancienne appli 0.2.2 [même session] deuxième ouverture : version 1.0.0-beta.2, titre « … · Mouche », seul cache « mouche-1.0.0-beta.2 », chaque fichier du cache identique à la bêta 2",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » | ouverture 1, à l'arrivée : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; quelques secondes après : titre « Appli Tir », version chargée 0.2.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; requêtes reçues par le serveur : 24, dont 23 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Ta cible · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » ; fichiers du cache identiques à la bêta 2 : 23 sur 23 ; erreurs : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis l'ancienne appli 0.2.2 [même session] ce que le navigateur gardait avant la mise à jour n'est pas effacé (témoin posé par moi, pas une donnée de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "clés gardées avant : ['temoin-testeur'] ; après : ['temoin-testeur'] ; bases : ['tir']",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis l'ancienne appli 0.2.2 [même session] sans réseau ensuite : l'appli s'ouvre en 1.0.0-beta.2 et une série de 2 tirs va jusqu'au résultat",
+  "resultat": "réussi",
+  "detail": "titre « Ta cible · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » ; navigator.onLine=False ; série : 2 impacts, groupement 43mm ; serveur arrêté (processus terminé) ; sonde d'un fichier hors cache : 503 ; fichiers servis sans réseau identiques à la bêta 2 : 23 sur 23 ; requêtes reçues par le serveur : 0 ; erreurs : [('error', 'Failed to load resource: the server responded with a status of 503 ()')]",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1 [navigateur relancé] deuxième ouverture : version 1.0.0-beta.2, titre « … · Mouche », seul cache « mouche-1.0.0-beta.2 », chaque fichier du cache identique à la bêta 2",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Ta cible · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » | ouverture 1, à l'arrivée : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; quelques secondes après : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; requêtes reçues par le serveur : 24, dont 23 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Tir · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; fichiers du cache identiques à la bêta 2 : 23 sur 23 ; erreurs : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1 [navigateur relancé] la série tirée dans l'ancienne version est toujours dans Progression après la mise à jour",
+  "resultat": "réussi",
+  "detail": "avant : groupement 31mm ; après : ['27 déc., 14:56 2 impacts · groupement 31 mm · 17 points Tir simulé']",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1 [navigateur relancé] sans réseau ensuite : l'appli s'ouvre en 1.0.0-beta.2 et une série de 2 tirs va jusqu'au résultat",
+  "resultat": "réussi",
+  "detail": "titre « Tir · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; navigator.onLine=False ; série : 2 impacts, groupement 13mm ; serveur arrêté (processus terminé) ; sonde d'un fichier hors cache : 503 ; fichiers servis sans réseau identiques à la bêta 2 : 23 sur 23 ; requêtes reçues par le serveur : 0 ; erreurs : [('error', 'Failed to load resource: the server responded with a status of 503 ()')]",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1 [même session] deuxième ouverture : version 1.0.0-beta.2, titre « … · Mouche », seul cache « mouche-1.0.0-beta.2 », chaque fichier du cache identique à la bêta 2",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Ta cible · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » | ouverture 1, à l'arrivée : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; quelques secondes après : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; requêtes reçues par le serveur : 24, dont 23 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Tir · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; fichiers du cache identiques à la bêta 2 : 23 sur 23 ; erreurs : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1 [même session] la série tirée dans l'ancienne version est toujours dans Progression après la mise à jour",
+  "resultat": "réussi",
+  "detail": "avant : groupement 31mm ; après : ['27 déc., 14:56 2 impacts · groupement 31 mm · 17 points Tir simulé']",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1 [même session] sans réseau ensuite : l'appli s'ouvre en 1.0.0-beta.2 et une série de 2 tirs va jusqu'au résultat",
+  "resultat": "réussi",
+  "detail": "titre « Tir · Mouche », version chargée 1.0.0-beta.2, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; navigator.onLine=False ; série : 2 impacts, groupement 36mm ; serveur arrêté (processus terminé) ; sonde d'un fichier hors cache : 503 ; fichiers servis sans réseau identiques à la bêta 2 : 23 sur 23 ; requêtes reçues par le serveur : 0 ; erreurs : [('error', 'Failed to load resource: the server responded with a status of 503 ()')]",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis 0.2.2, sw.js de la bêta 1 tel quel [navigateur relancé] contrôle inverse : avec ce sw.js, le défaut réapparaît à la deuxième ouverture (version ou fichiers de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » | ouverture 1, à l'arrivée : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; quelques secondes après : titre « Appli Tir », version chargée 0.2.2, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; requêtes reçues par le serveur : 16, dont 0 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Appli Tir », version chargée 0.2.2, caches {mouche-1.0.0-beta.1 : 25 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; fichiers du cache identiques à la bêta 2 : 17 sur 23 ; différents (restes de l'ancienne version) : ['index.html', 'manifest.webmanifest', 'js/camera.js', 'js/app.js', 'js/vision/simulateur.js', './'] ; erreurs : aucune",
+  "preuve": "lot3_a_controle_inverse_defaut.png"
+ },
+ {
+  "lot": "lot 3",
+  "code": "(a) depuis 0.2.2, sw.js de la bêta 1 tel quel [même session] contrôle inverse : avec ce sw.js, le défaut réapparaît à la deuxième ouverture (version ou fichiers de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » | ouverture 1, à l'arrivée : titre « Appli Tir », version chargée 0.2.2, caches {appli-tir-0.2.2 : 14 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; quelques secondes après : titre « Appli Tir », version chargée 0.2.2, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; requêtes reçues par le serveur : 16, dont 0 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Appli Tir », version chargée 0.2.2, caches {mouche-1.0.0-beta.1 : 25 fichiers}, écran « Pose le téléphone face à la cible L'appli compte chaque nouv » ; fichiers du cache identiques à la bêta 2 : 17 sur 23 ; différents (restes de l'ancienne version) : ['index.html', 'manifest.webmanifest', 'js/camera.js', 'js/app.js', 'js/vision/simulateur.js', './'] ; erreurs : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1, sw.js de la bêta 1 tel quel (donc inchangé) [navigateur relancé] contrôle inverse : avec ce sw.js, le défaut réapparaît à la deuxième ouverture (version ou fichiers de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Ta cible · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » | ouverture 1, à l'arrivée : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; quelques secondes après : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; requêtes reçues par le serveur : 1, dont 0 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; fichiers du cache identiques à la bêta 2 : 22 sur 23 ; différents (restes de l'ancienne version) : ['js/app.js'] ; erreurs : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b) depuis la bêta 1, sw.js de la bêta 1 tel quel (donc inchangé) [même session] contrôle inverse : avec ce sw.js, le défaut réapparaît à la deuxième ouverture (version ou fichiers de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Ta cible · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » | ouverture 1, à l'arrivée : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; quelques secondes après : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; requêtes reçues par le serveur : 1, dont 0 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; fichiers du cache identiques à la bêta 2 : 22 sur 23 ; différents (restes de l'ancienne version) : ['js/app.js'] ; erreurs : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b') depuis la bêta 1, sw.js de la bêta 1 où seul le nom du cache passe à beta.2 (variante du testeur) [navigateur relancé] contrôle inverse : avec ce sw.js, le défaut réapparaît à la deuxième ouverture (version ou fichiers de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Ta cible · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » | ouverture 1, à l'arrivée : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; quelques secondes après : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; requêtes reçues par le serveur : 1, dont 0 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; fichiers du cache identiques à la bêta 2 : 22 sur 23 ; différents (restes de l'ancienne version) : ['js/app.js'] ; erreurs : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "(b') depuis la bêta 1, sw.js de la bêta 1 où seul le nom du cache passe à beta.2 (variante du testeur) [même session] contrôle inverse : avec ce sw.js, le défaut réapparaît à la deuxième ouverture (version ou fichiers de l'ancienne appli)",
+  "resultat": "réussi",
+  "detail": "ancienne : titre « Ta cible · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 23 fichiers}, écran « Ta cible Choisis ta cible. Tu pourras en changer plus tard.  » | ouverture 1, à l'arrivée : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.1 : 24 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; quelques secondes après : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; requêtes reçues par le serveur : 1, dont 0 avec « no-cache » (fichiers redemandés au serveur) | ouverture 2 : titre « Tir · Mouche », version chargée 1.0.0-beta.1, caches {mouche-1.0.0-beta.2 : 23 fichiers}, écran « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible D » ; fichiers du cache identiques à la bêta 2 : 22 sur 23 ; différents (restes de l'ancienne version) : ['js/app.js'] ; erreurs : aucune",
+  "preuve": ""
+ }
+]

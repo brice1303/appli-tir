@@ -1,0 +1,17 @@
+OK      C2-D6 390 × 844, « Nouveau programme » au clavier : chacun des 20 champs et boutons atteints par Tab est visible, au-dessus du bouton collé | en défaut : []
+OK      C2-D6 390 × 844, même feuille avec six étapes : 48 champs et boutons, tous visibles | en défaut : []
+OK      C2-D6 390 × 844, autres feuilles longues au clavier (Sons avec 6 sons, épreuve, arme, lot, séance, fiche d'un match) : chaque champ atteint par Tab est visible | champs parcourus : {'Sons, 6 sons importés': 16, 'Épreuve 830': 3, 'Nouvelle arme': 7, 'Nouveau lot': 6, 'Nouvelle séance': 8, "Fiche d'un match 830": 4} ; en défaut : {}
+OK      C2-D6 390 × 844 : console | []
+OK      C2-D6 320 × 568, « Nouveau programme » au clavier : chacun des 20 champs et boutons atteints par Tab est visible, au-dessus du bouton collé | en défaut : []
+OK      C2-D6 320 × 568, même feuille avec six étapes : 48 champs et boutons, tous visibles | en défaut : []
+OK      C2-D6 320 × 568, autres feuilles longues au clavier (Sons avec 6 sons, épreuve, arme, lot, séance, fiche d'un match) : chaque champ atteint par Tab est visible | champs parcourus : {'Sons, 6 sons importés': 16, 'Épreuve 830': 3, 'Nouvelle arme': 7, 'Nouveau lot': 6, 'Nouvelle séance': 8, "Fiche d'un match 830": 4} ; en défaut : {}
+OK      C2-D6 320 × 568 : console | []
+OK      C2-D7 320 × 568, texte à 200 %, liste défilée de 728 px, « Démarrer l'épreuve » : le mot et le temps sont dans l'écran au départ | au départ : {'defilement': 0, 'fenetre': 568, 'mot': [116, 158], 'temps': [170, 253], 'ok': True} ; après « Passer » : {'defilement': 224, 'fenetre': 568, 'mot': [-108, -66], 'temps': [-54, 29], 'ok': False}
+OK      C2-D7 320 × 568, texte à 200 %, programme libre démarré depuis la liste défilée de 1732 px : le mot et le temps sont dans l'écran | {'defilement': 0, 'fenetre': 568, 'mot': [76, 118], 'temps': [130, 213], 'ok': True}
+OK      C2-D7 390 × 844, texte à 200 %, liste défilée de 121 px, « Démarrer l'épreuve » : le mot et le temps sont dans l'écran au départ | au départ : {'defilement': 0, 'fenetre': 844, 'mot': [128, 179], 'temps': [191, 292], 'ok': True} ; après « Passer » : {'defilement': 0, 'fenetre': 844, 'mot': [148, 199], 'temps': [211, 312], 'ok': True}
+OK      C2-D7 390 × 844, texte à 200 %, programme libre démarré depuis la liste défilée de 1266 px : le mot et le temps sont dans l'écran | {'defilement': 0, 'fenetre': 844, 'mot': [190, 241], 'temps': [253, 354], 'ok': True}
+OK      C2-D7 320 × 568, liste défilée de 0 px, « Démarrer l'épreuve » : le mot et le temps sont dans l'écran au départ | au départ : {'defilement': 0, 'fenetre': 568, 'mot': [84, 126], 'temps': [138, 222], 'ok': True} ; après « Passer » : {'defilement': 0, 'fenetre': 568, 'mot': [84, 126], 'temps': [138, 222], 'ok': True}
+OK      C2-D7 320 × 568, programme libre démarré depuis la liste défilée de 453 px : le mot et le temps sont dans l'écran | {'defilement': 0, 'fenetre': 568, 'mot': [116, 158], 'temps': [170, 254], 'ok': True}
+
+14 réussis, 0 échecs, 0 non faits, 0 constats / 14
+fini 0

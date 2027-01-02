@@ -1,0 +1,44 @@
+Lot                                              faits réussis échecs constats non faits
+A. Matériel, armes                                  49      35      5        9         0
+B. Matériel, munitions                              38      30      2        6         0
+C. Carnet de tir                                    72      64      5        3         0
+D. Photo, mesure des trous et coups annoncés        78      45      9       24         0
+E. Mise à jour bêta 3 → bêta 4                      25      18      3        4         0
+F. Non-régression                                   95      81      6        8         0
+G. Dossier à publier                                21      16      0        5         3
+H. Mots de l'interface                              11       7      1        3         0
+Total                                              389     296     31       62         3
+16 fichiers de résultats : lot_a2_resultats.json, lot_a3_resultats.json, lot_a_resultats.json, lot_b_resultats.json, lot_c_resultats.json, lot_d_resultats_bilan.json, lot_d_resultats_gestes.json, lot_d_resultats_mesure.json, lot_d_resultats_reelles.json, lot_e_resultats.json, lot_f_resultats_affichage.json, lot_f_resultats_camera.json, lot_f_resultats_parcours.json, lot_g_resultats.json, lot_g_resultats_complements.json, lot_h_resultats.json
+
+Échecs :
+   A40 arme : nom vide refusé, puis nom corrigé et distance 0 : le message du nom corrigé disparaît  [lot_a2_resultats.json]
+   A42 lot : nom vide refusé, puis nom corrigé et stock « abc » : le message du nom corrigé disparaît  [lot_a2_resultats.json]
+   A43 lot : stock corrigé, seuil « x » : seul le message du seuil reste  [lot_a2_resultats.json]
+   A44 les champs en erreur sont reliés à leur message pour un lecteur d'écran (aria-describedby)  [lot_a2_resultats.json]
+   A54 « Modifier l'arme de cette série » ne change que cette série : la fiche de l'arme par défaut reste intacte  [lot_a3_resultats.json]
+   C21 la plus ancienne est un 29 février, vue le 27 février de l'année suivante  [lot_c_resultats.json]
+   C21b le 2025-02-28 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes  [lot_c_resultats.json]
+   C22 la même, vue le 28 février  [lot_c_resultats.json]
+   C40 la date « La prochaine comptera à partir du » mène bien à une séance de plus qui compte  [lot_c_resultats.json]
+   C42 plus de douze mois sans pratique : l'écran ne parle pas d'une échéance déjà passée comme si elle était à v  [lot_c_resultats.json]
+   D03 trous seuls agrandis (15 % et 30 %), taille indiquée : jamais comptés pour deux  [lot_d_resultats_bilan.json]
+   D05 position des deux impacts d'un doublé compté pour deux, taille indiquée : à moins de 0,3 calibre des vraie  [lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (tous ronds), taille « Je ne sais pas » : compté pour deux, ou désigné en  [lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille « Je ne s  [lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (tous ronds), taille indiquée : compté pour deux, ou désigné en premier q  [lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille indiquée   [lot_d_resultats_bilan.json]
+   D41 doublé hors de la vue de près (trou sur le clair) : l'écran parle d'un « trou entouré en vert »; le cercle  [lot_d_resultats_gestes.json]
+   D44 trous de 5,6 mm, taille indiquée 9 mm (écart de 61 %) : l'écran le signale  [lot_d_resultats_gestes.json]
+   D46 le message d'alerte cite la taille telle que le tireur l'a choisie  [lot_d_resultats_gestes.json]
+   E33 une série tirée dans l'onglet A (ancienne version, après la mise à niveau) est-elle gardée ?  [lot_e_resultats.json]
+   E41 la bêta 3 rouverte sur la base mise à niveau montre les séries du tireur, ou dit clairement pourquoi elle   [lot_e_resultats.json]
+   E43 une série tirée pendant que la bêta 3 était revenue est-elle gardée ?  [lot_e_resultats.json]
+   B42 série interrompue (caméra), « Garder et voir le résultat » touché deux fois dans le même instant : une seu  [lot_f_resultats_camera.json]
+   B44 série interrompue (caméra) : deux vrais touchers rapprochés sur « Garder et voir le résultat » (0, 60, 150  [lot_f_resultats_camera.json]
+   F26 refus, refus_gros_plan_98mm.png : message qui dit quoi faire  [lot_f_resultats_parcours.json]
+   F26 refus, refus_gros_plan_180mm.png : message qui dit quoi faire  [lot_f_resultats_parcours.json]
+   F36 base de données d'une version plus récente que l'appli : l'écran dit ce qui se passe et quoi faire  [lot_f_resultats_parcours.json]
+   F38 téléphone plein au moment d'enregistrer une arme : l'écran dit que rien n'a été gardé et quoi faire  [lot_f_resultats_parcours.json]
+   F39 téléphone plein au moment d'enregistrer un lot : l'écran dit que rien n'a été gardé et quoi faire  [lot_f_resultats_parcours.json]
+   F40 téléphone plein au moment d'enregistrer une séance : l'écran dit que rien n'a été gardé et quoi faire  [lot_f_resultats_parcours.json]
+   H09 accord du nombre : « 1 coup » annoncé pour 0 impact  [lot_h_resultats.json]

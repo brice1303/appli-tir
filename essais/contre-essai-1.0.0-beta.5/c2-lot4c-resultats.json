@@ -1,0 +1,30 @@
+[
+ {
+  "lot": "4c",
+  "code": "Matériel, bêta 5 : « Enregistrer » une arme sous deux touchers rapprochés (collés, 40 ms, 80 ms voulus), 5 essais chacun : jamais deux armes",
+  "resultat": "réussi",
+  "detail": "essais avec deux armes du même nom, sur 5 : collés 0, 40 ms 0, 80 ms 0 ; écarts mesurés (ms) : [38, 17, 36, 21, 20], [49, 49, 64, 64, 66], [92, 98, 99, 97, 97]",
+  "preuve": ""
+ },
+ {
+  "lot": "4c",
+  "code": "même geste sur la bêta 4, 5 essais chacun",
+  "resultat": "constat",
+  "detail": "essais avec deux armes, sur 5 : collés 2, 40 ms 0, 80 ms 0 ; écarts mesurés (ms) : [30, 18, 11, 31, 20], [52, 67, 52, 70, 67], [106, 98, 103, 101, 97]",
+  "preuve": ""
+ },
+ {
+  "lot": "4c",
+  "code": "Résultat, feuille « Arme de cette série » fermée par « Annuler » : le bouton, ramené à l'écran, répond une demi-seconde après (refait)",
+  "resultat": "réussi",
+  "detail": "feuille rouverte : Arme de cette série",
+  "preuve": ""
+ },
+ {
+  "lot": "4c",
+  "code": "Résultat : « Annuler » sur cette feuille ramène la page tout en haut (le bouton touché est alors sous l'écran) ; même code qu'à la bêta 4",
+  "resultat": "constat",
+  "detail": "page défilée de 747 px feuille ouverte, 0 px après « Annuler »",
+  "preuve": ""
+ }
+]

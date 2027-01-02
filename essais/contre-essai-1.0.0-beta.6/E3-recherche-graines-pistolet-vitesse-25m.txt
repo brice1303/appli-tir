@@ -1,0 +1,20 @@
+pistolet-vitesse-25m : 69 graines sur 300 ont un des 10 premiers tirs à moins de 0.45 px d'un trait
+graine 9 (tir 1 à 0.03 px) : 3 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 5 passage(s) à défaut en tout
+graine 13 (tir 1 à 0.25 px, tir 10 à 0.14 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 64 (tir 8 à 0.41 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 2 passage(s) à défaut en tout
+graine 71 (tir 6 à 0.19 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 7 passage(s) à défaut en tout
+graine 75 (tir 2 à 0.15 px) : 1 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 2 passage(s) à défaut en tout
+graine 104 (tir 10 à 0.10 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 3 passage(s) à défaut en tout
+graine 123 (tir 1 à 0.12 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 136 (tir 4 à 0.38 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 137 (tir 4 à 0.44 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 188 (tir 3 à 0.03 px, tir 10 à 0.31 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 195 (tir 2 à 0.28 px, tir 6 à 0.24 px) : 1 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 218 (tir 6 à 0.11 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 5 passage(s) à défaut en tout
+graine 220 (tir 8 à 0.19 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 229 (tir 4 à 0.09 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 260 (tir 1 à 0.28 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 261 (tir 1 à 0.45 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 1 passage(s) à défaut en tout
+graine 267 (tir 1 à 0.11 px) : 0 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 6 passage(s) à défaut en tout
+graine 272 (tir 10 à 0.04 px) : 1 passage(s) sur 9 où la bêta 6 manque un tir que la bêta 5 compte ; 3 passage(s) à défaut en tout
+18 graine(s) à défaut

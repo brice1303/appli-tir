@@ -1,0 +1,100 @@
+[
+ {
+  "lot": "H",
+  "code": "H01 chaque champ des nouveaux écrans a son étiquette",
+  "resultat": "réussi",
+  "detail": "58 champs relevés sur 27 écrans et feuilles ; sans étiquette : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H02 chaque bouton a un nom",
+  "resultat": "réussi",
+  "detail": "162 boutons et liens relevés ; sans nom : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H03 chaque feuille est annoncée comme une boîte de dialogue, avec son titre",
+  "resultat": "réussi",
+  "detail": "{'feuille Nouveau lot': 'Nouveau lot de munitions', 'feuille lot, erreurs': 'Nouveau lot de munitions', 'feuille Nouvelle arme': 'Nouvelle arme', 'feuille arme, erreurs': 'Nouvelle arme', 'feuille Nouvelle séance': 'Nouvelle séance', 'feuille séance, erreur': 'Nouvelle séance', 'feuille Ton arme pour les prochaines séries': 'Ton arme pour les prochaines séries', \"feuille Modifier l'arme\": \"Modifier l'arme\", 'feuille arme, confirmation de suppression': \"Modifier l'arme\", 'feuille Modifier le lot': 'Modifier le lot', 'feuille Modifier la séance': 'Modifier la séance', 'feuille Arme de cette série': 'Arme de cette série', 'feuille Réglage de cette série': 'Réglage de cette série', 'feuille Supprimer la série': 'Supprimer cette série ?'}",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H04 la page est déclarée en français",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H05 tutoiement partout, aucun « vous »",
+  "resultat": "réussi",
+  "detail": "164 textes différents relevés ; avec vouvoiement : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H06 aucun texte cassé à l'écran (valeur vide du programme affichée telle quelle)",
+  "resultat": "réussi",
+  "detail": "aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H07 aucun mot d'informatique ou d'anglais sur les nouveaux écrans",
+  "resultat": "réussi",
+  "detail": "aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H08 constat : phrases de plus de 22 mots",
+  "resultat": "constat",
+  "detail": "1 : 42 mots : « Règle lue le 27 décembre 2026 dans : arrêté du 28 avril 2020 relatif aux avis favorables et aux attestations délivrés par les fédérations de tir, arti »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H09 accord du nombre : « 1 coup » annoncé pour 0 impact",
+  "resultat": "réussi",
+  "detail": "« Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H10 P2 : le premier du mois s'écrit « 1er »",
+  "resultat": "réussi",
+  "detail": "« 1 » seul : aucun ; « 1er » : ['1er décembre 2026', '1er février 2027', '1er octobre 2025']",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H11 constat : mots du métier gardés tels quels",
+  "resultat": "constat",
+  "detail": "['Calibre', 'Contrôlée', 'Lot', 'calibre', 'contrôlée', 'doublé', 'lot', 'milliradian', \"minute d'angle\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H12 P2 : « Nom du lot » à la place de « Désignation »",
+  "resultat": "réussi",
+  "detail": "aucune occurrence de « Désignation »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H13 P2 : « D'où vient cette règle ? » se touche facilement (44 px de haut au moins)",
+  "resultat": "réussi",
+  "detail": "44 px",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "H14 constat P2 : textes des nouveaux écrans",
+  "resultat": "constat",
+  "detail": "accueil, deux armes : ['Pistolet précision 25 m et 50 m (C50)', 'Arme : Carabine', \"L'essai sans caméra simule une cible et des tirs, pour voir comment ça marche.\", 'Mouche · version 1.0 bêta 4'] ; boutons ['Changer de cible', \"Changer d'arme\", 'Tirer en direct', 'Analyser une photo', 'Essayer sans caméra'] | feuille Ton arme pour les prochaines séries : ['Ton arme pour les prochaines séries', '0,1 milliradian, 25 m, 9 mm', \"1/4 de minute d'angle, 50 m, .22 LR (5,6 mm)\"] ; boutons ['Pistolet 0,1 milliradian, 25 m, 9 mm', \"Carabine 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm) En cours\", 'Annuler'] | feuille Arme de cette série : ['Arme de cette série', \"Touche l'arme avec laquelle cette série a été tirée. Le réglage, le score et le stock de munitions suivent.\", '0,1 milliradian, 25 m, 9 mm', \"1/4 de minute d'angle, 50 m, .22 LR (5,6 mm)\", 'Arme de cette série'] ; boutons ['Pistolet 0,1 milliradian, 25 m, 9 mm', \"Carabine 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm) Arme de cette série\", 'Autre distance ou autre réglage, pour cette série', 'Annuler'] | feuille Réglage de cette série : ['Réglage de cette série', \"Pour une série tirée à une autre distance ou avec un autre réglage que d'habitude.\", 'Un clic de ta visée vaut', \"1/4 de minute d'angle\", \"1/8 de minute d'angle\"] ; boutons ['Enregistrer', 'Annuler'] | page Mise à jour : [\"L'appli a été mise à jour. Cette page vient d'une version plus ancienne : recharge-la pour continuer.\", \"Tes séries sont gardées et t'attendent.\"] ; boutons [\"Recharger l'appli\"] | Matériel, règle dépliée : ['0,1 milliradian, 25 m, 9 mm', \"1/4 de minute d'angle, 50 m, .22 LR (5,6 mm)\", '.22 LR (5,6 mm) · 12 cartouches', 'Carnet de tir', '1 séance contrôlée compte sur 3.'] ; boutons ['Pistolet 0,1 milliradian, 25 m, 9 mm', \"Carabine 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm) Par défaut\", 'Ajouter une arme', 'Lot A .22 LR (5,6 mm) · 12 cartouches Stock bas', 'Ajouter un lot', 'Ajouter une séance']",
+  "preuve": ""
+ }
+]

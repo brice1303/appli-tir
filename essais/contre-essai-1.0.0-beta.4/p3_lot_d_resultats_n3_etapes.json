@@ -1,0 +1,23 @@
+[
+ {
+  "lot": "D",
+  "code": "D86 P3 (régression N3) amas_9_noir, « Je ne sais pas », 10 coups annoncés : les doublés proposés mènent à 10 impacts, trois sur chaque amas",
+  "resultat": "échec",
+  "detail": "trous : ['amas en triangle', 'amas en ligne', 'rond', 'rond', 'rond', 'rond'] ; étapes : [(8, [2, 2, 1, 1, 1, 1], 'amas en triangle', 'Tu annonces 10 coups, je compte 8 impacts : il en manque 2. Le trou entouré en vert est plus gr'), (9, [3, 2, 1, 1, 1, 1], None, 'Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Aucun trou ne me paraît assez grand')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D87 P3 (régression N3) amas_5.6_noir, la même chose",
+  "resultat": "échec",
+  "detail": "étapes : [(8, [2, 2, 1, 1, 1, 1], 'amas en triangle', 'Tu annonces 10 coups, je compte 8 impacts : il en manque 2. Le trou entouré en vert est plus gr'), (9, [3, 2, 1, 1, 1, 1], 'rond', 'Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu '), (10, [3, 2, 1, 2, 1, 1], None, 'Le compte y est : 10 coups, 10 impacts.')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D88 P3 (régression N4) trois_discrets_9_noir, 11 coups annoncés : un doublé posé puis « Annuler », le cercle vert revient sur le même trou",
+  "resultat": "échec",
+  "detail": "avant : cercle à (23.8 ; -5.3) mm ; après « Annuler » : (-33.7 ; 41.4) mm, soit 74 mm plus loin ; impacts : 10 puis 10 ; message identique : True ; les deux trous sont de vrais doublés : double, double",
+  "preuve": ""
+ }
+]

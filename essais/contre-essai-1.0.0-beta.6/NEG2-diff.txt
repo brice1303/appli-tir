@@ -1,0 +1,8 @@
+537c537
+<   if (moi !== tour) { T.source.fermer(); return; }   // l'utilisateur est parti pendant l'ouverture
+---
+>   // contrôle négatif du testeur : protection retirée
+540c540
+<   if (moi !== tour) { if (T.verrou) { try { T.verrou.release(); } catch { /* déjà rendu */ } } T.source.fermer(); return; }
+---
+>   // contrôle négatif du testeur : protection retirée

@@ -1,0 +1,30 @@
+{
+ "nom": "P3-A11-troisieme-NEGC",
+ "date": "2026-12-30T12:58:27+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 33.5,
+ "faits": 2,
+ "reussis": 0,
+ "echecs": 2,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "S8-9",
+   "quoi": "Arme de 9 mm par défaut, essai sans caméra, six cibles : la taille de trou attendue par le comptage est celle des trous que le tir simulé dessine",
+   "resultat": "échec",
+   "attendu": "largeur attendue = largeur du trou simulé (18,0 ; 11,9 ; 7,0 ; 4,3 ; 15,0 ; 5,0), sur les six cibles",
+   "obtenu": "arme en cours : 9 mm ; carabine-10m 36.0 (trou simulé 18.0, règle active ; avec le calibre de l'arme ce serait 36.0) ; pistolet-10m 23.9 (trou simulé 11.9, règle active ; avec le calibre de l'arme ce serait 23.9) ; c50 11.2 (trou simulé 7.0, règle active ; avec le calibre de l'arme ce serait 11.2) ; pistolet-vitesse-25m 6.9 (trou simulé 4.3, règle active ; avec le calibre de l'arme ce serait 6.9) ; carabine-50m 24.1 (trou simulé 15.0, règle active ; avec le calibre de l'arme ce serait 24.1) ; carabine-300m 5.8 (trou simulé 5.0, règle coupée ; avec le calibre de l'arme ce serait 5.8)",
+   "preuve": null,
+   "etapes": "page neuve ; Matériel, une arme de 9 mm ; pour chaque cible : « Essayer sans caméra », lire window.tir.etat().tir.trouAttenduPx"
+  },
+  {
+   "id": "S8-11.5",
+   "quoi": "Arme de .45 par défaut, essai sans caméra, six cibles : la taille de trou attendue par le comptage est celle des trous que le tir simulé dessine",
+   "resultat": "échec",
+   "attendu": "largeur attendue = largeur du trou simulé (18,0 ; 11,9 ; 7,0 ; 4,3 ; 15,0 ; 5,0), sur les six cibles",
+   "obtenu": "arme en cours : 11.5 mm ; carabine-10m 46.0 (trou simulé 18.0, règle active ; avec le calibre de l'arme ce serait 46.0) ; pistolet-10m 30.5 (trou simulé 11.9, règle active ; avec le calibre de l'arme ce serait 30.5) ; c50 14.4 (trou simulé 7.0, règle active ; avec le calibre de l'arme ce serait 14.4) ; pistolet-vitesse-25m 8.8 (trou simulé 4.3, règle active ; avec le calibre de l'arme ce serait 8.8) ; carabine-50m 30.7 (trou simulé 15.0, règle active ; avec le calibre de l'arme ce serait 30.7) ; carabine-300m 7.4 (trou simulé 5.0, règle active ; avec le calibre de l'arme ce serait 7.4)",
+   "preuve": null,
+   "etapes": "page neuve ; Matériel, une arme de .45 ; pour chaque cible : « Essayer sans caméra », lire window.tir.etat().tir.trouAttenduPx"
+  }
+ ]
+}

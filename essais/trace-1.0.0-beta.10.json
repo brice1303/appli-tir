@@ -1,0 +1,121 @@
+{
+ "origine": "Origine : trois remarques du propriétaire du projet, le 1er janvier 2027, après avoir essayé la 1.0 bêta 9. Il a validé une solution pour chacune avant tout changement (options C, D et G).",
+ "modifications": [
+  {
+   "id": "M1",
+   "demande": "Remarque 1 : « je dois aller aussi sur l'onglet Progression et appuyer sur le bouton tirer la première série ? » (option C)",
+   "modification": "Onglet Progression sans série : le bouton « Tirer ma première série » est retiré. L'écran dit que les courbes apparaîtront toutes seules et que le tir se lance dans l'onglet Tir.",
+   "fichiers": [
+    "app/js/ecran-progression.js"
+   ],
+   "essais_navigateur": [
+    "F87",
+    "F77"
+   ],
+   "defauts_remis": "Bêta 10, C : Progression vide",
+   "defauts_remis_aussi": "Bêta 10, C : le bouton"
+  },
+  {
+   "id": "M2",
+   "demande": "Remarques 1 et 3 : « on n'a pas la sensation que les cibles soient sauvegardées » (option C)",
+   "modification": "Résultat, juste après l'enregistrement : « Série gardée. Ta progression est à jour. », une fois, pour cette série seulement. Tir simulé : la phrase « Essai gardé. Il ne compte pas dans ta progression. » rejoint le bandeau « Tir simulé », en un seul message (contre-essai, B10-1). Sans stockage : l'écran dit que la série sera perdue à la fermeture, à chaque ouverture du résultat (contre-essai, B10-2).",
+   "fichiers": [
+    "app/js/app.js",
+    "app/css/appli.css"
+   ],
+   "essais_navigateur": [
+    "F88",
+    "F16"
+   ],
+   "defauts_remis": "Bêta 10, C : ",
+   "defauts_remis_sauf": [
+    "Bêta 10, C : Progression vide",
+    "Bêta 10, C : le bouton"
+   ],
+   "defauts_remis_aussi": "Bêta 10, contre-essai B10-1",
+   "defauts_remis_aussi2": "Bêta 10, contre-essai B10-2"
+  },
+  {
+   "id": "M3",
+   "demande": "Remarque 2 : « il faut réappuyer sur Progression pour passer à l'affichage des courbes » (option D)",
+   "modification": "Résultat : bouton « Mes courbes » au-dessus du titre, qui ouvre l'onglet Progression, après un tir comme depuis l'historique ou un record.",
+   "fichiers": [
+    "app/js/app.js",
+    "app/css/appli.css"
+   ],
+   "essais_navigateur": [
+    "F89",
+    "F16"
+   ],
+   "defauts_remis": "Bêta 10, D : "
+  },
+  {
+   "id": "M4",
+   "demande": "Remarque 3 : les vignettes des séries montraient toutes une cible neuve (option G)",
+   "modification": "La vignette de chaque série porte ses impacts, dans « Dernière série » (onglet Tir) et dans l'historique (onglet Progression). Les impacts de toutes les séries sont lus d'un seul coup.",
+   "fichiers": [
+    "app/js/app.js",
+    "app/js/ecran-progression.js",
+    "app/js/base.js",
+    "app/js/dessin-cible.js"
+   ],
+   "essais_navigateur": [
+    "F90"
+   ],
+   "tests_code": [
+    "essais/node/base.test.mjs",
+    "essais/node/dessin-cible.test.mjs"
+   ],
+   "autres_preuves": [
+    "passages depuis les versions précédentes (étape « Vignettes et résultat »)",
+    "coût mesuré sur 300 séries : `essais/mesure-vignettes.json`"
+   ],
+   "defauts_remis": "Bêta 10, G : "
+  },
+  {
+   "id": "M5",
+   "demande": "Trouvé par l'équipe en écrivant les tests du dessin",
+   "modification": "Un impact dont la place est illisible n'empêche plus de dessiner les autres (il cassait tout le dessin de la cible).",
+   "fichiers": [
+    "app/js/dessin-cible.js"
+   ],
+   "tests_code": [
+    "essais/node/dessin-cible.test.mjs"
+   ]
+  },
+  {
+   "id": "M6",
+   "demande": "Règle du projet : le numéro de version change à chaque livraison",
+   "modification": "Version 1.0.0-beta.10 ; le cache hors ligne change de nom, ce qui fait remplacer l'ancienne appli sur les téléphones.",
+   "fichiers": [
+    "app/js/app.js",
+    "app/sw.js",
+    "package.json"
+   ],
+   "autres_preuves": [
+    "passages depuis les versions précédentes (étapes « Première ouverture après la mise en ligne » et « Sans réseau »)"
+   ]
+  },
+  {
+   "id": "M7",
+   "demande": "Contre-essai indépendant de cette version (point « à vérifier »), reproduit par l'équipe : quand le téléphone refusait de garder une série d'après photo ou une série interrompue, rien ne le disait",
+   "modification": "Une feuille dit que la série n'a pas pu être gardée, pourquoi en clair (sans le texte brut de l'erreur du navigateur : second contrôle, B10-7) et quoi faire ; la photo, les impacts ou la série interrompue restent là ; le bouton obéit de nouveau. Si l'écran a été quitté entre-temps, le premier écran dessiné ensuite le dit (B10-8). La feuille de « Terminer » dit aussi la cause en clair.",
+   "fichiers": [
+    "app/js/ecran-photo.js",
+    "app/js/app.js"
+   ],
+   "essais_navigateur": [
+    "F91",
+    "F70"
+   ],
+   "defauts_remis": "Bêta 10, série refusée : ",
+   "defauts_remis_aussi": "Bêta 10, contre-essai B10-7",
+   "defauts_remis_aussi2": "Bêta 10, contre-essai B10-8"
+  }
+ ],
+ "non_fait": [
+  "Option E (un repère « Ta moyenne sur cette cible » sous le groupement) : proposée, non retenue pour cette version ; une moyenne sur peu de séries trompe.",
+  "Option H (garder l'image filmée de la cible) : à décider après l'essai au stand, la qualité de l'image à 25 m n'est pas connue.",
+  "Option I (copie de secours des séries, hors de l'appli) : recommandée pour la version suivante."
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "nom": "C4-parcours-S",
+ "date": "2026-12-30T20:34:47+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 71.7,
+ "faits": 28,
+ "reussis": 28,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "P1a",
+   "quoi": "Pistolet 10 m choisi, photo de synthèse d'une C50 à 6 trous : la question est posée, la C50 proposée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie ta cible » ; cible du tireur pistolet-10m ; cible de la photo pistolet-10m ; proposée c50 ; 0 impacts ; textes de l'écran : Cette photo ressemble à la cible « Pistolet précision 25 m et 50 m (C50) ». Tu as choisi « Pistolet 10 m ». Avec la mauvaise cible, les impacts et les mesures sont faux. | Analyser avec « Pistolet précision 25 m et 50 m (C50) » | Garder « Pistolet 10 m » | Choisir une autre photo | Si tu changes, « Pistolet précision 25 m et 50 m (C50) » devient ta cible. La photo reste sur ton téléphone.",
+   "preuve": "/tmp/ce7/captures/I-verifie-ta-cible.png",
+   "etapes": null
+  },
+  {
+   "id": "P1b",
+   "quoi": "« Garder » : la correction s'affiche avec la cible choisie ; la cible du tireur ne change pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur pistolet-10m ; cible de la photo pistolet-10m ; proposée None ; 0 impacts ; message : « Je n'ai vu aucun impact. Si ta cible n'est pas « Pistolet 10 m », change de cible, puis reprends la photo. Sinon, touche chaque trou pour l'ajouter. » ; ligne de la cible : « Cible : Pistolet 10 m. Le haut de l'image est pris pour le haut de la cible : si elle est de travers, tourne-la. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P6",
+   "quoi": "Après « Garder », un quart de tour de la photo ne repose pas la question",
+   "resultat": "réussi",
+   "attendu": "la correction, sans nouvelle question",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur pistolet-10m ; cible de la photo pistolet-10m ; proposée None ; 0 impacts",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P1c",
+   "quoi": "Changement d'avis après « Garder » : la même photo, redonnée, repose la question",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie ta cible » ; cible du tireur pistolet-10m ; cible de la photo pistolet-10m ; proposée c50 ; 0 impacts ; sur l'écran de correction, boutons qui parlent de la cible : ['Changer de cible', 'Voir toute la cible']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P1d",
+   "quoi": "« Analyser avec … » : la photo est analysée avec la C50, 6 impacts, la C50 devient la cible du tireur, l'écran le dit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur c50 ; cible de la photo c50 ; proposée None ; 6 impacts ; annonce : « Photo analysée avec « Pistolet précision 25 m et 50 m (C50) ». C'est maintenant ta cible. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P1e",
+   "quoi": "« Valider » : la série est gardée avec la C50 ; l'accueil montre la C50",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries [{'n': 6, 'mode': 'photo', 'cible': 'c50'}] ; accueil : « Pistolet précision 25 m et 50 m (C50) »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P1f",
+   "quoi": "Il reprend « Pistolet 10 m » sur l'accueil, puis revient à la photo : l'écran du choix de la photo, rien de l'analyse d'avant, aucune erreur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Photo » ; cible du tireur pistolet-10m ; cible de la photo None ; proposée None ; 0 impacts ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P2a",
+   "quoi": "Sur « Vérifie ta cible », on part sur Matériel puis on revient à la photo : la question est toujours là, ou l'écran du choix ; pas d'écran mêlé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie ta cible » ; cible du tireur pistolet-10m ; cible de la photo pistolet-10m ; proposée c50 ; 0 impacts ; écarts : aucun",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P2b",
+   "quoi": "Page rechargée sur la question : l'écran du choix de la photo, la cible du tireur inchangée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Photo » ; cible du tireur pistolet-10m ; cible de la photo None ; proposée None ; 0 impacts",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P3a",
+   "quoi": "« Analyser avec … » (écriture lente, 1,5 s), puis Matériel 0,3 s après : Matériel reste seul à l'écran ; la cible est changée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel » ; cible du tireur c50 ; cible de la photo pistolet-10m ; proposée c50 ; 0 impacts ; écarts : aucun",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P3b",
+   "quoi": "Retour à la photo : un écran cohérent (la photo reprise avec la C50, ou le choix de la photo), sans erreur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Photo » ; cible du tireur c50 ; cible de la photo None ; proposée None ; 0 impacts ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P4",
+   "quoi": "« Analyser avec … » touché deux fois de suite, puis « Garder » aussitôt : une seule analyse, avec la C50, 6 impacts, aucun ajouté par un toucher fait sur l'écran d'avant",
+   "resultat": "réussi",
+   "attendu": "6 impacts, tous « detecte »",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur c50 ; cible de la photo c50 ; proposée None ; 6 impacts ; origines des impacts : ['detecte', 'detecte', 'detecte', 'detecte', 'detecte', 'detecte'] ; touchers faits en (195, 294) deux fois puis (195, 368) ; la photo occupe ensuite [16, 320, 374, 678] ; voiles posés : 3 ; erreurs aucune",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible » : deux touchers sur « Analyser avec … », un toucher sur « Garder … », sans attendre"
+  },
+  {
+   "id": "P4-a",
+   "quoi": "Variante : un seul toucher sur « Analyser avec … » : 6 impacts, tous proposés par l'analyse",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "6 impacts ; origines : ['detecte', 'detecte', 'detecte', 'detecte', 'detecte', 'detecte'] ; ajoutés à la main : []",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P4-ag",
+   "quoi": "Variante : « Analyser avec … », puis « Garder » aussitôt : 6 impacts, tous proposés par l'analyse",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "6 impacts ; origines : ['detecte', 'detecte', 'detecte', 'detecte', 'detecte', 'detecte'] ; ajoutés à la main : []",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P4-ab",
+   "quoi": "Variante : « Analyser avec … » deux fois : 6 impacts, tous proposés par l'analyse",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "6 impacts ; origines : ['detecte', 'detecte', 'detecte', 'detecte', 'detecte', 'detecte'] ; ajoutés à la main : []",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P5-carabine-300m-e",
+   "quoi": "Photo de synthèse d'une carabine 300 m neuve cadrée serré (900 x 1200, rond noir de 413 points), cible choisie : carabine-300m : aucune question",
+   "resultat": "réussi",
+   "attendu": "pas de « Carabine 10 m »",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur carabine-300m ; cible de la photo carabine-300m ; proposée None ; 0 impacts ; question : « None »",
+   "preuve": null,
+   "etapes": "page neuve ; cible carabine-300m ; « Analyser une photo » ; photo de synthèse car300-serre-nue.png (carabine 300 m neuve, fabriquée avec essais/node/outils-photo.mjs)"
+  },
+  {
+   "id": "P5-c50-e",
+   "quoi": "Photo de synthèse d'une carabine 300 m neuve cadrée serré (900 x 1200, rond noir de 413 points), cible choisie : c50 : la carabine 300 m proposée, ou rien",
+   "resultat": "réussi",
+   "attendu": "pas de « Carabine 10 m »",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur c50 ; cible de la photo c50 ; proposée None ; 0 impacts ; question : « None »",
+   "preuve": null,
+   "etapes": "page neuve ; cible c50 ; « Analyser une photo » ; photo de synthèse car300-serre-nue.png (carabine 300 m neuve, fabriquée avec essais/node/outils-photo.mjs)"
+  },
+  {
+   "id": "P5-carabine-300m-2",
+   "quoi": "Photo de synthèse d'une carabine 300 m neuve cadrée serré (900 x 1100, rond noir de 390 points), cible choisie : carabine-300m : aucune question",
+   "resultat": "réussi",
+   "attendu": "pas de « Carabine 10 m »",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur carabine-300m ; cible de la photo carabine-300m ; proposée None ; 0 impacts ; question : « None »",
+   "preuve": null,
+   "etapes": "page neuve ; cible carabine-300m ; « Analyser une photo » ; photo de synthèse car300-serre-nue-2.png (carabine 300 m neuve, fabriquée avec essais/node/outils-photo.mjs)"
+  },
+  {
+   "id": "P5-pistolet-10m-2",
+   "quoi": "Photo de synthèse d'une carabine 300 m neuve cadrée serré (900 x 1100, rond noir de 390 points), cible choisie : pistolet-10m : la carabine 300 m proposée, ou rien",
+   "resultat": "réussi",
+   "attendu": "pas de « Carabine 10 m »",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur pistolet-10m ; cible de la photo pistolet-10m ; proposée None ; 0 impacts ; question : « None »",
+   "preuve": null,
+   "etapes": "page neuve ; cible pistolet-10m ; « Analyser une photo » ; photo de synthèse car300-serre-nue-2.png (carabine 300 m neuve, fabriquée avec essais/node/outils-photo.mjs)"
+  },
+  {
+   "id": "P5-temoin",
+   "quoi": "Témoin : la même cible photographiée en entier, carabine 300 m choisie : aucune question",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur carabine-300m ; cible de la photo carabine-300m ; proposée None ; 121 impacts",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P7",
+   "quoi": "C50 choisie, photo d'une C50 neuve : aucun impact, et le message dit quoi faire",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur c50 ; cible de la photo c50 ; proposée None ; 0 impacts ; message : « Je n'ai vu aucun impact. Si ta cible n'est pas « Pistolet précision 25 m et 50 m (C50) », change de cible, puis reprends la photo. Sinon, touche chaque trou pour l'ajouter. » ; « Valider » inactif : true",
+   "preuve": "/tmp/ce7/captures/I-aucun-impact.png",
+   "etapes": null
+  },
+  {
+   "id": "P7-choix",
+   "quoi": "Choix de la cible : chaque ligne écrit deux tailles (D120)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Carabine 10 m / Rond noir de 30,5 mm, cible de 45,5 mm | Pistolet 10 m / Rond noir de 59,5 mm, cible de 155,5 mm | Pistolet précision 25 m et 50 m (C50) / Rond noir de 200 mm, cible de 500 mm | Pistolet vitesse 25 m / Rond noir de 500 mm : toute la cible | Carabine 50 m / Rond noir de 112,4 mm, cible de 154,4 mm | Carabine 300 m / Rond noir de 600 mm, cible de 1000 mm",
+   "preuve": "/tmp/ce7/captures/I-choix-cible.png",
+   "etapes": null
+  },
+  {
+   "id": "P8-bêta 7",
+   "quoi": "bêta 7, pistolet vitesse 25 m choisie, photo de synthèse de cette cible avec 3 trous clairs : 3 impacts proposés, « Voir toute la cible » caché",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur pistolet-vitesse-25m ; cible de la photo pistolet-vitesse-25m ; proposée None ; 3 impacts ; message : « 3 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. » ; bouton de vue : {'cache': True, 'texte': 'Voir toute la cible'} ; ",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P8-bêta 6",
+   "quoi": "bêta 6, pistolet vitesse 25 m choisie, photo de synthèse de cette cible avec 3 trous clairs : ce que montrait la version en ligne",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur pistolet-vitesse-25m ; cible de la photo None ; proposée None ; 0 impacts ; message : « Je n'ai vu aucun impact. Je ne vois pas un trou sombre sur le noir : touche chaque trou pour l'ajouter, ou reprends la photo avec la cible posée sur u » ; bouton de vue : {'cache': False, 'texte': 'Voir toute la cible'} ; demi-largeur de la vue : 256 mm puis 256 mm",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P9",
+   "quoi": "Bêta 6 telle qu'en ligne, pistolet vitesse 25 m choisie, photo du propriétaire : je retrouve ce qu'il a vu (aucun impact, « Voir toute la cible » sans effet)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Vérifie les impacts » ; cible du tireur pistolet-vitesse-25m ; cible de la photo None ; proposée None ; 0 impacts ; message : « Je n'ai vu aucun impact. Je ne vois pas un trou sombre sur le noir : touche chaque trou pour l'ajouter, ou reprends la photo avec la cible posée sur un fond clair. » ; « Voir toute la cible » : demi-largeur de la vue 256 mm avant, 256 mm après",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1",
+   "quoi": "D121, mon scénario N10 : « Terminer » par Entrée, écriture refusée, feuille fermée par Échap : le curseur revient sur « Terminer », et Entrée garde la série",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "curseur après Échap : btn-terminer ; Entrée garde la série : True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F2",
+   "quoi": "D121, écran quitté : « Terminer », retour 0,3 s après, puis l'écriture est refusée : l'accueil dit pourquoi la série attend",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "messages de l'accueil : [\"La série n'a pas pu être gardée. Elle t'attend ici : libère un peu de place sur le téléphone, puis garde-la.\", \"Série interrompue : 2 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. / Garder et voir le résultat / Effacer\"] ; séries [] ; série interrompue : 2",
+   "preuve": "/tmp/ce7/captures/I-accueil-apres-refus.png",
+   "etapes": null
+  },
+  {
+   "id": "F3",
+   "quoi": "Suite : la série gardée, l'accueil ne dit plus rien de l'échec",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "messages : aucun",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

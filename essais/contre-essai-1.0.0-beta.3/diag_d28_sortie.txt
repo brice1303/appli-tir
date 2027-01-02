@@ -1,0 +1,18 @@
+7 px/mm (champ 129 mm), trait 0.3 mm = 2.1 px : refus « coupee »
+7 px/mm (champ 129 mm), trait 0.5 mm = 3.5 px : refus « coupee »
+7 px/mm (champ 129 mm), trait 0.7 mm = 4.9 px : refus « coupee »
+7 px/mm (champ 129 mm), trait 1 mm = 7.0 px : refus « coupee »
+7 px/mm (champ 129 mm), trait 1.5 mm = 10.5 px : refus « coupee »
+7 px/mm (champ 129 mm), trait 2.5 mm = 17.5 px : ACCEPTÉE, rond lu de 332 px de diamètre = 47 mm réels pris pour 200 mm ; redressée false ; 0 impacts
+13 px/mm (champ 69 mm), trait 0.3 mm = 3.9 px : refus « coupee »
+13 px/mm (champ 69 mm), trait 0.5 mm = 6.5 px : refus « coupee »
+13 px/mm (champ 69 mm), trait 0.7 mm = 9.1 px : refus « coupee »
+13 px/mm (champ 69 mm), trait 1 mm = 13.0 px : refus « coupee »
+13 px/mm (champ 69 mm), trait 1.5 mm = 19.5 px : refus « coupee »
+13 px/mm (champ 69 mm), trait 2.5 mm = 32.5 px : ACCEPTÉE, rond lu de 617 px de diamètre = 47 mm réels pris pour 200 mm ; redressée false ; 0 impacts
+20 px/mm (champ 45 mm), trait 0.3 mm = 6.0 px : refus « coupee »
+20 px/mm (champ 45 mm), trait 0.5 mm = 10.0 px : refus « coupee »
+20 px/mm (champ 45 mm), trait 0.7 mm = 14.0 px : refus « coupee »
+20 px/mm (champ 45 mm), trait 1 mm = 20.0 px : refus « coupee »
+20 px/mm (champ 45 mm), trait 1.5 mm = 30.0 px : refus « coupee »
+20 px/mm (champ 45 mm), trait 2.5 mm = 50.0 px : refus « coupee »

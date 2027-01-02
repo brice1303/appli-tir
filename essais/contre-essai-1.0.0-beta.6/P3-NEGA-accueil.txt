@@ -1,0 +1,3 @@
+S11a ÉCHEC  Tir simulé, « Terminer » (écritures lentes, 2,5 s), retour 0,3 s après : l'accueil ne présente pas la série comme « interrompue » — bloc « Série interrompue » : True ; bouton « Essayer sans caméra » : False
+
+P3-A11-troisieme-NEGA : 1 contrôles, 0 réussis, 1 échecs, 0 non lancés — P3-A11-troisieme-NEGA.json

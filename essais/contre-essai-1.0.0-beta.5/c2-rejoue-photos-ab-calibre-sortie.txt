@@ -1,0 +1,4 @@
+OK      16 photos avec le calibre de l'arme connu : la bêta 5 propose les mêmes impacts que la bêta 4, au dixième de millimètre | nombres d'impacts proposés : {'amas_5.6_noir.png': 10, 'doubles_5.6_clair_1.png': 12, 'doubles_5.6_clair_2.png': 12, 'doubles_5.6_clair_3.png': 13, 'doubles_5.6_clair_4.png': 12, 'doubles_5.6_noir_1.png': 13, 'doubles_5.6_noir_2.png': 13, 'doubles_5.6_noir_3.png': 12, 'doubles_5.6_noir_4.png': 13, 'amas_9_noir.png': 10, 'doubles_9_clair_1.png': 13, 'doubles_9_clair_2.png': 12, 'doubles_9_clair_3.png': 12, 'doubles_9_clair_4.png': 12, 'doubles_9_noir_1.png': 12, 'doubles_9_noir_2.png': 12} ; différences : {}
+
+1 réussis, 0 échecs, 0 non faits, 0 constats / 1
+fini 0

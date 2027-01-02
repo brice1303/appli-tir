@@ -1,0 +1,51 @@
+[
+ {
+  "lot": "4b",
+  "code": "Matériel, « Enregistrer » sous deux touchers collés : une arme, un lot, une séance",
+  "resultat": "échec",
+  "detail": "armes ['Ma carabine', 'Ma carabine'], lots ['Mon lot'], séances 1",
+  "preuve": ""
+ },
+ {
+  "lot": "4b",
+  "code": "Matériel, « Enregistrer » sous deux touchers à 150 ms : une arme, un lot, une séance",
+  "resultat": "réussi",
+  "detail": "armes ['Ma carabine'], lots ['Mon lot'], séances 1",
+  "preuve": ""
+ },
+ {
+  "lot": "4b",
+  "code": "Matériel, « Enregistrer » sous trois touchers (0 puis 120 ms) : une arme, un lot, une séance",
+  "resultat": "échec",
+  "detail": "armes ['Ma carabine', 'Ma carabine'], lots ['Mon lot'], séances 2",
+  "preuve": ""
+ },
+ {
+  "lot": "4b",
+  "code": "même geste sur la bêta 4 (deux touchers collés), pour savoir si c'est nouveau",
+  "resultat": "constat",
+  "detail": "armes ['Ma carabine'], lots ['Mon lot'], séances 1",
+  "preuve": ""
+ },
+ {
+  "lot": "4b",
+  "code": "même geste sur la bêta 4 (deux touchers à 150 ms), pour savoir si c'est nouveau",
+  "resultat": "constat",
+  "detail": "armes ['Ma carabine'], lots ['Mon lot'], séances 1",
+  "preuve": ""
+ },
+ {
+  "lot": "4b",
+  "code": "même geste sur la bêta 4 (trois touchers (0 puis 120 ms)), pour savoir si c'est nouveau",
+  "resultat": "constat",
+  "detail": "armes ['Ma carabine', 'Ma carabine'], lots ['Mon lot'], séances 1",
+  "preuve": ""
+ },
+ {
+  "lot": "4b",
+  "code": "Résultat, feuille « Arme de cette série » fermée par « Annuler », puis toucher sur le bouton (là où il se trouve alors) une demi-seconde après : pris (refait)",
+  "resultat": "échec",
+  "detail": "toucher 515 ms après la fermeture ; bouton à 1201 px avant, 1201 px après (page défilée de 0 à 0) ; feuille : None",
+  "preuve": ""
+ }
+]

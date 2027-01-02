@@ -1,0 +1,11 @@
+| Cible | Séries | Tirs réels | Manqués | En trop | Séries exactes | Témoin (détecteur de la bêta 5) : manqués | en trop |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 10 | 48 | 0 | 0 | 10 | 0 | 0 |
+| pistolet-10m | 10 | 100 | 0 | 0 | 10 | 0 | 0 |
+| c50 | 10 | 100 | 0 | 0 | 10 | 0 | 0 |
+| pistolet-vitesse-25m | 10 | 100 | 0 | 0 | 10 | 0 | 0 |
+| carabine-50m | 10 | 100 | 0 | 0 | 10 | 0 | 0 |
+| carabine-300m | 10 | 100 | 0 | 0 | 10 | 0 | 0 |
+| **Total** | 60 | 548 | 0 | 0 | 60 | 0 | 0 |
+
+Séries à défaut : aucune

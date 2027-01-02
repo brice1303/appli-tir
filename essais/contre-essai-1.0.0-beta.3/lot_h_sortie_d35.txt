@@ -1,0 +1,22 @@
+OK      D35 conseil avant la photo | « La cible en entier, bien de face. | Le haut de la cible en haut de la photo. | Posée sur un fond clair : je vois mieux les trous. »
+OK      D35 rappel sur l'écran de correction, bouton « Tourner d'un quart de tour » | « Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est pris pour le haut de la cible : si elle est de travers, tourne-la. » ; bouton « Tourner d'un quart de tour » ; quarts = 0
+OK      D35 un quart de tour remet les impacts à leur vraie place | avant de tourner : 0 trous sur 10 à leur vraie place ; après 1 quart de tour : 9 sur 9 (1 retiré exprès), écart maximal 0.21 mm ; quarts = 1
+OK      D35 l'image elle-même a tourné avec les ronds | clarté de la photo à la place du trou vrai (-48 ; -52) : 40 avant, 234 après ; point noir sans trou : 40
+OK      D35 les retouches faites avant de tourner suivent | impact ajouté en (20 ; 50) retrouvé en (-50.2 ; 19.9), attendu (-50 ; 20) ; trou retiré toujours retiré : True
+OK      D35 « Annuler le dernier geste » après un quart de tour | 1re annulation : l'ajout disparaît (9 impacts) ; 2e : l'impact retiré revient à 0.19 mm de sa vraie place (45 ; -30) ; 10 sur 10 ; la photo reste tournée (quarts = 1) : « Annuler » ne défait pas le quart de tour lui-même
+OK      D35 après rotation, un toucher près d'un trou est ramené sur lui | posé à 0.12 mm du trou vrai (70 ; 35)
+OK      D35 changer la taille des trous après rotation | 10 sur 10, 0 en trop, écart maximal 0.21 mm ; quarts = 1
+OK      D35 résultat dans le sens tourné : centre du groupement = vérité | affiché « 12 mm à droite et 17 mm en bas », groupement 311mm ; mon recalcul +11.6 à droite, -17.5 en haut ; vérité +11.7 à droite, -17.5 en haut
+OK      D35 photo gardée dans le sens tourné | 10 ronds ; clarté de la photo gardée sous chaque rond : [37, 233, 233, 233, 38, 118, 233, 233, 36, 37] (5 trous clairs attendus au moins au-dessus de 150 ; les 4 trous sombres et le brun restent sombres)
+OK      D35 mention sous le réglage d'une série venue d'une photo | « Le sens du réglage suppose que le haut de la cible était en haut de la photo. »
+OK      D35 réglage en clics dans le bon sens après rotation | groupement vrai à droite et en bas : attendu dérive vers la gauche, hausse vers le haut ; affiché « Réglage  Dérive : 6 clics vers la gauche  Hausse : 10 clics vers le haut  Le sens du réglage suppose que le haut de la cible était en haut de la photo.  Calculé pour : 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm).  Modifier l'arme de cette série »
+ECHEC   D35 tournee_tete_en_bas : 2 quarts de tour | 10 sur 10 à leur vraie place, écart maximal 0.28 mm
+OK      D35 tournee_tete_en_bas : 4 quarts de tour ramènent au départ | écart maximal avec le départ 0.000000 mm
+ECHEC   D35 tournee_haut_a_droite : 3 quarts de tour | 10 sur 10 à leur vraie place, écart maximal 0.28 mm
+OK      D35 tournee_haut_a_droite : 4 quarts de tour ramènent au départ | écart maximal avec le départ 0.000000 mm
+INFO    D35 un quart de tour seul peut-il être annulé ? | « Annuler le dernier geste » inactif : True ; pour revenir, il faut 3 autres quarts de tour
+OK      D35 rotation en vue large, puis retour arrière et retour du navigateur | quarts = 2 puis 2 après retour
+OK      D35 les trois boutons sous la photo à 320 × 568 | débordement : False ; libellés coupés : []
+ECHEC   D35 console | ['warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read', 'warning: Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read']
+
+16 réussis, 3 échecs, 0 non faits, 1 constats / 20

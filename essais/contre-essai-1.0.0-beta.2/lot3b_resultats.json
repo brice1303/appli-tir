@@ -1,0 +1,23 @@
+[
+ {
+  "lot": "lot 3",
+  "code": "Constat de méthode A, même session, contexte ordinaire, recharger (geste de F19)",
+  "resultat": "constat",
+  "detail": "requêtes reçues par mon serveur pendant la coupure : 1, dont 0 fichiers de l'appli et 1 vérification(s) de sw.js ; sonde : 503 ; navigator.onLine : False",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "Constat de méthode C, même session, profil sur disque, rouvrir l'adresse (geste de test_passage.py)",
+  "resultat": "constat",
+  "detail": "requêtes reçues par mon serveur pendant la coupure : 1, dont 0 fichiers de l'appli et 1 vérification(s) de sw.js ; sonde : 503 ; navigator.onLine : False",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 3",
+  "code": "Constat de méthode B, navigateur relancé sur le même profil, coupure posée avant d'ouvrir la page (mon premier geste au lot 3)",
+  "resultat": "constat",
+  "detail": "requêtes reçues par mon serveur pendant la coupure : 18, dont 17 fichiers de l'appli et 1 vérification(s) de sw.js ; sonde : 404 ; navigator.onLine : False",
+  "preuve": ""
+ }
+]

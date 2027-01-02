@@ -1,0 +1,44 @@
+[
+ {
+  "lot": "B",
+  "code": "B20 clavier : accueil > Analyser une photo > choisir un fichier",
+  "resultat": "réussi",
+  "detail": "« Analyser une photo » atteint en 3 Tab, « Choisir » en 1 Tab ; sélecteur de fichier ouvert par Entrée",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B21 clavier : retirer un impact (Entrée sur un rond) puis annuler",
+  "resultat": "réussi",
+  "detail": "rond atteint en 1 Tab ({'contour': 'solid 3px', 'nom': 'Impact 2. Entrée pour le retirer.', 'w': 12}) ; Entrée : 13 → 12 ; le focus passe sur « btn-photo-annuler » ; Entrée : 12 → 13",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B22 clavier : Espace sur un rond le retire aussi",
+  "resultat": "réussi",
+  "detail": "12 impacts",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B23 clavier : ajouter un impact",
+  "resultat": "échec",
+  "detail": "la photo n'est pas atteignable au clavier (tabindex toile -1, zone -1) et aucune touche n'ajoute d'impact : AJOUTER un impact est impossible au clavier seul. Retirer, annuler, changer de vue, changer la taille, valider : possibles.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B24 clavier : vue large, taille des trous, valider",
+  "resultat": "réussi",
+  "detail": "vue large : True ; taille choisie aux flèches : 4.5 mm ; résultat atteint : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B25 console (clavier)",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

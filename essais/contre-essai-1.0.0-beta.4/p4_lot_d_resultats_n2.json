@@ -1,0 +1,121 @@
+[
+ {
+  "lot": "D",
+  "code": "D70 P3 (défaut N2) tous les ronds retirés, 1 coup annoncé, sur une cible qui porte un doublé (mes 4 cas) : plus aucun trou désigné, l'écran invite à toucher le trou oublié",
+  "resultat": "réussi",
+  "detail": "un_double_20_5.6_noir_propre (je ne sais pas) : « Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. », bouton : None, cercle : None ; un_double_20_5.6_noir_propre (5.6) : « Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. », bouton : None, cercle : None ; un_double_10_5.6_noir_propre (je ne sais pas) : « Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. », bouton : None, cercle : None ; un_double_10_5.6_noir_propre (5.6) : « Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. », bouton : None, cercle : None",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D71 P3 les 2 cas sans doublé disent toujours la même chose",
+  "resultat": "réussi",
+  "detail": "ronds_9_noir (je ne sais pas) : « Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. » ; ronds_9_noir (9) : « Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D72 P3 (défaut N2) un_double_20_5.6_noir_propre : rond retiré du seul trou allongé, un coup de plus annoncé : ce trou n'est plus désigné",
+  "resultat": "réussi",
+  "detail": "avant : cercle à 0.04 mm du doublé ; rond du doublé retiré : 9 impacts ; 10 coups annoncés : « Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. », bouton : Ajouter le doublé le plus probable, cercle : à 65.8 mm du trou sans rond ; 11 coups : « Tu annonces 11 coups, je compte 9 impacts : il en manque 2. Le trou en… », bouton : Ajouter le doublé le plus probable",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D72b constat P3 un_double_20_5.6_noir_propre : ce que l'écran dit alors",
+  "resultat": "constat",
+  "detail": "un autre trou, rond, est désigné « sans certitude » à 66 mm du trou sans rond ; il porte un impact : True ; l'écran n'invite pas à toucher le trou oublié ; « Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D74 P3 un_double_20_5.6_noir_propre : le rond revenu par « Annuler », le trou est de nouveau désigné ; le rond retiré puis reposé à la main sur le trou, aussi",
+  "resultat": "réussi",
+  "detail": "après « Annuler » : 10 impacts, cercle à 0.04 mm ; rond reposé à la main : 10 impacts, cercle à 0.04 mm, « Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Le trou entouré en vert est plus grand que les au »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D72 P3 (défaut N2) un_double_20_9_noir_propre : rond retiré du seul trou allongé, un coup de plus annoncé : ce trou n'est plus désigné",
+  "resultat": "réussi",
+  "detail": "avant : cercle à 0.25 mm du doublé ; rond du doublé retiré : 9 impacts ; 10 coups annoncés : « Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. », bouton : None, cercle : None ; 11 coups : « Tu annonces 11 coups, je compte 9 impacts : il en manque 2. Aucun trou… », bouton : None",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D72b constat P3 un_double_20_9_noir_propre : ce que l'écran dit alors",
+  "resultat": "constat",
+  "detail": "aucun trou désigné, l'écran invite à toucher le trou oublié ; « Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D74 P3 un_double_20_9_noir_propre : le rond revenu par « Annuler », le trou est de nouveau désigné ; le rond retiré puis reposé à la main sur le trou, aussi",
+  "resultat": "réussi",
+  "detail": "après « Annuler » : 10 impacts, cercle à 0.25 mm ; rond reposé à la main : 10 impacts, cercle à 0.25 mm, « Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Le trou entouré en vert est plus grand que les au »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D73 P3 (défaut N2) un_double_20_5.6_noir_leurres : la même chose sur une cible qui a d'autres trous agrandis : le trou sans rond n'est pas désigné",
+  "resultat": "réussi",
+  "detail": "avant : cercle à 0.09 mm du doublé ; rond du doublé retiré : 9 impacts ; 10 coups annoncés : « Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. », bouton : Ajouter le doublé le plus probable, cercle : à 113.8 mm du trou sans rond ; 11 coups : « Tu annonces 11 coups, je compte 9 impacts : il en manque 2. Le trou en… », bouton : Ajouter le doublé le plus probable",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D73b constat P3 un_double_20_5.6_noir_leurres : ce qui est désigné à la place",
+  "resultat": "constat",
+  "detail": "« Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. » ; le trou désigné porte un impact : True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D73 P3 (défaut N2) un_double_20_9_noir_leurres : la même chose sur une cible qui a d'autres trous agrandis : le trou sans rond n'est pas désigné",
+  "resultat": "réussi",
+  "detail": "avant : cercle à 0.06 mm du doublé ; rond du doublé retiré : 9 impacts ; 10 coups annoncés : « Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. », bouton : Ajouter le doublé le plus probable, cercle : à 78.2 mm du trou sans rond ; 11 coups : « Tu annonces 11 coups, je compte 9 impacts : il en manque 2. Le trou en… », bouton : Ajouter le doublé le plus probable",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D73b constat P3 un_double_20_9_noir_leurres : ce qui est désigné à la place",
+  "resultat": "constat",
+  "detail": "« Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. » ; le trou désigné porte un impact : True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D75 P3 cas normal : un coup de plus annoncé sur la cible au doublé (11 coups pour 10 impacts) : message, cercle vert sur le vrai doublé, bouton",
+  "resultat": "réussi",
+  "detail": "« Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. » ; cercle à 0.04 mm du centre du vrai doublé ; bouton : Ajouter le doublé le plus probable",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D76 P3 cas normal : le doublé est posé (deux impacts sur le vrai doublé, à moins de 0,3 calibre des vraies balles), « Le compte y est »",
+  "resultat": "réussi",
+  "detail": "11 impacts, 2 sur le doublé, écart au plus 0.04 mm ; « Le compte y est : 11 coups, 11 impacts. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D77 P3 cas normal : « Annuler » défait le doublé : mêmes impacts qu'au départ, le cercle et le bouton reviennent, même liste de doublés probables",
+  "resultat": "réussi",
+  "detail": "10 impacts, identiques : True ; cercle à 0.04 mm ; liste identique : True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D78 P3 sur toutes mes photos : tous les doublés probables posés par le bouton, puis autant d'« Annuler » : même liste, dans le même ordre, mêmes impacts",
+  "resultat": "réussi",
+  "detail": "119 cas avec au moins un doublé probable (13 sans) ; écarts : 0 []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D79 P3 console et requêtes hors de l'appli sur tout le script",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ }
+]

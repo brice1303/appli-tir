@@ -1,0 +1,9 @@
+[
+ {
+  "lot": "D",
+  "code": "D55 P2 (coût de la règle du trou rond) : amas de trois en triangle, taille « Je ne sais pas », dix coups annoncés : les doublés proposés mènent à trois impacts sur l'amas",
+  "resultat": "réussi",
+  "detail": "amas_5.6_noir : balles par trou [3, 3, 1, 1, 1, 1], impacts proposés [2, 2, 1, 1, 1, 1], après les doublés proposés [3, 3, 1, 1, 1, 1], « Le compte y est : 10 coups, 10 impacts. » ; amas_9_noir : balles par trou [3, 3, 1, 1, 1, 1], impacts proposés [2, 2, 1, 1, 1, 1], après les doublés proposés [3, 3, 1, 1, 1, 1], « Le compte y est : 10 coups, 10 impacts. » ; appli du premier passage, même suite : 8 impacts proposés, 2 doublés ajoutés, 10 sur 10 sur les deux cibles (p2_lot_d_amas_suite_premier_passage.json)",
+  "preuve": ""
+ }
+]

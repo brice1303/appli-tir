@@ -1,0 +1,4 @@
+OK      reprise B44 série interrompue (caméra) : une fois l'écran à l'écoute, deux vrais touchers rapprochés sur « Garder et voir le résultat » (0, 60, 150, 300 ms d'écart voulu) ne sortent les cartouches qu'une fois | [{'ecart_voulu': 0, 'ecart_mesure': 19, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}, {'ecart_voulu': 60, 'ecart_mesure': 74, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}, {'ecart_voulu': 150, 'ecart_mesure': 165, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}, {'ecart_voulu': 300, 'ecart_mesure': 311, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}]
+
+1 réussis, 0 échecs, 0 non faits, 0 constats / 1
+fini 0

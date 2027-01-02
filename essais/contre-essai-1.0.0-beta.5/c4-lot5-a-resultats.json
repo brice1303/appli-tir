@@ -1,0 +1,142 @@
+[
+ {
+  "lot": "5",
+  "code": "C3-D1 tir simulé, 4 impacts, « Annuler » touché deux fois, collé : 3 impacts restants",
+  "resultat": "réussi",
+  "detail": "3 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "C3-D1 tir simulé, 4 impacts, « Annuler » touché deux fois, à 150 ms : 3 impacts restants",
+  "resultat": "réussi",
+  "detail": "3 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "C3-D1 tir simulé, 4 impacts, « Annuler » touché deux fois, à 300 ms : 3 impacts restants",
+  "resultat": "réussi",
+  "detail": "3 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "C3-D1 tir simulé, 4 impacts, « Annuler » touché trois fois, à 120 ms : 3 impacts restants",
+  "resultat": "réussi",
+  "detail": "3 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "C3-D1 tir simulé, 4 impacts, « Annuler » touché une fois, puis une seconde fois une demi-seconde après (voulu) : 2 impacts restants",
+  "resultat": "réussi",
+  "detail": "2 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "tir : « Terminer » ensuite garde la série de 2 impacts",
+  "resultat": "réussi",
+  "detail": "2",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "C3-D1 tir simulé, 4 impacts, « Annuler » touché une fois, puis une seconde fois 400 ms après (voulu) : 2 impacts restants",
+  "resultat": "réussi",
+  "detail": "2 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "C3-D2 premier écran, chaque cible touchée deux fois à 300 ms : accueil du tir, la cible touchée est choisie, rien ne se lance",
+  "resultat": "réussi",
+  "detail": "{'carabine-10m': ('#/tir', 'carabine-10m'), 'pistolet-10m': ('#/tir', 'pistolet-10m'), 'c50': ('#/tir', 'c50'), 'pistolet-vitesse-25m': ('#/tir', 'pistolet-vitesse-25m'), 'carabine-50m': ('#/tir', 'carabine-50m'), 'carabine-300m': ('#/tir', 'carabine-300m')}",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "C3-D2 « Changer de cible » touché deux fois à 300 ms : la liste est affichée, la cible n'a pas changé",
+  "resultat": "réussi",
+  "detail": "('#/cible', 'c50')",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "liste des cibles : une cible touchée 400 ms après l'affichage est prise",
+  "resultat": "réussi",
+  "detail": "toucher 416 ms après ; #/tir, carabine-50m",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "liste des cibles : une cible touchée 500 ms après l'affichage est prise",
+  "resultat": "réussi",
+  "detail": "toucher 505 ms après ; #/tir, carabine-50m",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "onglet « Matériel » touché, puis « Ajouter une arme » 100 ms après : ignoré (voulu)",
+  "resultat": "réussi",
+  "detail": "toucher 104 ms après le changement d'onglet ; feuille ouverte : False",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "onglet « Matériel » touché, puis « Ajouter une arme » 400 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 418 ms après le changement d'onglet ; feuille ouverte : True",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "onglet « Matériel » touché, puis « Ajouter une arme » 500 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 505 ms après le changement d'onglet ; feuille ouverte : True",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "bouton retour du navigateur, puis « Analyser une photo » 400 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 407 ms après ; #/photo",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "bouton retour du navigateur, puis « Analyser une photo » 500 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 506 ms après ; #/photo",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "tir simulé : cinq tirs touchés dès que le bouton s'y prête, puis « Terminer » aussitôt : 5 impacts, résultat affiché (le tir n'est pas gêné par la garde)",
+  "resultat": "réussi",
+  "detail": "5 impacts en 5.7 s",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "dix changements d'écran collés, puis page rechargée, puis onglet caché pendant un changement d'écran : aucun voile ne reste",
+  "resultat": "réussi",
+  "detail": "False, False, False",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "clavier : Entrée sur un onglet, puis Entrée aussitôt sur « Ajouter une arme », Tab dans la feuille, Échap : tout répond sans attendre",
+  "resultat": "réussi",
+  "detail": "feuille : Nouvelle arme ; curseur dans la feuille : fiche-arme-distance ; après Échap : btn-arme-ajouter",
+  "preuve": ""
+ },
+ {
+  "lot": "5",
+  "code": "garde étendue : console",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright', 'warning: Service Worker registration blocked by Playwright']",
+  "preuve": ""
+ }
+]

@@ -1,0 +1,73 @@
+OK      I1 toucher double (collé) sur « Démarrer l'épreuve » : un seul déroulement, étape 1, ni pause ni arrêt armé, aucune feuille rouverte | étape 1 PRÉPARATION, pause False, arrêt armé False, boutons ['Pause', 'Passer cette attente', 'Arrêter']
+ECHEC   I1 toucher double (collé) sur « Passer cette attente » (préparation) : on arrive au chargement, le chargement n'est pas passé lui aussi | étape 3 ATTENTION, reste 6545 ms
+OK      I1 toucher double (collé) sur « Pause » puis sur « Reprendre » : en pause après le premier, reparti après le second | en pause True, reparti True
+OK      I1 toucher double (collé) sur « Valider » : série notée une fois, toujours sur ce « stop », ni arrêt armé ni série suivante | étape 9 STOP, validée True, séries 1, arrêt armé False, boutons ['Série suivante', 'Corriger les gongs', 'Arrêter']
+OK      I1 toucher double (collé) sur « Corriger les gongs » : retour à la saisie, rien d'autre | validée False, arrêt armé False, boutons ['Valider : 2 gongs, 20 points', 'Arrêter']
+OK      I1 toucher double (collé) sur « Série suivante » : chargement de la série suivante, ni pause ni arrêt armé | étape 10 CHARGEZ, pause False, arrêt armé False, reste 59530 ms, boutons ['Pause', 'Passer cette attente', 'Arrêter']
+OK      I1 toucher double (collé) sur « Arrêter » : la confirmation est demandée, le match n'est pas arrêté | écran : plein écran, boutons ['Pause', 'Passer cette attente', "Confirmer l'arrêt"]
+OK      I1 « Confirmer l'arrêt » se désarme seul au bout de 4 s environ (toucher double (collé)) | désarmé après 4.1 s environ
+OK      I1 « Confirmer l'arrêt » armé 1,5 s avant un changement d'étape : désarmé à l'étape suivante (toucher double (collé)) | armé True ; à l'étape ATTENTION : armé False, boutons ['Pause', 'Arrêter']
+OK      I1 toucher double (collé) sur « Voir le résultat » : résultat affiché, rien de gardé ni de jeté | écran : résultat, matchs 0, bouton du bas : Ne pas garder
+OK      I1 toucher double (collé) sur « Garder ce match » : un seul match, retour à la liste, aucune feuille ouverte par le second toucher | 1 match(s), écran : liste, adresse #/minuteur
+OK      I1 toucher double (collé) : console | []
+OK      I1 toucher double (à 150 ms) sur « Démarrer l'épreuve » : un seul déroulement, étape 1, ni pause ni arrêt armé, aucune feuille rouverte | étape 1 PRÉPARATION, pause False, arrêt armé False, boutons ['Pause', 'Passer cette attente', 'Arrêter']
+ECHEC   I1 toucher double (à 150 ms) sur « Passer cette attente » (préparation) : on arrive au chargement, le chargement n'est pas passé lui aussi | étape 3 ATTENTION, reste 6545 ms
+OK      I1 toucher double (à 150 ms) sur « Pause » puis sur « Reprendre » : en pause après le premier, reparti après le second | en pause True, reparti True
+OK      I1 toucher double (à 150 ms) sur « Valider » : série notée une fois, toujours sur ce « stop », ni arrêt armé ni série suivante | étape 9 STOP, validée True, séries 1, arrêt armé False, boutons ['Série suivante', 'Corriger les gongs', 'Arrêter']
+OK      I1 toucher double (à 150 ms) sur « Corriger les gongs » : retour à la saisie, rien d'autre | validée False, arrêt armé False, boutons ['Valider : 2 gongs, 20 points', 'Arrêter']
+OK      I1 toucher double (à 150 ms) sur « Série suivante » : chargement de la série suivante, ni pause ni arrêt armé | étape 10 CHARGEZ, pause False, arrêt armé False, reste 59391 ms, boutons ['Pause', 'Passer cette attente', 'Arrêter']
+OK      I1 toucher double (à 150 ms) sur « Arrêter » : la confirmation est demandée, le match n'est pas arrêté | écran : plein écran, boutons ['Pause', 'Passer cette attente', "Confirmer l'arrêt"]
+OK      I1 « Confirmer l'arrêt » se désarme seul au bout de 4 s environ (toucher double (à 150 ms)) | désarmé après 3.9 s environ
+OK      I1 « Confirmer l'arrêt » armé 1,5 s avant un changement d'étape : désarmé à l'étape suivante (toucher double (à 150 ms)) | armé True ; à l'étape ATTENTION : armé False, boutons ['Pause', 'Arrêter']
+OK      I1 toucher double (à 150 ms) sur « Voir le résultat » : résultat affiché, rien de gardé ni de jeté | écran : résultat, matchs 0, bouton du bas : Ne pas garder
+OK      I1 toucher double (à 150 ms) sur « Garder ce match » : un seul match, retour à la liste, aucune feuille ouverte par le second toucher | 1 match(s), écran : liste, adresse #/minuteur
+OK      I1 toucher double (à 150 ms) : console | []
+OK      I1 toucher double (à 300 ms) sur « Démarrer l'épreuve » : un seul déroulement, étape 1, ni pause ni arrêt armé, aucune feuille rouverte | étape 1 PRÉPARATION, pause False, arrêt armé False, boutons ['Pause', 'Passer cette attente', 'Arrêter']
+ECHEC   I1 toucher double (à 300 ms) sur « Passer cette attente » (préparation) : on arrive au chargement, le chargement n'est pas passé lui aussi | étape 3 ATTENTION, reste 6545 ms
+OK      I1 toucher double (à 300 ms) sur « Pause » puis sur « Reprendre » : en pause après le premier, reparti après le second | en pause True, reparti True
+OK      I1 toucher double (à 300 ms) sur « Valider » : série notée une fois, toujours sur ce « stop », ni arrêt armé ni série suivante | étape 9 STOP, validée True, séries 1, arrêt armé False, boutons ['Série suivante', 'Corriger les gongs', 'Arrêter']
+OK      I1 toucher double (à 300 ms) sur « Corriger les gongs » : retour à la saisie, rien d'autre | validée False, arrêt armé False, boutons ['Valider : 2 gongs, 20 points', 'Arrêter']
+OK      I1 toucher double (à 300 ms) sur « Série suivante » : chargement de la série suivante, ni pause ni arrêt armé | étape 10 CHARGEZ, pause False, arrêt armé False, reste 59241 ms, boutons ['Pause', 'Passer cette attente', 'Arrêter']
+OK      I1 toucher double (à 300 ms) sur « Arrêter » : la confirmation est demandée, le match n'est pas arrêté | écran : plein écran, boutons ['Pause', 'Passer cette attente', "Confirmer l'arrêt"]
+OK      I1 « Confirmer l'arrêt » se désarme seul au bout de 4 s environ (toucher double (à 300 ms)) | désarmé après 3.9 s environ
+OK      I1 « Confirmer l'arrêt » armé 1,5 s avant un changement d'étape : désarmé à l'étape suivante (toucher double (à 300 ms)) | armé True ; à l'étape ATTENTION : armé False, boutons ['Pause', 'Arrêter']
+OK      I1 toucher double (à 300 ms) sur « Voir le résultat » : résultat affiché, rien de gardé ni de jeté | écran : résultat, matchs 0, bouton du bas : Ne pas garder
+OK      I1 toucher double (à 300 ms) sur « Garder ce match » : un seul match, retour à la liste, aucune feuille ouverte par le second toucher | 1 match(s), écran : liste, adresse #/minuteur
+OK      I1 toucher double (à 300 ms) : console | []
+OK      I1 trois touchers à 110 ms sur « Série suivante » : chargement, ni pause ni arrêt armé | étape CHARGEZ, pause False, arrêt armé False
+OK      I1 trois touchers à 110 ms sur « Arrêter » : confirmation demandée, match toujours en cours | plein écran
+OK      arrêt voulu : « Arrêter », puis « Confirmer l'arrêt » une demi-seconde plus tard : le match s'arrête (résultat, arrêté avant la fin) | Résultat du match Épreuve 821 · Carabine semi-automatique 22 LR · match arrêté avant la fin 0 sur 400 Gongs : 0 tombé sur 10 notés (l'épreuve en compte 40), soi
+INFO    second toucher 450 ms après « Série suivante » (voulu, hors garde) : il tombe sur « Pause » | pause False, écran : mot « CHARGEZ », détail « Précision 30 s, série 2 sur 2 : 10 coups en 30 s »
+OK      M9 « Abandonner ce match » : deux touchers (le premier demande « Confirmer l'abandon ») | après le premier : « Confirmer l'abandon », match encore là : True ; après le second : Match abandonné.
+ECHEC   M9 toucher double (collé) sur « Abandonner ce match » : le match (1 série notée) est-il encore là ? | match en attente encore là : False ; écran : Match abandonné.
+ECHEC   M9 toucher double (à 150 ms) sur « Abandonner ce match » : le match (1 série notée) est-il encore là ? | match en attente encore là : False ; écran : Match abandonné.
+ECHEC   M9 toucher double (collé) sur « Ne pas garder » : le résultat (4 séries notées) est-il encore à l'écran ? | écran : liste ; Match non gardé.
+ECHEC   M9 toucher double (à 150 ms) sur « Ne pas garder » : le résultat (4 séries notées) est-il encore à l'écran ? | écran : liste ; Match non gardé.
+OK      M9 « Ne pas garder » : deux touchers (le premier demande « Confirmer : ne pas garder ») | « Confirmer : ne pas garder » puis « Match non gardé. »
+OK      M9 suppression d'un son importé : deux touchers (le premier demande « Confirmer ») | « Confirmer », sons après le premier : 1, après le second : 0
+ECHEC   M9 toucher double (collé) sur « Supprimer » un son : le son est-il encore là ? | 0 son(s) restant(s)
+ECHEC   M9 toucher double (à 150 ms) sur « Supprimer » un son : le son est-il encore là ? | 0 son(s) restant(s)
+OK      M9 : console | []
+OK      simplicité : un bip au début de la préparation | audio : [(880, 'running')] ; journal : [{'son': 'bip-court', 'ok': True, 'pourquoi': '', 't': 239}]
+OK      simplicité : la ligne du haut dit « préparation » puis « série 3 sur 6 », plus « étape 9 sur 23 » | {0: 'Épreuve 830 · préparation', 1: 'Épreuve 830 · série 1 sur 6', 2: 'Épreuve 830 · série 1 sur 6', 3: 'Épreuve 830 · série 1 sur 6', 4: 'Épreuve 830 · série 2 sur 6', 5: 'Épreuve 830 · série 2 sur 6', 6: 'Épreuve 830 · série 2 sur 6', 7: 'Épreuve 830 · série 3 sur 6', 8: 'Épreuve 830 · série 3 sur 6', 9: 'Épreuve 830 · série 3 sur 6', 10: 'Épreuve 830 · série 3 sur 6'}
+OK      simplicité : en pause, l'écran dit de ne pas tirer | {'mot': 'PAUSE', 'detail': 'Minuteur en pause : ne tire pas.', 'cl': 'minuteur-cours pause', 'temps': '0:15'}
+OK      simplicité : à la reprise, le détail de la série revient | Vitesse 20 s, série 2 sur 2 : 5 coups en 20 s
+OK      simplicité : le total se lit avant « Garder ce match » (45 sur 200, précision à saisir) | 45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100.
+OK      simplicité : le total suit la précision saisie (87 → 132 sur 200) ; une saisie fausse (101) n'entre pas dans le total | 132 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : 87 sur 100. || avec 101 : 45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100.
+OK      simplicité : phrases du résultat (plus de « Score de l'épreuve : sur 200. » ni de « gongs tombés sur 20 notés ») | Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes 45 sur 200 Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100. Vitesse 20 s, série 1 sur 2 − 3 gongs sur 5, 15 points + Vitesse 20 s, série 2 sur 2 − 2 gongs sur 5, 10 points + Vitesse 10 s, série 1 sur 2 − 2 gongs sur 5, 10 points + Vitesse
+OK      M13 résultat : « moins » et « plus » par série, bornés de 0 à 5, le total suit | 2 gongs sur 5, 10 points (127 sur 200) → 0 gong sur 5, 0 point ; série 3 : 5 gongs sur 5, 25 points ; total 132 sur 200 ; Gongs : 9 tombés sur 20, soit 45 points. Précision : 87 sur 100. ; boutons de 56 px au moins ; noms : ['Un gong de moins : Vitesse 20 s, série 1 sur 2', 'Un gong de plus : Vitesse 20 s, série 1 sur 2']
+ECHEC   M13 page rechargée sur le résultat après correction des gongs : la correction est-elle encore là ? | ['3 gongs sur 5, 15 points', '2 gongs sur 5, 10 points', '2 gongs sur 5, 10 points', '2 gongs sur 5, 10 points'] ; bannière : Un match 830 du 29 décembre 2026 n'est pas fini : 4 séries sur gongs notées. Le tir est fini : il reste à garder le résultat. Voir le résultat Abandonner ce match
+OK      M13 match gardé après correction : séries 0, 2, 5, 2 gongs, total 132, 35 coups | [0, 2, 5, 2] total 132 | Match gardé : 132 sur 200.
+OK      M13 « Mes matchs » : gongs corrigés série par série, total à jour avant d'enregistrer ; « Fermer » sans enregistrer ne change rien | 132 sur 200 → 137 sur 200 (['2 gongs sur 5, 10 points', '2 gongs sur 5, 10 points', '5 gongs sur 5, 25 points', '1 gong sur 5, 5 points']) ; fermé sans enregistrer : [0, 2, 5, 2], rouvert : 132 sur 200
+OK      M13 « Mes matchs » : enregistré, séries 2, 2, 5, 1 gongs et précision 90 = 140 sur 200 | [2, 2, 5, 1] précision 90 total 140 | Match 830 : 140 sur 200.
+INFO    M13 la correction garde le nombre de gongs, pas lesquels (les premiers de la série sont cochés) | série 1 après correction : [True, True, False, False, False]
+OK      simplicité et M13 : console | []
+OK      bouton retour pendant la préparation (aucun coup tiré) : on arrive sur la liste du minuteur, rien à reprendre, plus aucun son | adresse du plein écran #/minuteur/cours ; après retour : #/minuteur, bannière : None, annonce : None, sons ensuite : 0
+OK      bouton retour en plein match (20 coups, 1 série notée) : liste du minuteur, le match attend, on sait où il reprendra | Un match 821 du 29 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprise au chargement : Précision 30 s, série 2 sur 2 : 10 coups en 30 s. Reprendre le match Abandonner ce match | annonce : None
+OK      bouton « suivant » ensuite : on reste sur la liste (pas d'écran vide) | route #/minuteur, adresse #/minuteur
+OK      reprise après le bouton retour : chargement de la série suivante, 20 coups, gongs gardés | étape 10 CHARGEZ (Précision 30 s, série 2 sur 2 : 10 coups en 30 s), 20 coups
+ECHEC   après « Garder », retour sur la liste à l'adresse du minuteur ; le bouton retour ramène ensuite à l'onglet d'avant (Tir), pas dans le match | après garder : #/minuteur ; après retour : #/minuteur
+OK      bouton retour pendant un programme libre : liste du minuteur, « Minuteur arrêté. » | Minuteur arrêté.
+OK      bouton retour : console | []
+
+58 réussis, 11 échecs, 0 non faits, 2 constats / 71

@@ -1,0 +1,39 @@
+{
+ "nom": "A8-placement-main",
+ "date": "2026-12-30T07:44:14+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 10.7,
+ "faits": 3,
+ "reussis": 3,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "K20",
+   "quoi": "Sonde : ce navigateur accorde-t-il « garder l'écran allumé » ? (sinon, la restitution du verrou n'est pas prouvée par K06)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "refusé : NotAllowedError",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "K21",
+   "quoi": "Cible introuvable : « Placer à la main » proposé après 6 s, pas avant ; centre puis bord ; bord collé au centre refusé ; échelle = 100 mm sur le rayon posé (C50)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "bouton absent au début : True ; « Terminer » inactif : True ; consigne avant : « Le rond noir sort du cadre. Recule un peu. » ; puis « Touche le centre du rond noir. », « Touche maintenant le bord du rond noir. », « Touche le bord du rond noir, pas son centre. Touche de nouveau le bord. » ; rayon posé 120.0 px, 0.8333 mm par px",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/K21.png",
+   "etapes": null
+  },
+  {
+   "id": "K22",
+   "quoi": "Retour : accueil, caméra refermée, console sans erreur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », flux ['ended'], erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

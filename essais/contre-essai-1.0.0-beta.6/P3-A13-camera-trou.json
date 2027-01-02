@@ -1,0 +1,21 @@
+{
+ "nom": "P3-A13-camera-trou",
+ "date": "2026-12-30T12:57:11+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 19.1,
+ "faits": 1,
+ "reussis": 1,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "H1",
+   "quoi": "Film à la place de la caméra, C50 : la taille de trou attendue est le calibre de l'arme par défaut rapporté à l'échelle (5,6 mm sans arme)",
+   "resultat": "réussi",
+   "attendu": "calibre de l'arme par défaut divisé par l'échelle, comme avant",
+   "obtenu": "aucune arme : 7.0 points attendus à 0.800 mm par point (calibre 5.6 mm, soit 7.0) ; un trou de 5,6 mm y ferait 7.0 points ; 9 mm : 11.3 points attendus à 0.800 mm par point (calibre 9.0 mm, soit 11.3) ; un trou de 5,6 mm y ferait 7.0 points ; .45 : 14.4 points attendus à 0.800 mm par point (calibre 11.5 mm, soit 14.4) ; un trou de 5,6 mm y ferait 7.0 points",
+   "preuve": null,
+   "etapes": "film à la place de la caméra, C50 ; sans arme, puis avec une arme de 9 mm, puis de .45 par défaut ; « Tirer en direct » ; lire window.tir.etat().tir.trouAttenduPx"
+  }
+ ]
+}

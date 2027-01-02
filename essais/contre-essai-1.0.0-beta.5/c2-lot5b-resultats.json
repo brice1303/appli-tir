@@ -1,0 +1,142 @@
+[
+ {
+  "lot": "5b",
+  "code": "pause pendant « tirez » : écran sombre, temps figé 45 s ; reprise au même temps, écran vert, pas de second son",
+  "resultat": "réussi",
+  "detail": "reste avant 119958, en pause 119499, après 119433 ms ; 1 bip long",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "après la pause, « stop » arrive à la fin du temps restant",
+  "resultat": "réussi",
+  "detail": "STOP, 5 coups",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "« Passer cette attente » : préparation et chargement seulement ; sur « stop », ni pause ni passer",
+  "resultat": "réussi",
+  "detail": "{'PRÉPARATION': True, 'CHARGEZ': True, 'ATTENTION': False, 'TIREZ': False, 'STOP': False} ; ['Série suivante', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "arrêt après les essais (10 coups, aucune série sur gongs) : résultat « arrêté avant la fin »",
+  "resultat": "réussi",
+  "detail": "Résultat du match Épreuve 821 · Carabine semi-automatique 22 LR · match arrêté avant la fin 0 sur 400 Gongs : 0 tombé sur 0 noté (l'épreuve en compte 40), soit 0 point. Aucune série sur gongs notée. G",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "« Ne pas garder » (deux touchers) : aucun match, rien en attente, annonce, adresse du minuteur",
+  "resultat": "réussi",
+  "detail": "Match non gardé.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "arrêt avant le premier coup : retour à la liste, rien de gardé, rien en attente",
+  "resultat": "réussi",
+  "detail": "Minuteur arrêté.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "arrêt après des séries (20 coups) : résultat « arrêté avant la fin », gardé tel quel, précision à compléter",
+  "resultat": "réussi",
+  "detail": "830 · 10 sur 200, précision à compléter 29 décembre 2026 · match arrêté avant la fin",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "précision fausse refusée avec un message (101, abc, -5, 12.5, 12,5, 1e2, 999), rien de gardé",
+  "resultat": "réussi",
+  "detail": "Indique un nombre entier de points, de 0 à 100, ou laisse vide.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "précision vide : « 60 sur 200, précision à compléter »",
+  "resultat": "réussi",
+  "detail": "830 · 60 sur 200, précision à compléter 29 décembre 2026",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "précision plus tard, dans « Mes matchs » : 0 (60), 100 (160), « 50 » avec espaces (110), vide (60) acceptés ; 101 refusé sans rien changer",
+  "resultat": "réussi",
+  "detail": "(True, None, 0, 60) (True, None, 100, 160) (False, 'Indique un nombre entier de points, de 0 à 100, ou laisse vide.', 100, 160) (True, None, 50, 110) (True, None, None, 60)",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "supprimer un match : deux touchers, annonce, liste vide",
+  "resultat": "réussi",
+  "detail": "Match 830 du 29 décembre 2026 supprimé.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "précision, suppression : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "match sans arme : gardé, aucune cartouche sortie, aucune phrase de stock",
+  "resultat": "réussi",
+  "detail": "Match gardé : 0 sur 200, précision à compléter.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "match avec une arme sans lot : gardé, arme notée, aucune cartouche sortie",
+  "resultat": "réussi",
+  "detail": "Match gardé : 0 sur 200, précision à compléter.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "match 830 avec un lot de 100 : 35 cartouches sorties, il en reste 65",
+  "resultat": "réussi",
+  "detail": "35 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 35 cartouches sorties du lot « Lot essai », il en reste 65.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "carnet : le match gardé compte comme pratique du jour",
+  "resultat": "réussi",
+  "detail": " en faut 3, espacées d'au moins deux mois. Dernière pratique : 29 décembre 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "match supprimé : le stock reste à 65, comme la fiche l'annonce",
+  "resultat": "réussi",
+  "detail": "du lot « Lot essai ». Points de la précision sur la cible en carton, sur 100 Enregistrer Supprimer ce match Supprimer un match ne change pas le stock de munitions. Fermer",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "match 821 (50 cartouches, reste 15), puis 830 avec un lot trop petit : 15 sorties pour 35 coups, stock à 0, phrase juste",
+  "resultat": "réussi",
+  "detail": "15 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 15 cartouches sorties du lot « Lot essai », il en reste 0.",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "corriger les gongs pendant le match : la saisie revient telle quelle, la série est notée une fois ; rangée de 50 m en haut, gongs nommés",
+  "resultat": "réussi",
+  "detail": "[0, 1, 7] → [0, 7, 9]",
+  "preuve": ""
+ },
+ {
+  "lot": "5b",
+  "code": "cartouches, carnet, gongs : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

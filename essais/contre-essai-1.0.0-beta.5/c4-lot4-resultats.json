@@ -1,0 +1,261 @@
+[
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 830, Entrée frappée deux fois (collées) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.7 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 830, Entrée frappée deux fois (à 100 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.6 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 830, Entrée frappée deux fois (à 150 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.5 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 830, Entrée frappée deux fois (à 300 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.4 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 821, Entrée frappée deux fois (collées) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.7 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 821, Entrée frappée deux fois (à 100 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.6 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 821, Entrée frappée deux fois (à 150 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.5 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 821, Entrée frappée deux fois (à 300 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, reste 59.4 s, curseur sur btn-min-passer",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée une seconde fois 450 ms après (voulu) : le chargement est passé à son tour",
+  "resultat": "réussi",
+  "detail": "étape 3 TIREZ",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 830, Entrée MAINTENUE 700 ms sur « Passer cette attente » pendant la préparation (6 appuis répétés) : on doit rester au chargement",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, écran interdit, pause False, arrêt armé False, reste 58.8 s, sons demandés : ['bip-court', 'bip-grave']",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 830, Entrée MAINTENUE 1500 ms sur « Passer cette attente » pendant la préparation (27 appuis répétés) : on doit rester au chargement",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, écran interdit, pause False, arrêt armé False, reste 58.0 s, sons demandés : ['bip-court', 'bip-grave']",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 821, Entrée MAINTENUE 700 ms sur « Passer cette attente » pendant la préparation (6 appuis répétés) : on doit rester au chargement",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, écran interdit, pause False, arrêt armé False, reste 58.8 s, sons demandés : ['bip-court', 'bip-grave']",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, épreuve 821, Entrée MAINTENUE 1500 ms sur « Passer cette attente » pendant la préparation (27 appuis répétés) : on doit rester au chargement",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ, écran interdit, pause False, arrêt armé False, reste 58.0 s, sons demandés : ['bip-court', 'bip-grave']",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (collées) sur « Valider » : série notée une fois, toujours sur ce « stop »",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée True, curseur sur btn-min-suite",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (collées) sur « Série suivante » : chargement, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 150 ms) sur « Valider » : série notée une fois, toujours sur ce « stop »",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée True, curseur sur btn-min-suite",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 150 ms) sur « Série suivante » : chargement, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 300 ms) sur « Valider » : série notée une fois, toujours sur ce « stop »",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée True, curseur sur btn-min-suite",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 300 ms) sur « Série suivante » : chargement, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée MAINTENUE 1 500 ms sur « Valider » (28 appuis répétés) : la série est notée et on reste sur ce « stop »",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP (on était à l'étape 9), validée True, pause False, séries notées 1, boutons ['Série suivante', 'Corriger les gongs', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée maintenue 1 200 ms sur un gong (21 appuis répétés) : le gong est coché, une fois",
+  "resultat": "réussi",
+  "detail": "gongs cochés : [5]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Espace frappé deux fois sur un gong : coché puis décoché (voulu)",
+  "resultat": "réussi",
+  "detail": "[5]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (collées) sur « Arrêter » : confirmation demandée, minuteur toujours en cours",
+  "resultat": "réussi",
+  "detail": "en cours : True, boutons ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 150 ms) sur « Arrêter » : confirmation demandée, minuteur toujours en cours",
+  "resultat": "réussi",
+  "detail": "en cours : True, boutons ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 300 ms) sur « Arrêter » : confirmation demandée, minuteur toujours en cours",
+  "resultat": "réussi",
+  "detail": "en cours : True, boutons ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée MAINTENUE 1 200 ms sur « Arrêter » (21 appuis répétés) : le minuteur doit rester en cours",
+  "resultat": "réussi",
+  "detail": "en cours : True ; écran : autre",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (collées) sur « Ne pas garder » : le résultat est toujours là, confirmation demandée",
+  "resultat": "réussi",
+  "detail": "Confirmer : ne pas garder",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée une troisième fois, voulue : « Match non gardé. »",
+  "resultat": "réussi",
+  "detail": "Match non gardé.",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 150 ms) sur « Ne pas garder » : le résultat est toujours là, confirmation demandée",
+  "resultat": "réussi",
+  "detail": "Confirmer : ne pas garder",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 300 ms) sur « Ne pas garder » : le résultat est toujours là, confirmation demandée",
+  "resultat": "réussi",
+  "detail": "Confirmer : ne pas garder",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée MAINTENUE 1 200 ms sur « Ne pas garder » (21 appuis répétés) : le résultat de 4 séries doit être encore là",
+  "resultat": "réussi",
+  "detail": "résultat encore affiché : True ; Confirmer : ne pas garder",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée trois fois sur « Garder ce match » : un seul match gardé",
+  "resultat": "réussi",
+  "detail": "1 match(s)",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée frappée deux fois (à 150 ms) sur « Supprimer ce match » : le match est toujours là",
+  "resultat": "réussi",
+  "detail": "1 match(s)",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée MAINTENUE 1 200 ms sur « Confirmer la suppression » d'un match (21 appuis répétés)",
+  "resultat": "constat",
+  "detail": "matchs restants : 0",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée MAINTENUE 1 500 ms dans le nom d'une arme (28 appuis répétés) : une seule arme enregistrée",
+  "resultat": "réussi",
+  "detail": "['Ma carabine'] ; feuille ouverte à la fin : False ; messages : []",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée MAINTENUE 1 500 ms dans le nom d'un programme (29 appuis répétés) : un seul programme, et aucun minuteur lancé",
+  "resultat": "réussi",
+  "detail": "['Au clavier'] ; écran à la fin : liste",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "clavier, Entrée MAINTENUE 1 500 ms sur « Démarrer l'épreuve » (28 appuis répétés) : l'épreuve démarre et reste à la préparation",
+  "resultat": "réussi",
+  "detail": "étape 1 PRÉPARATION, curseur sur min-mot",
+  "preuve": ""
+ }
+]

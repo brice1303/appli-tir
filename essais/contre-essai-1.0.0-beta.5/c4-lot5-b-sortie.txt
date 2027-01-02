@@ -1,0 +1,11 @@
+OK      photo : même endroit de l'écran touché une seconde fois une demi-seconde après (voulu) : le toucher est pris | impacts en plus : 2 (la photo ayant glissé, le second toucher tombe ailleurs sur la cible)
+OK      C3-D3 photo : deux endroits libres à 20 points l'un de l'autre, touchés à 150 ms d'écart : deux impacts ajoutés | impacts en plus : 2
+INFO    photo : même endroit touché quatre fois, un toucher toutes les 300 ms : combien de touchers pris ? | impacts en plus : 1 (chaque toucher ignoré relance le tiers de seconde)
+INFO    photo : ces deux ronds (5 points d'écart) touchés à 200 ms d'écart : combien sont retirés ? | ronds retirés : 2
+OK      C3-D3 photo : les deux ronds les plus proches (5 points d'écart à l'écran) touchés l'un puis l'autre à 500 ms : les deux sont retirés | ronds retirés : 2
+OK      photo : deux ronds retirés, « Annuler » deux fois, doublé le plus probable ajouté, validation : le parcours tient | 12 → 10 → 11 → 12 → 13 (bouton du doublé proposé : True) ; résultat 13
+OK      photo : console | ['warning: Service Worker registration blocked by Playwright']
+OK      à vérifier 4 : sans stockage, l'écran « Analyser une photo » prévient | Ici, ta série ne sera pas gardée après la fermeture. Pour la garder, ouvre l'appli dans Safari ou Chrome, hors navigation privée.
+
+6 réussis, 0 échecs, 0 non faits, 2 constats / 8
+fini 0

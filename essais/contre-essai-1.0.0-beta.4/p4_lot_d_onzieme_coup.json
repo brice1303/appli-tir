@@ -1,0 +1,66 @@
+[
+ [
+  "ronds_5.6_noir",
+  "inconnue",
+  10,
+  0,
+  "aucun trou désigné",
+  " 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton."
+ ],
+ [
+  "ronds_5.6_noir",
+  "indiquee",
+  10,
+  0,
+  "aucun trou désigné",
+  " 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton."
+ ],
+ [
+  "ronds_5.6_clair",
+  "inconnue",
+  10,
+  1,
+  "cercle sur un trou rond",
+  " 1. Un trou hors de cette vue (touche « Voir toute la cible » pour le voir entouré en vert) est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle."
+ ],
+ [
+  "ronds_5.6_clair",
+  "indiquee",
+  10,
+  1,
+  "cercle sur un trou rond",
+  " 1. Un trou hors de cette vue (touche « Voir toute la cible » pour le voir entouré en vert) est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle."
+ ],
+ [
+  "ronds_9_noir",
+  "inconnue",
+  10,
+  0,
+  "aucun trou désigné",
+  " 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton."
+ ],
+ [
+  "ronds_9_noir",
+  "indiquee",
+  10,
+  0,
+  "aucun trou désigné",
+  " 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton."
+ ],
+ [
+  "ronds_9_clair",
+  "inconnue",
+  10,
+  0,
+  "aucun trou désigné",
+  " 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton."
+ ],
+ [
+  "ronds_9_clair",
+  "indiquee",
+  10,
+  0,
+  "aucun trou désigné",
+  " 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton."
+ ]
+]

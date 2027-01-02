@@ -1,0 +1,268 @@
+[
+ {
+  "lot": "A",
+  "code": "A01 Matériel sans arme : phrase d'accueil et bouton",
+  "resultat": "réussi",
+  "detail": "Armes",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A02 nom vide refusé, message qui dit quoi faire, curseur ramené sur le champ",
+  "resultat": "réussi",
+  "detail": "titre « Nouvelle arme » ; message ['Donne un nom à cette arme, par exemple « Carabine du club ».'] ; curseur sur fiche-arme-nom",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A03 distance refusée (vide, 0, lettres, 1001, négative, 0,5, trois décimales, 1e2, espace)",
+  "resultat": "réussi",
+  "detail": "{'': (False, ['Indique une distance entre 1 et 1000 mètres.']), '0': (False, ['Indique une distance entre 1 et 1000 mètres.']), 'abc': (False, ['Indique une distance entre 1 et 1000 mètres.']), '1001': (False, ['Indique une distance entre 1 et 1000 mètres.']), '-5': (False, ['Indique une distance entre 1 et 1000 mètres.']), '0,5': (False, ['Indique une distance entre 1 et 1000 mètres.']), '12,345': (False, ['Indique une distance entre 1 et 1000 mètres.']), '1e2': (False, ['Indique une distance entre 1 et 1000 mètres.']), ' ': (False, ['Indique une distance entre 1 et 1000 mètres.'])}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A03b constat : « 12,345 » est refusé avec « Indique une distance entre 1 et 1000 mètres »",
+  "resultat": "constat",
+  "detail": "la valeur est pourtant entre 1 et 1000 : le message ne dit pas que deux décimales au plus sont acceptées",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A04 distance acceptée avec virgule ou point, bornes 1 et 1000",
+  "resultat": "réussi",
+  "detail": "{'25,5': (True, 25.5), '25.5': (True, 25.5), '1': (True, 1), '1000': (True, 1000)}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A05 première arme ajoutée : dans la liste, « Par défaut », et c'est l'arme de l'appli",
+  "resultat": "réussi",
+  "detail": "liste : [{'id': '2f158d09-5e01-4ba8-bff7-df10c10d9785', 'texte': \"Carabine A 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut\"}] ; état : {'id': '2f158d09-5e01-4ba8-bff7-df10c10d9785', 'nom': 'Carabine A', 'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 25, 'calibreMm': 5.6, 'munition_id': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A06 deuxième arme : ajoutée sans prendre la place de la première",
+  "resultat": "réussi",
+  "detail": "[\"Carabine A 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut\", 'Pistolet B 0,1 milliradian, 50 m, 9 mm']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A07 série 1 (simulée) : réglage et score calculés pour l'arme par défaut (Carabine A), égaux à mon recalcul",
+  "resultat": "réussi",
+  "detail": "écran : groupement 36mm, score 26sur 30, réglage ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'], « Calculé pour : Carabine A · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). » ; mon calcul : 35.82 mm, 26 points, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A08 « Prendre comme arme par défaut » : annonce, étiquette déplacée, arme de l'appli changée",
+  "resultat": "réussi",
+  "detail": "boutons de la fiche : ['Enregistrer', 'Prendre comme arme par défaut', 'Supprimer cette arme', 'Annuler'] ; annonce : « Pistolet B » est maintenant ton arme par défaut. ; [\"Carabine A 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)\", 'Pistolet B 0,1 milliradian, 50 m, 9 mm Par défaut']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A09 après rechargement : les deux armes et le choix par défaut sont gardés",
+  "resultat": "réussi",
+  "detail": "[\"Carabine A 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)\", 'Pistolet B 0,1 milliradian, 50 m, 9 mm Par défaut']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A10 la fiche de l'arme par défaut ne propose plus « Prendre comme arme par défaut »",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A11 série 2 : réglage et score calculés pour la nouvelle arme par défaut (Pistolet B, 0,1 milliradian, 50 m, 9 mm)",
+  "resultat": "réussi",
+  "detail": "écran : groupement 53mm, score 37sur 40, réglage ['Dérive : 6 clics vers la gauche', 'Hausse : 5 clics vers le bas'], « Calculé pour : Pistolet B · 0,1 milliradian, 50 m, 9 mm. » ; mon calcul : 53.00 mm, 37 points, ['Dérive : 6 clics vers la gauche', 'Hausse : 5 clics vers le bas']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A12 la série 1 garde son arme (Carabine A) après le changement d'arme par défaut",
+  "resultat": "réussi",
+  "detail": "avant : 26sur 30, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'], Calculé pour : Carabine A · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). ; après : 26sur 30, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'], Calculé pour : Carabine A · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm).",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A13 modifier l'arme par défaut : fiche préremplie, pas de doublon, l'arme de l'appli suit",
+  "resultat": "réussi",
+  "detail": "prérempli : {'nom': 'Pistolet B', 'clic': '0.1|mrad', 'd': '50', 'c': '9', 'titre': \"Modifier l'arme\"} ; état : {'id': '859691d8-0e8e-4337-b76c-8e150d5f90c3', 'nom': 'Pistolet B', 'clicValeur': 0.05, 'clicUnite': 'mrad', 'distanceM': 25, 'calibreMm': 11.5, 'munition_id': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A14 la série 2 garde le réglage de l'arme telle qu'elle était au moment du tir",
+  "resultat": "réussi",
+  "detail": "37sur 40, ['Dérive : 6 clics vers la gauche', 'Hausse : 5 clics vers le bas'], Calculé pour : Pistolet B · 0,1 milliradian, 50 m, 9 mm.",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A15 modifier une arme qui n'est pas par défaut : l'arme de l'appli ne change pas",
+  "resultat": "réussi",
+  "detail": "état : Pistolet B ; fiches : ['Carabine A bis', 'Pistolet B']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A16 constat : distance changée à 77 puis « Prendre comme arme par défaut » sans « Enregistrer »",
+  "resultat": "constat",
+  "detail": "la fiche garde 50 m, l'arme de l'appli vaut 50 m : la saisie en cours est abandonnée sans un mot",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A17 supprimer : le premier toucher ne supprime rien et demande confirmation ; « Annuler » garde l'arme",
+  "resultat": "réussi",
+  "detail": "« Supprimer cette arme » puis « Touche encore pour supprimer » ; fiches : 2, 2",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A18 deuxième toucher : arme supprimée, annonce, l'arme par défaut reste",
+  "resultat": "réussi",
+  "detail": "annonce : Arme « Carabine A bis » supprimée. Les séries déjà tirées gardent leur réglage. ; fiches : ['Pistolet B']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A19 la série 1 garde réglage et score après la suppression de sa fiche",
+  "resultat": "réussi",
+  "detail": "26sur 30, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'], Calculé pour : Carabine A · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm).",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A20 supprimer l'arme par défaut : la plus ancienne des armes restantes prend la place",
+  "resultat": "réussi",
+  "detail": "annonce : Arme « Pistolet B » supprimée. Les séries déjà tirées gardent leur réglage. ; liste : [\"Arme C 1 minute d'angle, 10 m, 4,5 mm (plomb) Par défaut\", \"Arme D 1/2 minute d'angle, 300 m, 7,62 mm et .308\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A20b constat : l'annonce de suppression ne dit pas quelle arme devient l'arme par défaut",
+  "resultat": "constat",
+  "detail": "Arme « Pistolet B » supprimée. Les séries déjà tirées gardent leur réglage.",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A21 plus aucune arme : l'appli n'a plus d'arme, l'écran le dit",
+  "resultat": "réussi",
+  "detail": "état : None",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A22 série 3 tirée sans arme : pas de réglage, score compté au centre du trou",
+  "resultat": "réussi",
+  "detail": "Réglage Indique ton arme pour avoir le réglage en clics. Indiquer mon arme ; score 25sur 30 (mon calcul 25) ; Compté au centre du trou.",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A23 « Ton arme » sur le résultat : la série 3 reçoit l'arme, réglage et score égaux à mon recalcul",
+  "resultat": "réussi",
+  "detail": "écran : groupement 36mm, score 27sur 30, réglage ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'], « Calculé pour : Mon arme · 1/4 de minute d'angle, 25 m, 9 mm. » ; mon calcul : 35.82 mm, 27 points, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A24 la feuille « Ton arme » a créé la fiche « Mon arme », par défaut",
+  "resultat": "réussi",
+  "detail": "champs de la feuille : ['Un clic de ta visée vaut', 'Distance de tir, en mètres', 'Calibre'] ; fiches : [('Mon arme', 25, 9)]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A25 « Modifier l'arme de cette série » sur la dernière série : la fiche « Mon arme » est mise à jour, sans doublon",
+  "resultat": "réussi",
+  "detail": "fiches : [('Mon arme', 50)] ; état : 50 m",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A26 la série 3 suit : réglage recalculé pour 50 m",
+  "resultat": "réussi",
+  "detail": "écran : groupement 36mm, score 27sur 30, réglage ['Dérive : 8 clics vers la gauche', 'Hausse : 10 clics vers le bas'], « Calculé pour : Mon arme · 1/4 de minute d'angle, 50 m, 9 mm. » ; mon calcul : 35.82 mm, 27 points, ['Dérive : 8 clics vers la gauche', 'Hausse : 10 clics vers le bas']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A27 corriger l'arme d'une série ancienne : ni la fiche ni l'arme par défaut ne changent, aucune fiche créée",
+  "resultat": "réussi",
+  "detail": "fiches : [('Mon arme', 50)] ; état : Mon arme 50 m",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A28 la série ancienne, elle, est recalculée pour 100 m",
+  "resultat": "réussi",
+  "detail": "écran : groupement 36mm, score 26sur 30, réglage ['Dérive : 4 clics vers la gauche', 'Hausse : 5 clics vers le bas'], « Calculé pour : Carabine A · 1/4 de minute d'angle, 100 m, .22 LR (5,6 mm). » ; mon calcul : 35.82 mm, 26 points, ['Dérive : 4 clics vers la gauche', 'Hausse : 5 clics vers le bas']",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A29 les autres séries ne bougent pas",
+  "resultat": "réussi",
+  "detail": "série 2 : 37sur 40, ['Dérive : 6 clics vers la gauche', 'Hausse : 5 clics vers le bas'], Calculé pour : Pistolet B · 0,1 milliradian, 50 m, 9 mm.",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A30 nom contenant du code de page : affiché comme du texte (liste, annonce), rien ne s'exécute",
+  "resultat": "réussi",
+  "detail": "annonce : « <img src=x onerror=\"window.__x=1\"> » est maintenant ton arme par défaut.",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A31 même nom dans l'annonce de suppression",
+  "resultat": "réussi",
+  "detail": "Arme « <img src=x onerror=\"window.__x=1\"> » supprimée. Les séries déjà tirées gardent leur réglage.",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A32 nom limité à 40 caractères à la frappe",
+  "resultat": "réussi",
+  "detail": "40 caractères gardés sur 55 frappés",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A33 Échap ferme la feuille sans rien garder",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A34 toucher hors de la feuille la ferme sans rien garder",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A35 constat : deux armes peuvent porter le même nom",
+  "resultat": "constat",
+  "detail": "['Mon arme', 'Mon arme'] : rien ne les distingue dans la liste, sauf le réglage et l'étiquette « Par défaut »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A36 console et requêtes hors de l'appli sur tout le lot",
+  "resultat": "réussi",
+  "detail": "console : [] ; requêtes : []",
+  "preuve": ""
+ }
+]

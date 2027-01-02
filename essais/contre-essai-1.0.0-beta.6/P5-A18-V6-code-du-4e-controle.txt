@@ -1,0 +1,3 @@
+V6 ÉCHEC  Au clavier : « Terminer » par Entrée, écriture refusée, feuille fermée par Échap : le curseur revient sur « Terminer », et Entrée garde la série une fois l'écriture permise — curseur dans la feuille : fermer ; après Échap : BODY ; Entrée garde la série : False
+
+P5-A18-serie-figee-code-du-4e-controle : 1 contrôles, 0 réussis, 1 échecs, 0 non lancés — P5-A18-serie-figee-code-du-4e-controle.json

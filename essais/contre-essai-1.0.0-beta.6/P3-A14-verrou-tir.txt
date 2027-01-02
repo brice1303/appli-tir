@@ -1,0 +1,4 @@
+J1-caméra RÉUSSI Doublure du verrou d'écran, accordée 2,5 s après la demande ; tir (caméra) quitté 0,5 s après son ouverture : le verrou accordé ensuite est rendu — verrous avant de quitter : [] ; accordés ensuite, rendus ou non : [True]
+J1-essai sans caméra RÉUSSI Doublure du verrou d'écran, accordée 2,5 s après la demande ; tir (essai sans caméra) quitté 0,5 s après son ouverture : le verrou accordé ensuite est rendu — verrous avant de quitter : [] ; accordés ensuite, rendus ou non : [True]
+
+P3-A14-verrou-tir : 2 contrôles, 2 réussis, 0 échecs, 0 non lancés — P3-A14-verrou-tir.json

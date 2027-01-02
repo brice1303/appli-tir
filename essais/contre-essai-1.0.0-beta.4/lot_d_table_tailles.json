@@ -1,0 +1,74 @@
+{
+ "ronds_5.6_noir | Je ne sais pas : estime-la": [
+  10,
+  null
+ ],
+ "ronds_5.6_noir | 4,5 mm (plomb)": [
+  20,
+  "Les trous de cette photo font environ 7 mm, pas 4,5 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend."
+ ],
+ "ronds_5.6_noir | .22 LR (5,6 mm)": [
+  10,
+  null
+ ],
+ "ronds_5.6_noir | 6,5 mm": [
+  10,
+  null
+ ],
+ "ronds_5.6_noir | 7,62 mm et .308": [
+  10,
+  null
+ ],
+ "ronds_5.6_noir | 7,65 mm": [
+  10,
+  null
+ ],
+ "ronds_5.6_noir | 9 mm": [
+  10,
+  null
+ ],
+ "ronds_5.6_noir | .38 et .357": [
+  10,
+  null
+ ],
+ "ronds_5.6_noir | .45": [
+  10,
+  "Les trous de cette photo font environ 7 mm, pas 11,5 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend."
+ ],
+ "ronds_9_noir | Je ne sais pas : estime-la": [
+  10,
+  null
+ ],
+ "ronds_9_noir | 4,5 mm (plomb)": [
+  40,
+  "Les trous de cette photo font environ 10 mm, pas 4,5 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend."
+ ],
+ "ronds_9_noir | .22 LR (5,6 mm)": [
+  30,
+  "Les trous de cette photo font environ 10 mm, pas 5,6 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend."
+ ],
+ "ronds_9_noir | 6,5 mm": [
+  16,
+  "Les trous de cette photo font environ 10 mm, pas 6,7 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend."
+ ],
+ "ronds_9_noir | 7,62 mm et .308": [
+  10,
+  null
+ ],
+ "ronds_9_noir | 7,65 mm": [
+  10,
+  null
+ ],
+ "ronds_9_noir | 9 mm": [
+  10,
+  null
+ ],
+ "ronds_9_noir | .38 et .357": [
+  10,
+  null
+ ],
+ "ronds_9_noir | .45": [
+  10,
+  null
+ ]
+}

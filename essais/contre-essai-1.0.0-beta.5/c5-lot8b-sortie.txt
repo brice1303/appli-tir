@@ -1,0 +1,11 @@
+OK      Matériel, Entrée MAINTENUE 1 500 ms sur « Ajouter une arme », « Ajouter un lot », « Ajouter une séance » : rien n'est enregistré | {'Ajouter une arme': {'appuis': 29, 'feuille': 'Nouvelle arme', 'messages': [], 'curseur': 'fiche-arme-nom', 'enregistre': {}}, 'Ajouter un lot': {'appuis': 29, 'feuille': 'Nouveau lot de munitions', 'messages': [], 'curseur': 'lot-nom', 'enregistre': {}}, 'Ajouter une séance': {'appuis': 29, 'feuille': 'Nouvelle séance', 'messages': [], 'curseur': 'seance-date', 'enregistre': {}}}
+OK      Matériel, mêmes gestes : la feuille qui s'ouvre n'affiche aucun message d'erreur avant que le tireur ait écrit quoi que ce soit | {'Ajouter une arme': [], 'Ajouter un lot': [], 'Ajouter une séance': []}
+OK      Matériel, Entrée MAINTENUE 1 500 ms sur la ligne d'une arme puis d'une séance déjà enregistrées : les fiches ne changent pas, aucune en double | {"ligne d'une arme": {'appuis': 29, 'feuille': "Modifier l'arme", 'messages': [], 'curseur': 'fiche-arme-nom'}, "ligne d'une séance": {'appuis': 29, 'feuille': 'Modifier la séance', 'messages': [], 'curseur': 'seance-date'}}
+OK      Matériel, mêmes gestes : la fiche reste ouverte pour être lue (elle ne se referme pas toute seule) | {"ligne d'une arme": "Modifier l'arme", "ligne d'une séance": 'Modifier la séance'}
+OK      Entrée maintenue sur les feuilles du Matériel : console | ['warning: Service Worker registration blocked by Playwright']
+OK      Minuteur, Entrée MAINTENUE 1 500 ms sur la ligne de l'épreuve 830 puis sur « Nouveau programme » : aucune épreuve lancée, aucun programme enregistré | {'épreuve 830': {'appuis': 29, 'feuille': 'Épreuve 830', 'messages': [], 'curseur': 'BUTTON', 'en_cours': False, 'programmes': 0}, 'Nouveau programme': {'appuis': 29, 'feuille': 'Nouveau programme', 'messages': [], 'curseur': 'prog-nom', 'en_cours': False, 'programmes': 0}}
+OK      Minuteur, mêmes gestes : aucun message d'erreur sur la feuille qui s'ouvre | {'épreuve 830': [], 'Nouveau programme': []}
+OK      Entrée maintenue sur les feuilles du minuteur : console | []
+
+8 réussis, 0 échecs, 0 non faits, 0 constats / 8
+fini 0

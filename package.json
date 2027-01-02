@@ -1,0 +1,18 @@
+{
+  "name": "mouche",
+  "version": "1.0.0-beta.11",
+  "private": true,
+  "type": "module",
+  "description": "Appli web de tir sportif : repérage automatique de la cible, comptage des impacts en direct, groupement, réglage en clics, score.",
+  "scripts": {
+    "test": "node --test essais/node/*.test.mjs",
+    "banc": "node essais/banc-cibleur.mjs --ecrire",
+    "banc:detecteur": "node essais/banc.mjs --ecrire",
+    "banc:instants": "node essais/banc-instants.mjs --ecrire",
+    "servir": "python3 -m http.server 8090",
+    "test:navigateur": "python3 essais/navigateur/test_appli.py",
+    "controle:tar": "python3 replica/controle_tar.py",
+    "banc:empreintes": "node essais/relever-empreintes-vision.mjs"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,32 @@
+OK      nouveau programme : exemple prêt (20 s de tir, 40 s de repos, 5 tours, départ fixe 5 s) | {'nom': '', 'depart': 'fixe', 's': '5', 'tours': '5', 'etapes': [['Tir', '20', True, 'bip-long'], ['Repos', '40', False, 'double-bip']]} | Mes programmes Aucun programme. Un exemple est prêt : 20 secondes de tir, 40 secondes de repos, 5 tours. Nouveau programme
+OK      nom vide refusé avec un message | Donne un nom à ce programme.
+OK      création à partir de l'exemple : un nom et Enregistrer suffisent | Programme « Mon premier » enregistré. | Mon premier 2 étapes · 5 tours · 5 min
+OK      programme libre déroulé : 12 écrans, 11 durées, vert pendant « Tir » seulement, total 305 s | total 304.994 s ; [] ; fiche : Mon premier 2 étapes · 5 tours · 5 min. Départ après 5 secondes. Tir : 20 s, tir permis, bip long Repos : 40 s, tir interdit, deux bips Démarrer Modifier Fermer
+OK      programme libre : un son par étape (journal et audio réel), trois bips à la fin | 18 oscillateurs ; journal : ['aucun', 'bip-long', 'double-bip', 'bip-long', 'double-bip', 'bip-long', 'double-bip', 'bip-long', 'double-bip', 'bip-long', 'double-bip', 'triple-bip']
+OK      « Recommencer » repart de la première étape | écran de fin : Mon premier · étape 12 sur 12 TERMINÉ Mon premier Recommencer Fermer TERMINÉ. Tir interdit.
+OK      durées : 0, 3601, « 1:60 », 60:01, vide, lettres, négatif refusés ; 1, 3600, « 1:30 », 60:00 acceptés | écarts : {} ; message : Indique une durée : des secondes (20) ou des minutes et secondes (1:30), une heure au plus.
+INFO    durées : autres écritures (lecture de l'appli) | {'1h30': 90, '1.30': 90, '1,30': 90, '1m30': 90, '1:5': None, '1 min 30': None, '20s': None, '٢٠': None}
+OK      tours : 0, 51, vide, 5.5, -1, lettres refusés ; 1 et 50 acceptés | message : Indique un nombre de tours, de 1 à 50.
+OK      départ fixe : 0, 121, vide refusés ; 1 et 120 acceptés | message : Indique un délai en secondes, de 1 à 120.
+INFO    départ au hasard : plus long égal ou inférieur au plus court refusé, 121 refusé ; 2 à 6 et 119 à 120 acceptés | message : Le délai le plus long doit dépasser le plus court, sans passer 120 secondes. | Indique un délai en secondes, de 1 à 120.
+OK      départ au hasard : 8 départs, délai entre 2 et 6 s, pas toujours le même, temps restant jamais écrit | délais tirés : [4.7, 3.7, 3.6, 2.5, 4.2, 4.7, 3.5, 5.5] ; écran : 'Surprise · étape 1 sur 4\n\nPRÊT\n\n…\n\nDépart à tout moment\n\nEnsuite : TIR, 20 s\n\nPause\nArrêter\n\nPRÊT. Tir interdit. | Surprise · Mouche | '
+OK      départ au hasard : le vert arrive à l'heure tirée | tiré 5 s, vu 5.000 s
+OK      nom de 40 caractères accepté, 41 refusé, le clavier s'arrête à 40 | Le nom fait 40 caractères au plus. ; au clavier : 40 caractères
+OK      balises HTML dans les noms : affichées comme du texte, rien d'exécuté (liste, fiche, plein écran, annonce) | titre de la fiche : <img src=x onerror="window.__xss=1"><b>g ; mot en plein écran : <SCRIPT>WINDOW.__XSS=2</SCRIPT> ; débordement en largeur : False
+OK      accents, émojis, guillemets dans les noms : gardés tels quels ; nom fait d'espaces refusé | Donne un nom à ce programme.
+OK      deux programmes du même nom (casse différente) refusés | Tu as déjà un programme de ce nom. Choisis-en un autre.
+OK      30 étapes : la trentième s'ajoute, le bouton « Ajouter une étape » disparaît, enregistrement réussi | Trente 30 étapes · 5 tours · 9 min 40 s ; None
+OK      modification : 29 étapes retirées, renommé, même fiche (pas de doublon) ; la dernière étape ne peut pas être retirée | Une seule 1 étape · 1 tour · 3 s
+OK      programme d'une étape, un tour, départ tout de suite : TIR 3 s puis TERMINÉ | [('TIR', 'permis'), ('TERMINÉ', 'interdit')] ; 2.993 s
+OK      « Monter » échange deux étapes sans perdre la saisie ; « 1:05 » = 65 s | ['Seconde', 'Tir', '1:05']
+OK      supprimer un programme : deux touchers, annonce | Programme « Une seule » supprimé.
+OK      épreuve 830 recopiée deux fois : 22 étapes aux temps du règlement, « stop » de 10 s, deux noms différents | ['830, à ma façon', '830, à ma façon (2)'] ; Programme « 830, à ma façon (2) » créé. Tu peux le modifier dans « Mes programmes ». ; étapes : [('Chargez', 60), ('Tirez 3 min', 180), ('Stop', 10), ('Chargez', 60), ('Tirez 7 min', 420), ('Stop', 10), ('Chargez', 60), ('Attention', 7)]
+OK      la copie d'une épreuve se rouvre et se réenregistre sans rien changer | None
+OK      bouton Enregistrer atteint par un vrai toucher à chaque essai du lot | []
+OK      390 × 844 : programme au nom de 40 lettres larges sans espace, la liste garde la largeur de l'écran | juste après l'enregistrement : {'fenetre': 722, 'page': 722, 'coupables': ['DIV#appli 722/390', 'MAIN.page. 722/390', 'P#minuteur-annonce.message 702/354']} ; après rechargement : {'fenetre': 390, 'page': 390, 'coupables': []}
+ECHEC   390 × 844 : même programme, fiche et plein écran (étape de 40 lettres larges) à la largeur de l'écran | fiche : {'fenetre': 390, 'page': 390, 'coupables': ['DIV.feuille 850/390', 'H2#feuille-titre 834/358', 'DIV.bloc 638/358', 'OL#programme-deroule.deroule 638/358']} ; plein écran : {'fenetre': 623, 'page': 623, 'coupables': ['DIV#appli 622/390', 'MAIN#minuteur-cours.minuteur-cours.permis 622/390', 'P#min-ou.ou 606/358', 'P#min-annonce.hors-vue 710/390']}
+OK      320 × 568 : programme au nom de 40 lettres larges sans espace, la liste garde la largeur de l'écran | juste après l'enregistrement : {'fenetre': 723, 'page': 723, 'coupables': ['DIV#appli 722/320', 'MAIN.page. 722/320', 'P#minuteur-annonce.message 702/284']} ; après rechargement : {'fenetre': 320, 'page': 320, 'coupables': []}
+ECHEC   320 × 568 : même programme, fiche et plein écran (étape de 40 lettres larges) à la largeur de l'écran | fiche : {'fenetre': 320, 'page': 320, 'coupables': ['DIV.feuille 850/320', 'H2#feuille-titre 834/288', 'DIV.bloc 638/288', 'OL#programme-deroule.deroule 638/288']} ; plein écran : {'fenetre': 622, 'page': 622, 'coupables': ['DIV#appli 622/320', 'MAIN#minuteur-cours.minuteur-cours.permis 622/320', 'P#min-ou.ou 606/288', 'P#min-annonce.hors-vue 710/320']}
+OK      console du lot | []
+
+26 réussis, 2 échecs, 0 non faits, 2 constats / 30

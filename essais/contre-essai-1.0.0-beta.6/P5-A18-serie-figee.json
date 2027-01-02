@@ -1,0 +1,174 @@
+{
+ "nom": "P5-A18-serie-figee",
+ "date": "2026-12-30T15:07:35+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 172.0,
+ "faits": 18,
+ "reussis": 13,
+ "echecs": 5,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "V1-bloca",
+   "quoi": "Tir simulé, 2 impacts ; « Terminer » (bloc d'écriture retenu 2,5 s) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge",
+   "resultat": "réussi",
+   "attendu": "2 impacts, aucun tir de plus, aucune feuille",
+   "obtenu": "avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : 2 impacts, 2 tirs partis, 30 images ; feuille ouverte : None ; écran inerte : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; bloc d'écriture retenu 2,5 s ; « Terminer » ; 0,25 s après : « Annuler », « Annuler », « Tirer un coup », la croix, Tab, Entrée"
+  },
+  {
+   "id": "V1-blocb",
+   "quoi": "Pendant l'enregistrement, plus aucune image n'est analysée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "30 images avant, 30 après 1,8 s",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-blocc",
+   "quoi": "Ensuite : le résultat montre 2 impacts, la série est gardée une fois avec 2 impacts, rien n'attend, et l'écran du résultat n'est pas inerte",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "résultat : 2 impacts ; séries [2] ; série interrompue : None ; inerte : False ; écarts : aucun",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-blocd",
+   "quoi": "L'onglet Tir obéit ; l'accueil est sans « Série interrompue » ; un nouveau tir simulé démarre et compte",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "bloc « Série interrompue » : False ; nouveau tir parti : True ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-fina",
+   "quoi": "Tir simulé, 2 impacts ; « Terminer » (fin d'écriture annoncée 1,5 s en retard) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge",
+   "resultat": "échec",
+   "attendu": "2 impacts, aucun tir de plus, aucune feuille",
+   "obtenu": "avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : None impacts, None tirs partis, None images ; feuille ouverte : Ton arme ; écran inerte : False",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; fin d'écriture annoncée 1,5 s en retard ; « Terminer » ; 0,25 s après : « Annuler », « Annuler », « Tirer un coup », la croix, Tab, Entrée"
+  },
+  {
+   "id": "V1-finb",
+   "quoi": "Pendant l'enregistrement, plus aucune image n'est analysée",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "30 images avant, None après 1,8 s",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-finc",
+   "quoi": "Ensuite : le résultat montre 2 impacts, la série est gardée une fois avec 2 impacts, rien n'attend, et l'écran du résultat n'est pas inerte",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "résultat : 2 impacts ; séries [2] ; série interrompue : None ; inerte : False ; écarts : ['feuille ouverte : « Ton arme » (attendu : None)']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-fin",
+   "quoi": "touchers pendant l'enregistrement",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "TimeoutError : Page.tap: Timeout 30000ms exceeded.",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V3a",
+   "quoi": "Tir simulé, 2 impacts ; l'écriture de la série est refusée (après 1,2 s d'attente) : l'appli le dit, rien n'est écrit à moitié, les 2 impacts restent, et « Annuler » touché pendant l'attente n'a rien retiré",
+   "resultat": "réussi",
+   "attendu": "message qui dit quoi faire, aucune série, série interrompue de 2 impacts",
+   "obtenu": "feuille « La série n'a pas pu être gardée » : La série n'a pas pu être gardée /  / Écriture refusée (testeur) /  / Tes impacts sont toujours là. Libère un peu de place sur le téléphone, puis touche de nouveau « Terminer ». /  / Compris ; séries [] ; série interrompue : 2 impacts ; à l'écran : 2 impacts",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; toute écriture dans le magasin des séries refusée (bloc annulé, erreur de place) après une lecture retenue 1,2 s ; « Terminer » ; 0,3 s : « Annuler »"
+  },
+  {
+   "id": "V3b",
+   "quoi": "La feuille fermée, l'écran de tir obéit et compte de nouveau : images analysées, « Tirer un coup » compté, « Annuler » retire un impact, « Terminer » redevenu libre",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "inerte : False ; « Terminer » désactivé, occupé : [False, None] ; images analysées : 37 puis 42 en 0,7 s ; tir parti : True, compté : True ; après « Annuler » : 2 impacts",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V3c",
+   "quoi": "La croix ouvre « Quitter la série ? » ; un second « Terminer » refusé redit le message ; l'écriture de nouveau permise, « Terminer » garde la série : 2 impacts, une fois, rien en attente",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "croix : « Quitter la série ? » ; second refus : « La série n'a pas pu être gardée » (2 écritures refusées en tout) ; résultat : 2 impacts ; séries [2] ; série interrompue : None ; résultat inerte : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V4a",
+   "quoi": "Tir simulé, 2 impacts ; « Terminer », retour 0,3 s après, puis l'écriture est refusée : l'accueil, qui obéit, propose la série interrompue de 2 impacts ; aucune série écrite",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir » (#/tir), inerte : False, feuille : None ; accueil : « Série interrompue : 2 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  » ; séries [] ; série interrompue : 2 ; écarts : aucun",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V4b",
+   "quoi": "L'écriture de nouveau permise, « Garder et voir le résultat » garde la série",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries [2] ; série interrompue : None ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V5a",
+   "quoi": "Film à la place de la caméra, 3 impacts ; « Terminer » (fin d'écriture annoncée 1,8 s en retard) : pendant l'enregistrement, plus aucune image n'est analysée et le compte ne bouge pas",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "194 images analysées au toucher, 194 après 1,2 s ; impacts 3 puis 3 ; caméra : ['live'] ; verrou d'écran rendu : [False]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V5b",
+   "quoi": "Ensuite : résultat de 3 impacts, caméra refermée, verrou d'écran rendu, écran du résultat non inerte, rien en attente",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "résultat : 3 impacts ; caméra : ['ended'] ; verrous rendus : [True] ; inerte : False ; séries [3] ; série interrompue : None ; écarts : aucun ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V5c",
+   "quoi": "Même film ; « Terminer » (bloc retenu 2 s), retour du téléphone 0,3 s après : l'accueil arrive, caméra refermée, verrou rendu, pas de « Série interrompue », série gardée une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "pendant le bloc : adresse #/tir, écran de tir affiché : True, caméra ['ended'] ; ensuite : « Tir », caméra ['ended'], verrous rendus [True], inerte False, bloc « Série interrompue » : False ; séries [3] ; écarts : aucun",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V5d",
+   "quoi": "Même film ; écriture refusée : la feuille fermée, la caméra est toujours ouverte et les images sont de nouveau analysées ; « Terminer » au second essai garde la série, caméra refermée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "après le refus : images 200 puis 207 en 0,9 s, caméra ['live'], inerte False ; après le second « Terminer » : séries [3], série interrompue None, caméra ['ended'], verrous rendus [True]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V6",
+   "quoi": "Au clavier : « Terminer » par Entrée, écriture refusée, feuille fermée par Échap : le curseur revient sur « Terminer », et Entrée garde la série une fois l'écriture permise",
+   "resultat": "échec",
+   "attendu": "curseur sur « Terminer »",
+   "obtenu": "curseur dans la feuille : fermer ; après Échap : BODY ; Entrée garde la série : False",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; écriture des séries refusée ; curseur sur « Terminer », Entrée ; Échap ; écriture permise ; Entrée"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+[
+ {
+  "lot": "3",
+  "code": "Matériel, « Ajouter une arme » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/materiel', 'feuille': 'Nouvelle arme', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "Matériel, une arme de la liste : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/materiel', 'feuille': \"Modifier l'arme\", 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "Matériel, un lot de la liste : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/materiel', 'feuille': 'Modifier le lot', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "Matériel, une séance de la liste : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/materiel', 'feuille': 'Modifier la séance', 'cible': 'c50', 'titre': 'Matériel', 'coche': True, 'series': 0, 'armes': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "Matériel, feuille d'une arme, « Annuler » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/materiel', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "Matériel, feuille d'une arme, « Enregistrer » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/materiel', 'cible': 'c50', 'titre': 'Matériel', 'series': 0, 'armes': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "feuille ouverte puis fermée aussitôt (Échap) : le voile sourd est là, puis parti 450 ms plus tard",
+  "resultat": "réussi",
+  "detail": "aussitôt : True ; 450 ms après : False",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "douze ouvertures et fermetures collées : aucun voile ne reste, un toucher ouvre la feuille suivante",
+  "resultat": "réussi",
+  "detail": "voile restant : False ; feuille : Nouveau lot de munitions",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "feuille tout juste ouverte, « Annuler » touché 100 ms après : ignoré (voulu)",
+  "resultat": "réussi",
+  "detail": "toucher 117 ms après l'ouverture ; feuille fermée : False",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "feuille tout juste ouverte, « Annuler » touché 400 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 406 ms après l'ouverture ; feuille fermée : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "feuille tout juste ouverte, « Annuler » touché 500 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 517 ms après l'ouverture ; feuille fermée : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "page rechargée pendant que le voile est posé : aucun voile au retour, l'écran répond",
+  "resultat": "échec",
+  "detail": "voile : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "bouton retour du navigateur, feuille ouverte : la feuille se ferme avec l'écran, aucun voile ne reste une demi-seconde après",
+  "resultat": "réussi",
+  "detail": "route #/tir, feuille encore là : False, voile sourd : False",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "onglet caché juste après la fermeture d'une feuille, revenu 1,5 s plus tard : pas de voile, l'écran répond",
+  "resultat": "réussi",
+  "detail": "voile : False",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "voile et feuilles : console",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright', 'warning: Service Worker registration blocked by Playwright']",
+  "preuve": ""
+ }
+]

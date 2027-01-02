@@ -1,0 +1,121 @@
+[
+ {
+  "lot": "E",
+  "code": "E01 essai sans caméra : cible trouvée seule",
+  "resultat": "réussi",
+  "detail": "comptage prêt en 1.8 s, sans aucune saisie",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E02 cinq tirs simulés, cinq impacts, à moins de 2 mm du vrai",
+  "resultat": "réussi",
+  "detail": "5 impacts pour 5 tirs ; écart maximal 1.17 mm ; compteur « 5 »",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E03 annuler le dernier impact, puis un nouveau tir",
+  "resultat": "réussi",
+  "detail": "5 → 4 → 5",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E04 résultat = mon recalcul (groupement, score au centre du trou, centre)",
+  "resultat": "réussi",
+  "detail": "affiché : groupement 67mm, score 44sur 50, « 1 mouche. Compté au centre du trou. », centre « 25 mm à droite et 20 mm en haut », bandeau « Tir simulé : ce n'est pas un résultat de stand. » ; recalculé : 66.95 mm, 44 sur 50, 1 mouche(s), +24.5 à droite, +19.9 en haut",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E05 arme : distance 0 refusée ; clics = mon recalcul (1/4 MOA, 25 m)",
+  "resultat": "réussi",
+  "detail": "refus : « Indique une distance entre 1 et 1000 mètres. » ; attendu dérive 14 clic(s) vers la gauche, hausse 11 clic(s) vers le bas ; affiché : « Réglage  Dérive : 14 clics vers la gauche  Hausse : 11 clics vers le bas  Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.  Modifier l'arme de cette série »",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E06 score avec le calibre 9 mm = mon recalcul",
+  "resultat": "réussi",
+  "detail": "affiché 47sur 50 « 1 mouche. » ; recalculé 47, 1 mouche(s) (au centre du trou : 44)",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E07 série et arme gardées après rechargement",
+  "resultat": "réussi",
+  "detail": "arme : {'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 25, 'calibreMm': 9}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E08 série dans Progression, étiquetée « Tir simulé »",
+  "resultat": "réussi",
+  "detail": "27 déc., 17:06 5 impacts · groupement 67 mm · 47 points Tir simulé",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E09 série interrompue par un rechargement, proposée puis gardée",
+  "resultat": "réussi",
+  "detail": "« Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre.  Garder et voir le rés » ; gardée : 3 impacts, groupement 35mm (recalculé 35.4)",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E10 suppression avec confirmation",
+  "resultat": "réussi",
+  "detail": "refus de supprimer : série gardée True ; après suppression et rechargement : 1 série (1 attendue, l'autre)",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E11 console (tir simulé, arme, brouillon, suppression)",
+  "resultat": "réussi",
+  "detail": "[] ; hors appli : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E12 cible carabine-10m",
+  "resultat": "réussi",
+  "detail": "2 tirs comptés, écart maximal 0.17 mm (rond de 30.5 mm) ; groupement 5,8mm (recalculé 5.8) ; score 16sur 20 (recalculé 16) ; console []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E12 cible pistolet-10m",
+  "resultat": "réussi",
+  "detail": "2 tirs comptés, écart maximal 0.17 mm (rond de 59.5 mm) ; groupement 9,3mm (recalculé 9.3) ; score 17sur 20 (recalculé 17) ; console []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E12 cible c50",
+  "resultat": "réussi",
+  "detail": "2 tirs comptés, écart maximal 1.21 mm (rond de 200 mm) ; groupement 30mm (recalculé 30.3) ; score 17sur 20 (recalculé 17) ; console []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E12 cible pistolet-vitesse-25m",
+  "resultat": "réussi",
+  "detail": "2 tirs comptés, écart maximal 0.56 mm (rond de 500 mm) ; groupement 78mm (recalculé 77.6) ; score 16sur 20 (recalculé 16) ; console []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E12 cible carabine-50m",
+  "resultat": "réussi",
+  "detail": "2 tirs comptés, écart maximal 0.36 mm (rond de 112.4 mm) ; groupement 18mm (recalculé 17.8) ; score 14sur 20 (recalculé 14) ; console []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E12 cible carabine-300m",
+  "resultat": "réussi",
+  "detail": "2 tirs comptés, écart maximal 0.53 mm (rond de 600 mm) ; groupement 94mm (recalculé 94.5) ; score 16sur 20 (recalculé 16) ; console []",
+  "preuve": ""
+ }
+]

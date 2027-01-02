@@ -1,0 +1,5 @@
+OK      80 photos de synthèse : la bêta 5 décide et propose comme la bêta 4 (accepte ou refuse, mêmes impacts au dixième de millimètre) | 70 acceptées, 10 refusées ; différences : 0 []
+OK      photos : console de la bêta 5 | ['warning: Service Worker registration blocked by Playwright']
+
+2 réussis, 0 échecs, 0 non faits, 0 constats / 2
+fini 0

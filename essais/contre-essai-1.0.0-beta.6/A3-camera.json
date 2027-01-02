@@ -1,0 +1,156 @@
+{
+ "nom": "A3-camera",
+ "date": "2026-12-30T06:57:02+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 60.3,
+ "faits": 16,
+ "reussis": 16,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "K01",
+   "quoi": "Témoin : « Tirer en direct » ouvre la caméra factice, une série tourne",
+   "resultat": "réussi",
+   "attendu": "adresse #/direct, 1 caméra ouverte, série ouverte : oui",
+   "obtenu": "écran « Le rond noir sort du cadre. Recule un peu. », adresse #/direct, flux ['live'], verrous rendus [], série {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 8}",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; « Tirer en direct » ; attendre 4 images"
+  },
+  {
+   "id": "K02",
+   "quoi": "Retour pendant le tir en direct : caméra fermée, série fermée, écran rendu au repos",
+   "resultat": "réussi",
+   "attendu": "adresse #/tir, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None",
+   "preuve": null,
+   "etapes": "suite de K01 : bouton retour"
+  },
+  {
+   "id": "K03",
+   "quoi": "La caméra met 1 s à s'ouvrir (et s'ouvre) ; bouton retour du navigateur 0,2 s après « Tirer en direct » : caméra refermée, rien derrière",
+   "resultat": "réussi",
+   "attendu": "adresse #/tir, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; getUserMedia retardé de 1 s (puis réussi) ; « Tirer en direct » ; 0,2 s plus tard : bouton retour du navigateur ; attendre 2,8 s"
+  },
+  {
+   "id": "K04",
+   "quoi": "La caméra met 1 s à s'ouvrir (et s'ouvre) ; croix « Quitter » 0,2 s après « Tirer en direct » : caméra refermée, rien derrière",
+   "resultat": "réussi",
+   "attendu": "adresse #/tir, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; getUserMedia retardé de 1 s (puis réussi) ; « Tirer en direct » ; 0,2 s plus tard : croix « Quitter » ; attendre 2,8 s"
+  },
+  {
+   "id": "K05",
+   "quoi": "La caméra met 1 s à s'ouvrir (et s'ouvre) ; adresse #/materiel tapée 0,2 s après « Tirer en direct » : caméra refermée, rien derrière",
+   "resultat": "réussi",
+   "attendu": "adresse #/materiel, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "écran « Matériel », adresse #/materiel, flux ['ended'], verrous rendus [], série None",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; getUserMedia retardé de 1 s (puis réussi) ; « Tirer en direct » ; 0,2 s plus tard : adresse #/materiel tapée ; attendre 2,8 s"
+  },
+  {
+   "id": "K06",
+   "quoi": "La demande « garder l'écran allumé » met 1,2 s ; retour pendant cette attente : caméra refermée, verrou rendu, pas de série",
+   "resultat": "réussi",
+   "attendu": "adresse #/tir, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "écran « Tir », adresse #/tir, flux ['ended'], verrous rendus [], série None",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; wakeLock.request retardé de 1,2 s ; « Tirer en direct » ; dès que la caméra est ouverte, 0,3 s plus tard : retour ; attendre 2,8 s"
+  },
+  {
+   "id": "K07",
+   "quoi": "Caméra lente (0,8 s) : « Tirer en direct », retour, puis « Tirer en direct » de nouveau : une seule caméra ouverte, une série qui tourne",
+   "resultat": "réussi",
+   "attendu": "adresse #/direct, 1 caméra ouverte, série ouverte : oui",
+   "obtenu": "écran « Le rond noir sort du cadre. Recule un peu. », adresse #/direct, flux ['ended', 'live'], verrous rendus [], série {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 15}",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; getUserMedia retardé de 0,8 s ; « Tirer en direct » ; 0,2 s : retour ; dès l'accueil : « Tirer en direct » ; attendre"
+  },
+  {
+   "id": "K07b",
+   "quoi": "Suite : l'image continue d'être analysée (la série n'est pas figée)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "15 images, puis 20 après 0,7 s",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "K08",
+   "quoi": "La caméra répond par un refus après 1 s ; adresse #/progression tapée 0,2 s après : pas d'erreur « Caméra » sur Progression",
+   "resultat": "réussi",
+   "attendu": "adresse #/progression, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "écran « Progression », adresse #/progression, flux [], verrous rendus [], série None",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; getUserMedia : refus après 1 s ; « Tirer en direct » ; 0,2 s : adresse #/progression ; attendre 2,8 s"
+  },
+  {
+   "id": "K09",
+   "quoi": "Refus affiché quand on reste sur l'écran ; caméra de nouveau permise : « Réessayer » rouvre le tir en direct",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "message : « Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. » ; après « Réessayer » : série ouverte, 3 images",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "K10a",
+   "quoi": "Film à la place de la caméra : cible trouvée seule, comptage prêt avant le premier tir du film (14 s)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "prêt en 2.0 s ; géométrie {\"x\": 242.7, \"y\": 237.18, \"rayon\": 124.88, \"mmParPixel\": 0.8, \"rayonCible\": 312.21}",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "K10b",
+   "quoi": "Les 3 tirs du film sont comptés, ni plus ni moins, chacun à moins de 3 mm de sa place",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "3 impacts, écarts [0.23, 0.44, 0.49] mm",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/K10b.png",
+   "etapes": null
+  },
+  {
+   "id": "K10c",
+   "quoi": "« Annuler » retire le dernier impact",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "2 impacts",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "K10d",
+   "quoi": "« Terminer » : résultat à 2 impacts, sans bandeau « tir simulé », caméra refermée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "impacts affichés : 2 ; groupement : 75mm ; flux ['ended']",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "K10e",
+   "quoi": "La série est dans Progression, encore là après rechargement",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "1 série, puis 1 après rechargement ; ligne : « 30 déc., 06:56 / 2 impacts · groupement 75 mm · 18 points »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "K10f",
+   "quoi": "Aucune erreur dans la console pendant ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+[
+ {
+  "lot": "D",
+  "code": "sons par défaut des quatre commandements, sept choix fournis",
+  "resultat": "réussi",
+  "detail": "{'chargez': 'bip-grave', 'attention': 'bip-court', 'tirez': 'bip-long', 'stop': 'double-bip'} ; ['Aucun son', 'Bip court', 'Bip long', 'Bip grave', 'Bip grave long', 'Deux bips', 'Trois bips']",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "« Écouter » : chaque bip fourni lance le bon nombre d'oscillateurs, audio actif ; « Aucun son » n'en lance pas",
+  "resultat": "réussi",
+  "detail": "{'bip-court': [(880, 'running')], 'bip-long': [(880, 'running')], 'bip-grave': [(392, 'running')], 'bip-grave-long': [(330, 'running')], 'double-bip': [(880, 'running'), (880, 'running')], 'triple-bip': [(988, 'running'), (988, 'running'), (988, 'running')], 'aucun': []}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "choix d'un son pour « Tirez » gardé tout de suite",
+  "resultat": "réussi",
+  "detail": "{'chargez': 'bip-grave', 'attention': 'bip-court', 'tirez': 'triple-bip', 'stop': 'double-bip'}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "import d'un WAV d'une seconde : listé avec nom et durée, gardé dans « reglages »",
+  "resultat": "réussi",
+  "detail": "[{'id': 'b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'nom': 'sifflet', 'duree_s': 1}] ; sifflet 1 s Supprimer",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "import d'un son de 10 s : accepté, annoncé « joué 8 s »",
+  "resultat": "réussi",
+  "detail": "sifflet 1 s Supprimer long dix secondes 10 s, joué 8 s Supprimer",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "son de 10 s écouté : lecture demandée pour 8 s au plus",
+  "resultat": "réussi",
+  "detail": "[{'t': 4364, 'quoi': 'fichier', 'duree': 10, 'jouee': 8, 'etat': 'running'}]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "fichier de 2 Mo + 2 octets refusé avec un message",
+  "resultat": "réussi",
+  "detail": "Ce son est trop gros (plus de 2 Mo). Choisis un son court : seules les 8 premières secondes sont jouées.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "fichier de 2 Mo juste accepté",
+  "resultat": "réussi",
+  "detail": "None ; ['sifflet', 'long dix secondes', 'juste 2 Mo']",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "fichier texte refusé avec un message",
+  "resultat": "réussi",
+  "detail": "Ce fichier n'est pas un son. Choisis un fichier audio, par exemple un MP3, un M4A ou un WAV.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "faux MP3 (du texte) refusé avec un message",
+  "resultat": "réussi",
+  "detail": "Ce fichier ne se lit pas sur ce téléphone. Essaie un MP3, un M4A ou un WAV.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "fichier audio vide refusé avec un message",
+  "resultat": "réussi",
+  "detail": "Ce fichier ne se lit pas sur ce téléphone. Essaie un MP3, un M4A ou un WAV.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "noms de fichier : balises affichées comme du texte, émoji gardé, 90 lettres coupées à 40, doublon renommé",
+  "resultat": "réussi",
+  "detail": "['sifflet', 'long dix secondes', 'juste 2 Mo', '<img src=x onerror=window.__xss=1> \"a\" \\'', '🎯 départ été', 'nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn', 'sifflet (2)']",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "feuille « Sons » avec un nom de 40 lettres sans espace : largeur de l'écran tenue",
+  "resultat": "réussi",
+  "detail": "{'page': 390, 'fenetre': 390, 'feuille': '390/390'}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "douze sons importés",
+  "resultat": "réussi",
+  "detail": "12 ; None",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "treizième import refusé avec un message",
+  "resultat": "réussi",
+  "detail": "Tu as déjà 12 sons importés. Supprimes-en un pour en ajouter un autre.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "douze fichiers gardés, pas un de plus",
+  "resultat": "réussi",
+  "detail": "12 fichiers, 2337636 octets",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "deux imports coup sur coup : la liste et les fichiers gardés concordent",
+  "resultat": "réussi",
+  "detail": "12 sons listés (['rapide a', 'rapide b']), 12 fichiers gardés",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "programme libre avec un son importé, après rechargement de la page : le fichier est joué à la première étape",
+  "resultat": "réussi",
+  "detail": "Tir : 3 s, tir permis, sifflet Repos : 3 s, tir interdit, deux bips ; journal : {'son': 'son:b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'ok': True, 'pourquoi': '', 't': 17782}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "son supprimé dans un autre onglet pendant qu'il sert : le programme en cours ne plante pas",
+  "resultat": "réussi",
+  "detail": "lectures du fichier : 2 ; journal : {'son': 'son:b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'ok': True, 'pourquoi': '', 't': 23783}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "programme dont le son a été supprimé : « son supprimé » sur la fiche, bip court à la place",
+  "resultat": "réussi",
+  "detail": "Tir : 3 s, tir permis, son supprimé Repos : 3 s, tir interdit, deux bips ; journal : {'son': 'son:b65f0a0f-ff00-49f4-b947-d203a0e5d345', 'ok': False, 'pourquoi': 'son introuvable, bip court à la place', 't': 31731}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "modifier ce programme : le choix affiche « Son supprimé », le programme se réenregistre",
+  "resultat": "réussi",
+  "detail": "Son supprimé",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "épreuve avec « Tirez » = trois bips et « Stop » = son importé de 10 s : les deux sont joués",
+  "resultat": "réussi",
+  "detail": "[{'t': 69926, 'quoi': 'fichier', 'duree': 10, 'jouee': 8, 'etat': 'running'}] ; [988, 988, 988]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "son supprimé alors qu'un commandement s'en sert : le commandement reprend son bip d'origine",
+  "resultat": "réussi",
+  "detail": "{'chargez': 'bip-grave', 'attention': 'bip-court', 'tirez': 'triple-bip', 'stop': 'double-bip'}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "supprimer un son importé : un seul toucher, sans confirmation",
+  "resultat": "constat",
+  "detail": "les autres suppressions de l'appli (match, programme, arme) demandent deux touchers",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "console du lot",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

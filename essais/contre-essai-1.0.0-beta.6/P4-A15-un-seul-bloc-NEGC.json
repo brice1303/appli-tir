@@ -1,0 +1,21 @@
+{
+ "nom": "P4-A15-un-seul-bloc-NEGC",
+ "date": "2026-12-30T14:24:31+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 32.8,
+ "faits": 1,
+ "reussis": 0,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "Q4",
+   "quoi": "Série interrompue de 3 impacts affichée dans deux fenêtres, gardée dans la seconde, puis gardée de nouveau dans la première (bloc resté à l'écran) : une série, 3 cartouches sorties une seule fois",
+   "resultat": "échec",
+   "attendu": "une série, stock 197",
+   "obtenu": "après la seconde fenêtre : [{'n': 3, 'mode': 'direct', 'simule': False, 'arme': 'Arme K', 'coups': None, 'lot': 'Lot K', 'sorties': 3, 'cartouches': 3}], stock {'Lot K': 197} ; bloc encore affiché dans la première : True ; après elle : [{'n': 3, 'mode': 'direct', 'simule': False, 'arme': 'Arme K', 'coups': None, 'lot': 'Lot K', 'sorties': 3, 'cartouches': 3}], stock {'Lot K': 194} ; écran « Résultat » : « 3 cartouches sorties du lot « Lot K ». Il en restait 194 après cette série. » ; erreurs aucune",
+   "preuve": null,
+   "etapes": "film, C50, lot de 200 et arme liée ; tir en direct, 3 impacts ; recharger la page ; ouvrir la même adresse dans une seconde fenêtre ; « Garder et voir le résultat » dans la seconde, puis dans la première"
+  }
+ ]
+}

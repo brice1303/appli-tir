@@ -1,0 +1,4 @@
+N5 RÉUSSI « Analyser avec … », puis des touchers répétés là où la photo va s'afficher (sous les boutons) : 6 impacts proposés avec la C50 — {'titre': 'Vérifie les impacts', 'cible': 'c50', 'cible_photo': 'c50', 'n': 6, 'manuels': 0, 'large': False, 'quarts': 0}
+N8 ÉCHEC  « Analyser avec … », puis « Choisir une autre photo » touché aussitôt : soit l'analyse avec la C50, soit le choix de la photo avec la cible inchangée — {'titre': 'Photo', 'cible': 'c50', 'cible_photo': None, 'n': 0, 'manuels': 0, 'large': None, 'quarts': None}
+
+S-C8-rappel-et-touchers-bis : 2 contrôles, 1 réussis, 1 échecs, 0 non lancés — S-C8-rappel-et-touchers-bis.json

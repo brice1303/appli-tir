@@ -1,0 +1,237 @@
+[
+ {
+  "code": "B1a deux fois « Terminer » (même instant) : une seule série gardée",
+  "ok": true,
+  "detail": "magasins={'armes': 0, 'carnet_tirs': 0, 'cible_modeles': 0, 'impacts': 3, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 0, 'reglages': 1, 'seances': 1, 'series': 1} route=#/serie/207c3866-aa3a-4944-9617-dc7e0141370a"
+ },
+ {
+  "code": "B1b double toucher sur « Terminer » : une seule série, on reste sur le résultat",
+  "ok": true,
+  "detail": "séries=1 route=#/serie/c58d03af-f4d9-40d8-9456-c5eacdd46cfd feuille ouverte=0 texte=Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 12:03 · Pistolet précision 25 m et 50 m (C50"
+ },
+ {
+  "code": "B2a « Tirer un coup » 10 fois au même instant : 10 impacts comptés",
+  "ok": true,
+  "detail": "vérité=10 comptés=10 hors cible=0 état=compte consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "B2b « Tirer un coup » 10 fois, un toucher toutes les 180 ms : 10 impacts comptés",
+  "ok": false,
+  "detail": "vérité=10 comptés=11 hors cible=0 consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "B3 série de 15 tirs (graine 7) : 15 impacts comptés",
+  "ok": true,
+  "detail": "comptés=15 sur 15 tirés ; non comptés à temps=0 ; hors cible=0 ; plus petites distances entre tirs vrais=[8.8, 9.5, 11.0] mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "B3 série de 15 (graine 7) : groupement affiché proche de la vérité (2 mm)",
+  "ok": true,
+  "detail": "affiché 69.0 ; vérité (15 tirs) 69.0 ; détecté 69.4 ; impacts affichés 15 ; score 132sur 150"
+ },
+ {
+  "code": "B3 série de 15 tirs (graine 3) : 15 impacts comptés",
+  "ok": true,
+  "detail": "comptés=15 sur 15 tirés ; non comptés à temps=0 ; hors cible=0 ; plus petites distances entre tirs vrais=[8.8, 9.1, 9.3] mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "B3 série de 15 (graine 3) : groupement affiché proche de la vérité (2 mm)",
+  "ok": true,
+  "detail": "affiché 76.0 ; vérité (15 tirs) 76.2 ; détecté 76.3 ; impacts affichés 15 ; score 135sur 150"
+ },
+ {
+  "code": "B3 série de 15 tirs (graine 11) : 15 impacts comptés",
+  "ok": true,
+  "detail": "comptés=15 sur 15 tirés ; non comptés à temps=0 ; hors cible=0 ; plus petites distances entre tirs vrais=[8.0, 8.7, 8.7] mm ; consigne=« Tire quand tu veux. »"
+ },
+ {
+  "code": "B3 série de 15 (graine 11) : groupement affiché proche de la vérité (2 mm)",
+  "ok": true,
+  "detail": "affiché 74.0 ; vérité (15 tirs) 73.4 ; détecté 73.7 ; impacts affichés 15 ; score 136sur 150"
+ },
+ {
+  "code": "B4a retour arrière après le premier choix de cible",
+  "ok": null,
+  "detail": "route=#/cible cible=c50 texte=Ta cible |  | Choisis la cible sur laquelle tu tires. |  | Carabine 10 m | Rond noir de 30,5 mm | Di"
+ },
+ {
+  "code": "B4b retour arrière pendant le tir, 0 impact : accueil, pas de série interrompue",
+  "ok": true,
+  "detail": "route=#/tir Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L'essai sans"
+ },
+ {
+  "code": "B4c retour arrière pendant le tir, 3 impacts : l'accueil propose de garder ou d'effacer",
+  "ok": true,
+  "detail": "Tir |  | Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. |  | Voir le résultat | Effacer | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "B4d avancer (vers #/essai) avec une série en attente : reste sur l'accueil",
+  "ok": true,
+  "detail": "route=#/tir url=http://localhost:8090/app/?graine=7#/tir"
+ },
+ {
+  "code": "B4e « Voir le résultat » garde la série interrompue (3 impacts, simulée)",
+  "ok": true,
+  "detail": "{\"titre\": \"Résultat\", \"simule\": \"Tir simulé : ce n'est pas un résultat de stand.\", \"groupement\": \"36mm\", \"impacts\": \"3\", \"score\": \"25sur 30\", \"mouches\": \"Compté au centre du trou.\", \"ecart\": \"29 mm à "
+ },
+ {
+  "code": "B4f retour arrière depuis le résultat (série interrompue gardée)",
+  "ok": null,
+  "detail": "route=#/tir tir=non texte=Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:04 | 3"
+ },
+ {
+  "code": "B4g retour arrière depuis le résultat : ne relance pas un tir sans le demander",
+  "ok": false,
+  "detail": "résultat #/serie/026fe4e8-5b32-44bb-8fd3-2525cad03d08 -> retour arrière -> route=#/essai tir en cours=oui, état compte ; texte=Tir simulé : pour essayer sans caméra |  | Tire quand tu veux. |  | 0 | impact |  | Tirer un coup | "
+ },
+ {
+  "code": "B4h puis 2 tirs et « avancer » : que devient la série en cours ?",
+  "ok": null,
+  "detail": "route=#/serie/026fe4e8-5b32-44bb-8fd3-2525cad03d08 ; texte=Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 12:04 · Pistolet précision 25 m et 50 m (C50) |  | 1 | 2 | 3 | Groupement | 36mm | P"
+ },
+ {
+  "code": "B4i … et l'accueil",
+  "ok": null,
+  "detail": "Tir |  | Série interrompue : 2 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. |  | Voir le résultat | Effacer | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:04 | 3 impacts · groupement 36 mm · 25 po"
+ },
+ {
+  "code": "B4j la croix avec des impacts : trois choix",
+  "ok": true,
+  "detail": "Quitter la série ? |  | Tu as 2 impacts comptés. |  | Garder et voir le résultat | Quitter sans garder | Continuer la série"
+ },
+ {
+  "code": "B4k retour arrière, feuille « Quitter » ouverte : la feuille se ferme, série proposée sur l'accueil",
+  "ok": true,
+  "detail": "route=#/tir Tir |  | Série interrompue : 2 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. |  | Voir le résultat | Effacer | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tir | Prog"
+ },
+ {
+  "code": "B4l « Effacer » retire la série interrompue et rend les boutons de tir",
+  "ok": true,
+  "detail": "Tir |  | Série interrompue effacée. |  | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L'essai sans caméra simule une cible et des tirs, pour vo"
+ },
+ {
+  "code": "B4m rien n'a été gardé après « Effacer »",
+  "ok": true,
+  "detail": "{'armes': 0, 'carnet_tirs': 0, 'cible_modeles': 0, 'impacts': 0, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 0, 'reglages': 1, 'seances': 0, 'series': 0}"
+ },
+ {
+  "code": "B5a rechargement en plein tir (4 impacts) : l'accueil propose de garder ou d'effacer",
+  "ok": true,
+  "detail": "url=http://localhost:8090/app/?graine=7#/tir Tir |  | Série interrompue : 4 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. |  | Voir le résultat | Effacer | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "B5b pas de bouton de tir tant que la série interrompue attend",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "B5c #/essai écrit à la main avec une série en attente : renvoi à l'accueil",
+  "ok": true,
+  "detail": "#/tir"
+ },
+ {
+  "code": "B5c #/direct écrit à la main avec une série en attente : renvoi à l'accueil",
+  "ok": true,
+  "detail": "#/tir"
+ },
+ {
+  "code": "B5d Progression pendant qu'une série attend",
+  "ok": null,
+  "detail": "Progression |  | Aucune série pour l'instant. |  | Tirer ma première série | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "B5e changer de cible pendant qu'une série attend, puis « Voir le résultat » : la série garde SA cible (C50)",
+  "ok": true,
+  "detail": "Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 12:05 · Pistolet précision 25 m et 50 m (C50) |  | 1 | 2 | 3 | 4 | Groupement | 53mm | Plus grand écart entre deux impacts, "
+ },
+ {
+  "code": "B5f rechargement sur le résultat : même écran",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "B5g rechargement, feuille de l'arme ouverte : résultat réaffiché, arme non enregistrée",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "B5h tout annuler : compteur à 0, bouton « Annuler » caché",
+  "ok": true,
+  "detail": "0 impact"
+ },
+ {
+  "code": "B5i recharger après avoir tout annulé : pas de série interrompue",
+  "ok": true,
+  "detail": "route=#/essai Tir simulé : pour essayer sans caméra |  | Tire quand tu veux. |  | 0 | impact |  | Tirer un coup | "
+ },
+ {
+  "code": "B5j « Terminer » sans impact : rien n'est gardé, et l'appli le dit",
+  "ok": true,
+  "detail": "Tir |  | Aucun impact compté : rien n'a été gardé. |  | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L'"
+ },
+ {
+  "code": "B12 « Tirer un coup » puis « Terminer » 0 ms après : pas de série fantôme",
+  "ok": true,
+  "detail": "séries=1 impacts gardés=2 accueil : Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:05 | 2 impacts · groupement 31 mm · 17 points | Tir simulé | Tirer en direct"
+ },
+ {
+  "code": "B12 « Tirer un coup » puis « Terminer » 60 ms après : pas de série fantôme",
+  "ok": true,
+  "detail": "séries=1 impacts gardés=2 accueil : Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:05 | 2 impacts · groupement 31 mm · 17 points | Tir simulé | Tirer en direct"
+ },
+ {
+  "code": "B12 « Tirer un coup » puis « Terminer » 110 ms après : pas de série fantôme",
+  "ok": true,
+  "detail": "séries=1 impacts gardés=2 accueil : Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:05 | 2 impacts · groupement 31 mm · 17 points | Tir simulé | Tirer en direct"
+ },
+ {
+  "code": "B12 « Tirer un coup » puis « Terminer » 160 ms après : pas de série fantôme",
+  "ok": true,
+  "detail": "séries=1 impacts gardés=2 accueil : Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:05 | 2 impacts · groupement 31 mm · 17 points | Tir simulé | Tirer en direct"
+ },
+ {
+  "code": "B12 « Tirer un coup » puis « Terminer » 220 ms après : pas de série fantôme",
+  "ok": true,
+  "detail": "séries=1 impacts gardés=2 accueil : Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:05 | 2 impacts · groupement 31 mm · 17 points | Tir simulé | Tirer en direct"
+ },
+ {
+  "code": "B13a croix puis « Continuer la série » : le tir continue avec ses impacts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "B13b croix puis « Garder et voir le résultat »",
+  "ok": true,
+  "detail": "#/serie/f2e59b70-178c-49bf-b93e-0ec01f51feaf"
+ },
+ {
+  "code": "B13c « Nouvelle série » depuis un résultat simulé relance un tir simulé",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "B13d croix puis « Quitter sans garder » : accueil, rien de plus gardé, pas de série interrompue",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:05 | 3 impacts · groupement 36 mm · 25 points | Tir simulé | Tirer en direct | Essayer sans caméra |  | L'"
+ },
+ {
+  "code": "B13e croix sans impact : quitte tout de suite",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "B13f double toucher sur « Garder et voir le résultat » : une seule série de plus",
+  "ok": true,
+  "detail": "séries=2 route=#/serie/8d8da14a-8d0f-45f4-aa91-eb06d6d15e58 feuille=0"
+ },
+ {
+  "code": "B13g « Annuler » 6 fois pour 2 impacts : 0 impact, pas d'erreur",
+  "ok": true,
+  "detail": "0 impact ; erreurs=[]"
+ },
+ {
+  "code": "B13 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ }
+]

@@ -1,0 +1,3 @@
+W1 ÉCHEC  Une série interrompue de 2 impacts attend ; une photo est validée : la photo est gardée, et la série interrompue de l'autre tir reste proposée — avant la photo : série interrompue 2 impacts ; après : séries [('photo', 1)], série interrompue None ; proposée sur l'accueil : False
+
+P4-A17-photo-et-serie-interrompue-NEGD2 : 1 contrôles, 0 réussis, 1 échecs, 0 non lancés — P4-A17-photo-et-serie-interrompue-NEGD2.json

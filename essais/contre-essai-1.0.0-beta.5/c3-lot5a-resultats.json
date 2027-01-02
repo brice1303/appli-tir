@@ -1,0 +1,86 @@
+[
+ {
+  "lot": "5a",
+  "code": "830 liste : coups et maximum annoncés",
+  "resultat": "réussi",
+  "detail": "830 · Pistolet et revolver, armes récentes 25 m · 35 coups · sur 200",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 feuille : texte",
+  "resultat": "constat",
+  "detail": "Épreuve 830 Pistolet et revolver, armes récentes. 25 m, 35 coups, score sur 200. Essais : 5 coups en 3 min, hors match Précision : 10 coups en 7 min Vitesse 20 s : 2 séries de 5 coups en 20 s, sur gongs Vitesse 10 s : 2 séries de 5 coups en 10 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 10 et 57. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : suite des étapes annoncée par l'appli = lue sur le règlement (23 étapes)",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : 17 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ)",
+  "resultat": "réussi",
+  "detail": "écart le plus grand : 77 ms ; durées vues : [('PRÉPARATION', 299.993), ('CHARGEZ', 60.0), ('TIREZ', 180.0), ('CHARGEZ', 60.077), ('TIREZ', 420.0), ('CHARGEZ', 60.043), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.008), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.055), ('ATTENTION', 6.999), ('TIREZ', 10.0), ('CHARGEZ', 60.054), ('ATTENTION', 7.001), ('TIREZ', 9.999)]",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur)",
+  "resultat": "réussi",
+  "detail": "29 bips lancés, 23 lignes au journal",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : score sur gongs à l'écran du résultat",
+  "resultat": "réussi",
+  "detail": "45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100. | Vitesse 20 s, série 1 sur 2 − 3 gongs sur 5, 15 points + Vitesse 20 s, série 2 sur 2 − 5 gongs sur 5, 25 points + Vitesse 10 s, série 1 sur 2 − 0 gong sur 5, 0 point + Vitesse 10 s, série 2 sur 2 − 1 gong sur 5, 5 points +",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : champ des points de précision présent",
+  "resultat": "réussi",
+  "detail": "Points de la précision sur la cible en carton, sur 100 (facultatif)",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : stock : 35 cartouches annoncées puis sorties du lot (100 → 65)",
+  "resultat": "réussi",
+  "detail": "35 cartouches sortiront du lot « Lot 830 » pour 35 coups tirés. | Match gardé : 132 sur 200. 35 cartouches sorties du lot « Lot 830 », il en reste 65.",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : match gardé, total 132 sur 200, 35 coups",
+  "resultat": "réussi",
+  "detail": "{'epreuve': '830', 'total': 132, 'max': 200, 'coups': 35, 'precision': 87, 'complet_tir': True, 'date_locale': '2026-12-29', 'arme': {'id': '831d3d0e-9eb8-4cd5-937f-fd0665c3ac27', 'nom': 'Arme 830'}, 'munition': {'id': '6ccf7287-c7ce-4fba-8d8b-077841652ac5', 'nom': 'Lot 830', 'cartouches': 35, 'sorties': 35, 'avant': 100, 'reste': 65}}",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : annonce et ligne du match",
+  "resultat": "réussi",
+  "detail": "Match gardé : 132 sur 200. 35 cartouches sorties du lot « Lot 830 », il en reste 65. | 830 · 132 sur 200 29 décembre 2026",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : brouillon effacé après « Garder », base en version 1",
+  "resultat": "réussi",
+  "detail": "version 1",
+  "preuve": ""
+ },
+ {
+  "lot": "5a",
+  "code": "830 : console et requêtes extérieures",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ }
+]

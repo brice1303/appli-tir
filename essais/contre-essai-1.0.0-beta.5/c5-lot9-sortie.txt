@@ -1,0 +1,15 @@
+OK      Entrée frappée sur « Ajouter une arme », Espace sur « Ajouter un lot » : la feuille s'ouvre | Nouvelle arme ; Nouveau lot de munitions
+OK      Entrée frappée dans le nom d'une arme remplie : la fiche est enregistrée, une fois, la feuille se ferme | ['Carabine'] ; feuille : None
+OK      Entrée frappée dans le stock d'un lot rempli : le lot est enregistré, une fois, la feuille se ferme | [(['calibreMm', 'cree_le', 'designation', 'id', 'modifie_le', 'seuil_alerte'], 100)] ; feuille : None
+OK      Entrée frappée dans le lieu d'une séance (voulu) : la séance est enregistrée, une fois, la feuille se ferme | 1 séance(s), lieu Stand ; feuille : None
+OK      Entrée frappée sur la ligne d'une arme : la fiche s'ouvre ; nom corrigé puis Entrée : la correction est gardée, toujours une seule arme | Modifier l'arme ; ['Carabine corrigée']
+OK      Entrée frappée sur l'onglet « Minuteur » : l'écran change | #/minuteur
+OK      Entrée normale, Matériel : console | ['warning: Service Worker registration blocked by Playwright']
+OK      Entrée frappée sur la ligne de l'épreuve 821 puis sur « Démarrer l'épreuve » : l'épreuve démarre à la préparation | étape 1 PRÉPARATION
+OK      Entrée frappée sur « Passer cette attente », puis de nouveau 450 ms après : la préparation puis le chargement sont passés (voulu) | étape 2 CHARGEZ puis étape 3 ATTENTION
+OK      résultat du match, Entrée tenue 1 000 ms sur « plus » d'une série (15 appuis répétés) : le nombre de gongs monte à chaque répétition (voulu) | 2 gongs sur 10, 20 points → 10 gongs sur 10, 100 points
+OK      Entrée frappée sur « Garder ce match » : un match gardé | 1 match(s) ; Match gardé : 160 sur 400.
+OK      Entrée normale, minuteur : console | []
+
+12 réussis, 0 échecs, 0 non faits, 0 constats / 12
+fini 0

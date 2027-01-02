@@ -1,0 +1,13 @@
+OK      C2-D1 épreuve 830, « Passer cette attente » touché deux fois (collé) pendant la préparation : chargement, une minute entière | étape 2 CHARGEZ, reste 59.8 s
+OK      C2-D1 épreuve 830, second toucher voulu 400 ms après le premier sur « Passer cette attente » : le chargement est passé à son tour | étape 3 TIREZ
+OK      C2-D1 épreuve 830, « Passer cette attente » touché deux fois (à 150 ms) pendant la préparation : chargement, une minute entière | étape 2 CHARGEZ, reste 59.6 s
+OK      C2-D1 épreuve 830, « Passer cette attente » touché deux fois (à 300 ms) pendant la préparation : chargement, une minute entière | étape 2 CHARGEZ, reste 59.5 s
+OK      C2-D1 épreuve 821, « Passer cette attente » touché deux fois (collé) pendant la préparation : chargement, une minute entière | étape 2 CHARGEZ, reste 59.8 s
+OK      C2-D1 épreuve 821, second toucher voulu 400 ms après le premier sur « Passer cette attente » : le chargement est passé à son tour | étape 3 ATTENTION
+OK      C2-D1 épreuve 821, « Passer cette attente » touché deux fois (à 150 ms) pendant la préparation : chargement, une minute entière | étape 2 CHARGEZ, reste 59.6 s
+OK      C2-D1 épreuve 821, « Passer cette attente » touché deux fois (à 300 ms) pendant la préparation : chargement, une minute entière | étape 2 CHARGEZ, reste 59.5 s
+OK      « Pause » touché 400 ms après l'arrivée de « tirez » : pris | toucher 416 ms après l'étape ; en pause : True
+OK      « Pause » touché 500 ms après l'arrivée de « tirez » : pris | toucher 515 ms après l'étape ; en pause : True
+
+10 réussis, 0 échecs, 0 non faits, 0 constats / 10
+fini 0

@@ -1,0 +1,168 @@
+{
+ "quoi": "Tir simulé dans Chromium, cible C50, graine 7 : 3 coups, une attente, puis 2 coups. Même passage que l'essai F28. Mesure, pas essai.",
+ "avant_1.0.0-beta.5": {
+  "une_fenetre_attente_500_ms": {
+   "passages": 8,
+   "impacts_comptes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "instant_du_4e_coup_ms": [
+    4534,
+    4535,
+    4535,
+    4536,
+    4520,
+    4534,
+    4535,
+    4520
+   ],
+   "avec_un_impact_en_trop": 0
+  },
+  "une_fenetre_attente_530_ms": {
+   "passages": 8,
+   "impacts_comptes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "instant_du_4e_coup_ms": [
+    4532,
+    4524,
+    4536,
+    4535,
+    4535,
+    4536,
+    4535,
+    4520
+   ],
+   "avec_un_impact_en_trop": 0
+  },
+  "une_fenetre_attente_560_ms": {
+   "passages": 8,
+   "impacts_comptes": [
+    5,
+    6,
+    6,
+    6,
+    5,
+    6,
+    5,
+    5
+   ],
+   "instant_du_4e_coup_ms": [
+    4666,
+    4669,
+    4668,
+    4668,
+    4667,
+    4669,
+    4654,
+    4663
+   ],
+   "avec_un_impact_en_trop": 4
+  },
+  "deux_fenetres_serie_gardee_dans_la_seconde": {
+   "passages": 8,
+   "impacts_comptes": [
+    5,
+    5,
+    6,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "instant_du_4e_coup_ms": [
+    4665,
+    4535,
+    4669,
+    4535,
+    4520,
+    4522,
+    4535,
+    4535
+   ],
+   "avec_un_impact_en_trop": 1
+  }
+ },
+ "apres_1.0.0-beta.6": {
+  "une_fenetre_attente_560_ms": {
+   "passages": 12,
+   "impacts_comptes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "instant_du_4e_coup_ms": [
+    4796,
+    4796,
+    4789,
+    4656,
+    4799,
+    4790,
+    4798,
+    4796,
+    4665,
+    4795,
+    4660,
+    4665
+   ],
+   "avec_un_impact_en_trop": 0
+  },
+  "deux_fenetres_serie_gardee_dans_la_seconde": {
+   "passages": 12,
+   "impacts_comptes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "instant_du_4e_coup_ms": [
+    4796,
+    4666,
+    4666,
+    4661,
+    4662,
+    4798,
+    4661,
+    4800,
+    4664,
+    4656,
+    4799,
+    4653
+   ],
+   "avec_un_impact_en_trop": 0
+  }
+ },
+ "lecture": "Avant : l'impact en trop apparaît dans une seule fenêtre dès que le 4e coup part vers 4,67 s après le début de la série ; la seconde fenêtre ne faisait que décaler cet instant. Après : aucun impact en trop, aux mêmes instants."
+}

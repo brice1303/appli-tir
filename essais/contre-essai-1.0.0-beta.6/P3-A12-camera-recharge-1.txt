@@ -1,0 +1,6 @@
+G2-1a RÉUSSI Vraie série de 3 impacts, lot de 200 ; écritures lentes (3 s) ; « Terminer » ; page rechargée quand la série est écrite, pas encore ses cartouches : l'accueil propose la série interrompue — juste avant de recharger : {'series': [{'n': 3, 'sorties': None, 'reste': None}], 'brouillon': 3, 'stock': [200]} ; après : {'series': [{'n': 3, 'sorties': None, 'reste': None}], 'brouillon': 3, 'stock': [200]} ; « Série interrompue » proposée : True
+G2-1b RÉUSSI « Garder et voir le résultat » : une série, 3 cartouches sorties une fois, la série interrompue effacée — {'series': [{'n': 3, 'sorties': 3, 'reste': 197}], 'brouillon': None, 'stock': [197]} ; écran « Résultat » : « 3 cartouches sorties du lot « Lot K ». Il en restait 197 après cette série. »
+G2-1c RÉUSSI Page rechargée encore, accueil : plus de série interrompue — bloc « Série interrompue » : False
+G2-1d RÉUSSI Console sans erreur — aucune
+
+P3-A12-camera-recharge-1 : 4 contrôles, 4 réussis, 0 échecs, 0 non lancés — P3-A12-camera-recharge-1.json

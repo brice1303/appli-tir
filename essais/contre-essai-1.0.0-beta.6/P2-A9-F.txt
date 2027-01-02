@@ -1,0 +1,13 @@
+F1-tir RÉUSSI Onglet Tir touché alors qu'on y est déjà : même écran, redessiné, qui obéit — écran « Tir », défilement 0
+F1-progression RÉUSSI Onglet Progression touché alors qu'on y est déjà : même écran, redessiné, qui obéit — écran « Progression », défilement 0
+F1-materiel RÉUSSI Onglet Matériel touché alors qu'on y est déjà : même écran, redessiné, qui obéit — écran « Matériel », défilement 0 ; #btn-lot-ajouter ouvre « Nouveau lot de munitions »
+F1-minuteur RÉUSSI Onglet Minuteur touché alors qu'on y est déjà : même écran, redessiné, qui obéit — écran « Minuteur », défilement 0 ; #btn-sons ouvre « Sons »
+F2 RÉUSSI Onglet Matériel touché deux fois de suite, collé : Matériel, entier — écran « Matériel », adresse #/materiel
+F3 RÉUSSI Stockage lent, onglets touchés en rafale (Minuteur, Minuteur, Matériel, Minuteur) : la liste du minuteur arrive, une épreuve s'ouvre et démarre — minuteur : PRÉPARATION ; adresse #/minuteur/cours
+F4 RÉUSSI Un démarrage d'épreuve abandonné (onglet touché pendant une lecture lente) ne bloque pas le suivant : l'épreuve démarre au premier toucher, sans match fantôme à abandonner — minuteur : PRÉPARATION ; avertissement « un match n'est pas fini » : False
+F5 ÉCHEC  Tir simulé d'un impact ; « Terminer » (écritures lentes, 0,9 s), puis retour 0,2 s après ; l'enregistrement fini, l'accueil ne présente pas comme « interrompue » une série déjà gardée, et les boutons pour tirer sont là — écran « Tir » ; en base : séries gardées [1], série interrompue None ; à l'écran : « Série interrompue : 1 impact gardé. Garde-la ou efface-la avant d'en tirer une autre. /  / Garder et voir le r » ; bouton « Essayer sans caméra » présent : False
+F5b RÉUSSI Suite : « Effacer » touché sur ce bloc : la série déjà gardée reste gardée — message : « Série interrompue effacée. » ; séries gardées : [1]
+F5c RÉUSSI Puis un nouveau tir simulé se tire, se termine et se garde — nouvelle série : 2 impacts ; séries gardées : [1, 2]
+F6 RÉUSSI Aucune erreur dans la console sur ce parcours — aucune
+
+P2-A9-nouveaux-F : 11 contrôles, 10 réussis, 1 échecs, 0 non lancés — P2-A9-nouveaux-F.json

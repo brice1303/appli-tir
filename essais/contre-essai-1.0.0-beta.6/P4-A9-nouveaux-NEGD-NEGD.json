@@ -1,0 +1,30 @@
+{
+ "nom": "P4-A9-nouveaux-NEGD-NEGD",
+ "date": "2026-12-30T14:24:46+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 15.0,
+ "faits": 2,
+ "reussis": 2,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "E1a",
+   "quoi": "Photo validée (écriture lente, 9 s), puis tir simulé commencé et 2 impacts comptés : quand l'enregistrement de la photo finit, la série interrompue du tir en cours est toujours gardée, et le tir continue",
+   "resultat": "réussi",
+   "attendu": "série interrompue de 2 impacts toujours là, photo gardée une fois, écran du tir inchangé",
+   "obtenu": "avant la fin de l'enregistrement : série interrompue {'id': '79b85e0b-41f7-445f-99f0-6ef41548c7a1', 'n': 2}, séries 1 ; après : série interrompue {'id': '79b85e0b-41f7-445f-99f0-6ef41548c7a1', 'n': 2}, photo gardée 1 fois ; écran #/essai, série en cours {'mode': 'essai', 'etat': 'compte', 'n': 2, 'images': 94}",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; photo analysée ; écritures retardées de 9 s ; « Valider » ; 0,3 s : adresse #/essai ; 2 tirs simulés ; attendre la fin de l'enregistrement de la photo"
+  },
+  {
+   "id": "E1b",
+   "quoi": "Suite : page rechargée, l'accueil propose la série interrompue de 2 impacts",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Série interrompue : 2 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  / Garder et voir le résultat ",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+[
+ {
+  "lot": "G",
+  "code": "G50 P3 empreintes : trois fichiers de app/ ont changé depuis le second passage, aucun autre, aucun ajouté ni retiré",
+  "resultat": "réussi",
+  "detail": "changés : [('js/base.js', '21 h 58 min 44 s'), ('js/ecran-materiel.js', '21 h 58 min 44 s'), ('js/ecran-photo.js', '21 h 59 min 19 s')] ; 28 fichiers",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G51 P3 app/ n'a pas bougé pendant mon contrôle (empreintes relues maintenant, égales à p3_empreintes_app.txt)",
+  "resultat": "réussi",
+  "detail": "relu à 22 h 49 min 29 s ; différences : aucune",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G52 P3 le journal va jusqu'à D54 ; D52 à D54 décrivent les retouches du second passage",
+  "resultat": "réussi",
+  "detail": "54 entrées, la dernière : D54, fichier de 22 h 01 min 26 s ; D52 : règle du trou rond par le cercle inscrit, trou affirmé seulement s'il est allongé, disposition de l'écran photo ; D53 : reprise de l'arme en une seule transaction (N1) ; D54 : trou sans rond plus désigné (N2), espaces dans une distance (A03)",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G53 constat P3 : ce que le journal ne dit pas",
+  "resultat": "constat",
+  "detail": "D54 annonce « un trou n'est désigné comme doublé que s'il porte encore un impact » : vrai (D70 à D74). Il ne dit rien de deux effets de cette retouche, trouvés à ce contrôle : l'amas de trois en ligne n'est plus désigné (D55, D82) et la liste des doublés probables change d'ordre après « Annuler » (D78, D83)",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G54 P3 le plan d'actions porte MD47 à MD50",
+  "resultat": "réussi",
+  "detail": "fichier de 22 h 01 min 26 s ; MD47 : Second passage du testeur : amas en triangle tombé à un impact, trou rond désigné avec assuranc… ; MD48 : Second passage : deux pages ouvertes au même instant pouvaient créer deux fiches « Mon arme » (… ; MD49 : Second passage : trou sans rond encore désigné comme doublé (N2) ; « 1 000 » refusé pour une di… ; MD50 : Constats du second passage, sans défaut : une arme changée depuis un onglet resté sur la bêta 3…",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G55 P3 la liste d'essais terrain porte T43 et T44, « à tester »",
+  "resultat": "réussi",
+  "detail": "T43 : Première ouverture après la mise à jour, avec l'appli installée et Safari ouverts ensemble : une seule fiche « Mon arme » dans le Matériel ? ; T44 : Avec VoiceOver : dans une fiche, après « Supprimer », le bouton devenu « Confirmer la suppression » est-il annoncé ?",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G56 P3 le README dit qu'on ne revient pas à une version plus ancienne",
+  "resultat": "réussi",
+  "detail": "Une version mise en ligne n'est jamais remplacée par une version plus ancienne : une correction se fait par une version suivante.",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G57 P3 les rapports de l'équipe sont postérieurs à la dernière modification de app/",
+  "resultat": "réussi",
+  "detail": "dernier fichier modifié dans app/ : app/js/ecran-photo.js, 21 h 59 min 19 s ; suite du navigateur : 22 h 09 min 06 s, 44 sur 44 ; passages : [('appli-tir-0.2.2', '22 h 09 min 11 s', '5 sur 5'), ('mouche-1.0.0-beta.3', '22 h 09 min 26 s', '8 sur 8')] ; je n'ai contrôlé que les dates et les totaux",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G58 P3 « npm test » passe sur ce code",
+  "resultat": "réussi",
+  "detail": "135 tests réussis sur 135, 0 en échec, 0 sautés, en 148 s (lancé par moi pendant mes autres essais)",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G59 constat P3 : docs/preuve-de-test-1.0.0-beta.4.md",
+  "resultat": "constat",
+  "detail": "présent : False ; annoncé comme à écrire après ce contrôle ; le README y renvoie",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G60 constat P3 : nom du cache et sw.js",
+  "resultat": "constat",
+  "detail": "VERSION = mouche-1.0.0-beta.4 ; sw.js du 18 h 21 min 32 s, inchangé depuis le premier passage alors que 8 fichiers de l'appli ont changé depuis. Sans conséquence si aucun téléphone n'a reçu une bêta 4 d'avant les corrections",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G61 suite de l'équipe, essais de passage, « npm run banc »",
+  "resultat": "non fait",
+  "detail": "non lancés par moi : ils écrivent hors de mon dossier",
+  "preuve": ""
+ },
+ {
+  "lot": "G",
+  "code": "G62 nom de famille et nom de club dans les fichiers publics",
+  "resultat": "non fait",
+  "detail": "non fait : je ne les connais pas",
+  "preuve": ""
+ }
+]

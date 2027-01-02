@@ -1,0 +1,22 @@
+Reconnaissance de la cible sur les photos réelles (bêta 7). Toutes sont des C50. Par cible choisie : ce que l'appli propose.
+  IMG_4235 | car10 : propose c50 ; pis10 : propose c50 ; c50 : pas de question [pistolet-10m:colle:2.347:5/4 c50:colle:1.406:5/4] ; vit25 : propose c50 ; car50 : propose c50 ; car300 : propose c50
+  IMG_4325 | car10 : refusée (coupee) ; pis10 : refusée (coupee) ; c50 : refusée (coupee) ; vit25 : refusée (coupee) ; car50 : refusée (coupee) ; car300 : refusée (coupee)
+  IMG_4331 | car10 : propose c50 ; pis10 : propose c50 ; c50 : pas de question [c50:colle:1.114:7/7] ; vit25 : propose c50 ; car50 : propose c50 ; car300 : propose c50
+  IMG_4425 | car10 : propose c50 ; pis10 : propose c50 ; c50 : pas de question [pistolet-10m:colle:1.941:7/7 c50:colle:0.673:7/7] ; vit25 : propose c50 ; car50 : propose c50 ; car300 : propose c50
+  IMG_4434 | car10 : propose c50 ; pis10 : propose c50 ; c50 : pas de question [carabine-10m:colle:2.725:4/4 pistolet-10m:colle:2.024:7/7 c50:colle:1.056:7/7] ; vit25 : propose c50 ; car50 : propose c50 ; car300 : propose c50
+  IMG_4451 | car10 : propose c50 ; pis10 : propose c50 ; c50 : pas de question [pistolet-10m:colle:1.313:7/7 c50:colle:0.761:7/7] ; vit25 : propose c50 ; car50 : propose c50 ; car300 : propose c50
+  cible-25m-2026-12-30 | car10 : propose c50 ; pis10 : propose c50 ; c50 : pas de question [c50:colle:0.723:7/7] ; vit25 : propose c50 ; car50 : propose c50 ; car300 : propose c50
+
+Impacts proposés avec la C50, bêta 6 puis bêta 7 (calibre connu, puis sans taille). Disparus : proposés par la bêta 6, plus par la bêta 7 (à 3 mm près). Nouveaux : l'inverse.
+  IMG_4235 (avec taille) : 2 puis 2 impacts ; à vérifier : 2 puis 2 ; disparus 0 [] ; nouveaux 0 []
+  IMG_4235 (sans taille) : 2 puis 2 impacts ; à vérifier : 1 puis 1 ; disparus 0 [] ; nouveaux 0 []
+  IMG_4331 (avec taille) : 40 puis 43 impacts ; à vérifier : 23 puis 27 ; disparus 0 [] ; nouveaux 1 [(903, 1213)]
+  IMG_4331 (sans taille) : 49 puis 52 impacts ; à vérifier : 31 puis 36 ; disparus 0 [] ; nouveaux 1 [(898, 1391)]
+  IMG_4425 (avec taille) : 39 puis 41 impacts ; à vérifier : 28 puis 29 ; disparus 2 [(1015, 1199), (1026, 1225)] ; nouveaux 4 [(1018, 1215), (992, 1237), (846, 1488), (983, 1560)]
+  IMG_4425 (sans taille) : 39 puis 41 impacts ; à vérifier : 28 puis 28 ; disparus 2 [(1015, 1199), (1026, 1225)] ; nouveaux 4 [(1018, 1215), (992, 1237), (846, 1488), (983, 1560)]
+  IMG_4434 (avec taille) : 55 puis 55 impacts ; à vérifier : 36 puis 37 ; disparus 0 [] ; nouveaux 0 []
+  IMG_4434 (sans taille) : 45 puis 46 impacts ; à vérifier : 23 puis 24 ; disparus 0 [] ; nouveaux 1 [(855, 1440)]
+  IMG_4451 (avec taille) : 32 puis 45 impacts ; à vérifier : 20 puis 33 ; disparus 0 [] ; nouveaux 12 [(914, 1355), (880, 1561), (846, 1559), (883, 1584), (909, 1545), (865, 1547), (896, 1555), (884, 1647), (831, 1647), (745, 1680), (716, 1695), (776, 1742)]
+  IMG_4451 (sans taille) : 28 puis 35 impacts ; à vérifier : 15 puis 20 ; disparus 3 [(1007, 1492), (876, 1533), (730, 1707)] ; nouveaux 11 [(914, 1355), (880, 1561), (846, 1559), (883, 1584), (909, 1545), (865, 1546), (884, 1647), (831, 1647), (745, 1680), (716, 1695), (776, 1742)]
+  cible-25m-2026-12-30 (avec taille) : 16 puis 34 impacts ; à vérifier : 7 puis 13 ; disparus 4 [(585, 787), (594, 805), (478, 814), (592, 865)] ; nouveaux 22 [(637, 682), (594, 693), (546, 725), (512, 726), (481, 738), (654, 777), (588, 794), (581, 807), (601, 815), (571, 817), (538, 800), (471, 824), (488, 808), (668, 826), (619, 853), (537, 854), (624, 889), (606, 925), (531, 961), (612, 984), (528, 986), (631, 1003)]
+  cible-25m-2026-12-30 (sans taille) : 24 puis 39 impacts ; à vérifier : 9 puis 17 ; disparus 5 [(585, 786), (595, 806), (478, 814), (610, 821), (573, 875)] ; nouveaux 21 [(637, 682), (594, 693), (546, 725), (512, 726), (481, 738), (535, 758), (654, 777), (651, 790), (588, 794), (601, 815), (571, 817), (538, 800), (471, 824), (488, 808), (619, 853), (537, 854), (595, 897), (606, 925), (531, 961), (528, 986), (631, 1003)]

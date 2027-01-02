@@ -1,0 +1,6 @@
+INFO    E50b constat P2 : le doublon est apparu | au 1e rechargement au même instant : fiches [('Mon arme', 25, 9), ('Mon arme', 25, 9)] ; arme de l'onglet A : fiche n° 1 ; de l'onglet B : fiche n° 2
+INFO    E50c constat P2 : après rechargement des deux onglets, le doublon reste | 2 fiches ; les deux onglets ont maintenant la même arme : True ; Matériel affiche : ["Mon arme 1/4 de minute d'angle, 25 m, 9 mm Par défaut", "Mon arme 1/4 de minute d'angle, 25 m, 9 mm"]
+INFO    E50d constat P2 : modifier la distance d'une des deux fiches « Mon arme » sans toucher à son nom | fiche gardée : False ; message : ['Tu as déjà une arme de ce nom. Choisis-en un autre.']
+OK      E50e P2 : le tireur peut supprimer la fiche en double ; il reste une fiche « Mon arme », par défaut | bouton : « Confirmer la suppression » ; il reste : ["Mon arme 1/4 de minute d'angle, 25 m, 9 mm Par défaut"] ; console : []
+
+1 réussis, 0 échecs, 0 non faits, 3 constats / 4

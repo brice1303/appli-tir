@@ -1,0 +1,30 @@
+{
+ "nom": "P3-A14-verrou-tir",
+ "date": "2026-12-30T13:15:38+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 11.2,
+ "faits": 2,
+ "reussis": 2,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "J1-caméra",
+   "quoi": "Doublure du verrou d'écran, accordée 2,5 s après la demande ; tir (caméra) quitté 0,5 s après son ouverture : le verrou accordé ensuite est rendu",
+   "resultat": "réussi",
+   "attendu": "[True]",
+   "obtenu": "verrous avant de quitter : [] ; accordés ensuite, rendus ou non : [True]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "J1-essai sans caméra",
+   "quoi": "Doublure du verrou d'écran, accordée 2,5 s après la demande ; tir (essai sans caméra) quitté 0,5 s après son ouverture : le verrou accordé ensuite est rendu",
+   "resultat": "réussi",
+   "attendu": "[True]",
+   "obtenu": "verrous avant de quitter : [] ; accordés ensuite, rendus ou non : [True]",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

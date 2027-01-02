@@ -1,0 +1,264 @@
+{
+ "nom": "P2-A6-comptage-navigateur",
+ "date": "2026-12-30T10:41:25+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 492.6,
+ "faits": 28,
+ "reussis": 28,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "D01",
+   "quoi": "carabine-10m, graine 11 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=11 ; cible carabine-10m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D02",
+   "quoi": "carabine-10m, graine 23 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=23 ; cible carabine-10m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D03",
+   "quoi": "carabine-10m, graine 37 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=37 ; cible carabine-10m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D04",
+   "quoi": "pistolet-10m, graine 11 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=11 ; cible pistolet-10m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D05",
+   "quoi": "pistolet-10m, graine 23 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=23 ; cible pistolet-10m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D06",
+   "quoi": "pistolet-10m, graine 37 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=37 ; cible pistolet-10m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D07",
+   "quoi": "c50, graine 11 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=11 ; cible c50 ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D08",
+   "quoi": "c50, graine 23 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=23 ; cible c50 ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D09",
+   "quoi": "c50, graine 37 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=37 ; cible c50 ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D10",
+   "quoi": "pistolet-vitesse-25m, graine 11 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=11 ; cible pistolet-vitesse-25m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D11",
+   "quoi": "pistolet-vitesse-25m, graine 23 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=23 ; cible pistolet-vitesse-25m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D12",
+   "quoi": "pistolet-vitesse-25m, graine 37 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=37 ; cible pistolet-vitesse-25m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D13",
+   "quoi": "carabine-50m, graine 11 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=11 ; cible carabine-50m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D14",
+   "quoi": "carabine-50m, graine 23 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=23 ; cible carabine-50m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D15",
+   "quoi": "carabine-50m, graine 37 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=37 ; cible carabine-50m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D16",
+   "quoi": "carabine-300m, graine 11 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=11 ; cible carabine-300m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D17",
+   "quoi": "carabine-300m, graine 23 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=23 ; cible carabine-300m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D18",
+   "quoi": "carabine-300m, graine 37 : 10 tirs à des instants variés",
+   "resultat": "réussi",
+   "attendu": "10 impacts, chacun à sa place",
+   "obtenu": "10 tirs partis, 10 impacts comptés, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": "?graine=37 ; cible carabine-300m ; « Essayer sans caméra » ; 10 × « Tirer un coup » avec des attentes variées ; attendre 3 s"
+  },
+  {
+   "id": "D30",
+   "quoi": "c50, graine 53 : 30 tirs au plus serré (un toutes les 0,7 s environ)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "30 tirs, 30 impacts, 0 manqué(s), 0 en trop ; écart entre deux tirs : 800 à 933 ms",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D31",
+   "quoi": "pistolet-vitesse-25m, graine 53 : 30 tirs au plus serré (un toutes les 0,7 s environ)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "30 tirs, 30 impacts, 0 manqué(s), 0 en trop ; écart entre deux tirs : 800 à 933 ms",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D32",
+   "quoi": "carabine-300m, graine 53 : 30 tirs au plus serré (un toutes les 0,7 s environ)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "30 tirs, 30 impacts, 0 manqué(s), 0 en trop ; écart entre deux tirs : 800 à 933 ms",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D40",
+   "quoi": "C50 : 4 tirs, « Annuler » : 3 impacts, et le trou annulé n'est pas recompté dans les 2,5 s qui suivent",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "4 impacts, puis 3, puis 3 après 2,5 s",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D41",
+   "quoi": "Puis 3 tirs : 6 impacts (7 tirs, un annulé), numérotés de 1 à 6",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "7 tirs, impacts [1, 2, 3, 4, 5, 6]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D42",
+   "quoi": "Page rechargée en pleine série : les 6 impacts sont proposés, pas de bouton pour tirer une autre série par-dessus",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Série interrompue : 6 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  / Garder et voir le résultat / Effacer",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D43",
+   "quoi": "« Garder et voir le résultat » : 6 impacts au résultat",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "6",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D44",
+   "quoi": "« Nouvelle série » ensuite : 3 tirs, 3 impacts",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "3 impacts, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D45",
+   "quoi": "Console sans erreur sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D99",
+   "quoi": "Bilan du comptage en tir simulé dans le navigateur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "21 séries, 270 tirs, 0 manqué(s), 0 en trop",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

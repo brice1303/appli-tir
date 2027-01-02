@@ -1,0 +1,378 @@
+{
+ "c_oblique_19deg": {
+  "w": 1000,
+  "h": 1300,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": 45,
+    "y": -30,
+    "genre": "clair"
+   },
+   {
+    "x": -48,
+    "y": -52,
+    "genre": "clair"
+   },
+   {
+    "x": 70,
+    "y": 35,
+    "genre": "clair"
+   },
+   {
+    "x": 10,
+    "y": 62,
+    "genre": "clair"
+   },
+   {
+    "x": -20,
+    "y": -20,
+    "genre": "clair"
+   },
+   {
+    "x": -70,
+    "y": 10,
+    "teinte": [
+     150,
+     112,
+     78
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 120,
+    "y": 90,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": -140,
+    "y": -80,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 0,
+    "y": 160,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 150,
+    "y": 0,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   }
+  ],
+  "pastille": null,
+  "params": [
+   100,
+   0,
+   0,
+   0,
+   106,
+   0,
+   0,
+   0
+  ]
+ },
+ "c_oblique_30deg": {
+  "w": 1000,
+  "h": 1300,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": 45,
+    "y": -30,
+    "genre": "clair"
+   },
+   {
+    "x": -48,
+    "y": -52,
+    "genre": "clair"
+   },
+   {
+    "x": 70,
+    "y": 35,
+    "genre": "clair"
+   },
+   {
+    "x": 10,
+    "y": 62,
+    "genre": "clair"
+   },
+   {
+    "x": -20,
+    "y": -20,
+    "genre": "clair"
+   },
+   {
+    "x": -70,
+    "y": 10,
+    "teinte": [
+     150,
+     112,
+     78
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 120,
+    "y": 90,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": -140,
+    "y": -80,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 0,
+    "y": 160,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 150,
+    "y": 0,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   }
+  ],
+  "pastille": null,
+  "params": [
+   100,
+   0,
+   0,
+   0,
+   114.99999999999999,
+   0,
+   0,
+   0
+  ]
+ },
+ "c_tournee_5deg": {
+  "w": 1000,
+  "h": 1300,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": 45,
+    "y": -30,
+    "genre": "clair"
+   },
+   {
+    "x": -48,
+    "y": -52,
+    "genre": "clair"
+   },
+   {
+    "x": 70,
+    "y": 35,
+    "genre": "clair"
+   },
+   {
+    "x": 10,
+    "y": 62,
+    "genre": "clair"
+   },
+   {
+    "x": -20,
+    "y": -20,
+    "genre": "clair"
+   },
+   {
+    "x": -70,
+    "y": 10,
+    "teinte": [
+     150,
+     112,
+     78
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 120,
+    "y": 90,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": -140,
+    "y": -80,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 0,
+    "y": 160,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 150,
+    "y": 0,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   }
+  ],
+  "pastille": null,
+  "params": [
+   99.6191774554476,
+   -8.71891524789876,
+   0,
+   8.71891524789876,
+   99.6191774554476,
+   0,
+   0,
+   0
+  ]
+ },
+ "c_tournee_90deg": {
+  "w": 1000,
+  "h": 1300,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": 45,
+    "y": -30,
+    "genre": "clair"
+   },
+   {
+    "x": -48,
+    "y": -52,
+    "genre": "clair"
+   },
+   {
+    "x": 70,
+    "y": 35,
+    "genre": "clair"
+   },
+   {
+    "x": 10,
+    "y": 62,
+    "genre": "clair"
+   },
+   {
+    "x": -20,
+    "y": -20,
+    "genre": "clair"
+   },
+   {
+    "x": -70,
+    "y": 10,
+    "teinte": [
+     150,
+     112,
+     78
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 120,
+    "y": 90,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": -140,
+    "y": -80,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 0,
+    "y": 160,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   },
+   {
+    "x": 150,
+    "y": 0,
+    "teinte": [
+     40,
+     38,
+     36
+    ],
+    "genre": "sombre"
+   }
+  ],
+  "pastille": null,
+  "params": [
+   0,
+   -100,
+   0,
+   100,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+[
+ {
+  "photo": "IMG_4235",
+  "duree": 0.5,
+  "inconnue": {
+   "impacts": 1,
+   "a_verifier": 1,
+   "serres": 0,
+   "candidats": 1,
+   "trou_retenu": 5.6,
+   "trou_vu": null,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "indiquee": {
+   "impacts": 1,
+   "a_verifier": 1,
+   "serres": 0,
+   "candidats": 1,
+   "trou_retenu": 5.3,
+   "trou_vu": null,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "un_de_plus": {
+   "bouton": true,
+   "cercle": false,
+   "message": " le voir entouré en vert) est plus grand que les autres : deux balles y sont peut-être passées.",
+   "apres": 2
+  },
+  "resultat": 2.0,
+  "console": []
+ },
+ {
+  "photo": "IMG_4325",
+  "refus": "Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin.",
+  "duree": 0.1
+ },
+ {
+  "photo": "IMG_4331",
+  "duree": 0.7,
+  "inconnue": {
+   "impacts": 49,
+   "a_verifier": 30,
+   "serres": 22,
+   "candidats": 11,
+   "trou_retenu": 6.9,
+   "trou_vu": 6.9,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "indiquee": {
+   "impacts": 39,
+   "a_verifier": 21,
+   "serres": 11,
+   "candidats": 10,
+   "trou_retenu": 8.5,
+   "trou_vu": 6.9,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "un_de_plus": {
+   "bouton": true,
+   "cercle": true,
+   "message": ". Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.",
+   "apres": 40
+  },
+  "resultat": 40.0,
+  "console": []
+ },
+ {
+  "photo": "IMG_4425",
+  "duree": 0.6,
+  "inconnue": {
+   "impacts": 39,
+   "a_verifier": 28,
+   "serres": 14,
+   "candidats": 10,
+   "trou_retenu": 8.7,
+   "trou_vu": 8.7,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "indiquee": {
+   "impacts": 39,
+   "a_verifier": 28,
+   "serres": 12,
+   "candidats": 10,
+   "trou_retenu": 8.5,
+   "trou_vu": 8.7,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "un_de_plus": {
+   "bouton": true,
+   "cercle": true,
+   "message": ". Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.",
+   "apres": 40
+  },
+  "resultat": 40.0,
+  "console": []
+ },
+ {
+  "photo": "IMG_4434",
+  "duree": 0.7,
+  "inconnue": {
+   "impacts": 44,
+   "a_verifier": 23,
+   "serres": 13,
+   "candidats": 10,
+   "trou_retenu": 10.4,
+   "trou_vu": 10.4,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "indiquee": {
+   "impacts": 54,
+   "a_verifier": 35,
+   "serres": 21,
+   "candidats": 6,
+   "trou_retenu": 8.5,
+   "trou_vu": 10.4,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "un_de_plus": {
+   "bouton": true,
+   "cercle": false,
+   "message": " le voir entouré en vert) est plus grand que les autres : deux balles y sont peut-être passées.",
+   "apres": 55
+  },
+  "resultat": 55.0,
+  "console": []
+ },
+ {
+  "photo": "IMG_4451",
+  "duree": 0.7,
+  "inconnue": {
+   "impacts": 24,
+   "a_verifier": 9,
+   "serres": 6,
+   "candidats": 4,
+   "trou_retenu": 7.1,
+   "trou_vu": 7.1,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "indiquee": {
+   "impacts": 32,
+   "a_verifier": 24,
+   "serres": 14,
+   "candidats": 7,
+   "trou_retenu": 5.3,
+   "trou_vu": 7.1,
+   "taille_douteuse": false,
+   "redresse": true,
+   "alerte": null
+  },
+  "un_de_plus": {
+   "bouton": true,
+   "cercle": true,
+   "message": ". Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.",
+   "apres": 33
+  },
+  "resultat": 33.0,
+  "console": []
+ }
+]

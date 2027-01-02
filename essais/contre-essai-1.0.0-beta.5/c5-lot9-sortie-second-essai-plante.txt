@@ -1,0 +1,47 @@
+OK      Entrée frappée sur « Ajouter une arme », Espace sur « Ajouter un lot » : la feuille s'ouvre | Nouvelle arme ; Nouveau lot de munitions
+OK      Entrée frappée dans le nom d'une arme remplie : la fiche est enregistrée, une fois, la feuille se ferme | ['Carabine'] ; feuille : None
+OK      Entrée frappée dans le stock d'un lot rempli : le lot est enregistré, une fois, la feuille se ferme | [(['calibreMm', 'cree_le', 'designation', 'id', 'modifie_le', 'seuil_alerte'], 100)] ; feuille : None
+OK      Entrée frappée dans le lieu d'une séance (voulu) : la séance est enregistrée, une fois, la feuille se ferme | 1 séance(s), lieu Stand ; feuille : None
+OK      Entrée frappée sur la ligne d'une arme : la fiche s'ouvre ; nom corrigé puis Entrée : la correction est gardée, toujours une seule arme | Modifier l'arme ; ['Carabine corrigée']
+OK      Entrée frappée sur l'onglet « Minuteur » : l'écran change | #/minuteur
+OK      Entrée normale, Matériel : console | ['warning: Service Worker registration blocked by Playwright']
+OK      Entrée frappée sur la ligne de l'épreuve 821 puis sur « Démarrer l'épreuve » : l'épreuve démarre à la préparation | étape 1 PRÉPARATION
+OK      Entrée frappée sur « Passer cette attente », puis de nouveau 450 ms après : la préparation puis le chargement sont passés (voulu) | étape 2 CHARGEZ puis étape 3 ATTENTION
+OK      résultat du match, Entrée tenue 1 000 ms sur « plus » d'une série (15 appuis répétés) : le nombre de gongs monte à chaque répétition (voulu) | 2 gongs sur 10, 20 points → 10 gongs sur 10, 100 points
+Traceback (most recent call last):
+  File "/home/claude/clone-tir/essais/contre-essai-1.0.0-beta.5/c5-lot9-entree-normale.py", line 47, in <module>
+    p.fill('#match-precision', '90'); p.wait_for_timeout(200); p.focus('#btn-match-garder'); p.wait_for_timeout(300); p.keyboard.press('Enter'); p.wait_for_selector('#liste-matchs'); mm = s.bd()['magasins']['matchs']
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 11332, in fill
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.fill(
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        )
+        ^
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/playwright/_impl/_page.py", line 940, in fill
+    return await self._main_frame.fill(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 637, in fill
+    await self._fill(**locals_to_params(locals()))
+  File "/usr/local/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 649, in _fill
+    await self._channel.send("fill", self._timeout, locals_to_params(locals()))
+  File "/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.fill: Timeout 12000ms exceeded.
+Call log:
+  - waiting for locator("#match-precision")
+
+fini 1

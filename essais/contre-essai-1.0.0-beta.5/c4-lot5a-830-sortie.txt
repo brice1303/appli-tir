@@ -1,0 +1,15 @@
+OK      830 liste : coups et maximum annoncés | 830 · Pistolet et revolver, armes récentes 25 m · 35 coups · sur 200
+INFO    830 feuille : texte | Épreuve 830 Pistolet et revolver, armes récentes. 25 m, 35 coups, score sur 200. Essais : 5 coups en 3 min, hors match Précision : 10 coups en 7 min Vitesse 20 s : 2 séries de 5 coups en 20 s, sur gongs Vitesse 10 s : 2 séries de 5 coups en 10 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 10 et 57. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer
+OK      830 : suite des étapes annoncée par l'appli = lue sur le règlement (23 étapes) | 
+OK      830 : 17 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ) | écart le plus grand : 97 ms ; durées vues : [('PRÉPARATION', 299.999), ('CHARGEZ', 60.0), ('TIREZ', 180.0), ('CHARGEZ', 60.001), ('TIREZ', 420.0), ('CHARGEZ', 60.085), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.047), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.097), ('ATTENTION', 7.0), ('TIREZ', 10.0), ('CHARGEZ', 60.09), ('ATTENTION', 7.0), ('TIREZ', 10.0)]
+OK      830 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur) | 29 bips lancés, 23 lignes au journal
+OK      830 : score sur gongs à l'écran du résultat | 45 sur 200 | Gongs : 9 tombés sur 20, soit 45 points. Précision : à saisir, sur 100. | Vitesse 20 s, série 1 sur 2 − 3 gongs sur 5, 15 points + Vitesse 20 s, série 2 sur 2 − 5 gongs sur 5, 25 points + Vitesse 10 s, série 1 sur 2 − 0 gong sur 5, 0 point + Vitesse 10 s, série 2 sur 2 − 1 gong sur 5, 5 points +
+OK      830 : champ des points de précision présent | Points de la précision sur la cible en carton, sur 100 (facultatif)
+OK      830 : stock : 35 cartouches annoncées puis sorties du lot (100 → 65) | 35 cartouches sortiront du lot « Lot 830 » pour 35 coups tirés. | Match gardé : 132 sur 200. 35 cartouches sorties du lot « Lot 830 », il en reste 65.
+OK      830 : match gardé, total 132 sur 200, 35 coups | {'epreuve': '830', 'total': 132, 'max': 200, 'coups': 35, 'precision': 87, 'complet_tir': True, 'date_locale': '2026-12-30', 'arme': {'id': 'fd554cce-b265-40c3-8f42-2e4f1c7bbe95', 'nom': 'Arme 830'}, 'munition': {'id': '0f835138-9919-4e94-9f97-8f58c5c2aa9b', 'nom': 'Lot 830', 'cartouches': 35, 'sorties': 35, 'avant': 100, 'reste': 65}}
+OK      830 : annonce et ligne du match | Match gardé : 132 sur 200. 35 cartouches sorties du lot « Lot 830 », il en reste 65. | 830 · 132 sur 200 30 décembre 2026
+OK      830 : brouillon effacé après « Garder », base en version 1 | version 1
+OK      830 : console et requêtes extérieures | [] []
+
+11 réussis, 0 échecs, 0 non faits, 1 constats / 12
+fini 0

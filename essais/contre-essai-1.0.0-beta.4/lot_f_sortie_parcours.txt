@@ -1,0 +1,59 @@
+OK      F01 premier lancement : l'appli demande la cible, six cibles à zones proposées | #/cible ; ['carabine-10m', 'pistolet-10m', 'c50', 'pistolet-vitesse-25m', 'carabine-50m', 'carabine-300m']
+OK      F02 accueil : la cible choisie, trois boutons, la version « 1.0 bêta 4 » | ['Tirer en direct', 'Analyser une photo', 'Essayer sans caméra'] ; Mouche · version 1.0 bêta 4
+OK      F03 essai sans caméra : cible trouvée seule, cinq tirs, cinq impacts au bon endroit | prêt en 1.7 s ; écart au plus 1.19 mm de la vérité du simulateur ; bandeau « Tir simulé : pour essayer sans caméra »
+OK      F04 « Annuler » retire le dernier impact, le tir suivant est compté | 5 -> 4 -> 5
+OK      F05 résultat du tir simulé : impacts, groupement, score au centre du trou, égaux à mon recalcul | 5 impacts, 67mm (mon calcul 66.69 mm), 44sur 50 (mon calcul 44 points, 1 mouche(s)), « 25 mm à droite et 20 mm en haut » (mon calcul +24.6 mm à droite, +19.9 mm en haut)
+OK      F06 le résultat d'un tir simulé le dit, et ne propose pas de réglage sans arme | Tir simulé : ce n'est pas un résultat de stand. ; 1 mouche. Compté au centre du trou.
+OK      F07 le bouton retour du téléphone, depuis le résultat, ne relance pas un tir | retour arrière : écran #/tir
+OK      F08 Progression : la série, avec l'étiquette « Tir simulé » | Progression  1 série gardée sur ce téléphone. Les courbes arrivent dans une prochaine version.  27 déc., 20:40 5 impacts · groupement 67 mm · 44 points Tir simulé
+OK      F09 supprimer une série : confirmation, « Garder la série » la garde, « Supprimer » l'efface avec ses impacts | feuille : Supprimer cette série ? |  | Elle sera effacée de ce téléphone. Ce n'est pas réversible. |  | Supprimer | Garder la série ; puis : Progression  Série supprimée.  Aucune série pour l'instant.  Tirer ma première série
+OK      F10 série interrompue (page rechargée après 3 tirs) : proposée à l'accueil, gardée à l'identique | « Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. » ; boutons de tir masqués : True ; mêmes positions : True
+OK      F11 série interrompue, « Effacer » : rien n'est gardé, l'accueil redevient normal | Série interrompue effacée.
+OK      F12 quitter : sans impact, retour direct ; avec impacts, on peut continuer, puis garder | ['Garder et voir le résultat', 'Quitter sans garder', 'Continuer la série'] ; 3 impacts après « Continuer », 3 gardés
+OK      F13 cible « Carabine 10 m » : deux tirs simulés, résultat égal à mon recalcul | 2 impacts, 5,8mm (mon calcul 5.83 mm), 16sur 20 (mon calcul 16 points, 0 mouche(s)), « 2,0 mm à droite et 0,7 mm en haut » (mon calcul +2.0 mm à droite, +0.7 mm en haut)
+OK      F13 cible « Pistolet 10 m » : deux tirs simulés, résultat égal à mon recalcul | 2 impacts, 9,3mm (mon calcul 9.27 mm), 17sur 20 (mon calcul 17 points, 0 mouche(s)), « 7,8 mm à droite et 8,9 mm en haut » (mon calcul +7.8 mm à droite, +8.9 mm en haut)
+OK      F13 cible « Pistolet précision 25 m et 50 m (C50) » : deux tirs simulés, résultat égal à mon recalcul | 2 impacts, 31mm (mon calcul 30.78 mm), 17sur 20 (mon calcul 17 points, 0 mouche(s)), « 26 mm à droite et 30 mm en haut » (mon calcul +26.1 mm à droite, +30.1 mm en haut)
+OK      F13 cible « Pistolet vitesse 25 m » : deux tirs simulés, résultat égal à mon recalcul | 2 impacts, 78mm (mon calcul 77.64 mm), 16sur 20 (mon calcul 16 points, 0 mouche(s)), « 64 mm à droite et 74 mm en haut » (mon calcul +64.4 mm à droite, +74.1 mm en haut)
+OK      F13 cible « Carabine 50 m » : deux tirs simulés, résultat égal à mon recalcul | 2 impacts, 18mm (mon calcul 17.77 mm), 14sur 20 (mon calcul 14 points, 0 mouche(s)), « 15 mm à droite et 17 mm en haut » (mon calcul +14.8 mm à droite, +16.9 mm en haut)
+OK      F13 cible « Carabine 300 m » : deux tirs simulés, résultat égal à mon recalcul | 2 impacts, 94mm (mon calcul 94.22 mm), 16sur 20 (mon calcul 16 points, 0 mouche(s)), « 78 mm à droite et 89 mm en haut » (mon calcul +77.8 mm à droite, +89.2 mm en haut)
+OK      F14 quatre onglets : chacun ouvre son écran et se marque comme l'écran en cours | {'#/tir': ('Tir', '#/tir', 'Tir · Mouche'), '#/progression': ('Progression', '#/progression', 'Progression · Mouche'), '#/materiel': ('Matériel', '#/materiel', 'Matériel · Mouche'), '#/minuteur': ('Minuteur', '#/minuteur', 'Minuteur · Mouche')}
+OK      F15 Minuteur : dit clairement qu'il n'est pas encore fait | Minuteur  Ici : le minuteur libre et les épreuves du TAR, avec les gongs.  Pas encore construit dans cette version.
+OK      F16 adresse inconnue : retour à l'accueil ; série inconnue : l'écran le dit | #/tir ; Série  Cette série n'existe plus.  Voir mes séries
+OK      F17 photo : conseils avant la photo, analyse, dix impacts proposés pour dix trous | 0.6 s ; 10 impacts ; « 10 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. »
+OK      F18 photo : toucher un rond le retire, « Annuler » le remet ; toucher le carton ajoute un impact, « Annuler » l'enlève | 10 -> 9 -> 10 -> 11 -> 10 ; impact ajouté à 0.25 mm du point touché
+OK      F19 photo : vue large, puis retour à la vue de près | large ±256 mm, de près ±115 mm
+OK      F20 photo : indiquer la taille des trous refait la proposition | 10 impacts, taille 5.6
+OK      F21 photo validée : résultat égal à mon recalcul (score avec des trous de 5,6 mm) | 10 impacts, 147mm (mon calcul 147.37 mm), 88sur 100 (mon calcul 88 points, 0 mouche(s)), « 3,4 mm à droite et 9,8 mm en haut » (mon calcul +3.4 mm à droite, +9.8 mm en haut)
+OK      F22 photo gardée avec la série : image affichée, un rond par impact, mention du sens du réglage, pas de bandeau « simulé » | {'large': 550, 'marques': 10, 'sens': 'Le sens du réglage suppose que le haut de la cible était en haut de la photo.'}
+OK      F23 après rechargement : la photo est toujours là ; Progression porte l'étiquette « Photo » | image de 550 px ; 27 déc., 20:41 10 impacts · groupement 147 mm · 88 points Photo
+OK      F24 « Choisir une autre photo » repart de zéro | 
+OK      F25 photo témoin de face (refus_temoin_face.png) : acceptée | correction, 8 impacts pour 8 trous
+OK      F26 refus, refus_texte.jpg : message qui dit quoi faire | refus : « Je n'arrive pas à lire ce fichier. Choisis une photo. »
+OK      F26 refus, refus_vide.png : message qui dit quoi faire | refus : « Je n'arrive pas à lire ce fichier. Choisis une photo. »
+OK      F26 refus, refus_gros_plan_sans_anneau.png : message qui dit quoi faire | refus : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »
+ECHEC   F26 refus, refus_gros_plan_98mm.png : message qui dit quoi faire | correction : « ACCEPTÉE : 0 impact proposé, « Je n'ai vu aucun impact. Je ne vois pas un trou sombre sur l », photo dite redressée : False »
+ECHEC   F26 refus, refus_gros_plan_180mm.png : message qui dit quoi faire | correction : « ACCEPTÉE : 0 impact proposé, « Je n'ai vu aucun impact. Je ne vois pas un trou sombre sur l », photo dite redressée : False »
+OK      F26 refus, refus_rond_coupe.png : message qui dit quoi faire | refus : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »
+OK      F26 refus, refus_cote_25.png : message qui dit quoi faire | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+OK      F26 refus, refus_cote_35.png : message qui dit quoi faire | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+OK      F26 refus, refus_floue.png : message qui dit quoi faire | refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »
+OK      F26 refus, refus_minuscule.png : message qui dit quoi faire | refus : « Je ne trouve pas le rond noir sur cette photo. Vérifie que la cible est bien « Pistolet précision 25 m et 50 m (C50) », entière, bien éclairée et assez grande sur la photo. »
+INFO    F26b constat : fichier PNG coupé après 3000 octets ; gros plan de 60 mm de côté | PNG coupé : refus, « Je ne trouve pas le rond noir sur cette photo. Vérifie que la cible est bien « Pistolet précision 25 m et 50 m (C50) », entière, bien éclairée et assez grande sur la photo. » ; gros plan de 60 mm : refus, « La photo est floue. Reprends-la en tenant le téléphone immobile. »
+OK      F27 console et requêtes hors de l'appli sur tout le parcours | [] []
+OK      F30 sans stockage (navigation privée simulée) : l'appli s'ouvre et prévient sur l'accueil | Ici, tes séries ne seront pas gardées après la fermeture. Pour les garder, ouvre l'appli dans Safari ou Chrome, hors navigation privée.
+OK      F31 sans stockage : une série simulée se tire, s'affiche et se retrouve dans Progression | 3 impacts, 1 série
+OK      F32 sans stockage : arme, lot et séance du carnet s'ajoutent | ["Carabine mémoire 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm) Par défaut"] ; ['Lot mémoire .22 LR (5,6 mm) · 30 cartouches'] ; ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 20 février 2027.', 'Dernière pratique : 20 décembre 2026.']
+OK      F33 sans stockage : une série d'après photo baisse le stock et lève l'alerte | « 10 cartouches sorties du lot « Lot mémoire ». Il en restait 20 après cette série. » ; Lot mémoire .22 LR (5,6 mm) · 20 cartouches Stock bas
+INFO    F34 constat : sans stockage, après rechargement | tout est perdu, comme annoncé : l'appli redemande la cible (#/materiel)
+OK      F35 sans stockage : console | []
+ECHEC   F36 base de données d'une version plus récente que l'appli : l'écran dit ce qui se passe et quoi faire | écran : ('#/cible', 'Ta cible', 'Ta cible  Choisis ta cible. Tu pourras en changer plus tard.  Carabine 10 m Rond noir de 30,5 mm Dimensions à confirmer Pistolet 10 m Rond noir de 59,5 mm Dimen') : l'appli se présente comme à un premier lancement ; les séries du tireur n'apparaissent pas et rien ne dit pourquoi ; console : []
+OK      F37 téléphone plein au moment de garder une série : l'écran le dit, les impacts restent | La série n'a pas pu être gardée |  | Quota dépassé |  | Tes impacts sont toujours là. Libère un peu de place sur le téléphone, puis touche de nouveau « Terminer ». |  | Compris
+ECHEC   F38 téléphone plein au moment d'enregistrer une arme : l'écran dit que rien n'a été gardé et quoi faire | feuille restée ouverte : True ; messages à l'écran : aucun ; console : ['exception: Quota dépassé']
+ECHEC   F39 téléphone plein au moment d'enregistrer un lot : l'écran dit que rien n'a été gardé et quoi faire | feuille restée ouverte : True ; messages à l'écran : aucun ; console : ['exception: Quota dépassé']
+ECHEC   F40 téléphone plein au moment d'enregistrer une séance : l'écran dit que rien n'a été gardé et quoi faire | feuille restée ouverte : True ; messages à l'écran : aucun ; console : ['exception: Quota dépassé']
+OK      F50 après une première visite : tous les fichiers de l'appli sont gardés pour le hors-ligne | 28 entrées gardées ; fichiers de app/ hors sw.js : 27 ; manquants : [] ; en trop : []
+OK      F51 sans réseau (aucune requête ne peut sortir) : l'appli s'ouvre, en bêta 4, avec la cible choisie | fichier témoin hors cache : 503
+OK      F52 sans réseau : tir simulé, arme, lot, séance, photo avec doublé annoncé, stock : tout marche | simulé 3 impacts ; matériel 1 arme, 1 lot, 1 séance ; photo 11 impacts, « 11 cartouches sorties du lot « Lot ». Il en restait 89 après cette série. »
+OK      F53 sans réseau : rechargement, les quatre onglets, les séries sont là, console vide | 2 séries ; console [] ; requêtes hors appli []
+
+49 réussis, 6 échecs, 0 non faits, 2 constats / 57

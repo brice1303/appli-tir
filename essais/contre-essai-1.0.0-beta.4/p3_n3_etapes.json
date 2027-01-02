@@ -1,0 +1,76 @@
+{
+ "amas_9_noir": [
+  {
+   "impacts": 8,
+   "par_trou": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "message": "Tu annonces 10 coups, je compte 8 impacts : il en manque 2. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.",
+   "bouton": "Ajouter le doublé le plus probable",
+   "designe": "amas en triangle"
+  },
+  {
+   "impacts": 9,
+   "par_trou": [
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "message": "Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton.",
+   "bouton": null,
+   "designe": null
+  }
+ ],
+ "amas_5.6_noir": [
+  {
+   "impacts": 8,
+   "par_trou": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "message": "Tu annonces 10 coups, je compte 8 impacts : il en manque 2. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.",
+   "bouton": "Ajouter le doublé le plus probable",
+   "designe": "amas en triangle"
+  },
+  {
+   "impacts": 9,
+   "par_trou": [
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "message": "Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle.",
+   "bouton": "Ajouter le doublé le plus probable",
+   "designe": "rond"
+  },
+  {
+   "impacts": 10,
+   "par_trou": [
+    3,
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
+   "message": "Le compte y est : 10 coups, 10 impacts.",
+   "bouton": null,
+   "designe": null
+  }
+ ]
+}

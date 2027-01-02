@@ -1,0 +1,127 @@
+[
+ {
+  "code": "D2a texte à 200 % (390×844, police de base doublée) : aucun débordement",
+  "ok": false,
+  "detail": "choix : débordement horizontal (page 390 px pour 390) ['LI. [285..396]', 'A. [285..396]', 'SPAN. [285..396]'] ; accueil : débordement horizontal (page 390 px pour 390) ['LI. [285..396]', 'A. [285..396]', 'SPAN. [285..396]'] ; tir : débordement horizontal (page 437 px pour 390) ['BUTTON#btn-terminer.bouton principal-clair [238..437]'] ; feuille_quitter : débordement horizontal (page 437 px pour 390) ['BUTTON#btn-terminer.bouton principal-clair [238..437]', 'DIV.feuille [0..437]', 'H2#feuille-titre. [16..421]', 'P. [16..421]', 'BUTTON.bouton [16..421]', 'BUTTON.bouton danger [16..421]'] ; feuille_quitter : le bouton .feuille [data-action=\"continuer\"] ne peut pas être touché (recouvert par un autre élément) ; tir : le bouton #btn-terminer ne peut pas être touché (recouvert par un autre élément) ; resultat : débordement horizontal (page 390 px pour 390) ['LI. [288..399]', 'A. [288..399]', 'SPAN. [288..399]'] ; feuille_arme : débordement horizontal (page 390 px pour 390) ['LI. [288..399]', 'A. [288..399]', 'SPAN. [288..399]'] ; resultat_arme : débordement horizontal (page 390 px pour 390) ['LI. [288..399]', 'A. [288..399]', 'SPAN. [288..399]'] ; progression : débordement horizontal (page 390 px pour 390) ['LI. [288..399]', 'A. [288..399]', 'SPAN. [288..399]'] ; materiel : débordement horizontal (page 390 px pour 390) ['LI. [287..398]', 'A. [287..398]', 'SPAN. [287..398]'] (taille du texte courant : 34px)"
+ },
+ {
+  "code": "D2a texte à 200 % (390×844) : « Terminer » visible sans défiler pendant le tir",
+  "ok": false,
+  "detail": "Terminer {'h': 67.9, 'w': 200, 'top': 910, 'bottom': 978, 'dans': False} ; image {'h': 390, 'w': 390, 'top': 136, 'bottom': 526, 'dans': True} ; page 994 px pour 946"
+ },
+ {
+  "code": "D2a texte à 200 % (320×568, police de base doublée) : aucun débordement",
+  "ok": false,
+  "detail": "choix : débordement horizontal (page 320 px pour 320) ['LI. [285..396]', 'A. [285..396]', 'SPAN. [285..396]'] ; accueil : débordement horizontal (page 320 px pour 320) ['LI. [285..396]', 'A. [285..396]', 'SPAN. [285..396]'] ; tir : débordement horizontal (page 437 px pour 320) ['BUTTON#btn-terminer.bouton principal-clair [238..437]'] ; feuille_quitter : débordement horizontal (page 437 px pour 320) ['BUTTON#btn-terminer.bouton principal-clair [238..437]', 'DIV.feuille [0..437]', 'H2#feuille-titre. [16..421]', 'P. [16..421]', 'BUTTON.bouton [16..421]', 'BUTTON.bouton danger [16..421]'] ; feuille_quitter : le bouton .feuille [data-action=\"continuer\"] ne peut pas être touché (recouvert par un autre élément) ; tir : le bouton #btn-terminer ne peut pas être touché (recouvert par un autre élément) ; resultat : débordement horizontal (page 374 px pour 320) ['DIV.mesure large [16..374]', 'SPAN.muet [33..357]', 'SPAN#val-groupement.valeur chiffres [33..357]', 'SPAN.muet [33..357]', 'DIV.mesure [170..374]', 'SPAN.muet [187..357]'] ; feuille_arme : débordement horizontal (page 374 px pour 320) ['DIV.mesure large [16..374]', 'SPAN.muet [33..357]', 'SPAN#val-groupement.valeur chiffres [33..357]', 'SPAN.muet [33..357]', 'DIV.mesure [170..374]', 'SPAN.muet [187..357]'] ; resultat_arme : débordement horizontal (page 374 px pour 320) ['DIV.mesure large [16..374]', 'SPAN.muet [33..357]', 'SPAN#val-groupement.valeur chiffres [33..357]', 'SPAN.muet [33..357]', 'DIV.mesure [170..374]', 'SPAN.muet [187..357]'] ; progression : débordement horizontal (page 320 px pour 320) ['LI. [288..399]', 'A. [288..399]', 'SPAN. [288..399]'] ; materiel : débordement horizontal (page 320 px pour 320) ['LI. [287..398]', 'A. [287..398]', 'SPAN. [287..398]'] (taille du texte courant : 34px)"
+ },
+ {
+  "code": "D2a texte à 200 % (320×568) : « Terminer » visible sans défiler pendant le tir",
+  "ok": false,
+  "detail": "Terminer {'h': 67.9, 'w': 200, 'top': 759, 'bottom': 827, 'dans': False} ; image {'h': 268, 'w': 268, 'top': 215, 'bottom': 483, 'dans': True} ; page 843 px pour 776"
+ },
+ {
+  "code": "D2b zoom de page à 200 % sur 390×844 (écran équivalent 195×422) : aucun débordement",
+  "ok": false,
+  "detail": "choix : débordement horizontal (page 195 px pour 195) ['LI. [149..205]', 'A. [149..205]', 'SPAN. [149..205]'] ; accueil : débordement horizontal (page 195 px pour 195) ['LI. [149..205]', 'A. [149..205]', 'SPAN. [149..205]'] ; tir : débordement horizontal (page 299 px pour 195) ['BUTTON#btn-terminer.bouton principal-clair [173..299]'] ; feuille_quitter : débordement horizontal (page 299 px pour 195) ['BUTTON#btn-terminer.bouton principal-clair [173..299]', 'DIV.feuille [0..299]', 'H2#feuille-titre. [16..283]', 'P. [16..283]', 'BUTTON.bouton [16..283]', 'BUTTON.bouton danger [16..283]'] ; feuille_quitter : le bouton .feuille [data-action=\"continuer\"] ne peut pas être touché (recouvert par un autre élément) ; tir : le bouton #btn-terminer ne peut pas être touché (recouvert par un autre élément) ; resultat : débordement horizontal (page 235 px pour 195) ['DIV.mesure large [16..235]', 'SPAN.muet [33..218]', 'SPAN#val-groupement.valeur chiffres [33..218]', 'SPAN.muet [33..218]', 'DIV.mesure [114..235]', 'SPAN.muet [131..218]'] ; feuille_arme : débordement horizontal (page 235 px pour 195) ['DIV.mesure large [16..235]', 'SPAN.muet [33..218]', 'SPAN#val-groupement.valeur chiffres [33..218]', 'SPAN.muet [33..218]', 'DIV.mesure [114..235]', 'SPAN.muet [131..218]'] ; resultat_arme : débordement horizontal (page 235 px pour 195) ['DIV.mesure large [16..235]', 'SPAN.muet [33..218]', 'SPAN#val-groupement.valeur chiffres [33..218]', 'SPAN.muet [33..218]', 'DIV.mesure [114..235]', 'SPAN.muet [131..218]'] ; progression : débordement horizontal (page 195 px pour 195) ['LI. [151..207]', 'A. [151..207]', 'SPAN. [151..207]'] ; materiel : débordement horizontal (page 195 px pour 195) ['LI. [151..206]', 'A. [151..206]', 'SPAN. [151..206]']"
+ },
+ {
+  "code": "D2b zoom de page à 200 % : « Terminer » visible sans défiler pendant le tir",
+  "ok": false,
+  "detail": "Terminer {'h': 56, 'w': 126, 'top': 426, 'bottom': 482, 'dans': False} ; image {'h': 122, 'w': 122, 'top': 136, 'bottom': 258, 'dans': True} ; page 648 px pour 648"
+ },
+ {
+  "code": "D3 thème clair du système : textes lisibles (contraste 4,5:1, ou 3:1 pour les grands textes)",
+  "ok": true,
+  "detail": "106 textes mesurés ; fond de page rgb(238, 241, 245) ; aucun texte sous le seuil"
+ },
+ {
+  "code": "D3 thème sombre du système : textes lisibles (contraste 4,5:1, ou 3:1 pour les grands textes)",
+  "ok": true,
+  "detail": "106 textes mesurés ; fond de page rgb(238, 241, 245) ; aucun texte sous le seuil"
+ },
+ {
+  "code": "D3 l'appli suit-elle le mode sombre du système ?",
+  "ok": null,
+  "detail": "fond en clair : rgb(238, 241, 245) ; fond en sombre : rgb(238, 241, 245) -> l'appli reste en clair, pas de thème sombre"
+ },
+ {
+  "code": "D4 (repère) animations en réglage normal",
+  "ok": null,
+  "detail": "compteur {'classe': 'nombre chiffres saut', 'anim': 'saut', 'duree': '0.2s'} ; feuille {'feuille': 'none 0s / 0s', 'voile': 'none 0s', 'bouton': '0.12s, 0.12s'}"
+ },
+ {
+  "code": "D4 animations réduites : plus aucune animation ni transition longue",
+  "ok": true,
+  "detail": "compteur {'classe': 'nombre chiffres saut', 'anim': 'none', 'duree': '0s'} ; feuille {'feuille': 'none 0s / 0s', 'voile': 'none 0s', 'bouton': '0s'} ; règles « prefers-reduced-motion » dans la feuille de style : 1"
+ },
+ {
+  "code": "D5a choix de la cible : chaque élément atteint par Tab a un focus visible",
+  "ok": true,
+  "detail": "11 éléments ; sans marque de focus : [] ; exemple : {'tag': 'BUTTON', 'id': '', 't': 'Carabine 10 m\\nRond noir de 30,', 'contour': 'solid 3px rgb(27, 73, 200)', 'ombre': 'none', 'visible': True}"
+ },
+ {
+  "code": "D5b Entrée sur une cible la choisit",
+  "ok": false,
+  "detail": "{\"route\": \"#/tir\", \"cible\": \"carabine-10m\", \"arme\": null, \"tir\": null}"
+ },
+ {
+  "code": "D5c accueil : ordre de tabulation logique jusqu'à « Essayer sans caméra », focus visible",
+  "ok": true,
+  "detail": "focus après changement d'écran : H1:Tir ; ordre : ['Changer de cible', 'Tirer en direct', 'Essayer sans caméra'] ; sans marque : []"
+ },
+ {
+  "code": "D5d tir : « Tirer un coup » atteint au clavier",
+  "ok": true,
+  "detail": "ordre : ['Quitter', 'Tirer un coup']"
+ },
+ {
+  "code": "D5e Espace puis Entrée sur « Tirer un coup » : 2 impacts",
+  "ok": true,
+  "detail": "2 impacts"
+ },
+ {
+  "code": "D5f feuille « Quitter » : le focus reste dans la feuille (7 tabulations)",
+  "ok": true,
+  "detail": "['Garder et voir le résultat', 'Quitter sans garder', 'Continuer la série', 'Garder et voir le résultat', 'Quitter sans garder', 'Continuer la série', 'Garder et voir le résultat'] ; dialog modal=true titre=Quitter la série ?"
+ },
+ {
+  "code": "D5f2 feuille « Quitter » : le premier bouton qui reçoit le focus",
+  "ok": null,
+  "detail": "premier focus : « Garder et voir le résultat » (Entrée tapée par réflexe = cette action)"
+ },
+ {
+  "code": "D5g Échap ferme la feuille et rend le focus à la croix ; le tir continue",
+  "ok": true,
+  "detail": "{'tag': 'BUTTON', 'id': 'btn-quitter', 't': 'Quitter', 'contour': 'solid 3px rgb(255, 255, 255)', 'ombre': 'none', 'visible': True}"
+ },
+ {
+  "code": "D5h « Terminer » au clavier ouvre le résultat, focus sur le titre",
+  "ok": true,
+  "detail": "H1:Résultat"
+ },
+ {
+  "code": "D5i feuille de l'arme : le focus va au premier champ",
+  "ok": true,
+  "detail": "arme-clic"
+ },
+ {
+  "code": "D5j feuille de l'arme : chaque champ a son étiquette",
+  "ok": true,
+  "detail": "['arme-clic:Un clic de ta visée vaut', 'arme-distance:Distance de tir, en mètres', 'arme-calibre:Calibre']"
+ },
+ {
+  "code": "D5k le tracé du résultat a un texte de remplacement",
+  "ok": true,
+  "detail": "img / Tracé des 2 impacts sur la cible"
+ },
+ {
+  "code": "D5 aucune erreur de console au clavier",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "code": "D5l première ouverture : attribut aria-pressed des cibles valide (true ou false)",
+  "ok": false,
+  "detail": "valeurs trouvées : ['null']"
+ }
+]

@@ -1,0 +1,1418 @@
+[
+ {
+  "id": "D01",
+  "partie": "moteur",
+  "trouve_par": "banc du repérage",
+  "defaut": "À 15 images par seconde, le détecteur invente des impacts sur les traits de zone : 22 faux impacts pour 300 tirs.",
+  "correction": "Cadence d'analyse fixée à 8 images par seconde, celle où le détecteur avait été réglé : 0 faux impact pour 300 tirs.",
+  "verifie_par": "banc (boucle complète), essais/node/seance.test.mjs"
+ },
+ {
+  "id": "D02",
+  "partie": "repérage",
+  "trouve_par": "tests du code pur",
+  "defaut": "Une cible petite sur un fond gris n'était pas vue : le niveau clair de l'image était pris sur le fond, pas sur le carton.",
+  "correction": "Niveaux sombre et clair pris à 0,5 % et 99 % des pixels.",
+  "verifie_par": "essais/node/cibleur.test.mjs (tailles, fond sombre), banc"
+ },
+ {
+  "id": "D03",
+  "partie": "repérage",
+  "trouve_par": "banc du repérage",
+  "defaut": "Une cible déjà percée sur le bord du rond noir était jugée vue de travers et refusée (4 cas sur 30).",
+  "correction": "L'ovale est mesuré par un ajustement sur les points du bord, qui ne dépend plus des rayons manquants : 1 cas sur 30 reste refusé (carabine 10 m très percée).",
+  "verifie_par": "banc, condition « 10 impacts déjà présents »"
+ },
+ {
+  "id": "D04",
+  "partie": "repérage",
+  "trouve_par": "banc du repérage",
+  "defaut": "Des traits de zone très serrés, vus de loin, formaient une tache grise prise pour le rond noir.",
+  "correction": "Le rond trouvé doit être plein : au moins 80 % de pixels sombres.",
+  "verifie_par": "banc, refus attendus : 0 cible annoncée à tort sur 24"
+ },
+ {
+  "id": "D05",
+  "partie": "mesures",
+  "trouve_par": "essai F15 dans le navigateur",
+  "defaut": "Le centre de la cible et les impacts n'étaient pas mesurés dans la même image : jusqu'à 2,1 px d'écart sur un impact.",
+  "correction": "La cible est cherchée une dernière fois dans l'image de départ du comptage. Au banc, l'écart médian passe de 0,67 à 0,40 px.",
+  "verifie_par": "banc, F05, F15"
+ },
+ {
+  "id": "D06",
+  "partie": "interface",
+  "trouve_par": "essai F17 dans le navigateur",
+  "defaut": "Pendant le placement à la main, la consigne ne changeait pas tout de suite après le premier toucher.",
+  "correction": "La consigne est mise à jour au toucher.",
+  "verifie_par": "F17"
+ },
+ {
+  "id": "D07",
+  "partie": "interface",
+  "trouve_par": "essai F20 dans le navigateur",
+  "defaut": "Sur un écran de 320 × 568, le bouton « Terminer » sortait de l'écran pendant le tir.",
+  "correction": "Sur les petits écrans, l'image de la cible cède de la place aux boutons.",
+  "verifie_par": "F20"
+ },
+ {
+  "id": "D08",
+  "partie": "données",
+  "trouve_par": "relecture avant l'essai F14",
+  "defaut": "Après un rechargement en plein tir, démarrer une nouvelle série pouvait écraser les impacts de la série interrompue.",
+  "correction": "Tant qu'une série interrompue attend, l'accueil propose de la garder ou de l'effacer et ne laisse pas en démarrer une autre.",
+  "verifie_par": "F14"
+ },
+ {
+  "id": "D09",
+  "partie": "tests",
+  "trouve_par": "premier lancement des tests",
+  "defaut": "Quatre attentes fausses dans mes propres tests : un score attendu de 30 au lieu de 28, une image prise pendant la secousse du tir, une scène où le rond noir ne tenait pas dans l'image, un cas de rapprochement mal choisi.",
+  "correction": "Tests corrigés ; le code testé était juste.",
+  "verifie_par": "npm test"
+ },
+ {
+  "id": "D10",
+  "partie": "tir simulé",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Des touchers en rafale sur « Tirer un coup » (un toutes les 180 ms) donnaient 11 à 16 impacts pour 10 tirs, ou un impact manquant.",
+  "correction": "Un tir simulé à la fois : 0,7 s au moins entre deux. La limite du détecteur reste : deux tirs à moins d'une demi-seconde d'écart ne sont pas garantis. Elle est écrite dans l'essai au stand.",
+  "verifie_par": "F29"
+ },
+ {
+  "id": "D11",
+  "partie": "navigation",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Depuis le résultat, le bouton retour du téléphone relançait un tir sans qu'on le demande.",
+  "correction": "L'écran de tir est remplacé dans l'historique par le résultat : le retour ramène à l'accueil.",
+  "verifie_par": "F26"
+ },
+ {
+  "id": "D12",
+  "partie": "interface",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Sur un écran d'ordinateur courant (1024 × 768, 1280 × 720), « Terminer » était hors de l'écran pendant le tir.",
+  "correction": "L'image de la cible cède de la place aux boutons sur tous les écrans.",
+  "verifie_par": "F20"
+ },
+ {
+  "id": "D13",
+  "partie": "résultat",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Une seule arme pour toutes les séries : modifier l'arme sur une série changeait le réglage et le score de toutes les autres ; le score de la liste différait de celui du détail.",
+  "correction": "L'arme est gardée avec chaque série. Les séries tirées avant que l'arme soit connue reçoivent celle qu'on indique. La liste et le détail lisent le même score.",
+  "verifie_par": "F27"
+ },
+ {
+  "id": "D14",
+  "partie": "saisie",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Une distance saisie « 25,5 » était gardée comme 255 m, sans message.",
+  "correction": "L'appli lit elle-même la saisie : la virgule et le point sont compris, tout le reste est refusé avec un message.",
+  "verifie_par": "F09"
+ },
+ {
+  "id": "D15",
+  "partie": "interface",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Petit téléphone couché (568 × 320) : image de la cible déformée, « Terminer » coupé.",
+  "correction": "Mise en page couchée revue : image toujours carrée, boutons visibles.",
+  "verifie_par": "F20"
+ },
+ {
+  "id": "D16",
+  "partie": "navigation",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Une adresse de série abîmée affichait « URI malformed », en anglais.",
+  "correction": "Elle affiche « Cette série n'existe plus ».",
+  "verifie_par": "F28"
+ },
+ {
+  "id": "D17",
+  "partie": "textes",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Des consignes parlaient d'un zoom que l'appli n'offre pas ; deux messages de caméra ne disaient pas quoi faire ; « Tracé des 1 impacts » ; « Tu ne le feras qu'une fois » alors qu'on peut changer de cible ; bouton « Voir le résultat » pour une phrase qui dit « Garde-la » ; message hors ligne avec « ressource » et « cache ».",
+  "correction": "Six textes réécrits.",
+  "verifie_par": "F01, F18, F24"
+ },
+ {
+  "id": "D18",
+  "partie": "interface",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Placement à la main : le message de refus ne restait affiché que 49 ms.",
+  "correction": "Il reste affiché jusqu'au toucher suivant.",
+  "verifie_par": "F17"
+ },
+ {
+  "id": "D19",
+  "partie": "accessibilité",
+  "trouve_par": "testeur indépendant",
+  "defaut": "État « choisie » mal annoncé à la première ouverture ; la touche Entrée n'enregistrait pas la feuille de l'arme ; texte agrandi à 200 % : boutons hors de l'écran.",
+  "correction": "Corrigés tous les trois. Le texte à 200 % est simulé : le réglage de taille de texte de l'iPhone reste à essayer.",
+  "verifie_par": "F01, F09, F20"
+ },
+ {
+  "id": "D20",
+  "partie": "données",
+  "trouve_par": "testeur indépendant",
+  "defaut": "Deux onglets ouverts : une série gardée dans l'un puis finie dans l'autre existait deux fois.",
+  "correction": "Chaque série reçoit son identifiant dès le premier impact : la seconde écriture remplace la première.",
+  "verifie_par": "F28"
+ },
+ {
+  "id": "D21",
+  "partie": "données",
+  "trouve_par": "relecture avant publication",
+  "defaut": "Si le navigateur refuse de garder les données (navigation privée, page dans un cadre), l'appli s'arrêtait sur un message.",
+  "correction": "Elle fonctionne en mémoire et prévient que les séries seront perdues à la fermeture.",
+  "verifie_par": "F25"
+ },
+ {
+  "id": "D22",
+  "partie": "interface",
+  "trouve_par": "testeur indépendant, contre-essai des corrections",
+  "defaut": "Régression de ma correction D15 : téléphone couché, les boutons d'action étaient passés de 56 à 44 px de haut.",
+  "correction": "Ils gardent 56 px sur tous les écrans.",
+  "verifie_par": "F20"
+ },
+ {
+  "id": "D23",
+  "partie": "accessibilité",
+  "trouve_par": "testeur indépendant, contre-essai des corrections",
+  "defaut": "Texte à 200 % sur un écran de 320 px : l'écran de résultat débordait en largeur et un libellé d'onglet dépassait. Ma correction D19 n'avait traité que l'écran de tir.",
+  "correction": "Les mesures passent sur une colonne quand la place manque ; les libellés d'onglet sont contenus.",
+  "verifie_par": "F20"
+ },
+ {
+  "id": "D24",
+  "partie": "résultat",
+  "trouve_par": "testeur indépendant, contre-essai des corrections",
+  "defaut": "Corriger l'arme d'une série ancienne changeait l'arme proposée aux séries suivantes.",
+  "correction": "Seule l'arme indiquée sur la série la plus récente devient celle des suivantes.",
+  "verifie_par": "F27"
+ },
+ {
+  "id": "D25",
+  "partie": "interface",
+  "trouve_par": "testeur indépendant, contre-essai des corrections",
+  "defaut": "Un avertissement du navigateur apparaissait à l'enregistrement de l'arme quand les données ne sont pas gardées.",
+  "correction": "L'enregistrement passe par l'envoi du formulaire lui-même.",
+  "verifie_par": "F09, F25"
+ },
+ {
+  "id": "D26",
+  "partie": "hors ligne et mise à jour",
+  "trouve_par": "essai de passage de l'ancienne appli à la nouvelle, après la mise en ligne de la 1.0 bêta 1",
+  "defaut": "En se mettant à jour, l'appli pouvait reprendre des fichiers de l'ancienne version dans la mémoire du navigateur. Le téléphone gardait alors l'ancienne appli, ou un mélange des deux, tant que cette mémoire n'avait pas expiré.",
+  "correction": "À l'installation d'une version et à chaque rafraîchissement, les fichiers sont demandés au serveur, jamais repris de la mémoire du navigateur.",
+  "verifie_par": "essai de passage (essais/navigateur/test_passage.py), F19"
+ },
+ {
+  "id": "D27",
+  "partie": "repérage",
+  "trouve_par": "photo d'une vraie cible en gros plan (27/12/2026)",
+  "defaut": "Cible trop près, rond noir hors du cadre : l'appli refusait, à raison, mais avec la consigne « Rapproche-toi ».",
+  "correction": "Quand l'appli ne peut pas dire si la cible est trop petite ou trop grosse, la consigne couvre les deux cas ; quand le rond remplit l'image, elle dit de reculer.",
+  "verifie_par": "tests du code (cibleur, photo), F32"
+ },
+ {
+  "id": "D28",
+  "partie": "repérage",
+  "trouve_par": "test de synthèse écrit pour D27",
+  "defaut": "En gros plan, une zone intérieure bordée d'un trait clair pouvait être prise pour le rond noir : l'échelle aurait été fausse.",
+  "correction": "Le rond trouvé doit être entouré de carton clair ; sinon la cible est déclarée hors du cadre.",
+  "verifie_par": "tests du code (photo), banc du repérage refait : 269 cibles trouvées sur 270, comme avant"
+ },
+ {
+  "id": "D29",
+  "partie": "interface",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 2 (m1)",
+  "defaut": "Texte à 200 % : trois noms d'onglet sur quatre étaient coupés.",
+  "correction": "Les noms passent sur deux lignes et la barre grandit avec la taille du texte.",
+  "verifie_par": "F35"
+ },
+ {
+  "id": "D30",
+  "partie": "interface",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 2 (m2)",
+  "defaut": "Ni le nom ni le numéro de version n'étaient écrits à l'écran.",
+  "correction": "L'accueil affiche « Mouche · version … ».",
+  "verifie_par": "F34"
+ },
+ {
+  "id": "D31",
+  "partie": "fichiers publics",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 2 (m4)",
+  "defaut": "Deux fichiers de l'appli citaient en commentaire le nom du dossier privé.",
+  "correction": "Commentaires reformulés.",
+  "verifie_par": "recherche dans app/ : aucune occurrence"
+ },
+ {
+  "id": "D32",
+  "partie": "hors ligne et mise à jour",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 2 (constat)",
+  "defaut": "Une page ouverte avec un paramètre dans l'adresse ajoutait une entrée de plus au cache.",
+  "correction": "Les fichiers sont rangés sans les paramètres de l'adresse.",
+  "verifie_par": "F19 (nombre de fichiers gardés)"
+ },
+ {
+  "id": "D33",
+  "partie": "essais",
+  "trouve_par": "passage complet de la suite",
+  "defaut": "L'essai F14 rechargeait la page aussitôt après un tir, avant que l'impact soit rangé : échec une fois sur plusieurs.",
+  "correction": "L'essai attend 0,3 s, comme dans sa première partie. L'appli n'est pas changée : un impact tiré moins de 0,3 s avant une coupure peut manquer au retour.",
+  "verifie_par": "F14 relancé 3 fois"
+ },
+ {
+  "id": "D34",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 3 avant mise en ligne (I1)",
+  "defaut": "Une photo prise de côté (rond ovale de 8 % et plus) était refusée avec la consigne « La photo est floue ».",
+  "correction": "Un rond nettement ovale dont le bord colle mal à un cercle est refusé comme « pris de biais », avec la consigne de se mettre en face.",
+  "verifie_par": "tests du code (photo), F32"
+ },
+ {
+  "id": "D35",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 3 avant mise en ligne (I3)",
+  "defaut": "Le haut de la photo était pris pour le haut de la cible sans que rien le dise : sur une cible photographiée de travers, le réglage en clics partait dans le mauvais sens.",
+  "correction": "Conseil avant la photo, rappel sur l'écran de correction, bouton « Tourner d'un quart de tour », et mention sous le réglage d'une série venue d'une photo.",
+  "verifie_par": "F31, F30"
+ },
+ {
+  "id": "D36",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 3 avant mise en ligne (I2)",
+  "defaut": "La photo d'une autre cible que celle choisie était acceptée sans un mot.",
+  "correction": "L'écran de correction rappelle la cible choisie, prévient quand les anneaux lus ne collent pas à cette cible ou quand il y a plus de 60 marques. Deux cibles aux proportions voisines ne peuvent pas être distinguées sur une photo : ce cas reste possible.",
+  "verifie_par": "F31 (rappel de la cible) ; le cas des proportions voisines reste ouvert au plan d'action"
+ },
+ {
+  "id": "D37",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 3 avant mise en ligne (m1)",
+  "defaut": "Le point imprimé au centre d'une petite pastille était proposé comme impact.",
+  "correction": "Le point central est écarté aussi pour une petite pastille.",
+  "verifie_par": "tests du code (photo)"
+ },
+ {
+  "id": "D38",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 3 avant mise en ligne (m7, m4)",
+  "defaut": "La taille des trous choisie sur l'écran photo ne servait pas au score ; le refus d'une cible minuscule ne disait pas de se rapprocher.",
+  "correction": "La taille choisie sert au score tant que l'arme n'est pas indiquée ; le message de refus mentionne la taille de la cible sur la photo.",
+  "verifie_par": "F30, F32"
+ },
+ {
+  "id": "D39",
+  "partie": "analyse d'une photo",
+  "trouve_par": "banc sur les photos de vraies cibles, puis relecture à l'œil des 11 endroits concernés, pendant l'étape 3",
+  "defaut": "Première version de la mesure des trous : un trou était compté pour deux dès qu'il était plus long que large. Sur les vrais cartons, une trace fine au bord du carton et des trous simplement déchirés étaient comptés pour deux.",
+  "correction": "Un trou n'est compté pour deux que si sa longueur, sa largeur et sa surface concordent avec deux ronds décalés ; sinon il reste un impact, et devient candidat si le tireur annonce plus de coups.",
+  "verifie_par": "tests du code (photo, 5 tests « mesure des trous ») ; banc sur photos réelles relancé"
+ },
+ {
+  "id": "D40",
+  "partie": "analyse d'une photo",
+  "trouve_par": "essai F37 à sa première exécution (14 impacts proposés pour 7 trous)",
+  "defaut": "La taille des trous de l'arme par défaut est appliquée à toute photo. Avec une arme de 5,6 mm et un carton tiré en 9 mm, chaque trou était compté deux fois, sans rien dire. Le défaut existait déjà en bêta 3 ; plusieurs armes le rendent plus probable.",
+  "correction": "L'appli mesure aussi la taille des trous bien ronds. Si elle s'écarte de plus de 40 % de la taille indiquée, l'écran le dit et renvoie au choix de la taille.",
+  "verifie_par": "F40"
+ },
+ {
+  "id": "D41",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, second passage sur la 1.0 bêta 3 (n6, n5) et premier passage (m2)",
+  "defaut": "Le quart de tour ne s'annulait pas avec « Annuler le dernier geste » ; une photo un peu floue de la bonne cible faisait dire que les anneaux « ne collent pas » ; rien n'invitait à indiquer la taille des trous quand des trous se touchent.",
+  "correction": "Le quart de tour s'annule ; le texte dit que les anneaux n'ont pas été lus assez nettement ; le résumé invite à indiquer la taille quand des impacts sont à vérifier et que la taille n'est pas indiquée.",
+  "verifie_par": "F31 (quart de tour annulé) ; relecture des textes"
+ },
+ {
+  "id": "D42",
+  "partie": "carnet de tir",
+  "trouve_par": "relecture du calcul pendant l'écriture des essais, avant toute livraison",
+  "defaut": "Première version du calcul : avec plus de trois séances espacées, les trois plus anciennes étaient retenues (date limite la plus courte), la séance en trop était dite « non comptée », et la date limite était décalée d'un jour.",
+  "correction": "Les trois séances les plus récentes qui respectent l'écart sont retenues ; la date limite est le dernier jour où elles sont toutes dans les douze mois.",
+  "verifie_par": "tests du code (carnet, 10 tests, dont le contrôle par la définition) ; F38"
+ },
+ {
+  "id": "D43",
+  "partie": "matériel",
+  "trouve_par": "relecture de l'écran avant le contre-essai",
+  "defaut": "Un seul toucher sur « Supprimer » effaçait une arme, un lot ou une séance, sans confirmation.",
+  "correction": "Deux touchers : le premier change le bouton en « Touche encore pour supprimer ».",
+  "verifie_par": "F36"
+ },
+ {
+  "id": "D44",
+  "partie": "fabrication",
+  "trouve_par": "essais dans le navigateur (l'appli ne s'ouvrait plus), deux fois pendant l'étape 3",
+  "defaut": "Un nom déclaré deux fois dans un module empêchait l'appli de se charger. Aucun test du code ne le voyait : ces modules ne tournent que dans le navigateur.",
+  "correction": "Nouveau test du code : la syntaxe de tous les modules est vérifiée, ainsi que la liste des fichiers gardés hors réseau.",
+  "verifie_par": "tests du code (syntaxe) ; contrôle négatif : le test échoue sur un nom déclaré deux fois"
+ },
+ {
+  "id": "D45",
+  "partie": "matériel",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 4 avant mise en ligne (I1, constats A50 à A53)",
+  "defaut": "Avec deux armes, « Modifier l'arme de cette série » réécrivait la fiche de l'arme par défaut ; ni l'accueil ni l'écran photo ne disaient quelle arme servirait ; le stock sortait du lot de l'arme par défaut.",
+  "correction": "L'accueil nomme l'arme en cours et permet d'en changer. Sur le résultat, on choisit l'arme de la série parmi ses fiches : réglage, score et stock suivent, aucune fiche n'est réécrite. Un réglage à la main ne touche que la série ; une case, nommant la fiche, permet de le garder aussi (cochée d'office seulement s'il n'y a qu'une arme).",
+  "verifie_par": "F42, F09, F27"
+ },
+ {
+  "id": "D46",
+  "partie": "carnet de tir",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 4 avant mise en ligne (I2, m4, m5, constat C41)",
+  "defaut": "« La prochaine comptera à partir du… » annonçait une date où la plus ancienne séance aurait plus de douze mois ; un 29 février, le dernier jour annoncé était faux d'un jour ; plus de douze mois sans pratique étaient dits comme une échéance à venir ; la date utile pouvait être dans le passé.",
+  "correction": "L'appli calcule le chemin le plus court vers trois séances et dit quand une séance sortira des douze mois (« il te faudra 2 séances de plus, et non 1 ») ; le dernier jour valable est cherché par la définition ; le dépassement des douze mois est dit comme tel ; une date déjà passée devient « dès aujourd'hui ».",
+  "verifie_par": "tests du code (carnet, 15 tests, dont 300 carnets tirés au hasard contrôlés par la définition) ; F38 à date fixée"
+ },
+ {
+  "id": "D47",
+  "partie": "munitions",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 4 avant mise en ligne (m1, constats B16b, B17b, B03b, B23b)",
+  "defaut": "Deux touchers à moins de 40 ms sur « Garder et voir le résultat » sortaient les cartouches deux fois ; avec 3 cartouches en stock et 10 coups, l'écran disait « 10 cartouches sorties » ; un lot à zéro n'était marqué que « Stock bas » ; « 12 000 » avec une espace était refusé.",
+  "correction": "Une série n'est gardée qu'une fois, quel que soit le nombre de touchers ; l'écran dit quand le lot n'avait plus assez de cartouches ; un lot à zéro est marqué « Vide » ; les espaces sont comprises dans un nombre.",
+  "verifie_par": "F44, F37 ; tests du code (base)"
+ },
+ {
+  "id": "D48",
+  "partie": "matériel",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 4 avant mise en ligne (m2, m3, constats A03b, A16, A20b, A35, F75b)",
+  "defaut": "Dans les fiches, un message d'erreur restait affiché une fois le champ corrigé et n'était pas relié à son champ ; si l'écriture échouait, la fiche restait ouverte sans un mot ; « Prendre comme arme par défaut » abandonnait la saisie en cours ; l'annonce de suppression ne disait pas quelle arme devenait l'arme par défaut ; deux armes pouvaient porter le même nom ; « Touche encore pour supprimer » parlait du doigt au clavier.",
+  "correction": "Les messages s'effacent à chaque nouvel essai et sont reliés à leur champ ; un échec d'écriture est dit, avec ce qu'il faut faire ; « Enregistrer et prendre par défaut » garde la saisie ; l'annonce nomme la nouvelle arme par défaut ; un nom déjà pris est refusé ; le bouton dit « Confirmer la suppression ».",
+  "verifie_par": "F36, F44, F41"
+ },
+ {
+  "id": "D49",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 4 avant mise en ligne (m6, m7, m8, m9, m11, constats D28 et D-8)",
+  "defaut": "Le trou « entouré en vert » pouvait être hors de la vue de près ; un trou à peine plus grand que les autres était désigné sans dire que c'était peu sûr ; avec la taille indiquée, un trou rond agrandi était compté pour deux ; l'alerte de taille citait un autre chiffre que le choix (« 6,7 mm » pour « 6,5 mm ») ; « Tu annonces 1 coups » ; une saisie invalide dans « Coups tirés » était ignorée sans un mot ; après un doublé ajouté, le résumé invitait à changer la taille, ce qui efface les retouches.",
+  "correction": "L'écran dit quand le trou désigné est hors de la vue et comment le voir ; un trou désigné sans marge nette l'est « sans certitude » ; une tache ronde n'est plus comptée pour deux ; l'alerte cite le choix tel qu'il est écrit ; accord du nombre ; saisie invalide signalée ; l'invitation à indiquer la taille disparaît dès la première retouche.",
+  "verifie_par": "F40 ; tests du code (photo, contrôle négatif de la règle du trou rond)"
+ },
+ {
+  "id": "D50",
+  "partie": "stockage",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 4 avant mise en ligne (m12, E33, E41, E43, F36)",
+  "defaut": "La bêta 4 montait la version de la base. Une page restée ouverte dans la bêta 3 (second onglet) passait alors « en mémoire » sans le dire clairement : une série tirée là était perdue. Et une version plus ancienne que la base se présentait comme un premier lancement.",
+  "correction": "La version de la base ne change plus : l'arme des versions précédentes est reprise à l'ouverture, sans doublon, même si une ancienne page la réécrit. Pour le jour où la structure devra changer : une page plus ancienne que la base, ou ouverte pendant la montée de version, affiche « L'appli a été mise à jour… recharge-la » au lieu de travailler en mémoire. Règle ajoutée au projet.",
+  "verifie_par": "essai de passage depuis la bêta 3 (série tirée dans un onglet resté sur l'ancienne version : gardée) ; F39, F43 ; tests du code (base)"
+ },
+ {
+  "id": "D51",
+  "partie": "fabrication",
+  "trouve_par": "testeur indépendant, contre-essai de la 1.0 bêta 4 avant mise en ligne (constats G12, G26b, H)",
+  "defaut": "La page de l'appli portait une balise de description prévue pour l'aperçu privé ; le test de la liste hors réseau ne regardait que les modules ; « Désignation » ; « 1 décembre » ; la règle du carnet tenait en douze lignes de petit texte.",
+  "correction": "Balise retirée de la page publique ; le test couvre tous les fichiers de l'appli ; « Nom du lot » ; « 1er décembre » ; une note courte reste visible, la règle et ses sources se déplient.",
+  "verifie_par": "tests du code (syntaxe) ; F38"
+ },
+ {
+  "id": "D52",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, second passage sur la 1.0 bêta 4 avant mise en ligne (D15, D55, D12, D52b)",
+  "defaut": "La règle du trou rond écrite après le premier passage faisait tomber trois trous en triangle à un seul impact (deux avant) ; un trou rond simplement plus grand que les autres pouvait être désigné comme doublé avec assurance ; le champ « Coups tirés » était loin de son message et de son bouton.",
+  "correction": "Une tache n'est « ronde » que si son plus grand cercle inscrit fait au moins 85 % de son diamètre moyen : un amas en triangle reste un amas. Un trou désigné n'est affirmé que s'il est allongé, ou si c'est un amas avec la place d'un trou de plus ; sinon l'écran dit « sans certitude ». Sous la photo : les trois outils sur une ligne, puis « Coups tirés », son message et son bouton ensemble.",
+  "verifie_par": "tests du code (photo : trou rond agrandi avec contrôle négatif, trois trous en triangle) ; F40, F31 ; lot D du testeur rejoué en entier sur l'appli finale"
+ },
+ {
+  "id": "D53",
+  "partie": "stockage",
+  "trouve_par": "testeur indépendant, second passage sur la 1.0 bêta 4 avant mise en ligne (N1, E50)",
+  "defaut": "Deux pages de la bêta 4 ouvertes au même instant, la première fois après la bêta 3, pouvaient créer deux fiches « Mon arme » : la reprise de l'arme lisait puis écrivait en plusieurs temps.",
+  "correction": "La reprise lit, décide et écrit dans une seule transaction sur les deux magasins : deux pages passent l'une après l'autre, et la seconde trouve le travail fait.",
+  "verifie_par": "F39 (8 essais à deux pages) ; contrôle négatif : même scénario, 20 essais, 3 doublons avec l'ancien code, 0 avec le code corrigé"
+ },
+ {
+  "id": "D54",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, second passage sur la 1.0 bêta 4 avant mise en ligne (N2, constat A03)",
+  "defaut": "Une fois le rond retiré d'un trou, ce trou pouvait encore être désigné comme « doublé probable » (« deux balles y sont peut-être passées » avec zéro impact) ; « 1 000 » avec une espace était refusé pour une distance.",
+  "correction": "Un trou n'est désigné comme doublé que s'il porte encore un impact ; sinon l'écran invite à toucher le trou oublié. Les espaces sont comprises dans une distance.",
+  "verifie_par": "F40, F36"
+ },
+ {
+  "id": "D55",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, troisième contrôle sur la 1.0 bêta 4 avant mise en ligne (N3, N4 : contrôles D55, D78, D82 à D88)",
+  "defaut": "La correction D54 avait amené deux régressions. Un amas de trois trous en ligne, dont deux seulement sont vus, n'était plus proposé pour le troisième quand la taille des trous n'est pas indiquée : l'impact le plus proche est à un peu plus de 0,8 trou de l'endroit libre, et la règle de D54 l'écartait ; le doublé allait alors sur un trou seul et l'écran disait « Le compte y est ». Et après « Annuler », le cercle vert pouvait revenir sur un autre trou quand deux trous avaient le même excès.",
+  "correction": "L'analyse donne à chaque doublé probable l'étendue de sa tache (centre et portée) et son rang. L'écran cherche un impact dans toute cette étendue, et un doublé annulé reprend sa place d'après son rang.",
+  "verifie_par": "test du code (candidats : étendue et rang, amas en ligne) ; F45, avec contrôle négatif sur le code d'avant : échec « triangle 3, ligne 2 », et cercle vert déplacé de 50 mm après « Annuler »"
+ },
+ {
+  "id": "D56",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, quatrième contrôle de la 1.0 bêta 4 (D90, limite inscrite MD52)",
+  "defaut": "Un amas en ligne dont le tireur avait retiré tous les ronds restait désigné comme doublé probable si un trou seul, non relié, gardait son rond à moins d'un calibre et demi : l'appli cherchait un rond dans un cercle autour de la tache.",
+  "correction": "L'appli suit la tache elle-même dans le masque de l'analyse, de proche en proche, et ne compte que les ronds posés dessus.",
+  "verifie_par": "test du code (trou voisin à 1,3 calibre, avec témoin : l'ancien cercle le prenait) ; F52"
+ },
+ {
+  "id": "D57",
+  "partie": "minuteur",
+  "trouve_par": "essais F47 et F48, à leur premier passage, pendant la construction",
+  "defaut": "Après « Série suivante », le commandement et son bip attendaient la fin d'un enregistrement ; une série de gongs validée n'était gardée qu'au toucher suivant : une page rechargée entre les deux la perdait.",
+  "correction": "L'écran et le son d'abord, l'enregistrement ensuite ; une série est gardée dès sa validation, et la reprise revient sur ce « stop » sans la redemander ni recompter les coups.",
+  "verifie_par": "F47, F48 (rechargement juste après la validation, puis en plein chargement)"
+ },
+ {
+  "id": "D58",
+  "partie": "minuteur",
+  "trouve_par": "essai F50, à son premier passage, pendant la construction",
+  "defaut": "Un programme ouvert après la suppression d'un son importé montrait encore le nom de ce son : la liste des sons datait de l'affichage de l'écran.",
+  "correction": "La liste des sons importés est relue à chaque ouverture d'un programme.",
+  "verifie_par": "F50"
+ },
+ {
+  "id": "D59",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (I1, important)",
+  "defaut": "Un toucher double sur « Série suivante » tombait sur « Pause », qui prenait sa place : le chargement se mettait en pause tout seul. Même cause : un toucher double sur « Démarrer l'épreuve », « Valider » ou « Arrêter » armait ou confirmait l'arrêt, et « Confirmer l'arrêt » ne se désarmait jamais.",
+  "correction": "Un bouton du minuteur qui vient d'apparaître ou de changer n'obéit pas pendant un tiers de seconde ; « Confirmer l'arrêt » se désarme seul après quatre secondes et à chaque nouvelle étape ; pendant qu'un minuteur démarre, plus rien ne s'ouvre sur la liste.",
+  "verifie_par": "F53 (touchers doubles sur les quatre boutons, désarmement) ; contrôle négatif : garde retirée, F53 échoue"
+ },
+ {
+  "id": "D60",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M1)",
+  "defaut": "Une page rechargée sur un « stop », avant d'avoir noté les gongs, faisait rejouer la série ; le bandeau annonçait à tort « série suivante » ; rien n'était gardé avant le premier « Série suivante ».",
+  "correction": "Le match en cours est noté à chaque étape, dès la préparation. La reprise revient sur ce « stop » avec les gongs à noter, sans recompter les coups ; pendant « attention » ou « tirez », elle revient au chargement. Le bandeau dit où l'on reprend. Un match quitté avant le premier coup n'est pas gardé.",
+  "verifie_par": "F53 (rechargée pendant « tirez », puis sur « stop » : 20 coups et non 25), F48 ; contrôle négatif : note à chaque étape retirée, F53 échoue"
+ },
+ {
+  "id": "D61",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M2)",
+  "defaut": "Un nom de 40 lettres sans espace élargissait la page : annonce, feuille du programme, plein écran.",
+  "correction": "Les textes du minuteur, des feuilles et des annonces se coupent où il faut. L'essai compare désormais la page à la largeur réelle de l'écran : sur un téléphone, une page trop large ne déborde pas, elle rapetisse tout.",
+  "verifie_par": "F55 ; contrôles négatifs : coupure retirée de l'annonce, puis du plein écran, F55 échoue (332 et 1 472 points de trop)"
+ },
+ {
+  "id": "D62",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M3)",
+  "defaut": "Deux programmes du même nom : par un toucher double collé sur « Copier en programme libre », ou depuis deux fenêtres.",
+  "correction": "Une feuille ne copie qu'une fois ; les noms déjà pris sont relus dans la base au moment d'enregistrer ; un envoi déjà en cours n'est pas relancé.",
+  "verifie_par": "F56 (toucher double : 1 copie ; deux fenêtres : 1 seul « Jumeau ») ; contrôle négatif : relecture retirée, F56 échoue"
+ },
+ {
+  "id": "D63",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M4)",
+  "defaut": "Le même match repris dans deux fenêtres était gardé deux fois, et les cartouches sortaient deux fois du stock.",
+  "correction": "Un match reçoit son identité au départ ; elle suit le match en cours. Au moment de garder, un match déjà gardé n'est pas réécrit et ne touche plus au stock : l'appli le dit.",
+  "verifie_par": "F56 (1 match, stock 100 → 95) ; contrôle négatif : vérification retirée, stock à 90, F56 échoue"
+ },
+ {
+  "id": "D64",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M5)",
+  "defaut": "Texte grossi à 200 % : « 5:00 » faisait 440 points de large et sortait de l'écran.",
+  "correction": "La taille du temps et du mot est plafonnée à la largeur de l'écran ; le temps reste sur une ligne.",
+  "verifie_par": "F55 (écran de 320 points, 100 % et 200 % : 184 points) ; contrôle négatif : plafond retiré, F55 échoue"
+ },
+ {
+  "id": "D65",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M6)",
+  "defaut": "Écran de 320 points : les dix gongs de l'épreuve 821 faisaient 40 points de large, 30 à 200 %.",
+  "correction": "La distance se lit au-dessus de sa rangée : chaque gong garde toute la largeur.",
+  "verifie_par": "F55 (51 points à 100 % et à 200 %) ; contrôle négatif : distance remise à côté, 40 points, F55 échoue"
+ },
+ {
+  "id": "D66",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M7)",
+  "defaut": "Au clavier, le curseur se perdait après chaque action du plein écran ; son cerne bleu sur le rouge avait un contraste de 1,1 ; le temps restant n'était jamais annoncé ; l'annonce ne disait pas la série.",
+  "correction": "Le curseur revient sur le bouton qui remplace celui qu'on vient d'activer ; le cerne prend la couleur du texte de l'écran ; le temps restant peut être lu par un lecteur d'écran ; l'annonce de chaque étape dit la durée et la série.",
+  "verifie_par": "F55 (contraste du cerne 6,6 sur rouge, 5,4 sur vert, 17,3 en pause), F47 (annonces) ; contrôles négatifs : curseur non rendu, puis cerne de la couleur du bouton, F55 échoue"
+ },
+ {
+  "id": "D67",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M8)",
+  "defaut": "Téléphone fermé une heure pendant la préparation : au réveil, 5 coups étaient comptés que personne n'avait tirés, le rattrapage traversant « tirez » et « stop ».",
+  "correction": "Dans une épreuve, un « tirez » que l'écran n'a pas montré (ou montré avec plus de trois secondes de retard) ne compte pas : le minuteur reprend au chargement de la série, le dit, et « chargez » sonne. Un « tirez » vu puis fini pendant la veille reste compté.",
+  "verifie_par": "F54, test du code ; contrôle négatif : retour au chargement retiré, F54 échoue"
+ },
+ {
+  "id": "D68",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M9)",
+  "defaut": "« Abandonner ce match » et la suppression d'un son importé se faisaient en un toucher, alors que les autres suppressions en demandent deux.",
+  "correction": "Deux touchers partout où quelque chose s'efface : abandon d'un match, suppression d'un son, « Ne pas garder » sur le résultat.",
+  "verifie_par": "F48, F50, F53 ; contrôle négatif : abandon en un toucher, F48 échoue"
+ },
+ {
+  "id": "D69",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M10)",
+  "defaut": "« 1h30 » était accepté comme durée et lu une minute trente.",
+  "correction": "Les heures ne se saisissent pas : « 1h30 », « 2h », « 1 h 30 » sont refusés, avec la consigne.",
+  "verifie_par": "test du code, F56 ; contrôle négatif : « h » accepté de nouveau, F56 échoue"
+ },
+ {
+  "id": "D70",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M11)",
+  "defaut": "Dans un navigateur qui ne garde rien, seul l'écran Tir prévenait : ni le premier écran, ni Matériel, ni Minuteur.",
+  "correction": "Le premier écran, Matériel et Minuteur préviennent aussi, chacun avec ce qui sera perdu.",
+  "verifie_par": "F56, F25 ; contrôle négatif : message retiré du Minuteur, F56 échoue"
+ },
+ {
+  "id": "D71",
+  "partie": "score",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M12)",
+  "defaut": "Carabine 10 m : tout 10 comptait comme mouche. Le catalogue donnait 0,5 mm à la mouche, qui est en fait le diamètre du 10 ; le règlement compte la mouche quand le point blanc est enlevé en entier. La note de vérification disait à tort « zones, mouche et visuel identiques ».",
+  "correction": "La cible porte sa propre règle de mouche : point blanc enlevé en entier, soit le centre du plomb à 2,0 mm au plus pour un calibre de 4,5 mm. Sans calibre connu, aucune mouche n'est annoncée. La note de vérification est rectifiée dans le catalogue.",
+  "verifie_par": "test du code (10 plombs dans le 10 : 3 mouches et non 10) ; contrôle des données : catalogue de l'appli identique à la transcription"
+ },
+ {
+  "id": "D72",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (M13)",
+  "defaut": "Les gongs d'une série ne pouvaient plus être corrigés après coup : ni après la série suivante, ni dans « Mes matchs ».",
+  "correction": "Chaque série se corrige d'un gong en moins ou en plus, sur l'écran du résultat et dans la fiche du match ; le total suit à l'écran.",
+  "verifie_par": "F47 ; contrôle négatif : boutons du résultat débranchés, F47 échoue"
+ },
+ {
+  "id": "D73",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, premier contrôle de la 1.0 bêta 5 (remarques de simplicité)",
+  "defaut": "Feuille « Nouveau programme » haute de 1 588 points, « Enregistrer » deux écrans plus bas ; « étape 9 sur 23 » ne disait rien au tireur ; en pause pendant « tirez », l'écran ne disait plus si on pouvait tirer ; rien avant de quitter un match en cours ; pas de total avant « Garder » ; « Score de l'épreuve : sur 200. » et « 9 gongs tombés sur 20 notés » peu clairs ; la préparation partait sans un son.",
+  "correction": "« Enregistrer » reste en vue au bas de la feuille, nom et durée d'une étape côte à côte ; le plein écran dit « série 3 sur 6 » ; la pause dit « ne tire pas » ; le plein écran a sa propre adresse : le bouton retour ramène à la liste du minuteur, où le match attend ; le résultat montre le total avant de garder, avec des phrases entières ; la préparation part sur un bip court ; « Copier en programme libre » passe au second plan.",
+  "verifie_par": "F47, F53, F55 ; contrôles négatifs : bouton non collé au bas de la feuille, puis adresse du plein écran retirée, F55 et F53 échouent"
+ },
+ {
+  "id": "D74",
+  "partie": "minuteur",
+  "trouve_par": "essais F55 et F56, à leur premier passage, pendant la correction",
+  "defaut": "Après la fermeture d'une feuille, le second toucher d'un doigt qui rebondit tombait sur l'écran du dessous et y ouvrait autre chose. Sans plafond de taille, le temps passait sur deux lignes au lieu de déborder : la mesure de largeur seule ne le voyait pas.",
+  "correction": "Le voile d'une feuille fermée reste un tiers de seconde, vide et transparent : il absorbe le rebond, dans toute l'appli. Le temps ne passe jamais à la ligne ; l'essai compte aussi les lignes.",
+  "verifie_par": "F56, F55 ; toute la suite relancée, la fermeture des feuilles touchant tous les écrans"
+ },
+ {
+  "id": "D75",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D1, important)",
+  "defaut": "« Passer cette attente » touché deux fois pendant la préparation passait aussi la minute de chargement : la garde ne repartait que si la liste des boutons changeait, et préparation et chargement ont les mêmes.",
+  "correction": "La garde repart à chaque étape, même quand les boutons sont les mêmes.",
+  "verifie_par": "F57 (deux touchers à 0, 150 et 300 ms : « chargez », étape 1) ; contrôle négatif"
+ },
+ {
+  "id": "D76",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D2, important)",
+  "defaut": "Le second toucher d'un doigt qui rebondit cochait ou décochait un gong (« Corriger les gongs », « Reprendre : noter les gongs », toucher visant « Pause » à la fin du tir) ou changeait une série du résultat (« Voir le résultat ») : le score bougeait sans que le tireur l'ait voulu.",
+  "correction": "Un seul mécanisme pour toute l'appli : pendant un tiers de seconde après l'apparition d'une feuille, d'une étape du minuteur, des gongs ou du résultat, un voile transparent couvre l'écran et les touchers ne comptent pas. Les gongs, les séries du résultat, « Garder » et « Ne pas garder » vérifient en plus l'heure de leur apparition, pour deux touchers arrivés dans le même instant.",
+  "verifie_par": "F57 (écran de 320 × 568, quatre situations du testeur) ; contrôle négatif"
+ },
+ {
+  "id": "D77",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D3)",
+  "defaut": "Les confirmations en deux touchers cédaient à un toucher double : « Ne pas garder », « Abandonner ce match », « Supprimer » un son, « Supprimer ce match ».",
+  "correction": "Le second toucher ne vaut confirmation qu'un tiers de seconde après le premier, partout où l'appli efface (Matériel compris).",
+  "verifie_par": "F57 ; contrôle négatif"
+ },
+ {
+  "id": "D78",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D4)",
+  "defaut": "Gongs corrigés sur le résultat, puis page rechargée : la correction était perdue.",
+  "correction": "Une série corrigée sur le résultat est gardée tout de suite avec le match en cours.",
+  "verifie_par": "F57 (120 sur 400 après rechargement) ; contrôle négatif"
+ },
+ {
+  "id": "D79",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D5)",
+  "defaut": "Démarrer une autre épreuve effaçait sans question le match qui attendait.",
+  "correction": "La feuille de l'épreuve dit qu'un match n'est pas fini et que démarrer l'abandonne ; il faut deux touchers.",
+  "verifie_par": "F57 ; contrôle négatif"
+ },
+ {
+  "id": "D80",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D6)",
+  "defaut": "Au clavier, dans « Nouveau programme », des champs atteints par Tab restaient cachés sous « Enregistrer » collé en bas (2 sur un écran de 390 × 844, 7 sur 320 × 568).",
+  "correction": "Un champ qui prend le curseur sous le bouton collé fait remonter la feuille juste ce qu'il faut.",
+  "verifie_par": "F55 (390 × 844), F57 (320 × 568) ; contrôle négatif"
+ },
+ {
+  "id": "D81",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D7)",
+  "defaut": "Écran de 320 × 568, texte à 200 % : lancé depuis une liste défilée, le plein écran s'ouvrait décalé, le mot et le temps au-dessus de l'écran.",
+  "correction": "Le plein écran s'ouvre toujours en haut.",
+  "verifie_par": "F57 (liste défilée de 728 points) ; contrôle négatif"
+ },
+ {
+  "id": "D82",
+  "partie": "matériel",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (C2-D8, défaut ancien, déjà en bêta 4, vu 3 fois sur 18)",
+  "defaut": "« Enregistrer » une arme touché deux fois à moins de 20 ms : deux armes du même nom, par intermittence ; pareil pour une séance du carnet.",
+  "correction": "Un formulaire de Matériel déjà en cours d'envoi n'est pas renvoyé.",
+  "verifie_par": "F56 (cinq touchers doubles : 5 armes et non 10) ; contrôle négatif, à lire avec prudence : le défaut ne se montrait qu'une fois sur six"
+ },
+ {
+  "id": "D83",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, second contrôle de la 1.0 bêta 5 (points « à vérifier » 1, 5 et 6)",
+  "defaut": "Un réveil dans les trois secondes après « tirez » montrait l'écran vert sans que le bip ait sonné ; sans stockage, Progression ne prévenait pas ; « 1.30 » et « 1,30 » étaient lus une minute trente ; le refus de « 1h30 » ne disait pas que les heures ne se saisissent pas.",
+  "correction": "Même seuil d'une seconde pour l'écran et pour le son : un « tirez » montré est un « tirez » qui a sonné, sinon retour au chargement. Progression prévient. « 1.30 » et « 1,30 » sont refusés. Une durée écrite avec des heures reçoit sa propre consigne.",
+  "verifie_par": "tests du code, F54, F56"
+ },
+ {
+  "id": "D84",
+  "partie": "minuteur",
+  "trouve_par": "essai F57, à son premier passage, pendant la correction",
+  "defaut": "Deux touchers arrivés dans le même instant passaient tous les deux avant que le voile soit posé : « Ne pas garder » armé puis confirmé d'un seul geste.",
+  "correction": "Le voile ne suffit pas seul : chaque confirmation, les gongs et les séries comparent aussi l'heure du toucher à celle de leur apparition.",
+  "verifie_par": "F57 (touchers à 0 ms)"
+ },
+ {
+  "id": "D85",
+  "partie": "tir en direct",
+  "trouve_par": "testeur indépendant, troisième contrôle de la 1.0 bêta 5 (C3-D1, important ; défaut ancien, déjà dans la bêta 4 en ligne)",
+  "defaut": "« Annuler » touché deux fois retirait deux impacts : le compte changeait sans que le tireur l'ait voulu.",
+  "correction": "Un second « Annuler » ne compte qu'un tiers de seconde après le premier.",
+  "verifie_par": "F58 (0, 150 et 300 ms : un impact de moins à chaque fois), F06 ; contrôle négatif"
+ },
+ {
+  "id": "D86",
+  "partie": "toute l'appli",
+  "trouve_par": "testeur indépendant, troisième contrôle de la 1.0 bêta 5 (C3-D2 ; défaut ancien)",
+  "defaut": "« Changer de cible » touché deux fois changeait la cible ; au premier écran, une cible touchée deux fois ouvrait la caméra, la photo ou l'essai.",
+  "correction": "Tout écran qui vient d'apparaître n'obéit pas pendant un tiers de seconde, comme les feuilles.",
+  "verifie_par": "F58 ; contrôle négatif"
+ },
+ {
+  "id": "D87",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, troisième contrôle de la 1.0 bêta 5 (C3-D3 ; défaut ancien)",
+  "defaut": "Sur une photo, un second toucher au même endroit posait un second impact plus bas : la photo glisse sous le doigt après le premier ajout.",
+  "correction": "Un second toucher au même endroit de l'écran (à moins de 12 points), dans le tiers de seconde, ne compte pas. Deux touchers posés sur deux trous voisins restent pris.",
+  "verifie_par": "F58, F31, F45, F52 ; contrôle négatif"
+ },
+ {
+  "id": "D88",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, troisième contrôle de la 1.0 bêta 5 (C3-D4)",
+  "defaut": "La touche Entrée maintenue passait la garde : plusieurs étapes passées d'un coup, un arrêt confirmé.",
+  "correction": "Une touche Entrée maintenue ne répète plus l'action d'un bouton, dans toute l'appli (sauf moins et plus).",
+  "verifie_par": "F58 (une seconde de touche maintenue : une seule étape passée) ; contrôle négatif"
+ },
+ {
+  "id": "D89",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, troisième contrôle de la 1.0 bêta 5 (C3-D5 ; régression de la correction D75)",
+  "defaut": "Dans un programme aux étapes d'une seconde, l'écran redevenait sourd à chaque étape et l'arrêt armé se désarmait : « Arrêter » puis « Confirmer l'arrêt » ne réussissait qu'à la huitième tentative, « Pause » sept fois sur dix.",
+  "correction": "La garde ne repart que si le tireur fait lui-même changer l'étape, ou si les boutons changent. L'arrêt armé tient ses quatre secondes, même quand l'étape change toute seule.",
+  "verifie_par": "F58 (« Pause » pris 5 fois sur 5 au début d'une étape, arrêt du premier coup) ; contrôle négatif"
+ },
+ {
+  "id": "D90",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, troisième contrôle de la 1.0 bêta 5 (points « à vérifier » 1, 2 et 4) et essai F48 devenu instable pendant la correction",
+  "defaut": "Gros texte sur petit écran : après avoir défilé pour toucher un bouton, le mot et le temps de l'étape suivante restaient hors de l'écran. La précision saisie sur le résultat était perdue au rechargement. Sans stockage, l'écran de la photo ne prévenait pas. Et une course : la garde à l'heure pouvait durer un millième de seconde de plus que le voile, un toucher posé juste à sa levée était alors perdu.",
+  "correction": "L'écran remonte quand une nouvelle étape s'affiche hors de vue ; la précision suit le match en cours comme les gongs ; l'écran de la photo prévient ; l'heure d'apparition est prise avant de poser le voile.",
+  "verifie_par": "F47 et F48 rejoués trois fois de suite, F56, suite complète"
+ },
+ {
+  "id": "D91",
+  "partie": "toute l'appli",
+  "trouve_par": "testeur indépendant, quatrième contrôle de la 1.0 bêta 5 (C4-D1, clavier seulement)",
+  "defaut": "Entrée tenue une demi-seconde sur « Ajouter une séance » enregistrait une séance du jour : les répétitions de la touche arrivaient dans le champ de la feuille qui venait de s'ouvrir, et la correction D88 ne les retenait que sur les boutons.",
+  "correction": "Une touche Entrée maintenue ne répète plus rien, bouton ou champ (sauf sur moins et plus).",
+  "verifie_par": "F58 (feuille ouverte, aucune séance, aucune erreur affichée) ; contrôle négatif"
+ },
+ {
+  "id": "D92",
+  "partie": "minuteur",
+  "trouve_par": "testeur indépendant, quatrième contrôle de la 1.0 bêta 5 (C4-D2 ; contrepartie de la correction D89)",
+  "defaut": "« Passer cette attente » touché dans le tiers de seconde qui suit la fin de la préparation arrivée à son terme passait la minute de chargement : « tirez » venait plus tôt que le tireur ne l'attendait.",
+  "correction": "Une seule règle : la garde repart à chaque étape qu'on peut passer, qu'elle arrive par un toucher ou toute seule. Les autres étapes, qui n'ont que « Pause » et « Arrêter », ne rendent pas l'écran sourd.",
+  "verifie_par": "F58 (toucher 0 et 250 ms après la fin de la préparation : chargement, la minute entière), F57 ; contrôles négatifs"
+ },
+ {
+  "id": "D93",
+  "partie": "analyse d'une photo",
+  "trouve_par": "testeur indépendant, quatrième contrôle de la 1.0 bêta 5 (C4-D3 ; suite de la correction D87)",
+  "defaut": "Le même endroit touché toutes les 300 ms : seul le premier toucher comptait, chaque toucher ignoré relançant le tiers de seconde.",
+  "correction": "Un toucher ignoré ne relance pas le délai : le suivant, posé, est pris. Reste une limite, dite au plan : deux ronds d'un doublé à moins de 12 points l'un de l'autre se retirent en deux touchers séparés d'au moins un tiers de seconde.",
+  "verifie_par": "F58 (trois touchers toutes les 300 ms : le premier et le troisième comptent) ; contrôle négatif"
+ },
+ {
+  "id": "D94",
+  "partie": "comptage en direct",
+  "trouve_par": "essai F28 à l'adresse réelle, après la mise en ligne de la 1.0 bêta 5 ; puis le banc « coups tirés à des instants quelconques », écrit pour le cerner",
+  "defaut": "Selon l'instant du coup par rapport aux images analysées, un impact de plus pouvait être compté : au bord d'un trou qui touche un trait de la cible, ou sur un trait seul, loin de tout tir. La cible bouge d'une fraction de pixel d'une image à l'autre : un trait fin se retrouve net dans l'image et étalé sur deux pixels dans l'image de départ, et l'écart passait pour un trou. Les deux fenêtres de l'essai F28 n'y étaient pour rien : la seconde ne faisait que décaler l'instant du coup. Défaut ancien, déjà dans la bêta 4. Avec le détecteur de la bêta 5, en simulation : 6 impacts en trop sur 3 147 tirs (5 séries sur 330).",
+  "correction": "Les traits fins imprimés de la cible sont relevés une fois sur l'image de départ. Une tache confirmée dont plus de 42 % des pixels, en moyenne sur les images où elle a été vue, sont posés sur un de ces traits n'est plus comptée : c'est le trait, qui a bougé d'une fraction de pixel. Elle entre dans la référence, comme un reste de bord. La règle ne joue que si le trou attendu (calibre rapporté à l'échelle de l'image) fait au moins 6 points d'image : voir D99. Quatre autres corrections ont été essayées puis écartées, parce qu'elles faisaient manquer un petit trou posé sur un trait ou inventaient des impacts : deux qui effaçaient l'écart pixel par pixel sur le trait, une qui comparait le profil de l'image en travers du trait, et la même règle appliquée image par image avec une limite d'un tiers. Elles ne sont plus dans le code. Ce que la correction ne règle pas, en simulation : sur les cibles aux trous de moins de 6 points d'image, rien ne change par rapport à la bêta 5, impacts en trop compris ; dans une série très serrée, un impact en trop reste possible sur un trait seul (dette MD79) ; un trou coupé en deux par un trait peut encore être compté deux fois (dette MD78). La limite de 42 % n'a pas de marge mesurée (dette MD77).",
+  "verifie_par": "tests du code instants.test.mjs (passage de F28, séries du banc, petits trous, chacun avec son témoin sans la correction) ; banc essais/banc-instants.mjs et deux autres lots de séries, rejoués après D99 ; banc du détecteur et banc de la boucle complète ; mesures essais/mesure-part-trait.txt, essais/mesure-cadence.txt et essais/mesure-second-tir.txt ; passage de F28 rejoué dans Chromium (essais/mesure-md71.json) ; contre-essai indépendant (essais/rapport-testeur-1.0.0-beta.6.md). Chiffres dans la preuve de test. Simulation seulement."
+ },
+ {
+  "id": "D95",
+  "partie": "toute l'appli",
+  "trouve_par": "essai F24 à l'adresse réelle, après la mise en ligne de la 1.0 bêta 5",
+  "defaut": "« Minuteur » touché, puis un autre onglet avant que le règlement du TAR soit arrivé : l'écran du minuteur se dessinait par-dessus l'autre. L'adresse disait un écran, la page en montrait un autre. Introduit par la bêta 5, qui charge le règlement à la première ouverture du minuteur.",
+  "correction": "Chaque écran demandé porte un numéro. Un écran dont les lectures finissent après qu'un autre a été demandé ne se dessine plus, ne remonte plus la page et ne rend plus l'écran sourd.",
+  "verifie_par": "F59 (règlement retardé de 0,9 s) ; contrôle négatif"
+ },
+ {
+  "id": "D96",
+  "partie": "toute l'appli",
+  "trouve_par": "équipe, en cherchant le défaut D95 sur les autres écrans",
+  "defaut": "Même défaut sur trois écrans plus anciens, jamais vu parce qu'il demande une lecture lente : l'écran Matériel pouvait se dessiner par-dessus l'onglet touché ensuite ; une photo dont la lecture finissait après « Retour » ouvrait l'écran de correction par-dessus l'accueil ; un refus de la caméra arrivé après avoir quitté le tir en direct affichait l'erreur « Caméra » par-dessus l'accueil.",
+  "correction": "Même règle que D95 sur les écrans où le défaut a été trouvé : accueil, tir en direct (lecture de la série en attente, erreur de caméra, écran gardé allumé), résultat d'une série (lecture de la série), Progression, Matériel, liste du minuteur, photo. Le contre-essai indépendant a montré que ce n'était pas tout : voir D100.",
+  "verifie_par": "F59 (stockage retardé de 0,8 s, photo de 1 s, caméra de 1 s) ; un contrôle négatif par écran"
+ },
+ {
+  "id": "D97",
+  "partie": "essais",
+  "trouve_par": "essai F22 à l'adresse réelle, après la mise en ligne de la 1.0 bêta 5",
+  "defaut": "Les essais F22 et F24 relisaient la page dès que l'adresse avait changé, avant que l'écran soit dessiné. F22 échouait à l'adresse réelle, où le règlement met plus longtemps à arriver ; F24 pouvait relire les mots de l'écran d'avant, et ne voyait donc pas toujours l'écran qu'il disait contrôler.",
+  "correction": "Après un toucher sur un onglet, l'essai attend le titre de l'écran demandé (toucher_onglet).",
+  "verifie_par": "suite complète sur cette machine, puis à l'adresse réelle"
+ },
+ {
+  "id": "D98",
+  "partie": "essais",
+  "trouve_par": "tests du code, après la correction D94",
+  "defaut": "L'essai du reste de bord (D09) exigeait qu'au moins 5 restes soient vus puis écartés. Avec une première version de la correction D94, écartée depuis, ces restes ne naissaient plus et l'essai échouait alors que les comptes étaient justes. Il ne disait pas non plus laquelle des protections tenait les comptes.",
+  "correction": "Les deux protections sont vérifiées séparément : comptes exacts avec le détecteur actuel ; comptes exacts et au moins 5 restes écartés avec la règle du reste de bord seule (règle des taches sur un trait coupée).",
+  "verifie_par": "tests du code detecteur.test.mjs"
+ },
+ {
+  "id": "D99",
+  "partie": "comptage en direct",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 6 (constat I1)",
+  "defaut": "La première version de la correction D94 faisait manquer des tirs que la bêta 5 comptait : sur la cible pistolet vitesse 25 m, où un trou fait 4 points d'image dans le simulateur, un vrai trou posé sur un trait a jusqu'à 63 % de ses pixels sur ce trait, et la règle l'écartait. Mesuré par le testeur : 35 tirs manqués contre 29 sur 6 210 tirs choisis près d'un trait. Le journal disait « aucun tir manqué en plus » : c'était faux.",
+  "correction": "La séance annonce au détecteur la largeur attendue d'un trou, d'après le calibre et l'échelle de l'image. La règle D94 ne joue que si cette largeur fait au moins 6 points d'image. Au-dessous, le détecteur compte comme celui de la bêta 5 : les tirs manqués en plus disparaissent, les impacts en trop de la bêta 5 restent. Dans le simulateur, la règle joue sur quatre cibles (carabine 10 m, pistolet 10 m, C50, carabine 50 m) et ne joue pas sur deux (pistolet vitesse 25 m, carabine 300 m). Sur un téléphone, cela dépendra du cadrage.",
+  "verifie_par": "instants.test.mjs (petits trous : comptés comme par le témoin, manqués si la règle est forcée ; largeur annoncée) ; les deux séries du testeur rejouées (8 tirs comptés sur 8, deux fois) ; les trois lots du banc rejoués. Simulation seulement."
+ },
+ {
+  "id": "D100",
+  "partie": "toute l'appli",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 6 (constats M1 à M6), avec un stockage ralenti exprès",
+  "defaut": "Après D95 et D96, il restait des suites en retard. Le résultat d'une série avec munitions se dessinait par-dessus l'écran demandé ensuite. Un minuteur démarrait derrière un autre écran. Les feuilles « Sons », « Nouveau programme » et « Réglage de cette série » s'ouvraient sur l'écran d'après. Une feuille ouverte depuis un écran déjà quitté y restait. Le résultat d'un match arrêté arrivait en retard, ou une erreur passait dans la console. Après un enregistrement lent (cible choisie, série terminée, photo validée), l'appli ramenait à l'écran d'avant la demande. Aucun de ces cas ne perdait de données. Le journal disait « tous les écrans » : c'était faux.",
+  "correction": "Chaque action qui attend le stockage ou le réseau vérifie, au retour, que l'écran n'a pas changé : sinon elle garde ce qui devait l'être et ne touche plus à l'écran. L'écran qu'on quitte n'obéit plus au doigt dès qu'un autre est demandé. Le résultat d'un match vérifie qu'il est toujours le match en cours. Les écrans et actions repris sont ceux que le testeur a cités ; aucune promesse au-delà.",
+  "verifie_par": "F60 (actions en retard), F61 (résultats en retard) ; 11 défauts remis exprès, 11 détectés"
+ },
+ {
+  "id": "D101",
+  "partie": "minuteur",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 6 (constat M7). Déjà ainsi en bêta 5",
+  "defaut": "Règlement du TAR injoignable à la toute première ouverture du minuteur : message en anglais (« Failed to fetch »), mauvais onglet signalé, et il fallait passer par un autre onglet pour réessayer.",
+  "correction": "Message en français qui dit quoi faire ; l'onglet Minuteur reste signalé ; toucher de nouveau l'onglet de l'écran affiché le redessine, sur toute l'appli.",
+  "verifie_par": "F62 ; 2 défauts remis exprès, 2 détectés"
+ },
+ {
+  "id": "D102",
+  "partie": "tir simulé",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 6 (constat M8). Déjà ainsi avant",
+  "defaut": "« Essayer sans caméra » sur la carabine 10 m : après 5 tirs, « Tirer un coup » ne faisait plus rien, sans message. Le tir simulé ne trouvait plus de place pour un trou qui ne chevauche pas les autres.",
+  "correction": "Le tir simulé élargit le groupe quand la place manque (26 tirs partis et comptés à l'essai). Quand il n'y a vraiment plus de place, le bouton s'éteint et l'écran le dit.",
+  "verifie_par": "F62 ; 1 défaut remis exprès, détecté"
+ },
+ {
+  "id": "D103",
+  "partie": "stockage",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 6 (deux points « à vérifier », lus dans le code), puis l'équipe en les rejouant",
+  "defaut": "Suites d'un enregistrement très lent, jamais vues en usage. Une photo validée dont l'enregistrement finissait pendant une série en direct effaçait la série interrompue de celle-ci. Un match gardé en retard arrêtait le minuteur lancé depuis, et pouvait effacer ce qui permettait de reprendre un autre match.",
+  "correction": "L'enregistrement d'une série ou d'un match n'efface ce qui est en attente que si c'est bien le sien. La fin d'un enregistrement n'arrête que son propre minuteur. Le match en cours d'enregistrement qui restait proposé à la reprise est traité par D107.",
+  "verifie_par": "F61 et F62 ; 3 défauts remis exprès, 3 détectés"
+ },
+ {
+  "id": "D104",
+  "partie": "photo",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 6 (détail de texte)",
+  "defaut": "Le texte de remplacement de la photo disait « avec les 1 impacts retenus ».",
+  "correction": "Singulier et pluriel accordés.",
+  "verifie_par": "F62"
+ },
+ {
+  "id": "D105",
+  "partie": "documents",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 6 (constats M9 et M10)",
+  "defaut": "La preuve de test, écrite avant la fin du dernier lot de séries, citait pour ce lot les chiffres d'un autre. Elle disait aussi que le dernier contre-essai datait de la première préversion. Le README renvoyait à la preuve de la bêta 5.",
+  "correction": "La preuve est réécrite par son script une fois tous les bancs finis ; la ligne du contre-essai et le renvoi du README sont corrigés.",
+  "verifie_par": "relecture de la preuve contre les fichiers de résultats"
+ },
+ {
+  "id": "D106",
+  "partie": "essais",
+  "trouve_par": "équipe, en écrivant l'essai F60",
+  "defaut": "Le stockage lent posé par l'essai retardait chaque réponse avec une minuterie : le navigateur fermait alors l'opération en cours, et un enregistrement en plusieurs temps échouait dans l'essai sans que l'appli y soit pour rien. F60 échouait pour cette raison.",
+  "correction": "Pendant le retard, l'essai tient l'opération ouverte, comme le fait le contre-essai indépendant, dont le procédé est repris.",
+  "verifie_par": "F59 à F62"
+ },
+ {
+  "id": "D107",
+  "partie": "stockage",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 6 (constats N2 et N3), avec un stockage ralenti exprès ; puis l'équipe, sur le changement d'arme d'une série",
+  "defaut": "Les cartouches pouvaient sortir deux fois d'un lot. Cas 1 (introduit par la correction D100) : « Terminer » puis retour pendant un enregistrement lent ; l'accueil, dessiné pendant l'enregistrement, présentait la série comme « interrompue » ; « Garder et voir le résultat » la gardait de nouveau et ressortait ses cartouches (stock 194 au lieu de 197 chez le testeur). Cas 2 (plus ancien) : page rechargée pendant l'enregistrement d'un match : le stock avait déjà baissé, le match n'était pas encore écrit ; repris et gardé, il ressortait ses cartouches (190 au lieu de 195). Cause commune : le stock, puis la série ou le match, s'écrivaient l'un après l'autre.",
+  "correction": "Ce qui sort d'un lot s'écrit dans le même bloc que la série ou le match qui le consomme : tout est fait, ou rien. Un match (fiche, cartouches, effacement du match en attente) est un seul bloc ; repris alors qu'il est déjà gardé, il est dit « déjà gardé ». Une série enregistrée de nouveau garde la sortie déjà notée et ne la refait pas ; changer l'arme d'une série rend les cartouches à l'ancien lot et les sort du nouveau dans un seul bloc. L'accueil ne présente plus comme « interrompue » une série en cours d'enregistrement.",
+  "verifie_par": "tests du code base.test.mjs (4 tests) ; F63 (page rechargée pendant et après l'écriture), F60, F61 ; 3 défauts remis exprès, 3 détectés. Le « tout ou rien » d'un match coupé en pleine écriture est vérifié par F63, sans contrôle négatif : l'ancienne écriture en deux temps ne se remet pas par un simple remplacement de ligne."
+ },
+ {
+  "id": "D108",
+  "partie": "comptage en direct",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 6 (constat N1)",
+  "defaut": "La taille de trou attendue (D99) venait du calibre de l'arme par défaut, pas des trous. En essai sans caméra avec une arme de 9 mm et la cible pistolet vitesse 25 m, la règle D94 jouait de nouveau sur des trous simulés de 4,3 points : 35 tirs manqués contre 29 pour la bêta 5 sur 1 620 tirs visant les traits (simulation).",
+  "correction": "En essai sans caméra, le comptage reçoit le calibre des trous que le tir simulé dessine. À la caméra, il reçoit toujours le calibre de l'arme par défaut : si elle est plus grosse que celle qu'on tire, le défaut reste possible (dette MD86).",
+  "verifie_par": "F64 ; instants.test.mjs (les six cibles tombent du même côté du seuil avec le calibre simulé et avec le calibre par défaut : les comptes des bancs restent valables) ; 1 défaut remis exprès, détecté"
+ },
+ {
+  "id": "D109",
+  "partie": "toute l'appli",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 6 (constat N4)",
+  "defaut": "La phrase qui confirme une action finie en retard (« Programme … créé ») s'affichait plus tard sur un autre écran.",
+  "correction": "Chaque phrase de confirmation est destinée à un écran et n'est montrée que par lui, une fois. Seule « Minuteur arrêté. », dite quand on quitte un minuteur en marche, est montrée par l'écran où l'on arrive.",
+  "verifie_par": "F60 ; 1 défaut remis exprès, détecté"
+ },
+ {
+  "id": "D110",
+  "partie": "minuteur",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 6 (lu dans le code, non reproduit par le testeur) ; reproduit par l'équipe avec une doublure du verrou d'écran",
+  "defaut": "Minuteur quitté pendant que le téléphone accordait le verrou qui garde l'écran allumé : le verrou arrivait après, n'était jamais rendu, et l'écran restait allumé jusqu'à ce qu'on quitte l'appli.",
+  "correction": "Un verrou qui arrive après que le minuteur a été quitté est rendu tout de suite. Le tir en direct le faisait déjà ; il a maintenant son essai.",
+  "verifie_par": "F59, avec une doublure du verrou (le navigateur d'essai le refuse) ; 2 défauts remis exprès, 2 détectés. Sur un vrai téléphone : T70"
+ },
+ {
+  "id": "D111",
+  "partie": "documents",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 6 (constat N5)",
+  "defaut": "Le plan et la feuille d'essai au stand citaient « 2 impacts en trop sur 360 tirs » en série serrée : chiffre du premier passage, avant D99. Avec le détecteur livré, le testeur en compte 10. Ils donnaient aussi « 3,6 points » pour les trous de la carabine 300 m : c'est la taille annoncée pour 5,6 mm, le trou simulé fait 5,0 points.",
+  "correction": "Chiffres remplacés par ceux du second contrôle ; la mesure essais/mesure-part-trait.txt donne la taille annoncée et la taille du trou simulé.",
+  "verifie_par": "relecture contre le rapport du testeur et les fichiers de mesure"
+ },
+ {
+  "id": "D112",
+  "partie": "stockage",
+  "trouve_par": "troisième contrôle indépendant de la 1.0 bêta 6 (constats N6 et N7), avec un stockage ralenti exprès",
+  "defaut": "Après D107, une série s'écrivait encore en deux temps : la série, puis ses cartouches et ses coups annoncés. Photo validée et page fermée entre les deux : la série restait gardée sans ses cartouches ni ses coups annoncés (stock 200 au lieu de 195). Et pendant qu'une série s'enregistrait, « Essayer sans caméra » ramenait à l'accueil sans rien dire. Le journal (D107) disait « tout est fait, ou rien » pour une série : c'était faux.",
+  "correction": "Une série s'écrit d'un seul bloc : la série, ses impacts, la sortie de ses cartouches et l'effacement de la série interrompue. Page fermée en plein enregistrement : rien n'est écrit. Les écrans qui lisent ensuite attendent la fin de ce bloc : l'accueil ne montre plus une série à moitié gardée, et un tir lancé aussitôt démarre.",
+  "verifie_par": "tests du code base.test.mjs ; F63 (série en direct et série d'après photo, page rechargée pendant l'écriture), F60 (accueil, puis « Essayer sans caméra » aussitôt) ; 2 défauts remis exprès, 2 détectés. Le « tout ou rien » lui-même est vérifié par F63, sans contrôle négatif."
+ },
+ {
+  "id": "D113",
+  "partie": "documents",
+  "trouve_par": "troisième contrôle indépendant de la 1.0 bêta 6 (constat N8)",
+  "defaut": "Trois phrases disaient plus que ce qui était fait : « tout est fait, ou rien » pour une série (voir D112) ; le renvoi à T70 pour le verrou d'écran du minuteur, alors que T70 ne parlait que du tir en direct ; le relevé d'empreintes des fichiers de vision, daté de trois heures après les bancs et écrit par aucun programme.",
+  "correction": "T70 couvre le tir en direct et le minuteur. La preuve dit comment le relevé a été fait pour cette version, et une commande le fait désormais au lancement des bancs (npm run banc:empreintes).",
+  "verifie_par": "relecture ; le relevé refait par la commande est identique au fichier"
+ },
+ {
+  "id": "D114",
+  "partie": "tir en direct",
+  "trouve_par": "quatrième contrôle indépendant de la 1.0 bêta 6 (constat N9), avec un enregistrement ralenti exprès",
+  "defaut": "Introduit par D112. Un coup part, « Terminer » est touché juste après : la série est gardée avec les impacts déjà comptés, puis le coup est compté pendant l'enregistrement et récrit la série interrompue, que l'enregistrement venait d'effacer. L'accueil proposait alors « Série interrompue : 3 impacts gardés » pour une série déjà gardée avec 2. « Annuler », touché pendant l'enregistrement, passait par le même chemin. Rien n'était perdu. Apparaît à partir de 0,3 s de retard chez le testeur ; rien à 0,1 s.",
+  "correction": "Dès que « Terminer » est touché, la série est figée : plus rien n'est compté, et l'écran de tir n'obéit plus jusqu'à la fin de l'enregistrement. S'il échoue, tout reprend. Un coup parti moins d'une demi-seconde avant « Terminer » n'est pas dans la série : c'était déjà le cas avant.",
+  "verifie_par": "F60 (coup parti 0,15 s avant « Terminer », puis « Annuler » touché pendant l'enregistrement) ; 2 défauts remis exprès, 2 détectés"
+ },
+ {
+  "id": "D115",
+  "partie": "analyse d'une photo",
+  "trouve_par": "le tireur, sur l'appli en ligne (1.0 bêta 6), avec la photo d'une vraie C50 tirée, le 30 décembre 2026",
+  "defaut": "Avec une autre cible choisie que celle de la photo, l'appli ne proposait rien ou n'importe quoi, sans jamais dire que la cible n'était peut-être pas la bonne : l'échelle de la photo vient de la cible choisie. Rejoué à l'adresse réelle avec sa photo (35 coups annoncés) : « Pistolet vitesse 25 m » 0 impact, « Carabine 10 m » 0, « Pistolet 10 m » 0, « Carabine 50 m » 2, « Carabine 300 m » 254 dont 248 à vérifier. Le message accusait les trous sombres. Défaut présent depuis l'arrivée de l'analyse d'une photo (1.0 bêta 3).",
+  "correction": "L'appli lit les anneaux imprimés et cherche la cible du catalogue à laquelle la photo ressemble (vision/photo.js, reconnaitre). Si ce n'est pas la cible choisie, elle ne propose aucun impact : elle pose la question « Vérifie ta cible », nomme les deux cibles, et un toucher analyse la photo avec la cible reconnue, qui devient la cible du tireur. « Garder » montre la proposition faite avec la cible choisie. Rien n'est changé d'office. Deux cartons de mêmes proportions ne se distinguent pas, une cible cadrée de près ne montre pas assez d'anneaux, et une cible sans anneau hors du rond noir ne se reconnaît pas : dans ces cas, rien n'est proposé. La première version de la règle posait pourtant une question à tort sur une carabine 300 m cadrée de près : voir D122.",
+  "verifie_par": "tests du code pur (chaque cible à anneaux du catalogue reconnue sur sa photo de synthèse, de face et de biais ; modèle écarté quand un anneau attendu manque ; rien de désigné sans anneaux) ; essais F65 et F66 ; 6 défauts remis exprès, 6 détectés ; la photo du tireur rejouée dans le navigateur avec les 5 mauvaises cibles : C50 proposée 5 fois, puis même proposition qu'avec la bonne cible ; les 6 photos réelles lisibles sont reconnues comme des C50 (le testeur : droites ou tournées, aucune question avec la C50 choisie, 24 fois sur 24 ; C50 proposée avec une autre cible, 120 fois sur 120). Aucune photo réelle d'une autre cible que la C50 n'a été essayée (T73, T75)"
+ },
+ {
+  "id": "D116",
+  "partie": "analyse d'une photo",
+  "trouve_par": "le tireur, même capture d'écran",
+  "defaut": "« Voir toute la cible » ne changeait rien quand la cible choisie était « Pistolet vitesse 25 m » : son rond noir va jusqu'à la dernière zone, la vue de près montrait déjà toute la cible. Le bouton changeait de nom, pas l'image. Sur les cinq autres cibles, il fonctionne (rejoué à l'adresse réelle).",
+  "correction": "Le bouton n'est montré que si la vue de près montre moins que toute la cible.",
+  "verifie_par": "essai F68 (bouton absent sur le pistolet vitesse 25 m, présent sur la C50 où il fait passer la vue de ± 115 à ± 256 mm) ; 1 défaut remis exprès, détecté"
+ },
+ {
+  "id": "D117",
+  "partie": "analyse d'une photo",
+  "trouve_par": "le tireur (photo d'une vraie C50, 35 coups de 9 mm, la plupart dans le noir), puis mesure de l'équipe",
+  "defaut": "Avec la bonne cible, l'appli en ligne proposait 16 impacts pour 35 coups. Les trous de cette photo sont plus sombres que l'encre du rond noir (rien de clair derrière le carton) : l'appli ne cherchait dans le noir que des trous plus clairs ou plus bruns que l'encre, et n'attrapait ici que des bords de carton déchiré. Limite connue et écrite (MD25), jamais mesurée. Mesure, par rapport aux 35 trous relevés à l'œil sur la photo : 13 trouvés, 22 manqués, 3 impacts en trop avec « 9 mm » indiqué ; 17 trouvés, 7 en trop sans taille indiquée.",
+  "correction": "Dans le noir, un point nettement plus sombre que l'encre autour de lui (au plus 60 % de son gris, et au moins 14 niveaux de moins) compte aussi comme un morceau de trou. Il se réunit le plus souvent au bord déchiré plus clair pour former une seule tache, de la taille du trou ; pas toujours (voir la fin de cette ligne). Les deux seuils ont été choisis sur un palier : de 0,45 à 0,62 le compte bouge peu ; à 0,7, l'ombre portée d'une des photos réelles fait de faux impacts.",
+  "verifie_par": "même photo, même relevé : 31 trous trouvés sur 35, 4 manqués, 3 en trop avec « 9 mm » ; 35 sur 35 et 4 en trop sans taille indiquée. Le testeur, avec son propre relevé des 35 trous, fait avant de lire celui de l'équipe (les deux s'apparient un à un, écart le plus grand 2,7 mm) : 30 trouvés et 4 en trop avec « 9 mm », 34 et 5 sans taille ; la photo tournée d'un quart, d'un demi ou de trois quarts de tour donne 32, 35 et 35 impacts au lieu de 34. Tests du code pur (trous sombres vus ; un seul impact par trou avec son bord déchiré, sur 3 trous de synthèse ; trous sombres et clairs ensemble ; ombre large, un tiers plus sombre, sans faux impact ; grain de la photo ignoré) ; essai F67 ; 1 défaut remis exprès, détecté. Sur les 5 photos réelles plus anciennes, dont le nombre de trous n'est pas connu, le nombre d'impacts proposés passe de 2, 40, 39, 55, 32 à 2, 43, 41, 55, 45 ; les nouveaux tombent sur des trous d'après un contrôle à l'œil, non mesuré ; mais certains de ces trous portaient déjà une marque, et en portent maintenant deux quand la taille est indiquée (3 trous d'une photo, vus par le testeur ; en synthèse, 6 trous sombres à bord déchiré donnent 7 impacts), et sur une autre photo deux trous bruns qui se chevauchent passent de deux marques à une. Le relevé des 35 trous est fait par l'équipe, pas par le tireur, et une seule photo en a un. Restent manqués : un trou de la même teinte que l'encre, un trou qui laisse voir un fond à motifs (une des photos réelles). Prix de la règle, trouvé par le testeur sur des photos de synthèse (aucune photo réelle de ce genre) : une ombre fine ou petite sur le rond noir, ou une gommette noire plus sombre que l'encre, fait inventer des impacts que la bêta 6 n'inventait pas. Cible neuve traversée par une ombre en bande de 8 mm à moitié de la lumière : 17 impacts avec « 9 mm », 38 sans taille, tous « à vérifier », à retirer un par un, d'un toucher chacun ; ombre ronde de 30 mm : 9 et 21 ; quatre gommettes noires : 4 et 20. L'écran de prise de vue conseille désormais « Sans ombre sur le rond noir ». Une ombre à bord doux, ou des gommettes à peine plus sombres que l'encre, n'en font aucun. Pas corrigé : MD107"
+ },
+ {
+  "id": "D118",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'équipe, en cherchant la cause de D115",
+  "defaut": "Sur la cible « Pistolet vitesse 25 m », l'analyse d'une photo ne pouvait jamais rien proposer, quelle que soit la photo : le rond noir va jusqu'à la dernière zone, l'appli ne trouvait aucune zone claire pour mesurer l'écart entre le sombre et le clair, et s'arrêtait. Défaut présent depuis la 1.0 bêta 3.",
+  "correction": "Quand la cible n'a pas de zone claire, le clair se lit sur le carton, dans la marge juste autour du rond noir.",
+  "verifie_par": "test du code pur et essai F68, sur une photo de synthèse (3 trous, 3 impacts) ; 1 défaut remis exprès, détecté. Jamais essayé sur la photo d'une vraie cible de vitesse : T74"
+ },
+ {
+  "id": "D119",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'équipe, en relisant la capture du tireur",
+  "defaut": "Sans aucun impact vu, le message disait « Je ne vois pas un trou sombre sur le noir » et conseillait un fond clair. L'idée que la cible choisie puisse être en cause n'était écrite qu'en petit, tout en bas de l'écran. Le tireur a suivi le message et cherché du côté des trous.",
+  "correction": "Le message nomme la cible choisie et dit quoi faire si ce n'est pas elle. La phrase du bas ne dit plus qu'un trou sombre échappe à l'appli, mais un trou de la même teinte que le noir.",
+  "verifie_par": "essai F32 ; 1 défaut remis exprès, détecté"
+ },
+ {
+  "id": "D120",
+  "partie": "choix de la cible",
+  "trouve_par": "le tireur (capture d'écran du choix de la cible)",
+  "defaut": "Chaque vignette montre sa cible en entier, à la taille de la vignette. La carabine 10 m, dont le rond noir occupe les deux tiers de la cible, y paraît plus grosse que le pistolet 10 m, alors que son rond noir est deux fois plus petit (30,5 mm contre 59,5 mm). Seule la taille du rond noir était écrite.",
+  "correction": "Chaque ligne donne les deux tailles : « Rond noir de 30,5 mm, cible de 45,5 mm ». Les vignettes ne changent pas : à une échelle commune, de 45 mm à 1 m, la plus petite cible ne se verrait plus.",
+  "verifie_par": "essai F69 ; 1 défaut remis exprès, détecté"
+ },
+ {
+  "id": "D121",
+  "partie": "tir en direct",
+  "trouve_par": "cinquième contrôle indépendant de la 1.0 bêta 6 (constat N10), reporté à cette version (MD94)",
+  "defaut": "Défaut ancien. Quand le téléphone refuse de garder la série : au clavier, la feuille « La série n'a pas pu être gardée » fermée par Échap ne rendait pas le curseur à « Terminer », désactivé pendant l'enregistrement ; il fallait y revenir avec Tab. Et si l'écran de tir avait été quitté pendant l'enregistrement, la série restait proposée sur l'accueil sans que rien dise que l'enregistrement avait échoué.",
+  "correction": "Après un refus, « Terminer » reprend le curseur avant que la feuille s'ouvre : elle le lui rend en se fermant, et Entrée relance l'enregistrement. Si l'écran a été quitté, l'accueil dit que la série n'a pas pu être gardée et quoi faire.",
+  "verifie_par": "essai F70, avec une écriture refusée exprès (les deux chemins, puis la série gardée une fois la place revenue) ; 2 défauts remis exprès, 2 détectés"
+ },
+ {
+  "id": "D122",
+  "partie": "analyse d'une photo",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 7 (constat B7-3), sur des photos de synthèse",
+  "defaut": "Introduit par D115. Une carabine 300 m cadrée de près (le cadre s'arrête juste après le rond noir) ne montre plus que 3 cercles : son modèle, qui collait cinq fois mieux, était écarté faute de 4 cercles, et la carabine 10 m, mêmes proportions, était proposée. Le tireur qui avait choisi la bonne cible recevait la question ; s'il acceptait, les mesures étaient fausses d'un facteur vingt. 2 des 168 photos de synthèse de cette cible chez le testeur.",
+  "correction": "Un modèle n'est désigné que s'il l'emporte sur chacun des autres modèles qui collent, même ceux qui ne lisent que 3 cercles ; et avec 4 cercles seulement, il lui faut un écart deux fois plus petit, au lieu de 30 % de moins. Cadrée de près, la carabine 300 m ne fait plus rien proposer.",
+  "verifie_par": "tests du code pur (le cas du testeur dans deux cadres ; toutes les cibles du catalogue dans 8 cadrages : jamais une autre cible que la vraie n'est désignée) ; essai F66 (ni question avec la carabine 300 m choisie, ni « Carabine 10 m » proposée avec la C50 choisie) ; 1 défaut remis exprès, détecté. Mesure de l'équipe sur 136 photos de synthèse (6 cibles, 4 formats, 6 cadrages) : la vraie cible désignée 97 fois, rien 39 fois, une autre cible 0 fois ; les 6 photos réelles toujours reconnues comme des C50. Le cadre exact du testeur (900 × 1200, rond de 413 points) est à la limite du repérage du rond noir : il est rejoué dans la mesure, pas dans les essais"
+ },
+ {
+  "id": "D123",
+  "partie": "analyse d'une photo",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 7 (constat B7-2, et deux remarques sur l'écran « Vérifie ta cible »)",
+  "defaut": "Introduit par D115. Après « Garder », la photo arrivait à la place des boutons sans le tiers de seconde où l'écran n'obéit pas : un second toucher y posait un impact (4 fois sur 4 chez le testeur, de 60 à 400 ms d'écart). Et l'écran de correction ne rappelait pas que la photo ressemblait à une autre cible, alors qu'il pouvait porter des centaines de marques.",
+  "correction": "L'écran qui arrive après « Garder », après « Analyser avec … » et après l'analyse d'une photo est sourd un tiers de seconde, comme partout ailleurs. Après « Garder », un message rappelle la question, avec un bouton « Changer de cible » qui la ramène.",
+  "verifie_par": "essai F66 (second toucher là où la photo arrive : aucun impact ; témoin : le même toucher, une fois l'écran posé, en ajoute un ; rappel affiché ; « Changer de cible » ramène la question, puis « Analyser avec … » analyse avec la bonne cible) ; 2 défauts remis exprès, 2 détectés. Non fait : montrer la photo sur l'écran de la question (remarque du testeur)"
+ },
+ {
+  "id": "D124",
+  "partie": "essais",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 7 (constat B7-7)",
+  "defaut": "Le banc des photos réelles (essais/photos/banc_analyse.py) écrivait chaque photo privée, en pixels bruts, dans un dossier temporaire qu'il n'effaçait jamais : 31 dossiers trouvés, hors du dossier privé, sur la machine de travail. Aucun n'est allé dans le dépôt public.",
+  "correction": "Le banc efface son dossier temporaire à la fin, même en cas d'erreur. Les dossiers laissés ont été effacés.",
+  "verifie_par": "banc relancé deux fois : aucun dossier temporaire ne reste ; chiffres inchangés (31 trous trouvés sur 35 et 3 en trop avec « 9 mm », 35 et 4 sans taille)"
+ },
+ {
+  "id": "D125",
+  "partie": "analyse d'une photo",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 7 (constat S-1)",
+  "defaut": "Introduit par D115. Sur « Vérifie ta cible », « Analyser avec … » puis « Choisir une autre photo » touché aussitôt : la cible du tireur était changée, sans analyse et sans que rien le dise. Pendant l'analyse, seuls les deux premiers boutons étaient éteints.",
+  "correction": "Pendant l'analyse, les trois boutons sont éteints. Au même contrôle, sur la demande du testeur de dire quoi faire face au risque des ombres (MD107), l'écran de prise de vue donne un conseil de plus : « Sans ombre sur le rond noir : une ombre fine peut passer pour des trous. »",
+  "verifie_par": "essais F65 (bouton éteint, toucher brut pendant l'analyse : la photo est analysée avec la nouvelle cible) et F32 (conseil affiché) ; 2 défauts remis exprès, 2 détectés"
+ },
+ {
+  "id": "D126",
+  "partie": "analyse d'une photo",
+  "trouve_par": "le propriétaire, le 31 décembre : sur l'image annotée de sa photo du 30, cinq trous marqués comme non comptés (n° 7, 9, 19, 20 et 27 du relevé)",
+  "defaut": "Sur un carton dont les trous laissent voir du sombre, chaque trou est un noyau sombre entouré de carton déchiré, plus clair. L'analyse mesurait la tache entière, carton déchiré compris. Sur cette photo, avec la 1.0 bêta 7 et « 9 mm » indiqué : deux trous non proposés (n° 7 et 25 : tache trop étroite pour la taille de trou), trois trous qui se touchent (n° 8, 9, 10) comptés pour deux, des marques posées sur le carton déchiré dans l'amas du centre. Bilan : 31 trous trouvés sur 35, 4 manqués, 3 impacts en trop.",
+  "correction": "L'appli regarde d'abord si le carton est « à fond sombre ». Si oui, chaque trou est compté et placé d'après son noyau, la partie plus sombre que l'encre : un noyau porte autant d'impacts qu'il en faut pour que ses points soient aussi serrés autour de leurs centres que ceux d'un seul trou ; un impact posé ainsi dans un noyau partagé est « à vérifier ». Même photo : 34 trous trouvés sur 35, 1 manqué et 1 en trop (le n° 20, dont la marque est posée à 6,5 mm, dans la même tache que le n° 19), avec « 9 mm » comme sans taille. Le relevé reste celui de l'équipe, à l'œil ; le tireur en a confirmé cinq trous.",
+  "verifie_par": "tests du code pur (répartition en grappes, petit noyau, trois trous en ligne et paire serrée, candidat au doublé) ; essai F71 ; banc des photos réelles (`docs/essai-analyse-photos.md`) ; contrôles négatifs à la fin de ce journal"
+ },
+ {
+  "id": "D127",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'équipe, en cherchant la cause de D126 sur la même photo",
+  "defaut": "Un lambeau de carton déchiré, clair, resté collé au bord d'un trou (à côté des trous n° 27 et 28) était proposé comme un impact sûr.",
+  "correction": "Sur un carton à fond sombre, une tache claire sans rien de sombre à elle, collée à un trou dont on voit le noyau, n'est plus un impact. Une tache claire éloignée d'un noyau reste proposée comme avant.",
+  "verifie_par": "tests du code pur (lambeau collé, lambeau à 1,2 mm, tache éloignée) ; essai F71"
+ },
+ {
+  "id": "D128",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'équipe, sur une autre photo du propriétaire (fond perforé derrière le carton), gardée de côté comme photo de contrôle",
+  "defaut": "Un fond perforé ou tramé, vu à travers les trous, les crible de points de la teinte de l'encre : le sombre du trou était en miettes, et les trous manqués ou mal placés. Photo de contrôle, 1.0 bêta 7, « 9 mm » : 16 trous nets trouvés sur 25, 5 marques posées hors de tout trou, 1 amas sur 6 avec un nombre de marques dans la fourchette relevée.",
+  "correction": "Les petits jours du sombre sont bouchés avant de chercher les noyaux. Même photo : 24 trous nets sur 25, aucune marque hors d'un trou, 4 amas sur 6 dans la fourchette ; sans taille indiquée : 24 sur 25, 1 marque hors d'un trou, 5 amas sur 6. Cette photo n'a pas servi à régler la règle des noyaux ; son relevé est fait par l'équipe, qui avait déjà vu les marques de l'appli sur une vue d'ensemble.",
+  "verifie_par": "test du code pur (fond à pois) ; essai F72 ; banc des photos réelles, section « Photo de contrôle »"
+ },
+ {
+  "id": "D129",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'équipe, pendant la mise au point, sur les trois autres photos réelles",
+  "defaut": "Introduit puis retiré avant toute livraison. Appliquée à tous les cartons, la règle des noyaux faisait reculer la proposition sur un carton à fond brun (41 impacts proposés, puis 28) et sur un carton à fond clair dont les trous portent une ombre sur un bord (52, puis 38).",
+  "correction": "La règle des noyaux ne joue que si le sombre fait une bonne part de ce que l'analyse retient dans le rond noir, s'il l'emporte sur le brun et le gris moyen, et s'il est au cœur des taches plutôt que sur leur bord. Sinon l'analyse est celle de la 1.0 bêta 7, sans un écart : sur les trois photos réelles à fond clair ou brun, mêmes impacts aux mêmes endroits (43, 41 et 55 avec « 9 mm »).",
+  "verifie_par": "tests du code pur (fond clair avec ombres au bord, fond brun) ; essai F73 ; comparaison des impacts des deux versions sur les trois photos réelles"
+ },
+ {
+  "id": "D130",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'équipe, en rejouant l'essai F67 avec une taille de trou trop petite",
+  "defaut": "Introduit puis corrigé avant toute livraison. Avec une taille indiquée plus petite que les trous (5,6 mm pour des trous de 9 mm), un noyau rond s'étale plus qu'un trou de 5,6 mm : la règle des noyaux le comptait pour plusieurs impacts.",
+  "correction": "Deux ronds qui se recouvrent ne font jamais un rond : un noyau bien rond est un seul trou, même plus grand que prévu. Il est proposé « à vérifier », et l'alerte sur la taille des trous s'affiche. Règle bornée ensuite, après le contre-essai : D136.",
+  "verifie_par": "test du code pur (noyau rond plus grand que la taille indiquée) ; essai F67"
+ },
+ {
+  "id": "D131",
+  "partie": "catalogue des cibles",
+  "trouve_par": "le propriétaire, le 31 décembre : « je préférerais carabine à 100 m plutôt que 300 m », puis : « c'est la carabine à 100 m, il doit y avoir un carton réglementaire »",
+  "defaut": "Aucune cible du catalogue ne servait à 100 m (dette MD6), et la carabine 300 m proposée ne sert pas au propriétaire. Premier essai de l'équipe, faux, jamais livré : la carabine 100 m était le carton C50 sous un autre nom.",
+  "correction": "« Carabine 100 m (C200 à 50 %) » est proposée : la C200 réduite à 50 %, sur laquelle le règlement du TAR 2025-2026 permet de tirer à 100 m les épreuves 810 à 816 (dix zones de 40 à 400 mm, cordon 1,5 mm, carton 520 × 530 mm, page 45). Le règlement n'écrit pas le diamètre du rond noir : il est lu sur son dessin (zones 6 à 10, 200 mm) et recoupé avec la C200 entière. Distance proposée : 100 m. La carabine 300 m n'est plus proposée ; qui l'a pour cible la garde, cochée dans sa liste, et les séries tirées dessus restent lisibles. La reconnaissance d'une photo connaît toujours les sept cibles.",
+  "verifie_par": "tests du code pur (catalogue, reconnaissance de la C200 à 50 % et de la C50 l'une contre l'autre, comptage en direct sur les 7 cibles) ; essais F01, F15, F66, F69, F74 ; passage depuis la 1.0 bêta 7 avec la carabine 300 m choisie ; `npm run controle:tar`"
+ },
+ {
+  "id": "D132",
+  "partie": "choix de la cible",
+  "trouve_par": "le propriétaire, le 31 décembre : « les gongs sont où ? »",
+  "defaut": "La page des cibles disait : « Les gongs du TAR et l'ajout de ta propre cible arrivent dans une prochaine version. » Les gongs sont dans le Minuteur depuis la 1.0 bêta 5 : la phrase envoyait le tireur attendre ce qu'il avait déjà.",
+  "correction": "La page dit que les gongs ne se filment pas et se comptent pendant le match, dans le Minuteur (épreuves 830 et 832), avec un bouton « Ouvrir le Minuteur ».",
+  "verifie_par": "essai F75"
+ },
+ {
+  "id": "D133",
+  "partie": "toute l'appli",
+  "trouve_par": "l'équipe : l'essai F65 a échoué une fois sur la suite complète, puis réussi seul",
+  "defaut": "Ancien, depuis la 1.0 bêta 5. Un toucher absorbé par le voile d'un écran qui vient d'apparaître (un doigt qui rebondit, ou un toucher fait pendant l'analyse d'une photo et reçu après) retirait le clavier au titre de cet écran : la touche Tab repartait du haut de la page. Rejoué à 0, 50 et 150 ms après l'arrivée d'un écran : trois fois sur trois.",
+  "correction": "Le toucher absorbé ne fait plus rien du tout, pas même déplacer le clavier. Vérifié dans Chromium seulement.",
+  "verifie_par": "essai F58 (toucher posé pendant que le voile est là, deux fois) ; essai F65"
+ },
+ {
+  "id": "D134",
+  "partie": "essais",
+  "trouve_par": "l'équipe",
+  "defaut": "Trois défauts des essais eux-mêmes. Les dossiers de photos de synthèse créés par la suite du navigateur n'étaient jamais supprimés (321 dossiers, 2 Go sur la machine d'essai, aucune photo réelle). Les essais F01 et F15 attendaient encore la carabine 300 m dans le choix des cibles. Le contrôle du règlement comparait le catalogue livré à une transcription restée à la version d'avant.",
+  "correction": "Les dossiers sont supprimés à la sortie de la suite. F01 vérifie les six cibles proposées ; F15 tire sur les sept cibles, la 300 m étant donnée comme chez le tireur qui l'avait déjà. La transcription est mise à jour ; le contrôle repasse sans écart.",
+  "verifie_par": "suite du navigateur rejouée en entier ; `npm run controle:tar`"
+ },
+ {
+  "id": "D135",
+  "partie": "analyse d'une photo",
+  "trouve_par": "revue du code de la 1.0 bêta 8 par l'équipe, avant le contre-essai",
+  "defaut": "La répartition en grappes, appelée sans aucun point, rendait un centre sans position. Aucun chemin de l'appli ne l'appelle ainsi. Second point relevé puis écarté : la règle du lambeau prend le bord de l'image pour un noyau ; une tache retenue est toujours à 7 mm au moins de ce bord, et la règle ne regarde qu'à une demi-taille de trou (5,5 mm pour le plus gros calibre de l'appli).",
+  "correction": "Sans point, la répartition ne rend aucun centre. Le second point est laissé tel quel et noté ici : il ne peut jouer que sans taille indiquée, avec une taille estimée de plus de 14 mm, sur une cible noire jusqu'au dernier anneau.",
+  "verifie_par": "test du code pur (répartition en grappes sans point)"
+ },
+ {
+  "id": "D136",
+  "partie": "analyse d'une photo",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 8, constat B8-1 (important, sur photos de synthèse)",
+  "defaut": "Introduit par D130, jamais livré. Un groupement serré qui ne fait plus qu'un gros trou rond était compté pour un seul impact : sept balles de 9 mm en rosace (centres à 7 mm) et trois trous seuls donnaient 4 impacts pour 10 balles, là où la 1.0 bêta 7 en trouvait 8. Le seul signe était un rond « à vérifier ».",
+  "correction": "Un trou rond n'est un seul impact que s'il ne dépasse pas une fois et demie la taille d'un trou seul : celle des trous ronds du carton s'il y en a au moins trois, sinon la taille indiquée ou mesurée. Au-delà, c'est un groupement, compté comme les autres amas, tous ses impacts « à vérifier ». Même photo : 9 impacts pour 10 balles, dont 6 pour les 7 du groupement. Second contrôle du testeur, sur ses photos de synthèse : rosaces de 7 balles et 3 trous seuls, 7 à 10 trous trouvés sur 10 (4 au premier contrôle ; la bêta 7 : 6 à 10) ; carré de 4, 6 ou 7 sur 7. Prix connu : une gommette noire ronde, ou un trou rond seul sur le carton avec une taille indiquée trop petite, porte plusieurs marques au lieu d'une (MD128). Les photos réelles ne bougent pas : aucun de leurs noyaux ronds ne dépasse ce plafond.",
+  "verifie_par": "tests du code pur (groupement en rosace avec et sans trous seuls, trou rond de 13 mm) ; essai F76 ; second contrôle du testeur (réserve B8-1 levée quand la taille est connue)"
+ },
+ {
+  "id": "D137",
+  "partie": "analyse d'une photo",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 8, constat B8-6 (mineur, sur photos de synthèse)",
+  "defaut": "Ancien, un peu aggravé par la règle des noyaux. Un amas seul sur le carton, sans taille indiquée : rien ne donne la taille d'un trou, la taille par défaut (5,6 mm) servait, et des trous de 9 mm étaient comptés deux fois (2 trous : 4 marques ; 3 : 6 ; 4 : 9 ; la bêta 7 : 4, 5, 7).",
+  "correction": "Première correction, contrôlée puis remplacée : lire la taille d'un trou sur la largeur de l'amas. Elle rendait les files exactes, mais comptait trop bas les paquets (second contrôle : 3 et 4 trous en paquet comptés 1 et 2). Correction retenue : D140.",
+  "verifie_par": "second contrôle du testeur (files de 2, 3, 4 trous : 2, 3, 4 impacts ; paquets en recul) ; voir D140"
+ },
+ {
+  "id": "D138",
+  "partie": "analyse d'une photo",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 8, constat B8-1",
+  "defaut": "Quand il manque des coups et que plus aucun trou n'est à désigner, l'écran disait : « Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. » Avec un groupement serré, les balles qui manquent sont dans le groupement : le message envoyait chercher dehors.",
+  "correction": "Nouveau message : « Aucun trou ne me paraît assez grand pour une balle de plus : touche l'endroit du trou oublié. Plusieurs balles ont pu passer dans le même trou, ou l'une est hors du carton. »",
+  "verifie_par": "essais F40 et F76"
+ },
+ {
+  "id": "D139",
+  "partie": "essais",
+  "trouve_par": "l'équipe : le serveur d'essai s'est arrêté pendant un contrôle négatif",
+  "defaut": "Le contrôle négatif notait « détecté » tout essai en échec, même quand l'appli n'avait pas pu être ouverte : quatre défauts remis exprès ont été notés détectés alors qu'aucun essai n'avait tourné.",
+  "correction": "Le script vérifie que le serveur répond avant de commencer et après chaque essai ; un essai qui n'a pas pu ouvrir l'appli arrête le contrôle, sans rien écrire. Les quatre défauts ont été rejoués, serveur relancé : détectés pour de bon, chacun par le message de son essai.",
+  "verifie_par": "contrôle négatif rejoué en entier sur le code livré (voir la preuve de test)"
+ },
+ {
+  "id": "D140",
+  "partie": "analyse d'une photo",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 8 : constat S2-1 (important, sur photos de synthèse) et recul n° 6 de son corpus",
+  "defaut": "Introduit par D136 et D137, jamais livré. Sans taille de trou indiquée ni mesurée, un groupement seul sur le carton (7 balles en rosace) était donné pour un seul impact, sans pointillés ni conseil ; la bêta 7 en proposait 12, tous à vérifier. Et 3 ou 4 trous en paquet, seuls, étaient comptés 1 ou 2.",
+  "correction": "Quand aucune taille n'est connue, elle se lit sur ce qui la montre : la largeur d'une file de trous, ou le diamètre d'un trou rond pas plus gros qu'une balle (11,5 mm). Sans cela, la taille par défaut sert, comme avant : un paquet de gros trous est compté trop haut plutôt que trop bas. Tout impact compté ainsi est « à vérifier », et l'écran demande la taille des trous. Mesuré en synthèse, trous de 9 mm seuls sur le carton, sans taille : files de 2, 3, 4 : 2, 3, 4 impacts ; paquet de 3 : 6 ; rosace de 7 : 11 (6 une fois « 9 mm » indiqué) ; plombs de 5,6 mm : paquet de 3 : 3. Un carré serré de 4 plombs, qui fait un trou rond de la taille d'une grosse balle, reste compté 1, mais à vérifier, taille demandée. Les photos réelles ne bougent pas.",
+  "verifie_par": "tests du code pur (amas seul de 1 à 4 trous ; rosace seule, rosace et un trou, triangle et carré de plombs) ; essai F76 ; troisième contrôle du testeur"
+ },
+ {
+  "id": "D141",
+  "partie": "progression",
+  "trouve_par": "l'équipe, à la première capture de l'écran (jamais livré)",
+  "defaut": "Les noms de style choisis pour la courbe (« trace », « cadre », « repère ») existaient déjà pour l'écran de tir et la photo : la courbe héritait du cadre de la cible, avec son bord et son fond, et son premier point sortait du tracé.",
+  "correction": "La courbe a ses propres noms de style. Contrôle fait sur toute la feuille de style : aucun autre nom en double.",
+  "verifie_par": "essai F78 (place de chaque point, ligne, droite de tendance), captures F78 et F84 regardées"
+ },
+ {
+  "id": "D142",
+  "partie": "progression",
+  "trouve_par": "essai F82, texte à 200 % sur un écran de 320 points (jamais livré)",
+  "defaut": "Le nombre écrit au bout de la ligne sortait de sa carte de 8 points quand le texte était grossi : la marge qui lui était réservée ne suivait pas la taille du texte.",
+  "correction": "À droite du tracé, une marge de la largeur du nombre lui-même (copie invisible) : elle grandit avec le texte.",
+  "verifie_par": "essai F82 à 320 points puis à 200 % ; défaut remis exprès : détecté"
+ },
+ {
+  "id": "D143",
+  "partie": "historique des séries",
+  "trouve_par": "l'équipe, en écrivant l'essai F81 (présent depuis la 1.0 bêta 1, jamais rencontré avec des séries écrites par l'appli)",
+  "defaut": "Une série dont la date est illisible (fiche abîmée) faisait échouer l'écriture de sa date : la liste des séries, l'accueil et le résultat de cette série ne s'affichaient plus.",
+  "correction": "Une date illisible s'écrit « Date inconnue » ; la série reste visible, rangée à la fin de l'historique, hors des courbes et des records ; son résultat s'ouvre.",
+  "verifie_par": "essai F81 (liste, puis résultat de la série) ; test du code pur ; défaut remis exprès : détecté"
+ },
+ {
+  "id": "D144",
+  "partie": "essais",
+  "trouve_par": "contrôle négatif de la 1.0 bêta 9 : un débordement remis exprès n'était pas vu",
+  "defaut": "Trois contrôles de débordement d'essais anciens (F20, deux fois, et F35) comparaient la largeur de la page à la largeur vue par la page. Sur un téléphone, une page trop large ne déborde pas : elle s'élargit, et cette largeur vue grandit avec elle. Ces contrôles ne pouvaient donc rien voir. L'essai F55 de la bêta 5 comparait déjà à la largeur de l'écran ; les trois autres n'avaient pas été repris.",
+  "correction": "Un seul outil pour tous les essais : la page est comparée à la largeur d'écran demandée. F20, F35 et F55 rejoués avec lui : réussis sans rien changer à l'appli, donc aucun débordement n'était caché.",
+  "verifie_par": "défaut remis exprès (boutons de période sur une seule ligne, texte à 200 %) : détecté, 132 points de trop ; suite rejouée en entier"
+ },
+ {
+  "id": "D145",
+  "partie": "progression",
+  "trouve_par": "l'équipe, en reprenant l'action MD44 (jamais livré)",
+  "defaut": "Les points par coup divisaient les points par les impacts retenus. Une série de 10 coups dont 2 hors du carton était notée comme une série parfaite de 8 coups.",
+  "correction": "Les points sont divisés par les coups tirés : le nombre annoncé par le tireur quand il dépasse les impacts retenus. Depuis le résultat d'une vraie série, « Un coup hors du carton ? » permet de l'indiquer ; le lot de munitions suit l'écart, d'un seul bloc avec la série.",
+  "verifie_par": "tests du code pur (calcul, stock, correction rejouée) ; essai F83 ; 7 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D146",
+  "partie": "progression",
+  "trouve_par": "l'équipe, en relisant le cahier des charges avant le contre-essai (jamais livré)",
+  "defaut": "La vue proposait « 7 jours » : un tireur qui vient au stand une fois par semaine n'y aurait eu qu'une ou deux séances, donc ni courbe ni tendance.",
+  "correction": "Trois vues : 1 mois, 3 mois, tout.",
+  "verifie_par": "essai F80 (6, 8 et 9 séances selon la vue, recalculées à part) ; essai F84 (60 séances sur dix mois)"
+ },
+ {
+  "id": "D147",
+  "partie": "documentation",
+  "trouve_par": "l'équipe, en mettant à jour la liste des essais au stand",
+  "defaut": "`docs/essai-terrain.md` disait encore « Aucune cible du catalogue ne sert à 100 m », alors que la carabine 100 m est au catalogue depuis la 1.0 bêta 8.",
+  "correction": "Phrase remplacée par l'état réel : la cible est là, son rond noir a été lu sur le dessin du règlement et reste à mesurer sur un carton (T81, T82).",
+  "verifie_par": "relecture du fichier"
+ },
+ {
+  "id": "D148",
+  "partie": "progression",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 9 : constat B9-1 (important, séries fabriquées ; jamais livré)",
+  "defaut": "La phrase de tendance annonçait un sens (« se resserre », « s'élargit ») dès trois séances et dès que la droite bougeait de 5 %, sans regarder si les séances étaient en désordre. Sur 14 jeux tirés au hasard par le testeur, sans aucune évolution, un sens était annoncé 12 fois. La droite pouvait aussi dépasser le maximum de la cible (« de 9,2 à 10,2 points par coup »).",
+  "correction": "Un sens n'est annoncé que si la pente se détache des écarts d'une séance à l'autre (test de Student à 5 % des deux côtés, seuils vérifiés avec une bibliothèque de statistiques) et si la droite bouge d'au moins 5 % de la moyenne. Sinon l'écran dit « stable » (séances à moins de 5 % les unes des autres) ou « varie d'une séance à l'autre : pas de tendance nette », et la droite en tirets marque le niveau moyen, à plat, sous le nom « Niveau moyen ». La droite et la phrase s'arrêtent au possible : 0 en bas, le maximum de la cible en haut. La règle est écrite sous les courbes. Mesuré en simulation par l'équipe, 600 jeux de 3 à 8 séances tirés au hasard (écart type de 7 mm autour de 50 mm) : un sens annoncé 31 fois, contre 466 avec l'ancienne règle. Mesuré par le testeur dans le navigateur : 21 fois sur 500. Prix de cette prudence, mesuré par le testeur : une vraie évolution de 80 à 60 mm en 8 séances est dite 75 fois sur 100 quand les séances s'écartent de 6 mm, 21 fois sur 60 à 10 mm (296 fois sur 300 dans la mesure de l'équipe, à 3,5 mm) ; jamais un sens contraire sur 530 jeux.",
+  "verifie_par": "tests du code pur (les exemples du testeur, le hasard, une vraie évolution) ; essai F85 ; 4 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D149",
+  "partie": "historique des séries",
+  "trouve_par": "contre-essai, constat B9-2 (mineur, série fabriquée ; complète D143)",
+  "defaut": "Une série dont la date est absente était rangée au 1er janvier 1970 et entrait dans la courbe : l'axe partait de 1970 et la tendance était fausse.",
+  "correction": "Une date absente ou vide est traitée comme une date illisible : « Date inconnue », à la fin de l'historique, hors des courbes et des records.",
+  "verifie_par": "tests du code pur ; essai F81 ; 2 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D150",
+  "partie": "progression",
+  "trouve_par": "contre-essai, constat B9-3 (mineur, séries fabriquées)",
+  "defaut": "Une série datée d'après aujourd'hui (date du téléphone fausse le jour du tir) était montrée dans « Tout » et écartée de « 1 mois » et « 3 mois », sans que rien le dise.",
+  "correction": "Même règle dans toutes les vues : la série est montrée ; l'axe finit à sa date au lieu de « aujourd'hui », et une note sous les courbes dit qu'une séance est datée d'après aujourd'hui.",
+  "verifie_par": "tests du code pur ; essai F81 (trois vues) ; 3 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D151",
+  "partie": "progression",
+  "trouve_par": "contre-essai, constat B9-4 (mineur)",
+  "defaut": "« 1 mois » valait 30 jours et « 3 mois » 90 jours : le 31 décembre, une séance du 1er décembre n'était pas dans « 1 mois ».",
+  "correction": "Mois de calendrier, aujourd'hui compris : le 31 décembre, « 1 mois » part du 30 novembre, « 3 mois » du 30 septembre ; fin de février et années bissextiles comprises.",
+  "verifie_par": "tests du code pur (8 dates) ; essais F80 et F84, fenêtre recalculée à part ; 2 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D152",
+  "partie": "série, coups tirés",
+  "trouve_par": "contre-essai, constat B9-5 (mineur)",
+  "defaut": "Quand la correction des coups demandait plus de cartouches que le lot n'en avait, le lot tombait à zéro sans annonce (le détail était écrit plus bas, dans « Munitions »). « 9999 » tapé dans le champ devenait 999 sans message, ici et dans le champ des coups de l'analyse d'une photo.",
+  "correction": "Le résultat de la série s'ouvre sur une annonce : « Le lot … n'avait pas assez de cartouches pour ces N coups : il est à 0. » Quatre chiffres tapés sont refusés avec le message habituel, dans les deux champs.",
+  "verifie_par": "essai F83 (saisies tapées touche par touche, lot à une cartouche) ; 2 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D153",
+  "partie": "progression, lecteur d'écran",
+  "trouve_par": "contre-essai, constat B9-6 (mineur)",
+  "defaut": "Le nom lu d'une courbe portait une faute et deux points de suite : « du 1 oct. à 30 déc.. ».",
+  "correction": "« du 1 oct au 30 déc. », ou « du 2 déc à aujourd'hui. » sur une vue qui finit aujourd'hui.",
+  "verifie_par": "essais F78 et F80 ; défaut remis exprès : détecté"
+ },
+ {
+  "id": "D154",
+  "partie": "progression",
+  "trouve_par": "contre-essai, constat B9-7 (observation)",
+  "defaut": "Après avoir ouvert une série puis être revenu en arrière, la séance choisie sur la courbe était redevenue la dernière.",
+  "correction": "La séance choisie est gardée tant que l'appli reste ouverte et qu'aucune série n'est arrivée ou partie ; après une nouvelle série, la dernière séance est de nouveau choisie.",
+  "verifie_par": "essai F79 (retour arrière, puis nouvelle série) ; 2 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D155",
+  "partie": "progression, liste des séries",
+  "trouve_par": "contre-essai, constat B9-8 (mineur)",
+  "defaut": "Après une correction de coups, la ligne de la série et la phrase d'une séance seule ne disaient pas les coups tirés : avec ce qui était écrit, le tireur trouvait 8,2 points par coup là où l'écran annonçait 6,1.",
+  "correction": "La ligne d'une série dit « 8 coups, 6 impacts » quand des coups n'ont pas d'impact (dans « Séances » et sur l'accueil) ; la phrase d'une séance seule le dit aussi.",
+  "verifie_par": "essai F83 ; 2 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D156",
+  "partie": "progression, série",
+  "trouve_par": "second et troisième contrôles indépendants de la 1.0 bêta 9 : restes mineurs et observations, et l'équipe en préparant un essai à d'autres dates",
+  "defaut": "Sous un axe qui passe d'une année à l'autre, ou tout entier dans une autre année que celle du téléphone, les dates n'avaient pas d'année (« du 5 déc au 1 févr. » pour plus d'un an d'écart). Le premier du mois s'écrivait « 1 janvier », y compris sur la ligne d'une série (« 1 déc., 10:00 »). Dans le nom lu d'une courbe, l'abréviation du premier mois avait perdu son point. Après une correction qui vidait un lot, deux phrases presque pareilles étaient à l'écran.",
+  "correction": "L'année est écrite sous l'axe et dans le nom lu dès que le tracé sort de l'année en cours. Le premier du mois s'écrit « 1er » dans les titres des jours, la lecture d'une séance, les records, sous l'axe et sur la ligne d'une série. Le nom lu garde le point de l'abréviation, avec un seul point à la fin. L'annonce d'un lot vidé dit ce qui manquait (« Lot … vide : il lui manquait 2 cartouches pour ces 13 coups. »), le détail restant dans « Munitions ».",
+  "verifie_par": "essai F86, date du téléphone fixée au 1er janvier, aux 1er et 31 mars, au 29 février, aux deux nuits de changement d'heure à Paris, et en juin avec des séances de l'année d'avant ; essais F78 et F83 ; 5 défauts remis exprès : détectés"
+ },
+ {
+  "id": "D157",
+  "partie": "progression, écran sans série",
+  "trouve_par": "le propriétaire du projet, en essayant la 1.0 bêta 9 (remarque du 1er janvier 2027)",
+  "defaut": "Sans aucune série, l'onglet Progression portait un bouton « Tirer ma première série ». Après « Tirer en direct » dans l'onglet Tir, ce second bouton se lisait comme une seconde étape à faire : « je dois aller aussi sur l'onglet Progression ? ». Il ne faisait que ramener à l'onglet Tir.",
+  "correction": "Le bouton est retiré. L'écran dit : « Aucune série pour l'instant. Tes courbes apparaîtront ici toutes seules, après ta première série. Pour tirer, va dans l'onglet Tir. »",
+  "verifie_par": "essais F87 et F77 (écrits avant la correction : ils échouaient sur la bêta 9) ; 3 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D158",
+  "partie": "résultat d'une série",
+  "trouve_par": "le propriétaire du projet, en essayant la 1.0 bêta 9 (remarque du 1er janvier 2027) : « on n'a pas la sensation que les cibles soient sauvegardées »",
+  "defaut": "Après « Terminer », après une photo validée ou une série interrompue reprise, le résultat s'affichait sans dire que la série était gardée.",
+  "correction": "Le résultat de la série qu'on vient de garder le dit, une fois : « Série gardée. Ta progression est à jour. », avec une coche. La phrase est liée à sa série : un enregistrement fini après qu'on a quitté l'écran ne la fait pas apparaître sur le résultat d'une autre.",
+  "verifie_par": "essais F88 et F16 (la base du téléphone est relue : la série et ses impacts y sont) ; 7 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D159",
+  "partie": "résultat d'une série",
+  "trouve_par": "le propriétaire du projet, en essayant la 1.0 bêta 9 (remarque du 1er janvier 2027) : « il faut réappuyer sur Progression pour passer à l'affichage des courbes »",
+  "defaut": "Du résultat d'une série, rien ne menait aux courbes : en bas, seulement « Nouvelle série » et « Supprimer cette série ». Il fallait retoucher l'onglet Progression, déjà allumé.",
+  "correction": "En haut du résultat, au-dessus du titre, un bouton « Mes courbes » ouvre l'onglet Progression. Il est là après un tir comme depuis l'historique ou un record ; la séance qu'on regardait reste choisie ; le retour du navigateur ramène au résultat.",
+  "verifie_par": "essais F89 et F16 ; 6 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D160",
+  "partie": "listes de séries (accueil, progression)",
+  "trouve_par": "l'équipe, en cherchant pourquoi les séries ne semblaient pas gardées ; solution validée par le propriétaire (option G)",
+  "defaut": "Dans « Dernière série » et dans l'historique, la vignette de chaque série était une cible neuve : toutes les lignes se ressemblaient, on aurait dit des cibles vides.",
+  "correction": "La vignette d'une série porte ses impacts (points sans numéro), cadrés comme le tracé du résultat. Les impacts de toutes les séries sont lus d'un seul coup. Coût mesuré sur 300 séries de 10 impacts : `essais/mesure-vignettes.json`.",
+  "verifie_par": "essai F90, tests du code `essais/node/base.test.mjs` et `essais/node/dessin-cible.test.mjs`, étape « Vignettes et résultat » des passages ; 8 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D161",
+  "partie": "dessin d'une cible",
+  "trouve_par": "l'équipe, en écrivant les tests du dessin",
+  "defaut": "Un seul impact à la place illisible (valeur absente ou non numérique) cassait tout le dessin de la cible : ni les autres impacts ni les anneaux n'étaient tracés correctement. Ancien ; jamais rencontré avec des séries écrites par l'appli.",
+  "correction": "Les places illisibles sont écartées avant le cadrage ; les autres impacts sont dessinés.",
+  "verifie_par": "test du code « une place illisible est écartée sans casser le dessin »"
+ },
+ {
+  "id": "D162",
+  "partie": "résultat d'un tir simulé",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 10, constat B10-1 (observation)",
+  "defaut": "Sur le résultat d'un tir simulé qu'on venait de garder, deux messages empilés disaient deux fois que c'était un essai : « Essai gardé. Il ne compte pas dans ta progression. » puis « Tir simulé : ce n'est pas un résultat de stand. »",
+  "correction": "Un seul message : le bandeau « Tir simulé » porte à sa suite « Essai gardé. Il ne compte pas dans ta progression. »",
+  "verifie_par": "essai F88 ; 1 défaut remis exprès : détecté"
+ },
+ {
+  "id": "D163",
+  "partie": "résultat, sans stockage",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 10, constat B10-2 (mineur)",
+  "defaut": "En navigation privée, l'avertissement « cette série sera perdue à la fermeture » n'était montré qu'une fois : après « Mes courbes » puis retour, le résultat ne le disait plus, alors que la série n'était toujours pas gardée. Sa fin, « Pour la garder », laissait croire que cette série pouvait encore l'être.",
+  "correction": "Sans stockage, l'avertissement reste à chaque ouverture du résultat. Il finit par « Pour garder les suivantes, ouvre l'appli dans Safari ou Chrome, hors navigation privée. »",
+  "verifie_par": "essai F88 ; 2 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D164",
+  "partie": "photo, accueil : série refusée par le stockage",
+  "trouve_par": "contre-essai indépendant de la 1.0 bêta 10 (point « à vérifier »), puis reproduit par l'équipe avec l'essai F91",
+  "defaut": "Quand le téléphone refusait de garder une série d'après photo (plus de place), rien ne le disait : « Valider » restait éteint, sans suite. Même silence pour une série interrompue reprise depuis l'accueil : « Garder et voir le résultat » restait sans effet. Ancien, depuis l'analyse d'une photo (bêta 2) ; le tir en direct, lui, le disait déjà (essai F70).",
+  "correction": "Une feuille dit « La série n'a pas pu être gardée » et quoi faire. La photo et les impacts restent à l'écran, la série interrompue reste proposée, et le bouton obéit de nouveau : la série se garde une fois la place revenue.",
+  "verifie_par": "essai F91 (écrit avant la correction : il échouait) et F70 ; 4 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D165",
+  "partie": "feuilles « La série n'a pas pu être gardée »",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 10, constat B10-7 (mineur)",
+  "defaut": "La feuille affichait le texte brut de l'erreur entre le titre et la consigne. Sur un vrai téléphone plein, ce serait le texte du navigateur, technique et sans doute en anglais. Même chose, depuis la bêta 6, dans la feuille de « Terminer ».",
+  "correction": "Pour une erreur du navigateur, la feuille dit : « Le téléphone a refusé de l'enregistrer, le plus souvent par manque de place. » Un message écrit par l'appli elle-même reste montré tel quel. Les trois feuilles (« Terminer », photo, série interrompue) sont corrigées.",
+  "verifie_par": "essais F91 et F70 ; 2 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D166",
+  "partie": "photo, série refusée après avoir quitté l'écran",
+  "trouve_par": "second contrôle indépendant de la 1.0 bêta 10, constat B10-8 (observation)",
+  "defaut": "Écran de la photo quitté juste après « Valider », puis refus du stockage : l'annonce n'était prévue que sur l'accueil. Celui qui n'y revenait pas ne savait pas que sa série n'était pas gardée.",
+  "correction": "Le premier écran dessiné après le refus le dit, quel qu'il soit, et dit où la photo attend : « …rouvre « Analyser une photo » pour la valider. »",
+  "verifie_par": "essai F91 (troisième cas) ; 2 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D167",
+  "partie": "essais",
+  "trouve_par": "l'équipe : échec de l'essai F78 au premier passage complet, le 1er janvier 2027",
+  "defaut": "L'essai F78 dépendait de la date du jour : il ne savait pas lire le nom d'une courbe dont les dates portent l'année (« du 22 nov. 2026 au 1er janv. 2027. »), ce qui arrive dès que le tracé passe d'une année à l'autre. L'appli affichait juste ; l'essai échouait.",
+  "correction": "Le contrôle de l'essai accepte les dates avec ou sans année. Dix-sept essais qui écrivent des dates ont été rejoués à trois autres dates du téléphone (`essais/rejeu-autres-dates.txt`). Même cause, autre effet : un défaut remis exprès (nom lu finissant par deux points) n'était plus vu par F78 ce jour-là ; il est confié à F86, qui fige ses dates.",
+  "verifie_par": "essai F78 rejoué ; 17 essais réussis à chacune des trois dates ; le défaut remis exprès est détecté par F86"
+ },
+ {
+  "id": "D168",
+  "partie": "essais",
+  "trouve_par": "l'équipe : un défaut remis exprès de cette version n'était plus détecté après la correction B10-1",
+  "defaut": "L'essai F88 ne vérifiait la place de la phrase « gardée », au-dessus du tracé, que pour un tir simulé. Après la fusion des deux messages du tir simulé, plus rien ne surveillait la place de « Série gardée » pour une vraie série.",
+  "correction": "F88 vérifie aussi la place de la phrase pour une vraie série.",
+  "verifie_par": "défaut remis exprès (phrase placée sous le tracé) : détecté"
+ },
+ {
+  "id": "D169",
+  "partie": "essais, contrôle négatif",
+  "trouve_par": "l'équipe, le 1er janvier 2027 : programme arrêté par un délai dépassé",
+  "defaut": "Arrêté en cours de route, le programme qui remet des défauts exprès laissait le défaut en place dans l'appli. Vu tout de suite (comparaison avec une copie), code rétabli à la main.",
+  "correction": "Le programme rétablit le fichier même quand on l'arrête. Il peut aussi rejouer ses défauts par lots sur des copies du projet ; le programme qui réunit les lots refuse une copie dont le code diffère.",
+  "verifie_par": "programme arrêté exprès en plein défaut : appli rétablie, identique à la copie"
+ },
+ {
+  "id": "D170",
+  "partie": "essais",
+  "trouve_par": "l'équipe : échec de l'essai F58 à un passage complet, le 1er janvier 2027, sur un code inchangé",
+  "defaut": "L'essai F58 imite un doigt qui rebondit par deux touchers espacés de 300 ms, alors que l'appli ignore un second toucher jusqu'à 350 ms. Quand l'ordinateur d'essai traîne de plus de 50 ms, le second toucher arrive trop tard pour être un rebond : l'appli a raison d'obéir, et l'essai l'accusait à tort (une fois sur les passages de cette version).",
+  "correction": "L'essai relève dans la page l'écart réel entre les deux touchers. Au-delà de 340 ms, il recommence ; après quatre fois, il s'écrit « non lancé ». Les neuf défauts remis exprès que cet essai surveille ont été rejoués avec lui.",
+  "verifie_par": "essai F58 rejoué ; 9 défauts remis exprès : tous détectés"
+ },
+ {
+  "id": "D171",
+  "partie": "analyse d'une photo",
+  "trouve_par": "le propriétaire du projet, le 1er janvier 2027 : « Elle a trouvé peu de trou »",
+  "defaut": "Sur la photo d'une cible aux petits trous (5,6 mm) sans rien de clair derrière, l'appli proposait 23 impacts pour 43 à 48 trous relevés à l'œil. La photo était réduite à 1600 points de grand côté avant l'analyse : un petit trou n'y faisait plus que quelques points.",
+  "correction": "La photo est analysée avec 2600 points de grand côté. Sur la même photo, dans l'appli : 31 impacts proposés. Mesuré d'abord sur les six vraies photos du banc : aucune n'est dégradée. Le défaut n'est corrigé qu'en partie.",
+  "verifie_par": "essai F93 ; banc des vraies photos avant et après (`docs/essai-analyse-photos.md`) ; les six photos rejouées dans l'appli"
+ },
+ {
+  "id": "D172",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'essai réel du 1er janvier 2027",
+  "defaut": "Quand l'appli voyait mal les trous d'une photo, rien ne le disait : le compte s'affichait comme sur une photo bien lue.",
+  "correction": "Alerte entre le compte et la photo quand les trous vus sont petits (6,9 mm au plus) et que rien de clair ne paraît derrière le carton, avec le conseil de la feuille claire.",
+  "verifie_par": "essai F92 (alerte sur de petits trous sombres, absente pour de gros trous sombres et pour de petits trous clairs) ; tests du code pur ; les six photos rejouées dans l'appli, avec et sans taille indiquée"
+ },
+ {
+  "id": "D173",
+  "partie": "analyse d'une photo",
+  "trouve_par": "l'équipe : les vraies photos rejouées dans l'appli avant toute livraison, le 1er janvier 2027",
+  "defaut": "Première version de l'alerte : elle refaisait le compte avec des seuils plus bas et alertait s'il grimpait. Hors du navigateur, la cible mal vue passait de 33 à 44 marques. Dans l'appli, sur la même photo, le second compte tombait à 12 marques (le type de carton basculait), puis, une fois ce point corrigé, ne montait que de 13 à 19 % : trop près des autres cibles (10 % au plus). L'alerte ne s'affichait pas quand la taille des trous n'était pas indiquée.",
+  "correction": "Méthode abandonnée avant livraison. Règle simple à la place, rejouée dans l'appli sur les six photos, avec et sans taille indiquée. Le code d'analyse est revenu à l'identique de la version en ligne.",
+  "verifie_par": "les six vraies photos rejouées dans l'appli après le remplacement : alerte sur la seule cible mal vue, dans les deux réglages de taille"
+ },
+ {
+  "id": "D174",
+  "partie": "analyse d'une photo",
+  "trouve_par": "le testeur indépendant, premier contrôle de la 1.0 bêta 11 (B11-1, majeur)",
+  "defaut": "Avec moins de trois trous ronds mesurés, l'analyse ne donne pas de taille vue ; l'alerte « Petits trous » se rabattait sur la taille par défaut de l'analyse (5,6 mm) ou sur la taille indiquée. Fausse alerte sur un ou deux trous de 9 mm et sur des groupements de 9 mm sans arme ; alerte absente sur huit trous de 5,6 mm dès qu'une arme de 9 mm était enregistrée (11 photos sur 51 du testeur).",
+  "correction": "Règle refaite : fond sombre, et petite taille indiquée par le tireur si l'analyse ne la contredit pas, ou petite taille vue. Sans taille indiquée ni taille vue, pas d'alerte.",
+  "verifie_par": "essai F92 (deux trous sombres : aucune alerte, puis elle suit la taille indiquée) ; tests du code pur ; six vraies photos rejouées dans l'appli ; second contrôle du testeur"
+ },
+ {
+  "id": "D175",
+  "partie": "analyse d'une photo",
+  "trouve_par": "le testeur indépendant, premier contrôle (B11-5, mineur)",
+  "defaut": "Entre 348 et 356 points de large, le deux-points de l'alerte passait seul en début de ligne.",
+  "correction": "Espace insécable avant le deux-points.",
+  "verifie_par": "essai F92 (texte exact) ; second contrôle du testeur"
+ },
+ {
+  "id": "D176",
+  "partie": "essais",
+  "trouve_par": "le testeur indépendant, premier contrôle (B11-3, mineur)",
+  "defaut": "Les essais F92 et F93 laissaient passer quatre versions faussées sur six : limite des petits trous déplacée à 5,5 ou 9 mm, repli retiré, alerte non refaite au changement de taille.",
+  "correction": "F92 vérifie que l'alerte suit chaque changement de taille sur une photo de deux trous ; les tests du code pur fixent la limite, le repli et la taille indiquée ; quinze défauts remis exprès pour K et L.",
+  "verifie_par": "défauts remis exprès : voir la preuve de test ; second contrôle du testeur"
+ },
+ {
+  "id": "D177",
+  "partie": "résultat d'une série",
+  "trouve_par": "le propriétaire du projet, le 2 janvier 2027",
+  "defaut": "« Mes courbes » n'existait qu'en haut de l'écran d'une série. Cet écran fait près de deux écrans de haut : arrivé à la cible et au score, il fallait tout remonter pour retrouver le bouton.",
+  "correction": "Option N, validée : le même bouton est répété en bas, au-dessus de « Nouvelle série », en style secondaire. Celui du haut reste.",
+  "verifie_par": "essai F94 (bouton du bas à l'écran quand on est en bas, ordre des trois boutons, retour à Progression, écran de 320 points, série gardée à l'instant) ; six défauts remis exprès ; contrôle du testeur"
+ }
+]

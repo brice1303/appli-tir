@@ -1,0 +1,184 @@
+[
+ {
+  "lot": "4",
+  "code": "Matériel, feuille « Nouvelle arme » fermée par {'annuler': '« Annuler »', 'echap': 'la touche Échap', 'voile': 'un toucher hors de la feuille'} : toucher aussitôt ignoré, toucher à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 20 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 509 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel, feuille « Nouvelle arme » fermée par {'annuler': '« Annuler »', 'echap': 'la touche Échap', 'voile': 'un toucher hors de la feuille'} : toucher aussitôt ignoré, toucher à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 14 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel, feuille « Nouvelle arme » fermée par {'annuler': '« Annuler »', 'echap': 'la touche Échap', 'voile': 'un toucher hors de la feuille'} : toucher aussitôt ignoré, toucher à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 16 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 509 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel, feuille « Nouveau lot de munitions » fermée par « Annuler » : toucher aussitôt ignoré, toucher à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 10 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel, feuille « Nouvelle séance » fermée par « Annuler » : toucher aussitôt ignoré, toucher à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 17 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel, toucher 400 ms après la fermeture (juste après le tiers de seconde) : pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 11 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 409 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel, « Annuler » touché trois fois de suite au même endroit (rebonds) : feuille fermée, rien d'autre ne s'ouvre, même écran",
+  "resultat": "réussi",
+  "detail": "#/materiel",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel, « Enregistrer » une arme touché trois fois (rebonds) : une seule arme, feuille fermée, rien d'autre ne s'ouvre",
+  "resultat": "échec",
+  "detail": "[\"Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut\", \"Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel : arme renommée, stock du lot corrigé, séance modifiée, chaque fiche rouverte une demi-seconde au plus après la fermeture de la précédente",
+  "resultat": "réussi",
+  "detail": "[\"Arme renommée 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut\", \"Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)\", 'Lot feuilles .22 LR (5,6 mm) · 75 cartouches', '1er décembre 2026 Stand couvert Contrôlée']",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel : séance puis lot supprimés en deux touchers, l'arme reste et n'a plus de lot",
+  "resultat": "échec",
+  "detail": "[\"Arme renommée 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut\", \"Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)\"] ; annonce : Lot « Lot feuilles » supprimé. « Arme renommée », « Arme feuilles » ne suivent plus de stock.",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel : dix ouvertures et fermetures rapprochées, aucun voile ne reste, l'écran répond",
+  "resultat": "réussi",
+  "detail": "0 voile(s) restant(s)",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel au clavier : Échap rend le focus au bouton d'origine ; Entrée aussitôt rouvre la feuille (le clavier n'est pas retenu)",
+  "resultat": "constat",
+  "detail": "focus : btn-arme-ajouter ; feuille rouverte : Nouvelle arme",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Matériel : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Tir, feuille « Ton arme pour les prochaines séries » fermée : toucher aussitôt sur « Essayer sans caméra » ignoré, à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 18 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 507 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Tir, « Quitter la série ? » puis « Continuer la série » (touché deux fois) : la série continue ; un tir touché aussitôt est ignoré, un tir une demi-seconde après est compté",
+  "resultat": "réussi",
+  "detail": "feuille : 'Quitter la série ?\\n\\nTu as 2 impacts comptés.\\n\\nGarder et voir' ; impacts : 2 → 2 → 3",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Tir, « Garder et voir le résultat » touché deux fois : une seule série de 3 impacts, résultat affiché, aucune feuille ouverte",
+  "resultat": "réussi",
+  "detail": "1 série(s), 3 impacts, #/serie/",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Résultat, feuille « Arme de cette série » fermée : toucher aussitôt ignoré, à 0,5 s pris",
+  "resultat": "échec",
+  "detail": "feuille fermée : True ; toucher 12 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 506 ms après : IGNORÉ",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Résultat : l'arme de la série se change depuis la feuille, l'écran suit",
+  "resultat": "réussi",
+  "detail": "choix proposés : [\"Arme renommée1/4 de minute d'angle, 25 m\", \"Arme feuilles1/4 de minute d'angle, 25 m\", \"Seconde arme1/4 de minute d'angle, 25 m,\", 'Autre distance ou autre réglage, pour ce', 'Annuler'] ; après : Calculé pour : Seconde arme · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). | aucune feuille",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Résultat, feuille « Supprimer cette série ? » fermée : toucher aussitôt ignoré, à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 13 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 507 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Résultat : série supprimée depuis sa feuille, retour à un écran qui répond",
+  "resultat": "réussi",
+  "detail": "#/progression",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Tir : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Photo : analyse, un rond retiré, « Annuler », validation : le parcours tient (12 impacts)",
+  "resultat": "réussi",
+  "detail": "12 → 11 → 12 ; résultat 12",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Photo, feuille « Date du tir » fermée par « Annuler » : toucher aussitôt ignoré, à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 27 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Photo, « Enregistrer » la date touché deux fois : date gardée (20 décembre), feuille fermée, rien d'autre ne s'ouvre",
+  "resultat": "réussi",
+  "detail": "2026-12-20T11:00:00.000Z",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Photo, résultat : feuille « Ton arme » (réglage de la série) fermée : toucher aussitôt ignoré, à 0,5 s pris",
+  "resultat": "réussi",
+  "detail": "feuille fermée : True ; toucher 19 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 507 ms après : pris",
+  "preuve": ""
+ },
+ {
+  "lot": "4",
+  "code": "Photo : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

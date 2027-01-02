@@ -1,0 +1,27 @@
+OK      bêta 4 utilisée pour de vrai : cible, lot, arme, séance, série simulée de 3 impacts ; service worker actif | version 1.0.0-beta.4, base v1, {'armes': 1, 'carnet_tirs': 1, 'cible_modeles': 0, 'impacts': 3, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 1, 'reglages': 2, 'seances': 1, 'series': 1}, caches ['mouche-1.0.0-beta.4']
+OK      la bêta 5 servie à la même adresse : reçue en deux ouvertures au plus, ancien cache supprimé | versions vues à chaque ouverture : ['1.0.0-beta.4', '1.0.0-beta.5'] ; caches : ['mouche-1.0.0-beta.5']
+OK      après le passage : base restée en version 1, séries, impacts, armes, lots, séances identiques ligne pour ligne | base v1, {'armes': 1, 'carnet_tirs': 1, 'cible_modeles': 0, 'impacts': 3, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 1, 'reglages': 2, 'seances': 1, 'series': 1} ; magasins : ['armes', 'carnet_tirs', 'cible_modeles', 'impacts', 'matchs', 'minuteur_programmes', 'munitions', 'reglages', 'seances', 'series']
+OK      après le passage : l'écran Matériel montre l'arme, le lot (200 cartouches : un tir simulé n'en sort pas) et la séance | ["Arme passage 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut", 'Lot passage .22 LR (5,6 mm) · 200 cartouches', '2 novembre 2026 Stand Contrôlée']
+OK      après le passage : la série tirée en bêta 4 est dans la progression | 1
+OK      page restée ouverte sur la bêta 4 : elle tire et garde une série de 2 impacts après l'arrivée de la bêta 5 | version de la page 1.0.0-beta.4, périmée : False, {'armes': 1, 'carnet_tirs': 1, 'cible_modeles': 0, 'impacts': 5, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 1, 'reglages': 2, 'seances': 1, 'series': 2} ; 
+OK      cette page rechargée passe en bêta 5 | 1.0.0-beta.5
+OK      après le passage : match 821 gardé, 50 cartouches sorties du lot venu de la bêta 4 (200 → 150), base toujours en version 1 | stock 150 ; Match gardé : 40 sur 400. 50 cartouches sorties du lot « Lot passage », il en reste 150.
+OK      service worker : tous les fichiers de app/ (31, plus la page) sont gardés pour l'usage sans réseau, rien d'autre | 32 entrées ; manquants : [] ; en trop : []
+OK      sans réseau, après rechargement : l'appli s'ouvre sur le minuteur, les trois épreuves et le match gardé sont là | {'version': '1.0.0-beta.5', 'epreuves': 3, 'matchs': 1}
+OK      sans réseau : une épreuve démarre, « chargez » joue le son importé (relu du téléphone) | {'son': 'son:f737e5d7-f8bf-47c8-908c-b71302ee63e6', 'ok': True, 'pourquoi': '', 't': 193533} ; audio : [{'t': 193533, 'quoi': 'fichier', 'duree': 1, 'jouee': 8, 'etat': 'running'}]
+OK      sans réseau : Tir, Matériel, Progression s'ouvrent ; aucune requête vers l'extérieur de l'appli pendant tout le lot | hors appli : [] ; requêtes échouées hors ligne : 0 []
+OK      passage et hors ligne : console | []
+OK      choix de la cible : plus aucune mention « Dimensions à confirmer » | 6 cibles proposées
+INFO    tir simulé : 6 coups dont 1 défait = 5 impacts ; groupement et score affichés = mon recalcul | affiché : 5, 67mm, 44sur 50 ; recalculé : 66.5 mm, 44 points ; bandeau : Tir simulé : ce n'est pas un résultat de stand.
+OK      tir simulé : pas de bouton « Ce tir date d'un autre jour ? » (réservé aux photos) | 
+OK      la série se retrouve dans la progression et se rouvre avec les mêmes chiffres | 5 67mm 44sur 50
+OK      photo : « plus » et « moins » changent les coups tirés d'un en un, en partant du nombre d'impacts trouvés, et l'écart suit | 12 impacts trouvés ; champ : vide → 13 → 14 → 11 ; noms : ['Un coup de moins', 'Un coup de plus'] ; « Tu annonces 13 coups, je compte 12 impacts : il en manque 1. Le trou e » ; « Tu annonces 11 coups, je compte 12 impacts : 1 de trop. Retire les ron »
+OK      photo : bornes des boutons (1 au moins, 999 au plus), saisie fausse remplacée, boutons de 44 px au moins | à 1, moins → 1 ; à 999, plus → 999 ; « abc », plus → 13 ; tailles [[56, 56], [55, 55]]
+OK      photo : un rond retiré puis « Annuler » : l'impact revient | 12 → 11 → 12
+INFO    date d'un tir sur photo : proposée = aujourd'hui, demain refusé, vide refusé, avec un message | (False, "Indique un jour, aujourd'hui au plus tard.") (False, "Indique un jour, aujourd'hui au plus tard.")
+OK      date corrigée au 15 novembre : gardée sur la série (jour et séance), affichée sur le résultat | debut_le 2026-11-15T11:00:00.000Z, séance du ['2026-11-15'], corrigée True
+OK      la date corrigée suit dans la progression et dans le carnet (dernière pratique) | carnet : e compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois. Dernière pratique : 15 novembre 2026.
+OK      correctifs et tir simulé : console et requêtes extérieures | ['warning: Service Worker registration blocked by Playwright'] []
+
+22 réussis, 0 échecs, 0 non faits, 2 constats / 24
+fini 0

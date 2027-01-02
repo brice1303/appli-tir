@@ -1,0 +1,857 @@
+{
+ "version": "1.0.0-beta.11",
+ "base": "http://localhost:8090/app/",
+ "date": "2027-01-02T01:36:52+0000",
+ "navigateur": "Chromium (Playwright), format téléphone 390 × 844",
+ "duree_s": 1242.6,
+ "reussis": 94,
+ "total": 94,
+ "essais": [
+  {
+   "id": "F01",
+   "fonction": "Première ouverture",
+   "attendu": "L'appli demande de choisir une cible ; les 6 cibles à zones du catalogue sont proposées",
+   "resultat": "réussi",
+   "constat": "6 cibles proposées dès l'ouverture, sans autre question",
+   "preuve": "essais/captures/F01_choix_cible.png",
+   "duree_s": 0.3
+  },
+  {
+   "id": "F02",
+   "fonction": "Choisir sa cible",
+   "attendu": "La cible choisie s'affiche sur l'accueil et reste choisie après rechargement",
+   "resultat": "réussi",
+   "constat": "C50 choisie, retrouvée après rechargement, sans repasser par le choix",
+   "preuve": "essais/captures/F02_accueil.png",
+   "duree_s": 0.7
+  },
+  {
+   "id": "F03",
+   "fonction": "Changer de cible",
+   "attendu": "Depuis l'accueil, on change de cible ; la cible en cours est cochée ; le retour ne change rien",
+   "resultat": "réussi",
+   "constat": "cible en cours cochée, retour sans effet, passage de la C50 à la carabine 50 m",
+   "preuve": null,
+   "duree_s": 2.3
+  },
+  {
+   "id": "F04",
+   "fonction": "Mise en route sans réglage",
+   "attendu": "En essai sans caméra, la cible est trouvée seule et le comptage démarre, sans aucune saisie ni aucun pointage",
+   "resultat": "réussi",
+   "constat": "cible trouvée et comptage prêt en 2.0 s, deux touchers en tout (cible déjà choisie, puis « Essayer »), centre à 1.0 px, échelle à 0.0 %",
+   "preuve": "essais/captures/F04_cible_trouvee.png",
+   "duree_s": 2.7
+  },
+  {
+   "id": "F05",
+   "fonction": "Comptage des impacts en direct",
+   "attendu": "5 tirs simulés donnent 5 impacts, chacun à moins de 2 mm de sa position vraie",
+   "resultat": "réussi",
+   "constat": "5 impacts pour 5 tirs, écart maximal 1.21 mm, aucun impact en trop après 1,5 s",
+   "preuve": "essais/captures/F05_cinq_impacts.png",
+   "duree_s": 8.0
+  },
+  {
+   "id": "F06",
+   "fonction": "Annuler le dernier impact",
+   "attendu": "Le dernier impact est retiré ; le bouton disparaît quand il n'y en a plus ; un nouveau tir est compté ensuite",
+   "resultat": "réussi",
+   "constat": "2 impacts, puis 1, puis 0 ; bouton masqué à 0 ; le tir suivant porte le numéro 1",
+   "preuve": null,
+   "duree_s": 5.1
+  },
+  {
+   "id": "F07",
+   "fonction": "Résultat : groupement et centre du groupement",
+   "attendu": "Les valeurs affichées égalent, à 2 mm près, celles calculées à part sur les positions vraies des tirs",
+   "resultat": "réussi",
+   "constat": "groupement 53 mm (vrai 52.9), centre à 30 mm à droite et 26 mm en haut (vrai 29.9 et 26.2)",
+   "preuve": "essais/captures/F07_resultat.png",
+   "duree_s": 6.6
+  },
+  {
+   "id": "F08",
+   "fonction": "Score estimé",
+   "attendu": "Le score affiché égale celui recalculé à part, sans calibre puis avec le calibre indiqué",
+   "resultat": "réussi",
+   "constat": "43 sur 50 sans calibre, 46 sur 50 avec un calibre de 9 mm : égaux au recalcul",
+   "preuve": null,
+   "duree_s": 7.3
+  },
+  {
+   "id": "F09",
+   "fonction": "Réglage en clics",
+   "attendu": "Après avoir indiqué son arme une fois, l'appli donne les clics et leur sens ; ils égalent le recalcul ; une distance nulle est refusée avec un message",
+   "resultat": "réussi",
+   "constat": "distance 0, « 12abc », « 0,5 », 1001, vide, « 1e3 » et −5 refusées (« Indique une distance entre 1 et 1000 mètres. ») ; « 25,5 » comprise et Entrée enregistre ; 1/4 MOA à 25 m : dérive 17 clics vers la gauche, hausse 14 clics vers le bas ; 0,1 mrad : dérive 12 clics ; arme gardée après rechargement, avec une seule fiche « Mon arme » ; case « garder aussi » décochée : la série passe à 12,35 m (« 12,345 » arrondi), la fiche reste à 25 m",
+   "preuve": "essais/captures/F09_arme_refus.png",
+   "duree_s": 10.4
+  },
+  {
+   "id": "F10",
+   "fonction": "Série gardée",
+   "attendu": "La série terminée est gardée toute seule : on la retrouve sur l'accueil, dans Progression, et identique après rechargement",
+   "resultat": "réussi",
+   "constat": "série retrouvée à l'identique après rechargement, listée dans Progression avec l'étiquette « Tir simulé », et rappelée sur l'accueil",
+   "preuve": "essais/captures/F10_progression.png",
+   "duree_s": 6.3
+  },
+  {
+   "id": "F11",
+   "fonction": "Supprimer une série",
+   "attendu": "La suppression demande confirmation ; « Garder la série » ne supprime rien ; « Supprimer » l'efface pour de bon",
+   "resultat": "réussi",
+   "constat": "confirmation demandée ; refus sans effet ; suppression définitive, confirmée après rechargement",
+   "preuve": null,
+   "duree_s": 5.9
+  },
+  {
+   "id": "F12",
+   "fonction": "Quitter une série en cours",
+   "attendu": "Avec des impacts, quitter propose trois choix : continuer, garder et voir le résultat, quitter sans garder",
+   "resultat": "réussi",
+   "constat": "les trois choix font ce qu'ils disent ; sans impact, on quitte sans question",
+   "preuve": "essais/captures/F12_quitter.png",
+   "duree_s": 12.2
+  },
+  {
+   "id": "F13",
+   "fonction": "Terminer sans impact",
+   "attendu": "Rien n'est gardé et l'appli le dit",
+   "resultat": "réussi",
+   "constat": "retour à l'accueil avec « Aucun impact compté : rien n'a été gardé. », aucune série créée",
+   "preuve": null,
+   "duree_s": 2.8
+  },
+  {
+   "id": "F14",
+   "fonction": "Série interrompue",
+   "attendu": "Si l'appli est rechargée en plein tir, les impacts comptés sont proposés au retour ; on peut les garder ou les effacer ; une nouvelle série ne les écrase pas",
+   "resultat": "réussi",
+   "constat": "rechargement en plein tir : 3 impacts proposés, gardés à l'identique ; second brouillon effacé sans toucher à la série gardée ; adresse directe bloquée tant que le brouillon attend",
+   "preuve": "essais/captures/F14_serie_interrompue.png",
+   "duree_s": 9.6
+  },
+  {
+   "id": "F15",
+   "fonction": "Les cibles du catalogue",
+   "attendu": "Pour chacune des six cibles proposées, et pour la carabine 300 m gardée par qui l'avait choisie : cible trouvée seule, 2 tirs comptés et placés, résultat affiché",
+   "resultat": "réussi",
+   "constat": "2 tirs comptés sur chacune, écart maximal : carabine-10m (0.2 px), pistolet-10m (0.5 px), c50 (1.5 px), pistolet-vitesse-25m (0.3 px), carabine-50m (1.0 px), carabine-300m (0.2 px), c200-50 (0.4 px)",
+   "preuve": "essais/captures/F15_pistolet_vitesse.png",
+   "duree_s": 29.0
+  },
+  {
+   "id": "F16",
+   "fonction": "Caméra : cible trouvée, rapprochement automatique, tirs comptés",
+   "attendu": "Un film de cible est présenté à l'appli comme venant de la caméra : elle trouve la cible, se rapproche seule, et compte les 3 tirs du film",
+   "resultat": "réussi",
+   "constat": "film 1280 × 720, cible sur la moitié de la hauteur : prête en 2.8 s, zone analysée ramenée de 720 à 403 px, centre à 0.1 px, 3 tirs sur 3, écart maximal 2.7 mm",
+   "preuve": "essais/captures/F16_camera_trois_tirs.png",
+   "duree_s": 23.6
+  },
+  {
+   "id": "F17",
+   "fonction": "Caméra sans cible : placement à la main",
+   "attendu": "Si la cible n'est pas trouvée, « Placer à la main » apparaît après 6 secondes ; deux touchers suffisent ; un toucher trop près du centre est refusé avec une consigne",
+   "resultat": "réussi",
+   "constat": "bouton absent au début, proposé après 6 s (consigne : « Le rond noir sort du cadre. Recule un peu. ») ; centre puis bord ; bord collé au centre refusé (« Touche le bord du rond noir, pas son centre. Touche de nouveau le bord. ») ; comptage démarré",
+   "preuve": "essais/captures/F17_cible_introuvable.png",
+   "duree_s": 9.4
+  },
+  {
+   "id": "F18",
+   "fonction": "Caméra refusée, absente ou occupée",
+   "attendu": "Chaque cas donne un message qui dit quoi faire, avec « Réessayer » et « Essayer sans caméra »",
+   "resultat": "réussi",
+   "constat": "NotAllowedError : « Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. » ; NotFoundError : « Aucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra. » ; NotReadableError : « La caméra est utilisée par une autre application. Ferme-la, puis réessaie. » ; dans un aperçu : « La caméra n'est pas disponible dans cet aperçu. Elle fonctionne quand l'appli est ouverte à sa propre adresse, dans Safari ou Chrome. » ; « Essayer sans caméra » fonctionne depuis ce message",
+   "preuve": "essais/captures/F18_camera_refusee.png",
+   "duree_s": 8.4
+  },
+  {
+   "id": "F19",
+   "fonction": "Sans réseau",
+   "attendu": "Une fois ouverte une première fois, l'appli s'ouvre sans aucun réseau (navigateur relancé, toute connexion impossible) et permet une série complète",
+   "resultat": "réussi",
+   "constat": "navigateur relancé sans aucun réseau (témoin hors cache : 503) ; l'appli s'ouvre en 1.0.0-beta.11 depuis ses 34 fichiers gardés ; série de 2 tirs comptée et gardée",
+   "preuve": "essais/captures/F19_hors_ligne.png",
+   "duree_s": 4.7
+  },
+  {
+   "id": "F20",
+   "fonction": "Tailles d'écran",
+   "attendu": "À 320 × 568, 390 × 844, 844 × 390 (couché) et 1440 × 900 : rien ne déborde en largeur ; pendant le tir, « Terminer » est visible sans faire défiler",
+   "resultat": "réussi",
+   "constat": "vérifié à 320 × 568, 390 × 844, 568 × 320, 844 × 390, 1024 × 768, 1280 × 720, 1440 × 900 ; texte à 200 % : rien ne déborde, tous les boutons atteignables",
+   "preuve": "essais/captures/F20_tir_320x568.png",
+   "duree_s": 40.7
+  },
+  {
+   "id": "F21",
+   "fonction": "Au clavier seul",
+   "attendu": "Choisir la cible, lancer l'essai, tirer, terminer et régler l'arme se font avec Tab, Entrée et Échap, le focus restant visible",
+   "resultat": "réussi",
+   "constat": "parcours complet au clavier ; focus visible ; focus gardé dans la feuille ; Échap la ferme et rend le focus",
+   "preuve": null,
+   "duree_s": 3.3
+  },
+  {
+   "id": "F22",
+   "fonction": "Onglets",
+   "attendu": "Quatre onglets ; l'onglet en cours est signalé ; chacun ouvre son écran",
+   "resultat": "réussi",
+   "constat": "quatre onglets, onglet en cours signalé, Matériel et Minuteur construits, adresse inconnue ramenée à l'accueil",
+   "preuve": null,
+   "duree_s": 1.9
+  },
+  {
+   "id": "F23",
+   "fonction": "Données sur le téléphone",
+   "attendu": "La base est créée en version 1 avec ses 10 magasins ; aucune requête ne part ailleurs que vers l'appli",
+   "resultat": "réussi",
+   "constat": "version 1, 10 magasins ; 1 séance, 1 série et 2 impacts écrits avec les champs prévus ; aucune requête hors de l'appli",
+   "preuve": null,
+   "duree_s": 4.2
+  },
+  {
+   "id": "F25",
+   "fonction": "Navigateur qui refuse de garder les données",
+   "attendu": "L'appli reste utilisable et prévient que les séries seront perdues à la fermeture",
+   "resultat": "réussi",
+   "constat": "série complète, arme, liste des séries, lot de munitions et séance du carnet sans stockage ; message : « Ici, tes séries ne seront pas gardées après la fermeture. Pour les garder, ouvre l'appli dans Safari ou Chrome, hors navigation privée. »",
+   "preuve": "essais/captures/F25_sans_stockage.png",
+   "duree_s": 7.2
+  },
+  {
+   "id": "F26",
+   "fonction": "Bouton retour du téléphone",
+   "attendu": "Après un résultat, le retour ramène à l'accueil sans relancer de tir ; après une suppression, il ne rouvre pas la série supprimée",
+   "resultat": "réussi",
+   "constat": "retour depuis le résultat : accueil, aucun tir relancé, aucune série interrompue créée ; retour après suppression : pas de série fantôme",
+   "preuve": null,
+   "duree_s": 8.6
+  },
+  {
+   "id": "F27",
+   "fonction": "L'arme est gardée avec chaque série",
+   "attendu": "Changer l'arme sur une série ne change ni le réglage ni le score des autres ; la liste et le détail donnent le même score",
+   "resultat": "réussi",
+   "constat": "série A (25 m, 9 mm) inchangée après passage de la série B à 50 m et .22 ; scores identiques dans la liste et le détail ; distances 25 et 50 m gardées",
+   "preuve": null,
+   "duree_s": 13.8
+  },
+  {
+   "id": "F28",
+   "fonction": "Adresse abîmée et deux onglets",
+   "attendu": "Une adresse de série illisible affiche « Cette série n'existe plus » ; une série finie dans un onglet après avoir été gardée dans un autre n'existe qu'une fois",
+   "resultat": "réussi",
+   "constat": "trois adresses illisibles ou inconnues : « Cette série n'existe plus » ; série gardée dans un second onglet puis finie dans le premier : une seule série, de 5 impacts",
+   "preuve": null,
+   "duree_s": 7.4
+  },
+  {
+   "id": "F29",
+   "fonction": "Tir simulé : un coup à la fois",
+   "attendu": "Des touchers en rafale sur « Tirer un coup » ne créent ni tir en trop ni impact inventé",
+   "resultat": "réussi",
+   "constat": "12 touchers en 1,8 s : 3 tirs partis (un toutes les 0,7 s au plus), 3 impacts comptés, tous à leur place",
+   "preuve": null,
+   "duree_s": 7.0
+  },
+  {
+   "id": "F30",
+   "fonction": "Photo : de la photo au résultat",
+   "attendu": "Une photo prise de biais est redressée ; les trous visibles sont proposés à moins de 1,5 mm ; le résultat égale le recalcul ; la série et sa photo sont gardées",
+   "resultat": "réussi",
+   "constat": "7 impacts proposés pour 7 trous visibles, écart maximal 0.08 mm ; groupement 230.0 mm pour 230.4 recalculé ; photo gardée et retrouvée après rechargement",
+   "preuve": "essais/captures/F30_photo_correction.png",
+   "duree_s": 87.2
+  },
+  {
+   "id": "F31",
+   "fonction": "Photo : corriger du doigt",
+   "attendu": "Toucher un rond le retire ; « Annuler » le remet ; toucher près d'un trou ajoute un impact ramené sur son centre ; toucher ailleurs l'ajoute là ; au clavier, Entrée retire",
+   "resultat": "réussi",
+   "constat": "retrait, annulation, ajout ramené sur le trou (0.02 mm), ajout libre (0.25 mm), vue large, quart de tour (4 fois : retour au départ ; annulé par « Annuler »), rappel de la cible et du sens, retrait au clavier, changement de taille des trous",
+   "preuve": "essais/captures/F31_photo_retouches.png",
+   "duree_s": 4.6
+  },
+  {
+   "id": "F32",
+   "fonction": "Photo : refus et cas limites",
+   "attendu": "Un fichier qui n'est pas une image, un gros plan où le rond sort du cadre, une photo prise de côté : message qui dit quoi faire ; une cible neuve : aucun impact inventé, rien à valider",
+   "resultat": "réussi",
+   "constat": "pas_une_photo.txt : « Je n'arrive pas à lire ce fichier. Choisis une photo. » ; gros_plan.png : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. » ; de_cote.png : « La cible est prise trop de biais. Reprends la photo bien en face. » ; cible neuve : aucun impact proposé, « Valider » inactif",
+   "preuve": "essais/captures/F32_photo_cible_neuve.png",
+   "duree_s": 2.0
+  },
+  {
+   "id": "F33",
+   "fonction": "Photo d'une vraie cible",
+   "attendu": "Sur une photo de vraie cible tirée (trous à fond clair) : cible trouvée, photo redressée, impacts proposés, série gardée",
+   "resultat": "réussi",
+   "constat": "photo réelle analysée en 1.1 s : redressée, 46 impacts proposés dont 26 à vérifier, série gardée. Le nombre réel de trous n'est pas connu : ce n'est pas une mesure de justesse",
+   "preuve": null,
+   "duree_s": 2.2
+  },
+  {
+   "id": "F34",
+   "fonction": "Nom et version à l'écran",
+   "attendu": "L'accueil affiche le nom de l'appli et sa version, pour savoir sur le téléphone quelle version est installée",
+   "resultat": "réussi",
+   "constat": "accueil : « Mouche · version 1.0 bêta 11 »",
+   "preuve": null,
+   "duree_s": 0.6
+  },
+  {
+   "id": "F35",
+   "fonction": "Onglets en très gros texte",
+   "attendu": "Texte à 200 %, à 320 × 568 et 390 × 844 : chaque nom d'onglet se lit en entier, rien ne déborde ; à taille normale la barre garde sa hauteur",
+   "resultat": "réussi",
+   "constat": "320 × 568 : 4 noms lisibles en entier ; 390 × 844 : 4 noms lisibles en entier",
+   "preuve": null,
+   "duree_s": 1.6
+  },
+  {
+   "id": "F36",
+   "fonction": "Matériel : armes",
+   "attendu": "On ajoute plusieurs armes ; la première devient l'arme par défaut ; on en change, on la modifie, on la supprime ; le résultat d'une série nomme son arme et la garde",
+   "resultat": "réussi",
+   "constat": "nom vide et distance illisible refusés ; nom fait de signes de balisage affiché tel quel ; première arme par défaut ; deuxième arme ajoutée, prise par défaut, modifiée (15 m) ; retrouvées après rechargement ; résultat « Calculé pour : Pistolet B · 1/4 de minute d'angle, 15 m, 9 mm. » ; nom déjà pris refusé, message effacé une fois le champ corrigé ; suppression en deux touchers, annulable, qui annonce la nouvelle arme par défaut ; série inchangée après suppression de son arme ; plus d'arme après la dernière suppression",
+   "preuve": "essais/captures/F36_armes.png",
+   "duree_s": 14.8
+  },
+  {
+   "id": "F37",
+   "fonction": "Matériel : munitions et stock",
+   "attendu": "Le lot choisi dans la fiche de l'arme baisse du nombre de coups à chaque série gardée, jamais sous zéro ; un tir simulé ne consomme rien ; l'alerte de stock bas s'affiche ; supprimer une série ne change pas le stock",
+   "resultat": "réussi",
+   "constat": "saisies illisibles refusées ; tir simulé : stock inchangé (12) ; série réelle de 7 impacts : stock 5, alerte de stock bas ; 9 coups annoncés pour 5 cartouches : stock 0, jamais négatif, et l'écran le dit ; lot à zéro marqué « Vide » ; « 1 050 » compris ; suppression de la série : stock inchangé ; stock corrigé à 50 : alerte levée ; lot supprimé : arme détachée",
+   "preuve": "essais/captures/F37_stock_bas.png",
+   "duree_s": 14.8
+  },
+  {
+   "id": "F38",
+   "fonction": "Carnet de tir",
+   "attendu": "Le carnet compte les séances contrôlées qui valent pour une première demande (3 en douze mois, espacées de deux mois), donne la prochaine date utile et la date limite, suit la dernière pratique, et dit d'où vient la règle",
+   "resultat": "réussi",
+   "constat": "date future refusée ; 2 séances : prochaine utile le 2 février 2027 ; 3 séances espacées : valables jusqu'au 1er juin 2027 (recalculé à part) ; séance trop proche non comptée ; non contrôlée = pratique ; plus de douze mois = ne compte plus ; retrouvé après rechargement ; alerte à onze mois sans pratique ; note visible, règle et sources repliées ; à date fixée : séance qui sortira des douze mois (« 2 séances de plus, et non 1 »), 29 février (dernier jour le 28 février 2025, puis « dès aujourd'hui » le 1er mars), plus de douze mois sans pratique dit comme tel",
+   "preuve": "essais/captures/F38_carnet.png",
+   "duree_s": 26.6
+  },
+  {
+   "id": "F39",
+   "fonction": "Reprise de l'arme des versions précédentes",
+   "attendu": "Un téléphone qui a l'arme unique, sans nom, des versions précédentes la retrouve en fiche « Mon arme », par défaut, sans doublon ; la version de la base ne change pas, pour qu'une page restée dans l'ancienne version continue de marcher",
+   "resultat": "réussi",
+   "constat": "base d'une version précédente avec une arme sans nom : une fiche « Mon arme » (1/2 MOA, 50 m, .22 LR) par défaut, rappelée sur l'accueil, cible gardée, base restée en version 1, pas de doublon à la réouverture ; réglage réécrit par une ancienne page : fiche reprise, puis mise à jour (25 m), sans doublon ; sans arme : aucune fiche ; deux pages ouvertes au même instant, 8 essais : une seule fiche à chaque fois",
+   "preuve": "essais/captures/F39_arme_reprise.png",
+   "duree_s": 3.5
+  },
+  {
+   "id": "F40",
+   "fonction": "Photo : coups annoncés et doublé probable",
+   "attendu": "Deux balles nettement décalées sont comptées pour deux ; si le tireur annonce plus de coups que d'impacts vus, l'appli désigne le trou le plus grand et y pose le doublé ; « Annuler » le retire ; trop d'impacts ou compte juste : l'écran le dit",
+   "resultat": "réussi",
+   "constat": "9 coups sur la photo : 8 impacts proposés, dont 2 pour le trou allongé (écart 0.06 mm) ; taille de 4,5 mm indiquée pour des trous de 9 mm : « Les trous de cette photo font environ … » ; 8 annoncés : compte juste ; 6 : « 2 de trop » ; 9 : le trou le plus grand est désigné, le doublé posé à 0.12 mm des deux balles ; annulé ; suit le quart de tour ; 10 annoncés : plus de candidat, l'écran dit de toucher le trou oublié ; résultat « 10 coups annoncés, 9 impacts retenus » ; rond retiré du trou à désigner : l'écran invite à toucher le trou oublié ; « 1 coup » au singulier ; « abc », « 0 », « −3 », « 1,5 » signalées ; trou désigné hors de la vue de près : dit à l'écran, entouré en vue large",
+   "preuve": "essais/captures/F40_coups_annonces.png",
+   "duree_s": 6.2
+  },
+  {
+   "id": "F41",
+   "fonction": "Matériel : petit écran, gros texte, clavier",
+   "attendu": "Sur le plus petit écran avec un texte deux fois plus gros, rien ne déborde et chaque bouton reste atteignable ; ajouter une arme, l'ouvrir et fermer sa fiche se font au clavier",
+   "resultat": "réussi",
+   "constat": "320 × 568, texte à 200 %, noms longs : rien ne déborde, « Enregistrer », « Supprimer » et « Annuler » atteignables dans les trois fiches ; au clavier : arme ajoutée (Entrée), fiche rouverte, focus gardé dedans, Échap la ferme et rend le focus, séance contrôlée cochée et enregistrée",
+   "preuve": "essais/captures/F41_materiel_gros_texte.png",
+   "duree_s": 5.9
+  },
+  {
+   "id": "F42",
+   "fonction": "Deux armes : laquelle sert, et corriger l'arme d'une série",
+   "attendu": "L'accueil dit quelle arme servira et permet d'en changer ; sur le résultat, on choisit l'arme avec laquelle la série a été tirée : réglage, score et stock suivent, et aucune fiche n'est réécrite",
+   "resultat": "réussi",
+   "constat": "accueil : « Arme : Pistolet 9 », changée puis remise en deux touchers ; écran photo : arme nommée ; résultat : choix de l'arme de la série, réglage recalculé (dérive 10, hausse 16 clics à 1/8 MOA et 50 m), fiches intactes, stock passé du Lot 9 au Lot 22 (100 et 93) ; autre distance pour la série seule (100 m : dérive 5) ; retour à la première arme : stocks 93 et 100 ; case « garder aussi » non cochée avec deux armes",
+   "preuve": "essais/captures/F42_arme_de_la_serie.png",
+   "duree_s": 11.2
+  },
+  {
+   "id": "F43",
+   "fonction": "Page d'une version plus ancienne que les données",
+   "attendu": "Si une version plus récente de l'appli a monté la version de la base, une page plus ancienne ne se présente pas comme neuve et ne travaille pas « en mémoire » : elle demande de recharger ; les séries restent intactes",
+   "resultat": "réussi",
+   "constat": "base montée de version par une autre fenêtre : la page ouverte affiche « L'appli a été mise à jour… recharge-la », sans bouton de tir ; rechargée devant la base plus récente : même message, ni premier lancement ni mode « sans stockage » ; la série d'avant est intacte",
+   "preuve": "essais/captures/F43_page_perimee.png",
+   "duree_s": 4.6
+  },
+  {
+   "id": "F44",
+   "fonction": "Garde unique d'une série interrompue, et échec d'enregistrement d'une fiche",
+   "attendu": "Deux touchers dans le même instant sur « Garder et voir le résultat » ne gardent la série et ne sortent les cartouches qu'une fois ; si le téléphone refuse d'écrire une fiche, elle reste ouverte avec un message qui dit quoi faire",
+   "resultat": "réussi",
+   "constat": "série interrompue gardée par trois touchers dans le même instant : 1 série, stock 50 → 48 ; écriture refusée pour une arme, un lot et une séance : fiche restée ouverte, « L'enregistrement n'a pas marché. Ta saisie est toujours là : libère un peu de place sur le téléphone, puis réessaie. », puis enregistrée au second essai",
+   "preuve": "essais/captures/F44_fiches_apres_echec.png",
+   "duree_s": 5.7
+  },
+  {
+   "id": "F24",
+   "fonction": "Mots de l'interface",
+   "attendu": "Aucun des mots techniques bannis n'apparaît ; chaque bouton a un nom ; la consigne de tir est annoncée aux lecteurs d'écran",
+   "resultat": "réussi",
+   "constat": "16 écrans relus : aucun mot banni (référence, étalonn, zone surveillée, calibrage, seuil…), tous les boutons nommés, consigne annoncée",
+   "preuve": null,
+   "duree_s": 13.2
+  },
+  {
+   "id": "F45",
+   "fonction": "Photo : amas de trous, rond retiré, « Annuler » exact",
+   "attendu": "Trois trous en ligne dont deux sont vus : le troisième est proposé dans l'amas ; une tache dont tous les ronds ont été retirés n'est plus désignée ; « Annuler » rend exactement l'état d'avant, cercle vert compris, même quand deux trous ont le même excès",
+   "resultat": "réussi",
+   "constat": "amas de trois en ligne et en triangle, taille non indiquée : 8 impacts, puis 10 après deux doublés, 3 dans chaque amas (écart le plus grand 2.08 mm) ; deux « Annuler » : état de départ exact ; ronds de l'amas en ligne retirés : il n'est plus désigné, le triangle l'est ; deux doublés de même excès : cercle vert au même endroit après « Annuler »",
+   "preuve": "essais/captures/F45_amas_complet.png",
+   "duree_s": 4.0
+  },
+  {
+   "id": "F46",
+   "fonction": "Minuteur : épreuves du TAR",
+   "attendu": "Trois épreuves, celles qui ont été vérifiées dans le règlement ; chacune montre son déroulement, ses temps, sa source et ses pages ; aucune autre n'est proposée",
+   "resultat": "réussi",
+   "constat": "3 épreuves proposées (830, 832, 821), avec déroulement, temps communs, source et pages ; étapes déroulées conformes pour 830 (23 étapes) et 821 (21 étapes) ; arrêt avant le premier coup sans match en attente",
+   "preuve": "essais/captures/F46_epreuve_821.png",
+   "duree_s": 5.5
+  },
+  {
+   "id": "F47",
+   "fonction": "Minuteur : épreuve 830 jouée en entier",
+   "attendu": "Préparation, chargement, « attention », « tirez », « stop » : écran vert seulement pendant « tirez », un son à chaque commandement, temps tenus ; gongs tombés notés après chaque série ; score du match gardé",
+   "resultat": "réussi",
+   "constat": "épreuve 830 déroulée en entier : vert seulement pendant « tirez », 11 étapes laissées à elles-mêmes tenues à 0,2 s près (retard d'affichage le plus grand : 68 ms), pause sans dérive, un son par commandement ; gongs notés, corrigés ; total lu avant de garder (60 sur 200, puis 147 avec la précision) ; une série corrigée sur l'écran du résultat, puis dans « Mes matchs » avec la précision (145 sur 200) ; match supprimé",
+   "preuve": "essais/captures/F47_gongs.png",
+   "duree_s": 65.2
+  },
+  {
+   "id": "F48",
+   "fonction": "Minuteur : épreuve 821, stock, match interrompu",
+   "attendu": "Dix gongs sur deux rangées, la plus lointaine en haut ; un match coupé par un rechargement reprend à la série suivante ; un match arrêté garde ce qui est noté ; les cartouches sortent du lot une seule fois ; un match compte comme pratique",
+   "resultat": "réussi",
+   "constat": "821 : essais sans saisie, dix gongs sur deux rangées (50 m en haut), 10 points par gong ; page rechargée en plein match : reprise à la série suivante avec la série notée ; arrêt en deux touchers : 180 sur 400 gardé, « match arrêté avant la fin » ; deux validations au même instant : 1 match, stock 60 → 30 ; carnet : dernière pratique au jour du match ; match abandonné en deux touchers : rien de gardé",
+   "preuve": "essais/captures/F48_gongs_821.png",
+   "duree_s": 28.1
+  },
+  {
+   "id": "F49",
+   "fonction": "Minuteur : programme libre",
+   "attendu": "Un programme se crée d'un toucher à partir d'un exemple, se modifie étape par étape, se déroule en vert et rouge avec tours, départ au hasard et pause, puis se supprime ; une épreuve se recopie en programme libre",
+   "resultat": "réussi",
+   "constat": "programme créé d'un toucher à partir de l'exemple ; étape ajoutée et remontée, durée « 1:30 », saisies fausses refusées une à une ; départ au hasard entre 3 et 6 s, temps caché ; deux tours en vert et rouge, 6 étapes tenues à 0,2 s près ; fin, « Recommencer », arrêt ; nom en double refusé ; épreuve 821 recopiée (20 étapes) puis supprimée",
+   "preuve": "essais/captures/F49_tir.png",
+   "duree_s": 21.9
+  },
+  {
+   "id": "F50",
+   "fonction": "Minuteur : sons",
+   "attendu": "Chaque commandement du TAR a son son, au choix ; un fichier audio du téléphone s'importe, reste après rechargement, se joue à l'étape voulue ; un fichier qui n'est pas un son, trop gros ou illisible est refusé avec la consigne ; un son supprimé est remplacé par un bip",
+   "resultat": "réussi",
+   "constat": "quatre commandements, quatre sons au choix, gardés ; fichier audio importé (0,3 s), toujours là après rechargement, joué à « stop » ; fichier texte, fichier de plus de 2 Mo et faux MP3 refusés avec la consigne ; son supprimé : « stop » reprend son bip, et l'étape d'un programme sonne d'un bip court. Entendre le son se vérifie sur le téléphone",
+   "preuve": "essais/captures/F50_sons.png",
+   "duree_s": 17.4
+  },
+  {
+   "id": "F51",
+   "fonction": "Photo : date du tir corrigée",
+   "attendu": "Une photo analysée un autre jour que celui du tir se remet à sa date ; le carnet et la liste des séries suivent ; une date à venir est refusée ; un tir en direct ne propose pas de changer sa date",
+   "resultat": "réussi",
+   "constat": "photo analysée aujourd'hui, remise au 2026-12-23 : série, séance, carnet (« Dernière pratique : 23 décembre 2026 ») et liste suivent, sans heure inventée ; jour à venir refusé ; pas de changement de date pour un tir en direct",
+   "preuve": "essais/captures/F51_date_corrigee.png",
+   "duree_s": 6.2
+  },
+  {
+   "id": "F52",
+   "fonction": "Photo : coups tirés d'une main, trou voisin",
+   "attendu": "Deux boutons, moins et plus, règlent le nombre de coups sans clavier ; un amas dont tous les ronds ont été retirés n'est plus désigné, même si un trou tout proche garde le sien",
+   "resultat": "réussi",
+   "constat": "boutons « moins » et « plus » de 56 points de côté au moins, depuis un champ vide ou rempli, jamais sous 1 ; amas en ligne désigné quand il porte ses ronds, plus désigné quand ils sont retirés alors que le trou voisin (dans le cercle de l'ancienne règle) garde le sien, désigné de nouveau dès qu'un rond y revient",
+   "preuve": "essais/captures/F52_plus_moins.png",
+   "duree_s": 3.2
+  },
+  {
+   "id": "F53",
+   "fonction": "Minuteur : touchers doubles, page rechargée, bouton retour",
+   "attendu": "Un doigt qui rebondit ne met pas en pause, n'arme pas l'arrêt et n'ouvre rien ; « Confirmer l'arrêt » se désarme seul ; une page rechargée sur un « stop » fait noter les gongs sans rejouer la série ; le bouton retour ramène à la liste, avec le match à reprendre",
+   "resultat": "réussi",
+   "constat": "toucher double sur « Démarrer », « Arrêter », « Série suivante » et « Valider » : ni pause, ni arrêt, ni feuille ouverte ; « Confirmer l'arrêt » désarmé seul après 4 s ; page rechargée pendant « tirez » : reprise au chargement, 0 coup ; rechargée sur « stop » : gongs à noter, 20 coups et non 25 ; bouton retour : liste du minuteur et match à reprendre, rien si aucun coup n'est tiré",
+   "preuve": "essais/captures/F53_match_a_reprendre.png",
+   "duree_s": 38.3
+  },
+  {
+   "id": "F54",
+   "fonction": "Minuteur : téléphone mis en veille pendant un match",
+   "attendu": "Un « tirez » que personne n'a vu ne compte aucun coup : au réveil, le minuteur reprend au chargement de la série et le dit ; un « tirez » vu puis fini pendant la veille reste compté",
+   "resultat": "réussi",
+   "constat": "une heure de veille pendant la préparation, puis pendant le chargement : reprise au chargement, 0 coup compté, « chargez » sonne ; « tirez » vu puis veille : 5 coups comptés, « stop » en retard muet ; veille pendant « attention » (12 s, puis 1 h) : retour au chargement, 15 coups et non 20, aucun gong demandé ; série tirée ensuite : 20 coups",
+   "preuve": "essais/captures/F54_reveil.png",
+   "duree_s": 25.7
+  },
+  {
+   "id": "F55",
+   "fonction": "Minuteur : nom très long, gros texte, petit écran, clavier",
+   "attendu": "Un nom de 40 lettres sans espace n'élargit aucun écran ; à 200 % de texte le temps tient dans l'écran ; sur 320 points les dix gongs restent assez grands ; au clavier le curseur ne se perd pas et son cerne se voit ; « Enregistrer » reste en vue dans la feuille d'un programme",
+   "resultat": "réussi",
+   "constat": "nom de 40 lettres sans espace : liste, feuille et plein écran ne dépassent pas ; « Enregistrer » en vue dans une feuille de 1376 points pour un écran de 844 ; clavier : curseur gardé après chaque action, cerne de la couleur du texte (contraste 6.6 sur rouge, 5.4 sur vert, 17.3 en pause) ; écran de 320 points : temps large de 184 points à 100 % et 184 à 200 %, gongs de 821 d'au moins 51 et 51 points",
+   "preuve": "essais/captures/F55_enregistrer_en_vue.png",
+   "duree_s": 24.3
+  },
+  {
+   "id": "F56",
+   "fonction": "Minuteur : deux fenêtres, durées en heures, navigateur sans stockage",
+   "attendu": "Un toucher double ne copie qu'une fois ; deux fenêtres ne créent pas deux programmes du même nom, ni deux fois le même match ; « 1h30 » est refusé au lieu d'être pris pour 1 min 30 ; sans stockage, chaque partie de l'appli prévient",
+   "resultat": "réussi",
+   "constat": "« 1h30 », « 2h », « 1 h 30 », « 1.30 », « 1,30 » refusés avec la consigne, « 1:30 » = 90 s ; « Enregistrer » une arme touché deux fois, cinq fois de suite : 5 armes et non 10 ; toucher double sur « Copier » : 1 copie ; deux fenêtres : 1 seul programme « Jumeau », 1 seul match gardé, stock 100 → 95, la seconde fenêtre dit « Ce match était déjà gardé. » ; sans stockage : premier écran, Matériel, Minuteur et Progression préviennent",
+   "preuve": "essais/captures/F56_un_seul_match.png",
+   "duree_s": 21.1
+  },
+  {
+   "id": "F57",
+   "fonction": "Minuteur : second toucher sur ce qui vient d'apparaître",
+   "attendu": "Un doigt qui rebondit ne passe pas deux attentes, ne coche ni ne décoche un gong, ne change pas une série, ne confirme pas un effacement ; une série corrigée sur le résultat survit à un rechargement ; un match qui attend n'est pas effacé sans le dire ; le plein écran s'ouvre en haut",
+   "resultat": "réussi",
+   "constat": "écran de 320 × 568 ; « Passer cette attente » touché deux fois (0, 150, 300 ms) : {0: ('CHARGEZ', 1), 150: ('CHARGEZ', 1), 300: ('CHARGEZ', 1)} ; toucher visant « Pause » après « stop », « Corriger les gongs », « Reprendre » et « Voir le résultat » touchés deux fois : aucun gong ni série changé (140 sur 400) ; série corrigée gardée après rechargement (120 sur 400) ; « Ne pas garder », « Abandonner ce match », « Supprimer ce match », « Supprimer » un son touchés deux fois : rien d'effacé ; autre épreuve démarrée pendant qu'un match attend : dit, et confirmé en deux touchers ; plein écran ouvert en haut depuis une liste défilée de 728 points à 200 % ; clavier : aucun champ caché",
+   "preuve": "essais/captures/F57_gongs_gardes.png",
+   "duree_s": 53.7
+  },
+  {
+   "id": "F58",
+   "fonction": "Second toucher ailleurs dans l'appli, touche maintenue, programme rapide",
+   "attendu": "« Annuler » touché deux fois ne retire qu'un impact ; un écran ou une cible qui vient d'apparaître n'obéit pas au rebond ; sur une photo, un second toucher au même endroit n'ajoute rien ; Entrée maintenue ne passe pas deux étapes ; dans un programme aux étapes d'une seconde, « Pause » et « Arrêter » répondent du premier coup",
+   "resultat": "réussi",
+   "constat": "cible touchée deux fois au premier écran : choisie, rien d'autre ouvert ; « Changer de cible » touché deux fois : cible gardée ; « Annuler » touché deux fois à 0, 150 et 300 ms : impacts restants [3, 2, 1] (un de moins à chaque fois) ; photo : 6 impacts, 7 après deux touchers au même endroit ; Entrée maintenue une seconde : une seule étape passée, arrêt armé mais pas fait ; étapes d'une seconde : « Pause » pris 5 fois sur 5 au début d'une étape, arrêt en deux touchers du premier coup",
+   "preuve": "essais/captures/F58_annuler.png",
+   "duree_s": 56.5
+  },
+  {
+   "id": "F59",
+   "fonction": "Écran en retard",
+   "attendu": "Un écran dont les données arrivent après qu'un autre a été ouvert ne se dessine pas par-dessus lui : règlement du TAR lent, lecture du stockage lente, photo lente à lire, caméra lente à répondre",
+   "resultat": "réussi",
+   "constat": "règlement du TAR lent, lecture du stockage lente, photo lente à lire, caméra lente à répondre : chaque fois, l'écran ouvert en dernier reste seul à l'écran ; tir en direct et minuteur quittés pendant la demande du verrou d'écran : verrou pris puis rendu (doublure du verrou, le navigateur d'essai le refuse)",
+   "preuve": null,
+   "duree_s": 15.9
+  },
+  {
+   "id": "F60",
+   "fonction": "Action en retard",
+   "attendu": "Une action dont l'enregistrement ou la lecture finit après qu'un autre écran a été demandé n'y ramène pas, n'y ouvre pas de feuille et n'y lance rien ; ce qui devait être gardé l'est",
+   "resultat": "réussi",
+   "constat": "cible choisie, série terminée, photo validée, épreuve démarrée, feuille des sons, liste d'un écran quitté : avec un stockage lent, l'écran demandé en dernier reste seul ; un coup compté ou annulé pendant l'enregistrement ne fait pas revenir de série interrompue ; quatre séries gardées une fois chacune, aucun minuteur lancé derrière un écran",
+   "preuve": null,
+   "duree_s": 49.2
+  },
+  {
+   "id": "F61",
+   "fonction": "Résultat en retard",
+   "attendu": "Le résultat d'une série avec munitions, et le résultat d'un match arrêté, ne se dessinent pas par-dessus l'écran demandé entre-temps ; aucune erreur",
+   "resultat": "réussi",
+   "constat": "série avec munitions ouverte puis onglet Tir : l'accueil reste ; match arrêté puis retour, lecture du lot lente ou enregistrement lent : la liste du minuteur reste, le match est proposé à la reprise ; match gardé avec un enregistrement lent, puis retour : rien à reprendre, gardé une fois, cartouches sorties une fois ; un match gardé n'efface pas ce qui permet d'en reprendre un autre ; la suite tardive d'un enregistrement n'arrête pas le match commencé depuis ; aucune erreur",
+   "preuve": null,
+   "duree_s": 44.0
+  },
+  {
+   "id": "F62",
+   "fonction": "Règlement injoignable, cible simulée pleine, série interrompue et photo",
+   "attendu": "Sans réseau à la première ouverture du minuteur, le message est en français et l'onglet touché de nouveau relance le chargement ; « Tirer un coup » ne reste jamais sans effet ni sans explication ; une photo validée n'efface pas une série interrompue",
+   "resultat": "réussi",
+   "constat": "règlement injoignable : message en français, onglet signalé, second toucher qui recharge ; carabine 10 m simulée : 26 tirs partis et comptés, puis cible dite pleine ; série interrompue toujours proposée après une photo validée, 2 impacts gardés",
+   "preuve": null,
+   "duree_s": 36.2
+  },
+  {
+   "id": "F63",
+   "fonction": "Enregistrement coupé par une fermeture de la page",
+   "attendu": "Une série ou un match dont l'enregistrement est coupé par un rechargement de la page se reprend sans sortir ses cartouches une seconde fois ; un match n'est jamais écrit à moitié",
+   "resultat": "réussi",
+   "constat": "série en direct et série d'après photo : page rechargée pendant l'écriture, rien d'écrit, puis gardées avec leurs cartouches (60, 57, 52) ; série déjà gardée, gardée de nouveau : stock inchangé ; match : page rechargée pendant l'écriture, rien d'écrit ; rechargée après, match gardé en entier, 10 cartouches sorties une fois ; match déjà gardé repris : dit « déjà gardé », stock inchangé",
+   "preuve": null,
+   "duree_s": 27.1
+  },
+  {
+   "id": "F64",
+   "fonction": "Essai sans caméra : taille de trou attendue",
+   "attendu": "En essai sans caméra, le comptage attend la taille des trous que le tir simulé dessine, quelle que soit l'arme par défaut",
+   "resultat": "réussi",
+   "constat": "pistolet vitesse 25 m, arme de 9 mm par défaut : trou attendu 4.3 points, comme les trous dessinés (4.3) ; 5 tirs, 5 impacts",
+   "preuve": null,
+   "duree_s": 7.6
+  },
+  {
+   "id": "F65",
+   "fonction": "Photo : la cible choisie n'est pas celle de la photo",
+   "attendu": "Avec une autre cible que celle de la photo, l'appli ne propose aucun impact : elle nomme la cible reconnue et la cible choisie ; un toucher, et la photo est analysée avec la bonne cible, qui devient la cible du tireur",
+   "resultat": "réussi",
+   "constat": "Pistolet vitesse 25 m : C50 proposée, 8 impacts après accord ; Pistolet 10 m : C50 proposée, 8 impacts après accord ; Carabine 300 m : C50 proposée, 8 impacts après accord ; même proposition que par le chemin direct ; cible gardée après rechargement",
+   "preuve": "essais/captures/F65_photo_autre_cible.png",
+   "duree_s": 12.2
+  },
+  {
+   "id": "F66",
+   "fonction": "Photo : garder sa cible, bonne cible, autre photo",
+   "attendu": "À la question sur la cible, « Garder » montre la proposition faite avec la cible choisie, sans la changer ; « Choisir une autre photo » repart de zéro ; avec la bonne cible, la question n'est jamais posée",
+   "resultat": "réussi",
+   "constat": "« Garder » touché deux fois : aucun impact ajouté, la question est rappelée, « Changer de cible » la ramène ; « Choisir une autre photo » : retour au choix ; aucune question avec la bonne cible (8 cas) ; pistolet 10 m et carabine 10 m proposés pour leur photo ; carabine 300 m cadrée de près : rien de proposé",
+   "preuve": "essais/captures/F66_photo_cible_gardee.png",
+   "duree_s": 26.1
+  },
+  {
+   "id": "F67",
+   "fonction": "Photo : trous plus sombres que le noir",
+   "attendu": "Des trous plus sombres que l'encre du rond noir, entourés de leur carton déchiré, sont proposés un par un, à moins de 1,5 mm ; la série se garde",
+   "resultat": "réussi",
+   "constat": "7 trous (6 plus sombres que le noir, avec leur bord déchiré) : 7 impacts proposés, écart maximal 0.08 mm ; série gardée",
+   "preuve": "essais/captures/F67_photo_trous_sombres.png",
+   "duree_s": 3.6
+  },
+  {
+   "id": "F68",
+   "fonction": "Photo : cible toute noire",
+   "attendu": "Sur une cible dont le rond noir va jusqu'au bord (pistolet vitesse 25 m), les trous sont proposés, et « Voir toute la cible », qui n'y changerait rien, n'est pas montré",
+   "resultat": "réussi",
+   "constat": "pistolet vitesse 25 m : 3 impacts pour 3 trous (écart maximal 0.16 mm), bouton de vue absent ; C50 : bouton présent, vue de ± 115 à ± 256 mm",
+   "preuve": "essais/captures/F68_photo_cible_toute_noire.png",
+   "duree_s": 3.5
+  },
+  {
+   "id": "F69",
+   "fonction": "Choix de la cible : les deux tailles sont écrites",
+   "attendu": "Chaque ligne donne la taille du rond noir et celle de la cible : les vignettes, toutes à la même taille, ne se comparent pas entre elles",
+   "resultat": "réussi",
+   "constat": "carabine-10m : Rond noir de 30,5 mm, cible de 45,5 mm ; pistolet-10m : Rond noir de 59,5 mm, cible de 155,5 mm ; c50 : Rond noir de 200 mm, cible de 500 mm ; pistolet-vitesse-25m : Rond noir de 500 mm : toute la cible ; carabine-50m : Rond noir de 112,4 mm, cible de 154,4 mm ; c200-50 : Rond noir de 200 mm, cible de 400 mm",
+   "preuve": "essais/captures/F69_choix_cible_tailles.png",
+   "duree_s": 0.3
+  },
+  {
+   "id": "F70",
+   "fonction": "Série refusée par le stockage",
+   "attendu": "Quand le téléphone refuse de garder la série : au clavier, la feuille fermée rend le curseur à « Terminer » et Entrée relance ; si l'écran de tir a été quitté entre-temps, l'accueil dit pourquoi la série attend encore",
+   "resultat": "réussi",
+   "constat": "clavier : feuille, Échap, curseur sur « Terminer », Entrée garde les 2 impacts ; écran quitté pendant l'enregistrement : l'accueil dit « La série n'a pas pu être gardée. Elle t'attend ici : libère un peu de place sur le téléphone, puis garde-la. », la série se garde ensuite",
+   "preuve": "essais/captures/F70_serie_refusee.png",
+   "duree_s": 10.6
+  },
+  {
+   "id": "F71",
+   "fonction": "Photo, carton à fond sombre : trous comptés d'après leur noyau",
+   "attendu": "Sur un carton qui laisse voir du sombre derrière ses trous : trois trous qui se touchent sont comptés trois, deux trous serrés deux, un petit noyau est vu, un lambeau de carton clair n'est pas compté ; chaque impact est posé sur son trou ; la série se garde",
+   "resultat": "réussi",
+   "constat": "taille 9 mm : 10 impacts pour 10 trous, écart maximal 0.12 mm ; taille non indiquée : 10 impacts pour 10 trous, écart maximal 0.12 mm ; trois trous en ligne comptés 3, deux trous serrés comptés 2, petit noyau vu, lambeau non compté ; série gardée",
+   "preuve": "essais/captures/F71_photo_fond_sombre.png",
+   "duree_s": 4.7
+  },
+  {
+   "id": "F76",
+   "fonction": "Photo, carton à fond sombre : groupement serré, amas seul",
+   "attendu": "Sept balles qui ne font plus qu'un gros trou rond ne sont pas comptées pour une seule : le groupement porte plusieurs impacts, tous à vérifier ; trois trous en ligne, seuls sur le carton et sans taille indiquée, sont comptés trois ; un groupement seul sur le carton, sans taille, n'est jamais donné pour un seul impact sûr : tout est à vérifier et l'écran demande la taille des trous",
+   "resultat": "réussi",
+   "constat": "taille 9 mm : 6 impacts pour les 7 balles du groupement, 9 pour 10 coups ; taille non indiquée : 6 impacts pour les 7 balles du groupement, 9 pour 10 coups ; trois trous en ligne seuls sur le carton, sans taille : 3 impacts ; rosace de 7 balles seule : 11 impacts à vérifier sans taille, 6 avec « 9 mm » ; 4 plombs en carré serré, seuls : 1 impact(s) à vérifier, taille demandée",
+   "preuve": "essais/captures/F76_photo_groupement_serre.png",
+   "duree_s": 9.7
+  },
+  {
+   "id": "F72",
+   "fonction": "Photo, fond perforé vu à travers les trous",
+   "attendu": "Des trous dont le noir est criblé de points de la teinte de l'encre (fond perforé derrière le carton) sont proposés un par un",
+   "resultat": "réussi",
+   "constat": "5 trous à pois : 5 impacts proposés, écart maximal 0.02 mm",
+   "preuve": "essais/captures/F72_photo_fond_perfore.png",
+   "duree_s": 2.3
+  },
+  {
+   "id": "F73",
+   "fonction": "Photo, fond clair : une ombre au bord du trou n'est pas un noyau",
+   "attendu": "Des trous qui laissent voir du clair, bordés d'un croissant d'ombre : l'impact est posé sur le trou, pas sur l'ombre, et le carton n'est pas pris pour un carton à fond sombre",
+   "resultat": "réussi",
+   "constat": "6 trous clairs bordés d'ombre : 6 impacts, écart maximal au centre 1.49 mm ; carton non pris pour un fond sombre",
+   "preuve": "essais/captures/F73_photo_ombre_au_bord.png",
+   "duree_s": 2.1
+  },
+  {
+   "id": "F74",
+   "fonction": "Choix de la cible : carabine 100 m à la place de la 300 m",
+   "attendu": "La liste propose la carabine 100 m (C200 à 50 %, le carton du règlement TAR à 100 m) et plus la carabine 300 m ; ses impacts sont placés et notés sur ses propres zones, la distance proposée est 100 m ; elle n'est pas confondue avec la C50, qui a le même rond noir ; qui avait la carabine 300 m pour cible la garde, la voit dans la liste et relit ses séries",
+   "resultat": "réussi",
+   "constat": "liste : carabine-10m, pistolet-10m, c50, pistolet-vitesse-25m, carabine-50m, c200-50 ; carabine 100 m (C200 à 50 %) : 4 trous placés à 0.29 mm près, score 32 sur ses zones, distance proposée 100 m, tir en direct compté ; C50 et C200 à 50 % départagées dans les deux sens ; carabine 300 m gardée par qui l'avait : cochée dans la liste, série de 3 coups relue, retirée de la liste une fois quittée",
+   "preuve": "essais/captures/F74_choix_carabine_100m.png",
+   "duree_s": 17.8
+  },
+  {
+   "id": "F75",
+   "fonction": "Choix de la cible : où sont les gongs",
+   "attendu": "La page des cibles dit que les gongs du TAR se comptent dans le Minuteur et y mène d'un toucher ; le Minuteur propose bien les épreuves sur gongs",
+   "resultat": "réussi",
+   "constat": "« Les gongs du TAR ne sont pas une cible à filmer : ils se comptent pendant le match, dans le Minuteur (épreuves 830 et 832). » ; le bouton « Ouvrir le Minuteur » y mène ; épreuves proposées : 830, 832, 821 ; la fiche de la 830 annonce ses gongs",
+   "preuve": "essais/captures/F75_cibles_gongs.png",
+   "duree_s": 1.6
+  },
+  {
+   "id": "F77",
+   "fonction": "Progression : seuls les vrais tirs comptent",
+   "attendu": "Sans série, l'écran dit qu'il se remplira tout seul ; un tir simulé reste dans l'historique mais n'ouvre aucune courbe ; une vraie série (d'après une photo) devient la première séance, avec les valeurs du résultat",
+   "resultat": "réussi",
+   "constat": "sans série : écran vide, sans bouton ; tir simulé de 3 impacts : gardé dans l'historique, aucune courbe (« Tes tirs simulés ne comptent pas ici. Tire u… ») ; série d'après photo de 7 impacts : première séance, groupement 230 mm comme au résultat",
+   "preuve": "essais/captures/F77_progression_une_seance.png",
+   "duree_s": 8.6
+  },
+  {
+   "id": "F78",
+   "fonction": "Progression : deux courbes et leur tendance",
+   "attendu": "Huit séances : chaque point est à sa date et à sa valeur (moyenne du jour recalculée ici), l'échelle encadre les valeurs, la droite de tendance et sa phrase suivent le recalcul ; tir simulé, autre cible et série de 2 impacts restent hors du groupement",
+   "resultat": "réussi",
+   "constat": "groupement : 8 points, échelle 60 à 100, tendance de 98 à 64 ; points : 8 points, échelle 8 à 10, tendance de 8.4 à 9.7 ; 8 séances sur 12 séries semées (tir simulé, autre cible et série de 2 impacts hors du groupement) ; lecture de départ : « 2 janv. 2027 : groupement moyen 62 mm · 9,7 points par coup · 1 série, 10 impacts. »",
+   "preuve": "essais/captures/F78_progression_courbes.png",
+   "duree_s": 2.1
+  },
+  {
+   "id": "F79",
+   "fonction": "Progression : toucher une séance, clavier, records",
+   "attendu": "Un toucher choisit la séance la plus proche en largeur, sur les deux courbes à la fois ; les flèches passent de l'une à l'autre ; « Voir cette séance » mène à son jour ; les records (5 impacts au moins, à égalité le plus ancien) ouvrent la bonne série",
+   "resultat": "réussi",
+   "constat": "toucher : séance la plus proche en largeur, marquée sur les deux courbes ; flèches, Début et Fin ; « Voir cette séance » mène au 2026-11-23 ; record de groupement 62 mm gardé par la série la plus ancienne (J−45, 5 impacts) ; record de points 9.7 : sa série s'ouvre avec les mêmes valeurs ; lecture type : « 21 déc. 2026 : groupement moyen 79 mm · 9,3 points par coup · 1 série, 10 impacts. »",
+   "preuve": "essais/captures/F79_progression_records.png",
+   "duree_s": 3.9
+  },
+  {
+   "id": "F80",
+   "fonction": "Progression : période, cible, arme",
+   "attendu": "Les filtres ne gardent que les séances voulues (recalcul ici), la courbe s'étend sur la période, les records restent ceux de toutes les dates ; changer la cible montrée ne change pas la cible de tir ; les filtres tiennent tant que l'appli reste ouverte",
+   "resultat": "réussi",
+   "constat": "tout : 9 séances ; 1 mois : 6 séances, 3 mois : 8, courbe étendue sur la période, « aujourd'hui » à droite ; arme B : 1 séance, ses records ; arme sans tir depuis quatre mois : « Aucune séance depuis un mois. Touche « Tout » pour voir les plus anciennes. » ; autre cible : 1 séance, cible de tir inchangée ; filtres gardés d'un onglet à l'autre, remis à zéro à la réouverture ; cible jamais tirée : la dernière cible tirée est montrée",
+   "preuve": "essais/captures/F80_progression_filtres.png",
+   "duree_s": 4.9
+  },
+  {
+   "id": "F81",
+   "fonction": "Progression : historique par séance",
+   "attendu": "Toutes les séries, tirs simulés compris, sont rangées par jour, le plus récent d'abord ; le jour est celui du téléphone, pas celui du méridien de Greenwich ; une série à la date illisible reste visible, à la fin",
+   "resultat": "réussi",
+   "constat": "10 jours et 15 séries, du plus récent au plus ancien, chaque jour avec son compte ; tir simulé étiqueté ; séries à la date illisible, absente ou vide gardées à la fin sous « Date inconnue », hors des courbes ; série datée de dans 10 jours : montrée dans les vues tout, 1m, 3m, avec une note ; Pacific/Kiritimati : 0 h 30 et 23 h 30 dans la même séance du 2027-01-01 ; America/Los_Angeles : 0 h 30 et 23 h 30 dans la même séance du 2026-12-31",
+   "preuve": "essais/captures/F81_progression_historique.png",
+   "duree_s": 5.6
+  },
+  {
+   "id": "F82",
+   "fonction": "Progression : petit écran, gros texte, peu de données",
+   "attendu": "À 320 px de large et avec un texte à 200 %, rien ne déborde et chaque nombre reste dans sa carte ; une séance sans groupement, des valeurs toutes égales, une cible sans aucun groupement s'affichent sans erreur",
+   "resultat": "réussi",
+   "constat": "320 × 568 puis texte à 200 % : aucun débordement, nombres et dates dans leur carte, boutons d'au moins 44 px ; valeurs égales : « Tes points sont stables, autour de 8,0 points par coup, sur ces 4 séances. » ; séance sans groupement lue sans l'inventer (« 12 déc. 2026 : 8,0 points par coup · 1 série, 2 impacts. ») ; cible sans série de 3 impacts : courbe des points seule",
+   "preuve": "essais/captures/F82_progression_320.png",
+   "duree_s": 2.5
+  },
+  {
+   "id": "F83",
+   "fonction": "Série : corriger le nombre de coups tirés",
+   "attendu": "Depuis le résultat d'une vraie série, le tireur indique les coups partis hors du carton : le lot de munitions suit l'écart, la progression compte zéro point pour ces coups ; moins de coups que d'impacts est refusé ; rien n'est proposé sur un tir simulé",
+   "resultat": "réussi",
+   "constat": "10 impacts, 12 coups indiqués : stock 40 → 38, « 12 coups annoncés, 10 impacts retenus », progression à 8.17 points par coup au lieu de 9.80 ; saisies refusées : 8, abc, vide, 0, 12.5, 9999 ; annulation et Échap sans effet ; retour à 10 coups : stock 40 ; lot à 1 cartouche et 13 coups : « Lot « Lot essai » vide : il lui manquait 2 cartouches pour ces 13 coups. » ; série sans lot : coups notés, stock inchangé ; tir simulé : rien de proposé",
+   "preuve": "essais/captures/F83_coups_corriges.png",
+   "duree_s": 20.0
+  },
+  {
+   "id": "F84",
+   "fonction": "Progression : un an de séances",
+   "attendu": "Soixante séances sur dix mois : l'écran s'ouvre vite, la ligne garde ses soixante valeurs, les points serrés s'effacent sauf celui de la séance choisie, les périodes réduisent la vue, l'historique garde tous ses jours",
+   "resultat": "réussi",
+   "constat": "60 séances sur 295 jours : écran ouvert en 0.5 s, ligne de 60 valeurs, seul le point de la séance choisie est montré ; séance du milieu choisie du doigt ; 3 mois : 19 séances, tous leurs points ; historique de 60 jours",
+   "preuve": "essais/captures/F84_progression_un_an.png",
+   "duree_s": 2.4
+  },
+  {
+   "id": "F85",
+   "fonction": "Progression : une tendance n'est annoncée que si elle est nette",
+   "attendu": "Des séances en désordre, une cuvette ou trois séances presque pareilles ne donnent ni « se resserre » ni « s'élargit » : l'écran dit « varie » ou « stable » et trace le niveau moyen ; une vraie évolution est dite ; la droite ne dépasse jamais le maximum de la cible",
+   "resultat": "réussi",
+   "constat": "[53, 50, 43] : « Ton groupement varie d'une séance à l'autre, autour de 49 mm : pas de tendance nette sur ces 3 séances. » ; [57, 49, 42, 48, 55] : « Ton groupement varie d'une séance à l'autre, autour de 50 mm : pas de tendance nette sur ces 5 séances. » ; [56, 52, 52] : « Ton groupement est stable, autour de 53 mm, sur ces 3 séances. » ; [80, 74, 69, 66, 60] : « Ton groupement se resserre : la tendance passe de 79 à 60 mm sur ces 5 séances. » ; [50, 55, 61, 64, 70] : « Ton groupement s'élargit : la tendance passe de 50 à 70 mm sur ces 5 séances. » ; points de 9,0 à 10,0 : droite ajustée jusqu'à 10.2, écrite et tracée jusqu'à 10 (« Tes points montent : la tendance passe de 9,2 à 10,0 points par coup sur ces 6 séances. »)",
+   "preuve": "essais/captures/F85_tendance_nette.png",
+   "duree_s": 2.2
+  },
+  {
+   "id": "F86",
+   "fonction": "Progression : à d'autres dates du téléphone",
+   "attendu": "Un 1er janvier, un 1er et un 31 mars, un 29 février, les nuits de changement d'heure à Paris : séances, vues par mois, titres des jours (« 1er ») et années sous l'axe restent justes",
+   "resultat": "réussi",
+   "constat": "2027-01-01 (axe « 22 nov. 2026 » à « 1er janv. 2027 » ; 1m depuis le 2026-12-01 : 6 séances ; 3m depuis le 2026-10-01 : 8 séances) · 2027-03-01 (axe « 20 janv. » à « 1er mars » ; 1m depuis le 2027-02-01 : 6 séances ; 3m depuis le 2026-12-01 : 8 séances) · 2027-03-31 (axe « 19 févr. » à « 31 mars » ; 1m depuis le 2027-02-28 : 6 séances ; 3m depuis le 2026-12-31 : 8 séances) · 2028-02-29 (axe « 20 janv. » à « 29 févr. » ; 1m depuis le 2028-01-29 : 6 séances ; 3m depuis le 2027-11-29 : 8 séances) · 2026-10-25 à Paris (axe « 15 sept. » à « 25 oct. » ; 1m depuis le 2026-09-25 : 6 séances ; 3m depuis le 2026-07-25 : 8 séances) · 2027-03-28 à Paris (axe « 16 févr. » à « 28 mars » ; 1m depuis le 2027-02-28 : 6 séances ; 3m depuis le 2026-12-28 : 8 séances) · 2027-06-15, séances de l'automne 2026 (axe « 18 oct. 2026 » à « 27 nov. 2026 », avec l'année)",
+   "preuve": null,
+   "duree_s": 12.1
+  },
+  {
+   "id": "F87",
+   "fonction": "Progression vide : rien à y faire",
+   "attendu": "Sans série, l'onglet Progression ne porte aucun bouton : il dit que les courbes viendront toutes seules et que le tir se lance dans l'onglet Tir ; une série gardée depuis l'onglet Tir suffit à ouvrir les courbes ; rien ne déborde à 320 px avec un texte à 200 %",
+   "resultat": "réussi",
+   "constat": "écran vide : « Aucune série pour l'instant. Tes courbes apparaîtront ici toutes seules, après ta première série. Pour tirer, va dans l'onglet Tir. », aucun bouton ; une série de 7 impacts gardée depuis l'onglet Tir ouvre une séance ; rien ne déborde à 320 px et 200 %",
+   "preuve": "essais/captures/F87_progression_vide.png",
+   "duree_s": 4.2
+  },
+  {
+   "id": "F88",
+   "fonction": "Résultat : la série est gardée, et l'écran le dit",
+   "attendu": "Après « Terminer », après une photo validée ou une série interrompue reprise, le résultat dit que la série est gardée, et c'est vrai dans les données du téléphone ; un tir simulé dit qu'il ne compte pas dans la progression ; la phrase n'est montrée qu'une fois et seulement pour la série qu'on vient de garder ; sans stockage, l'écran dit que la série sera perdue",
+   "resultat": "réussi",
+   "constat": "tir simulé : « Essai gardé. Il ne compte pas dans ta progression. », 1 série et 3 impacts lus dans la base, aucune séance comptée ; photo de 7 impacts : « Série gardée. Ta progression est à jour. », 1 séance ; série interrompue reprise : même phrase ; phrase absente quand on rouvre la série ou qu'on recharge ; série gardée pendant qu'on quittait l'écran : phrase sur son résultat seulement ; sans stockage : « Ici, cette série sera perdue à la fermeture de l'appli. Pour garder les suivantes, ouvre l'appli dans Safari ou Chrome, hors navigation privée. »",
+   "preuve": "essais/captures/F88_serie_gardee.png",
+   "duree_s": 23.7
+  },
+  {
+   "id": "F89",
+   "fonction": "Résultat : « Mes courbes » ramène aux courbes",
+   "attendu": "En haut du résultat, au-dessus du titre, un bouton « Mes courbes » : après un tir comme depuis l'historique, un toucher ou la touche Entrée ouvre l'onglet Progression ; la séance qu'on regardait reste choisie ; le bouton fait au moins 44 px et tient à 320 px avec un texte à 200 %",
+   "resultat": "réussi",
+   "constat": "bouton « Mes courbes » de 175 × 44 px au-dessus du titre ; après un tir il ouvre les 8 séances ; depuis l'historique, au clavier, la séance du 2026-12-07 reste choisie ; le retour du navigateur ramène au résultat ; à 320 px et 200 % il tient (de 4 à 286 px)",
+   "preuve": "essais/captures/F89_mes_courbes.png",
+   "duree_s": 12.1
+  },
+  {
+   "id": "F90",
+   "fonction": "Vignettes : chaque série montre ses impacts",
+   "attendu": "Dans « Dernière série » (onglet Tir) et dans l'historique (onglet Progression), la vignette d'une série porte ses propres impacts, aux bonnes places, assez gros pour se voir, sans numéros ; le tracé du résultat garde ses numéros ; une liste de 300 séries s'affiche sans attente",
+   "resultat": "réussi",
+   "constat": "6 séries (1 à 10 impacts, dont une simulée et une sur une autre cible) : chaque vignette porte ses impacts aux bonnes places, de 4.8 à 4.8 px, sans numéro ; le tracé du résultat garde ses numéros ; 300 séries et 3 000 impacts : écran dessiné en 201 ms, 614 ms avec un processeur ralenti 4 fois",
+   "preuve": "essais/captures/F90_vignettes.png",
+   "duree_s": 4.8
+  },
+  {
+   "id": "F91",
+   "fonction": "Série refusée par le stockage : photo et série interrompue",
+   "attendu": "Quand le téléphone refuse de garder une série d'après photo, ou une série interrompue reprise depuis l'accueil : une feuille le dit et dit quoi faire, les impacts restent à l'écran, le bouton obéit de nouveau, et la série se garde une fois la place revenue ; aucune phrase « gardée » tant que ce n'est pas vrai",
+   "resultat": "réussi",
+   "constat": "photo de 7 impacts refusée : « La série n'a pas pu être gardée Le téléphone a refusé de l'enregistrer, le plus souvent par manque de place. T… », impacts toujours là, gardée au second essai ; série interrompue refusée : « La série n'a pas pu être gardée Le téléphone a refusé de l'e… », toujours proposée, gardée ensuite ; écran quitté pendant le refus : l'écran Matériel dit « La série d'après photo n'a pas pu être gardée. Libère un peu de place sur le téléphone, puis rouvre « Analyser une photo » pour la valider. », la photo attend et se garde",
+   "preuve": "essais/captures/F91_photo_refusee.png",
+   "duree_s": 8.7
+  },
+  {
+   "id": "F92",
+   "fonction": "Photo : l'appli dit quand elle voit mal les trous",
+   "attendu": "Petits trous et rien de clair derrière le carton : une alerte le dit entre le compte et la photo, avec le conseil de la feuille claire ; elle ne paraît ni pour de gros trous sur fond sombre, ni pour de petits trous avec du clair derrière ; elle suit la taille des trous vus, pas celle indiquée",
+   "resultat": "réussi",
+   "constat": "petits trous sombres (5.4 mm vus, fond sombre) : alerte entre le compte et la photo (120 px de haut, photo entière à l'écran : True), texte exact ; elle reste si 9 mm est indiqué et après une retouche ; aucune alerte pour des trous clairs, pour de gros trous sombres (9.2 mm vus, même avec 5,6 mm indiqué), ni pour de petits trous clairs (6.2 mm vus) ; deux trous sans taille vue : aucune alerte, puis [True, False, True, False] pour 5,6, 9, 4,5 mm et « Je ne sais pas » ; série de 8 impacts gardée",
+   "preuve": "essais/captures/F92_photo_mal_vue.png",
+   "duree_s": 13.4
+  },
+  {
+   "id": "F93",
+   "fonction": "Photo : grande photo analysée en grand",
+   "attendu": "Une photo de téléphone (2400 × 3200) est analysée avec 2600 points de grand côté, au lieu de 1600 ; ses petits trous sont proposés au bon endroit ; une photo plus petite n'est pas agrandie ; sur un téléphone quatre fois plus lent, l'analyse aboutit",
+   "resultat": "réussi",
+   "constat": "photo de 2400 × 3200 analysée en 1950 × 2600 : 8 impacts pour 8 trous de 5,6 mm, à 0.06 mm au plus, en 0.8 s sur l'ordinateur d'essai ; photo de 900 × 1100 laissée à sa taille ; processeur ralenti quatre fois : analyse finie en 2.4 s, série gardée",
+   "preuve": "essais/captures/F93_grande_photo.png",
+   "duree_s": 6.1
+  },
+  {
+   "id": "F94",
+   "fonction": "Résultat : « Mes courbes » aussi en bas de la série",
+   "attendu": "Le même bouton « Mes courbes » est répété en bas de l'écran d'une série, au-dessus de « Nouvelle série » qui reste le bouton principal ; arrivé en bas, il est à l'écran alors que celui du haut n'y est plus ; il ramène aux courbes, en haut de Progression ; celui du haut marche toujours ; rien ne dépasse à 320 points",
+   "resultat": "réussi",
+   "constat": "écran de la série de 1643 points pour 844 : « Mes courbes » en haut (24) et en bas (1269), juste au-dessus de « Nouvelle série » (1337) puis « Supprimer » (1405) ; arrivé en bas, le bouton du bas est à l'écran (251 points au-dessus des onglets), celui du haut non ; il ramène à Progression en haut (défilement 0, parti de 2235) ; retour du navigateur, bouton du haut, écran de 320 points, série gardée à l'instant et série d'essai simulée vérifiés",
+   "preuve": "essais/captures/F94_mes_courbes_en_bas.png",
+   "duree_s": 5.0
+  }
+ ]
+}

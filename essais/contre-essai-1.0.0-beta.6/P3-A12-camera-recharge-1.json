@@ -1,0 +1,48 @@
+{
+ "nom": "P3-A12-camera-recharge-1",
+ "date": "2026-12-30T12:55:43+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 33.5,
+ "faits": 4,
+ "reussis": 4,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "G2-1a",
+   "quoi": "Vraie série de 3 impacts, lot de 200 ; écritures lentes (3 s) ; « Terminer » ; page rechargée quand la série est écrite, pas encore ses cartouches : l'accueil propose la série interrompue",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "juste avant de recharger : {'series': [{'n': 3, 'sorties': None, 'reste': None}], 'brouillon': 3, 'stock': [200]} ; après : {'series': [{'n': 3, 'sorties': None, 'reste': None}], 'brouillon': 3, 'stock': [200]} ; « Série interrompue » proposée : True",
+   "preuve": null,
+   "etapes": "film à la place de la caméra, C50, lot de 200 et arme liée ; tir en direct, 3 impacts ; écritures retardées de 3 s ; « Terminer » ; recharger la page quand la série est écrite, pas encore ses cartouches"
+  },
+  {
+   "id": "G2-1b",
+   "quoi": "« Garder et voir le résultat » : une série, 3 cartouches sorties une fois, la série interrompue effacée",
+   "resultat": "réussi",
+   "attendu": "une série, 3 sorties, stock 197",
+   "obtenu": "{'series': [{'n': 3, 'sorties': 3, 'reste': 197}], 'brouillon': None, 'stock': [197]} ; écran « Résultat » : « 3 cartouches sorties du lot « Lot K ». Il en restait 197 après cette série. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G2-1c",
+   "quoi": "Page rechargée encore, accueil : plus de série interrompue",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "bloc « Série interrompue » : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G2-1d",
+   "quoi": "Console sans erreur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

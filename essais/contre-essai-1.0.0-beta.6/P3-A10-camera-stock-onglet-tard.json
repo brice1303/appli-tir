@@ -1,0 +1,39 @@
+{
+ "nom": "P3-A10-camera-stock-onglet-tard",
+ "date": "2026-12-30T12:43:42+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 39.9,
+ "faits": 3,
+ "reussis": 3,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "G1a",
+   "quoi": "Vraie série de 3 impacts, lot de 200 ; écritures lentes (2,5 s) ; page rechargée en pleine série ; « Garder et voir le résultat » ; 0,4 s : onglet Tir touché de nouveau : la série est gardée une fois, 3 cartouches sorties",
+   "resultat": "réussi",
+   "attendu": "une série, stock 197",
+   "obtenu": "pendant l'enregistrement : accueil « sans série interrompue », base {'series': [{'id': '0cdb7a85-fa74-47c4-b1d7-40951882144f', 'n': 3, 'simule': False, 'sorties': None, 'reste': None}], 'brouillon': {'id': '0cdb7a85-fa74-47c4-b1d7-40951882144f', 'n': 3}, 'stock': [200]} ; après : {'series': [{'id': '0cdb7a85-fa74-47c4-b1d7-40951882144f', 'n': 3, 'simule': False, 'sorties': 3, 'reste': 197}], 'brouillon': None, 'stock': [197]}",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "G1b",
+   "quoi": "Une fois l'enregistrement fini, l'accueil ne propose plus cette série comme « interrompue »",
+   "resultat": "réussi",
+   "attendu": "plus de bloc « Série interrompue » pour une série déjà gardée",
+   "obtenu": "bloc « série interrompue » encore à l'écran : False ; en base : série interrompue None",
+   "preuve": null,
+   "etapes": "film à la place de la caméra, C50, lot de 200 et arme liée ; tir en direct, 3 impacts ; écritures retardées de 2,5 s ; page rechargée en pleine série ; « Garder et voir le résultat » ; 0,4 s : onglet Tir touché de nouveau ; attendre la fin de l'enregistrement"
+  },
+  {
+   "id": "G1d",
+   "quoi": "Console sans erreur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

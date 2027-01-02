@@ -1,0 +1,10 @@
+{'repetitions': 0, 'feuille': 'Nouvelle séance', 'seances': [], 'liste': [], 'annonce': None, 'carnet': ["Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois."]}
+{'repetitions': 1, 'feuille': 'Nouvelle séance', 'seances': [], 'liste': [], 'annonce': None, 'carnet': ["Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois."]}
+{'repetitions': 2, 'feuille': 'Nouvelle séance', 'seances': [], 'liste': [], 'annonce': None, 'carnet': ["Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois."]}
+{'repetitions': 5, 'feuille': 'Nouvelle séance', 'seances': [], 'liste': [], 'annonce': None, 'carnet': ["Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois."]}
+OK      Matériel, clavier : Entrée frappée une fois sur « Ajouter une séance » (sans répétition) : la feuille s'ouvre, rien n'est enregistré | {'repetitions': 0, 'feuille': 'Nouvelle séance', 'seances': [], 'liste': [], 'annonce': None, 'carnet': ["Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois."]}
+OK      Matériel, clavier : Entrée tenue une demi-seconde sur « Ajouter une séance », jusqu'à la première répétition du clavier : aucune séance ne doit être enregistrée sans que le tireur l'ait décidé | {'repetitions': 1, 'feuille': 'Nouvelle séance', 'seances': [], 'liste': [], 'annonce': None, 'carnet': ["Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois."]}
+OK      C4-D1 Matériel, clavier : Entrée tenue (1, 2 et 5 répétitions) sur « Ajouter une séance » : aucune séance enregistrée, la feuille reste ouverte | [(0, 'Nouvelle séance', 0), (1, 'Nouvelle séance', 0), (2, 'Nouvelle séance', 0), (5, 'Nouvelle séance', 0)]
+
+3 réussis, 0 échecs, 0 non faits, 0 constats / 3
+fini 0

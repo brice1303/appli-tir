@@ -1,0 +1,128 @@
+[
+ {
+  "lot": "B",
+  "code": "B01 « Annuler » inactif avant tout geste",
+  "resultat": "réussi",
+  "detail": "14 impacts proposés",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B02 toucher un rond le retire",
+  "resultat": "réussi",
+  "detail": "13 impacts, le plus proche de (52 ; 12) à 32.4 mm ; bouton « Valider 13 impacts »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B03 trois retraits puis trois annulations de suite",
+  "resultat": "réussi",
+  "detail": "après 3 retraits : 11 ; après 3 annulations : 14 impacts, mêmes positions et même ordre qu'au départ : True ; « Annuler » de nouveau inactif : true",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B04 annuler quand il n'y a plus rien à annuler",
+  "resultat": "réussi",
+  "detail": "aucun effet",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B05 ajout ramené sur le trou voisin",
+  "resultat": "réussi",
+  "detail": "toucher à 2,5 mm du centre du trou : impact posé à 0.24 mm du vrai centre, origine manuel",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B06 ajout libre là où l'appli ne voit pas de trou",
+  "resultat": "réussi",
+  "detail": "impact posé à 0.29 mm du point touché ; 15 impacts",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B07 suite mêlée (retrait, ajout, retrait de l'ajout, retrait) puis 4 annulations",
+  "resultat": "réussi",
+  "detail": "15 impacts avant, 13 au milieu, 15 après ; mêmes positions : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B08 « Voir toute la cible » : toutes les marques, retrait et ajout en vue large",
+  "resultat": "réussi",
+  "detail": "demi-vue 256 mm, 15 marques pour 15 impacts ; retrait en vue large : 14 ; remis à 0.04 mm",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B09 retour à la vue de près",
+  "resultat": "réussi",
+  "detail": "« 15 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 3 ronds en pointillés sont à vérifier. 3 hors de cette vue : touche « Voir toute  »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B10 retour arrière du navigateur en cours de correction, puis retour",
+  "resultat": "réussi",
+  "detail": "retour arrière : route #/tir, travail gardé ; retour avant : route #/photo, écran de correction présent, retouches gardées ; « Annuler » encore possible : True (avant : True)",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B11 changer la taille des trous refait la proposition et efface les retouches",
+  "resultat": "réussi",
+  "detail": "calibre 9 : 12 impacts proposés (14 trous de 5,6 mm visibles), tous d'origine « detecte » ; « Annuler » inactif ; avertissement à l'écran : « Changer la taille refait la proposition et efface tes retouches. »",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B12 revenir à « Je ne sais pas »",
+  "resultat": "réussi",
+  "detail": "13 impacts, taille estimée 5.9 mm",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B13 rechargement de la page en cours de correction : que devient le travail ?",
+  "resultat": "constat",
+  "detail": "route #/photo, travail en cours : PERDU, sans avertissement ; écran : « Photo  Prends en photo ta cible tirée, ou choisis une photo déjà prise. Je repère la cible et je te propose les impacts. » ; rien dans Progression (voir B14)",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B14 après ce rechargement, aucune série fantôme",
+  "resultat": "réussi",
+  "detail": "0 série(s) dans Progression",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B15 « Choisir une autre photo » repart de zéro",
+  "resultat": "réussi",
+  "detail": "écran de choix, plus de travail en cours",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B16 valider trois fois dans le même instant",
+  "resultat": "réussi",
+  "detail": "1 série(s) gardée(s) pour une validation (13 impacts)",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B17 double toucher rapide sur « Valider »",
+  "resultat": "réussi",
+  "detail": "2 séries après la deuxième photo validée (2 attendues)",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B18 console pendant les gestes",
+  "resultat": "réussi",
+  "detail": "[] ; hors appli : []",
+  "preuve": ""
+ }
+]

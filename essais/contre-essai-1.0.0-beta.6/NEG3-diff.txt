@@ -1,0 +1,4 @@
+104c104
+<   if (moi !== o.tour()) return;   // un autre écran a été demandé pendant la lecture
+---
+>   // contrôle négatif du testeur : protection retirée

@@ -1,0 +1,44 @@
+[
+ {
+  "lot": "D",
+  "code": "D60 photo réelle IMG_4235 (calibre noté 5.6 mm)",
+  "resultat": "constat",
+  "detail": "0.5 s ; « Je ne sais pas » : 1 impacts dont 1 à vérifier, 0 serrés à moins d'un trou, trou estimé 5.6 mm ; taille indiquée : 1 impacts dont 1 à vérifier, 0 serrés, trous mesurés None mm, alerte de taille : non ; doublés probables en réserve : 1 ; un coup de plus annoncé : bouton True, cercle visible False ; validée : 2 impacts ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D60 photo réelle IMG_4325",
+  "resultat": "constat",
+  "detail": "refusée : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D60 photo réelle IMG_4331 (calibre noté 9 mm)",
+  "resultat": "constat",
+  "detail": "0.7 s ; « Je ne sais pas » : 49 impacts dont 30 à vérifier, 22 serrés à moins d'un trou, trou estimé 6.9 mm ; taille indiquée : 39 impacts dont 21 à vérifier, 11 serrés, trous mesurés 6.9 mm, alerte de taille : non ; doublés probables en réserve : 10 ; un coup de plus annoncé : bouton True, cercle visible True ; validée : 40 impacts ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D60 photo réelle IMG_4425 (calibre noté 9 mm)",
+  "resultat": "constat",
+  "detail": "0.6 s ; « Je ne sais pas » : 39 impacts dont 28 à vérifier, 14 serrés à moins d'un trou, trou estimé 8.7 mm ; taille indiquée : 39 impacts dont 28 à vérifier, 12 serrés, trous mesurés 8.7 mm, alerte de taille : non ; doublés probables en réserve : 10 ; un coup de plus annoncé : bouton True, cercle visible True ; validée : 40 impacts ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D60 photo réelle IMG_4434 (calibre noté 9 mm)",
+  "resultat": "constat",
+  "detail": "0.7 s ; « Je ne sais pas » : 44 impacts dont 23 à vérifier, 13 serrés à moins d'un trou, trou estimé 10.4 mm ; taille indiquée : 54 impacts dont 35 à vérifier, 21 serrés, trous mesurés 10.4 mm, alerte de taille : non ; doublés probables en réserve : 6 ; un coup de plus annoncé : bouton True, cercle visible False ; validée : 55 impacts ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D60 photo réelle IMG_4451 (calibre noté 5.6 mm)",
+  "resultat": "constat",
+  "detail": "0.7 s ; « Je ne sais pas » : 24 impacts dont 9 à vérifier, 6 serrés à moins d'un trou, trou estimé 7.1 mm ; taille indiquée : 32 impacts dont 24 à vérifier, 14 serrés, trous mesurés 7.1 mm, alerte de taille : non ; doublés probables en réserve : 7 ; un coup de plus annoncé : bouton True, cercle visible True ; validée : 33 impacts ; console : []",
+  "preuve": ""
+ }
+]

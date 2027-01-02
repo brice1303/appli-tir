@@ -1,0 +1,381 @@
+{
+ "nom": "P3-A4-autres-retards",
+ "date": "2026-12-30T12:49:03+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 118.0,
+ "faits": 41,
+ "reussis": 41,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "P01",
+   "quoi": "Témoin sans retard : photo choisie, l'écran de correction s'ouvre",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/photo, seul",
+   "obtenu": "écran « Vérifie les impacts », adresse #/photo",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P02",
+   "quoi": "La photo met 1,5 s à se lire ; onglet Progression 0,2 s après le choix : pas d'écran de correction par-dessus",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/progression, seul",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": "accueil ; « Analyser une photo » ; attendre la fin du tiers de seconde sourd ; lecture de la photo retardée de 1,5 s ; choisir la photo ; 0,2 s : onglet Progression ; attendre 2,6 s"
+  },
+  {
+   "id": "P03",
+   "quoi": "La photo met 1,5 s à se lire ; bouton retour du navigateur 0,2 s après le choix : pas d'écran de correction par-dessus",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "accueil ; « Analyser une photo » ; attendre la fin du tiers de seconde sourd ; lecture de la photo retardée de 1,5 s ; choisir la photo ; 0,2 s : bouton retour du navigateur ; attendre 2,6 s"
+  },
+  {
+   "id": "P04",
+   "quoi": "La photo met 1,5 s à se lire ; adresse #/materiel tapée 0,2 s après le choix : pas d'écran de correction par-dessus",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "accueil ; « Analyser une photo » ; attendre la fin du tiers de seconde sourd ; lecture de la photo retardée de 1,5 s ; choisir la photo ; 0,2 s : adresse #/materiel tapée ; attendre 2,6 s"
+  },
+  {
+   "id": "P05",
+   "quoi": "Photo lente : choisie, « Retour », puis « Analyser une photo » de nouveau : l'écran Photo neuf, sans analyse fantôme",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/photo, seul",
+   "obtenu": "écran « Photo », adresse #/photo",
+   "preuve": null,
+   "etapes": "photo lente ; choisir ; 0,15 s : « Retour » ; dès l'accueil : « Analyser une photo » ; attendre 2,6 s"
+  },
+  {
+   "id": "P06",
+   "quoi": "Suite : sur cet écran Photo, choisir une photo marche (bouton avec effet après un retard)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran de correction ouvert",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "P07",
+   "quoi": "Fichier illisible, lecture lente (1 s), puis onglet Minuteur : pas de message d'erreur de photo sur le minuteur",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": "« Analyser une photo » ; lecture retardée de 1 s ; choisir un fichier qui n'est pas une image ; 0,15 s : onglet Minuteur ; attendre 2,6 s"
+  },
+  {
+   "id": "X01",
+   "quoi": "Tir simulé, 2 impacts : « Terminer » (écriture lente, 0,9 s), puis retour 0,2 s après : l'écran demandé en dernier (celui d'avant le tir) reste",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; « Essayer sans caméra » ; 2 tirs ; écritures retardées de 0,9 s ; « Terminer » ; 0,2 s : retour ; attendre 2,6 s"
+  },
+  {
+   "id": "X01b",
+   "quoi": "Suite : la série n'est ni perdue ni gardée deux fois",
+   "resultat": "réussi",
+   "attendu": "une série de 2 impacts gardée, ou une série interrompue de 2 impacts proposée",
+   "obtenu": "séries gardées : [{'id': '52c39d71-6b43-4145-8719-a86770502353', 'n': 2, 'mode': 'direct', 'simule': True}] ; série interrompue en attente : None",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "X02",
+   "quoi": "Série interrompue : « Garder et voir le résultat » (écriture lente), puis onglet Matériel 0,2 s après : Matériel reste",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "tir simulé, 2 tirs, page rechargée ; écritures retardées de 0,9 s ; « Garder et voir le résultat » ; 0,2 s : onglet Matériel ; attendre 2,6 s"
+  },
+  {
+   "id": "X02b",
+   "quoi": "Suite : la série interrompue est gardée une fois, plus rien en attente",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries : [{'id': '6bb57c28-e163-456e-a5f6-4b5864caa2a9', 'n': 2, 'mode': 'direct', 'simule': True}] ; en attente : None",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "X03",
+   "quoi": "Choix d'une cible (écriture lente), puis onglet Minuteur 0,2 s après : le minuteur reste",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": "accueil ; « Changer de cible » ; écritures retardées de 0,9 s ; toucher « Carabine 50 m » ; 0,2 s : onglet Minuteur ; attendre 2,6 s"
+  },
+  {
+   "id": "X03b",
+   "quoi": "Suite : la cible touchée est bien devenue la cible en cours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "cible : carabine-50m",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "X04",
+   "quoi": "Photo : « Valider » (écriture lente), puis onglet Matériel 0,25 s après : Matériel reste",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "un lot, une arme ; photo analysée ; écritures retardées de 0,9 s (quatre écritures de suite) ; « Valider » ; 0,25 s : onglet Matériel ; attendre 6 s"
+  },
+  {
+   "id": "X04b",
+   "quoi": "Suite : la série d'après photo est gardée une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries : [{'id': '6ff6412d-1d97-412e-8635-7c1f761d0246', 'n': 1, 'mode': 'photo', 'simule': False}]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S01",
+   "quoi": "Règlement du TAR retenu par le réseau : Minuteur, puis Matériel ; Matériel affiché et défilé ; le règlement arrive alors : l'écran périmé ne remonte pas la page et ne la rend pas sourde",
+   "resultat": "réussi",
+   "attendu": "défilement inchangé, aucun voile de plus",
+   "obtenu": "écran « Matériel » ; défilement 320 puis 320 ; appels à scrollTo 19 puis 19 ; voiles posés 24 puis 24",
+   "preuve": null,
+   "etapes": "réponse du règlement retenue au niveau du réseau ; onglet Minuteur ; 0,15 s : onglet Matériel ; Matériel affiché : faire défiler de 320 points ; relâcher la réponse ; attendre 2 s"
+  },
+  {
+   "id": "S02",
+   "quoi": "Même contrôle avec une lecture du stockage lente (Progression, 1,5 s), puis Matériel",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel » ; défilement 320 puis 320 ; scrollTo 22 puis 22 ; voiles 26 puis 26",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "L01",
+   "quoi": "Adresse #/tir tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "ouvrir #/tir dans une page vide"
+  },
+  {
+   "id": "L02",
+   "quoi": "Adresse #/cible tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/cible, seul",
+   "obtenu": "écran « Ta cible », adresse #/cible",
+   "preuve": null,
+   "etapes": "ouvrir #/cible dans une page vide"
+  },
+  {
+   "id": "L03",
+   "quoi": "Adresse #/progression tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/progression, seul",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": "ouvrir #/progression dans une page vide"
+  },
+  {
+   "id": "L04",
+   "quoi": "Adresse #/materiel tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "ouvrir #/materiel dans une page vide"
+  },
+  {
+   "id": "L05",
+   "quoi": "Adresse #/minuteur tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": "ouvrir #/minuteur dans une page vide"
+  },
+  {
+   "id": "L06",
+   "quoi": "Adresse #/photo tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/photo, seul",
+   "obtenu": "écran « Photo », adresse #/photo",
+   "preuve": null,
+   "etapes": "ouvrir #/photo dans une page vide"
+  },
+  {
+   "id": "L07",
+   "quoi": "Adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a, seul",
+   "obtenu": "écran « Résultat », adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a",
+   "preuve": null,
+   "etapes": "ouvrir #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a dans une page vide"
+  },
+  {
+   "id": "L08",
+   "quoi": "Adresse #/essai tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/essai, seul",
+   "obtenu": "écran « Tire quand tu veux. », adresse #/essai",
+   "preuve": null,
+   "etapes": "ouvrir #/essai dans une page vide"
+  },
+  {
+   "id": "L09",
+   "quoi": "Adresse #/minuteur/cours tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": "ouvrir #/minuteur/cours dans une page vide"
+  },
+  {
+   "id": "L10",
+   "quoi": "Adresse #/nimporte/quoi tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "ouvrir #/nimporte/quoi dans une page vide"
+  },
+  {
+   "id": "L11",
+   "quoi": "Adresse #/serie/%E0%A4%A tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/serie/%E0%A4%A, seul",
+   "obtenu": "écran « Série », adresse #/serie/%E0%A4%A",
+   "preuve": null,
+   "etapes": "ouvrir #/serie/%E0%A4%A dans une page vide"
+  },
+  {
+   "id": "L12",
+   "quoi": "Adresse #/serie/inconnue tapée dans une page neuve (appli rechargée)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/serie/inconnue, seul",
+   "obtenu": "écran « Série », adresse #/serie/inconnue",
+   "preuve": null,
+   "etapes": "ouvrir #/serie/inconnue dans une page vide"
+  },
+  {
+   "id": "L21",
+   "quoi": "Page rechargée 0,15 s après avoir demandé #/tir, lectures lentes (0,7 s)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "#/cible ; lectures retardées de 0,7 s ; adresse #/tir ; 0,15 s : recharger la page"
+  },
+  {
+   "id": "L22",
+   "quoi": "Page rechargée 0,15 s après avoir demandé #/progression, lectures lentes (0,7 s)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/progression, seul",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": "#/cible ; lectures retardées de 0,7 s ; adresse #/progression ; 0,15 s : recharger la page"
+  },
+  {
+   "id": "L23",
+   "quoi": "Page rechargée 0,15 s après avoir demandé #/materiel, lectures lentes (0,7 s)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "#/cible ; lectures retardées de 0,7 s ; adresse #/materiel ; 0,15 s : recharger la page"
+  },
+  {
+   "id": "L24",
+   "quoi": "Page rechargée 0,15 s après avoir demandé #/minuteur, lectures lentes (0,7 s)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": "#/cible ; lectures retardées de 0,7 s ; adresse #/minuteur ; 0,15 s : recharger la page"
+  },
+  {
+   "id": "L25",
+   "quoi": "Page rechargée 0,15 s après avoir demandé #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a, lectures lentes (0,7 s)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a, seul",
+   "obtenu": "écran « Résultat », adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a",
+   "preuve": null,
+   "etapes": "#/cible ; lectures retardées de 0,7 s ; adresse #/serie/94dcdce4-84e4-405b-994d-1bdf57cc421a ; 0,15 s : recharger la page"
+  },
+  {
+   "id": "L26",
+   "quoi": "Page rechargée 0,15 s après avoir demandé #/essai, lectures lentes (0,7 s)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/essai, seul",
+   "obtenu": "écran « Tire quand tu veux. », adresse #/essai",
+   "preuve": null,
+   "etapes": "#/cible ; lectures retardées de 0,7 s ; adresse #/essai ; 0,15 s : recharger la page"
+  },
+  {
+   "id": "N01",
+   "quoi": "Défaut D95 rejoué par les moyens du testeur (réponse du règlement retenue au niveau du réseau, relâchée une fois Matériel affiché) : Minuteur, puis Matériel",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; réseau : epreuves-tar.json retenu ; onglet Minuteur ; 0,15 s : onglet Matériel ; Matériel affiché ; 0,5 s : relâcher la réponse ; attendre 2,5 s"
+  },
+  {
+   "id": "N02",
+   "quoi": "Règlement retenu : Minuteur, Tir, puis Minuteur de nouveau ; le règlement arrive : la liste du minuteur, complète",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": "réseau retenu ; onglet Minuteur ; 0,15 s : onglet Tir ; accueil affiché : onglet Minuteur ; 0,6 s : relâcher les réponses ; attendre 3 s"
+  },
+  {
+   "id": "N03",
+   "quoi": "Suite : sur cette liste, une épreuve démarre (bouton avec effet après un retard ; 2 demandes du règlement étaient en attente)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "PRÉPARATION",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "N04",
+   "quoi": "Règlement qui échoue (réseau coupé) après que Progression a été ouvert : pas d'écran d'erreur par-dessus Progression",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/progression, seul",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": "réseau : epreuves-tar.json retenu ; onglet Minuteur ; 0,15 s : onglet Progression ; Progression affichée ; 0,5 s : couper la réponse ; attendre 2,5 s"
+  },
+  {
+   "id": "N05",
+   "quoi": "Règlement injoignable et on reste sur le minuteur : un message en français qui dit quoi faire",
+   "resultat": "réussi",
+   "attendu": "« Les épreuves du TAR n'ont pas pu être chargées. Vérifie ta connexion, puis recharge la page. »",
+   "obtenu": "écran « Un souci » ; message : « Les épreuves du TAR n'ont pas pu être chargées. Vérifie ta connexion, puis touche de nouveau l'onglet Minuteur. » ; onglet signalé : #/minuteur ; adresse #/minuteur",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P3-N05.png",
+   "etapes": "page neuve, C50 ; réseau : epreuves-tar.json coupé ; onglet Minuteur"
+  },
+  {
+   "id": "N06",
+   "quoi": "Suite : le réseau revenu, l'onglet Minuteur s'ouvre sans recharger la page",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+157c157
+<   if (suite.stock) ligne = await reglerMunitions(ligne, suite.lot || null, suite.cartouches, {}, (i) => reponse(lots.get(i)), (l) => lots.put(l));
+---
+>   if (false) ligne = null;   // contrôle négatif du testeur

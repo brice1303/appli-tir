@@ -1,0 +1,5 @@
+bêta 6 1.0.0-beta.6 [(0, [1], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0)]
+bêta 5 1.0.0-beta.5 [(1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (0, [1], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0)]
+T9 RÉUSSI pistolet-vitesse-25m, ?graine=9, 1 tir(s) simulé(s), 12 essais par version, processeur du navigateur ralenti 4 fois : la bêta 6 ne manque pas plus de tirs que la bêta 5 — bêta 6 (1.0.0-beta.6) : un tir manqué dans 1 essai(s) sur 12 ; bêta 5 (1.0.0-beta.5) : dans 1 essai(s) sur 12 ; détail (impacts comptés, tirs manqués, en trop) bêta 6 : [(0, [1], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0)] ; bêta 5 : [(1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (1, [], 0), (
+
+A7-graine-pistolet-vitesse-25m-9-0ms-cpu4 : 1 contrôles, 1 réussis, 0 échecs, 0 non lancés — A7-graine-pistolet-vitesse-25m-9-0ms-cpu4.json

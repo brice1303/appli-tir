@@ -1,0 +1,2289 @@
+{
+ "total": {
+  "series": 120,
+  "reels": 960,
+  "m6": 94,
+  "f6": 1,
+  "m5": 94,
+  "f5": 1,
+  "ex6": 71,
+  "ex5": 71
+ },
+ "details": [
+  {
+   "cible": "c50",
+   "cas": "paire 1/dehors/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 178.6,
+      "y": 163,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 178.6,
+      "y": 163,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 1/dedans/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 188.8,
+      "y": 172.6,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 188.8,
+      "y": 172.6,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 1/dedans/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 8,
+    "manques": [
+     {
+      "x": 187.8,
+      "y": 300.3,
+      "t": 5930
+     }
+    ],
+    "enTrop": [
+     {
+      "xMm": -52.4,
+      "yMm": 56.9,
+      "t": 6402
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 8,
+    "manques": [
+     {
+      "x": 187.8,
+      "y": 300.3,
+      "t": 5930
+     }
+    ],
+    "enTrop": [
+     {
+      "xMm": -52.4,
+      "yMm": 56.9,
+      "t": 6402
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 1/le long/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 188.6,
+      "y": 162.9,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 188.6,
+      "y": 162.9,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 0.7/dehors/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 180.1,
+      "y": 164.5,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 180.1,
+      "y": 164.5,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 0.7/dehors/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 316.2,
+      "y": 163.7,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 316.2,
+      "y": 163.7,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 0.7/dedans/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 187.2,
+      "y": 171.2,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 187.2,
+      "y": 171.2,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 0.7/le long/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 187.1,
+      "y": 164.3,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 187.1,
+      "y": 164.3,
+      "t": 8993
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "c50",
+   "cas": "paire 0.7/le long/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 187.8,
+      "y": 300.3,
+      "t": 5930
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 187.8,
+      "y": 300.3,
+      "t": 5930
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dehors/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dehors/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 8993
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 4,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 8993
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 4,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dehors/3000/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 12875
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 12875
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dehors/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dedans/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dedans/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dedans/3000/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 12875
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 12875
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/dedans/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/le long/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 323.4,
+      "y": 162.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 323.4,
+      "y": 162.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/le long/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 3,
+    "manques": [
+     {
+      "x": 321.8,
+      "y": 303.4,
+      "t": 1954
+     },
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 8993
+     },
+     {
+      "x": 323.4,
+      "y": 162.2,
+      "t": 11735
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 3,
+    "manques": [
+     {
+      "x": 321.8,
+      "y": 303.4,
+      "t": 1954
+     },
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 8993
+     },
+     {
+      "x": 323.4,
+      "y": 162.2,
+      "t": 11735
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/le long/3000/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 12875
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 12875
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 1/le long/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 182.2,
+      "y": 160.6,
+      "t": 12875
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 15893
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 182.2,
+      "y": 160.6,
+      "t": 12875
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 15893
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dehors/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 327,
+      "y": 302.4,
+      "t": 2778
+     },
+     {
+      "x": 322.4,
+      "y": 157,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 327,
+      "y": 302.4,
+      "t": 2778
+     },
+     {
+      "x": 322.4,
+      "y": 157,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dehors/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dehors/3000/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 327,
+      "y": 302.4,
+      "t": 5078
+     },
+     {
+      "x": 177,
+      "y": 161.6,
+      "t": 15893
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 327,
+      "y": 302.4,
+      "t": 5078
+     },
+     {
+      "x": 177,
+      "y": 161.6,
+      "t": 15893
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dehors/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 15893
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 3,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 15893
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 3,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dedans/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 322.6,
+      "y": 298.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 322.6,
+      "y": 298.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dedans/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dedans/3000/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 181.4,
+      "y": 165.7,
+      "t": 15893
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 1954
+     },
+     {
+      "x": 181.4,
+      "y": 165.7,
+      "t": 15893
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/dedans/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/le long/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 322.7,
+      "y": 302.5,
+      "t": 2778
+     },
+     {
+      "x": 181.3,
+      "y": 161.5,
+      "t": 8993
+     },
+     {
+      "x": 322.5,
+      "y": 161.3,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 322.7,
+      "y": 302.5,
+      "t": 2778
+     },
+     {
+      "x": 181.3,
+      "y": 161.5,
+      "t": 8993
+     },
+     {
+      "x": 322.5,
+      "y": 161.3,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/le long/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 8993
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 2778
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 5930
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 8993
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/le long/3000/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 322.7,
+      "y": 302.5,
+      "t": 5078
+     },
+     {
+      "x": 181.5,
+      "y": 302.7,
+      "t": 10530
+     },
+     {
+      "x": 181.3,
+      "y": 161.5,
+      "t": 15893
+     },
+     {
+      "x": 322.5,
+      "y": 161.3,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 322.7,
+      "y": 302.5,
+      "t": 5078
+     },
+     {
+      "x": 181.5,
+      "y": 302.7,
+      "t": 10530
+     },
+     {
+      "x": 181.3,
+      "y": 161.5,
+      "t": 15893
+     },
+     {
+      "x": 322.5,
+      "y": 161.3,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "paire 0.7/le long/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 15893
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 4,
+    "manques": [
+     {
+      "x": 324.8,
+      "y": 300.4,
+      "t": 5078
+     },
+     {
+      "x": 183.6,
+      "y": 304.8,
+      "t": 10530
+     },
+     {
+      "x": 179.2,
+      "y": 163.6,
+      "t": 15893
+     },
+     {
+      "x": 320.4,
+      "y": 159.2,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/dehors/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 325.6,
+      "y": 301.1,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 325.6,
+      "y": 301.1,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/dehors/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/dehors/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 10530
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 10530
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/dedans/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 318.3,
+      "y": 294.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 318.3,
+      "y": 294.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/dedans/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 322,
+      "y": 297.7,
+      "t": 2778
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 322,
+      "y": 297.7,
+      "t": 2778
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 2,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/dedans/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/le long/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 318.5,
+      "y": 301.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 318.5,
+      "y": 301.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 1/le long/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 322,
+      "y": 297.7,
+      "t": 2778
+     },
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 5930
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 322,
+      "y": 297.7,
+      "t": 2778
+     },
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 5930
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/dehors/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 324.5,
+      "y": 300.1,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 324.5,
+      "y": 300.1,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/dehors/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 10530
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 10530
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/dedans/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 319.4,
+      "y": 295.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 319.4,
+      "y": 295.3,
+      "t": 2778
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/dedans/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/le long/700/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 319.5,
+      "y": 300.2,
+      "t": 2778
+     },
+     {
+      "x": 183.8,
+      "y": 299.5,
+      "t": 5930
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 319.5,
+      "y": 300.2,
+      "t": 2778
+     },
+     {
+      "x": 183.8,
+      "y": 299.5,
+      "t": 5930
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/le long/700/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 5930
+     },
+     {
+      "x": 182,
+      "y": 166.3,
+      "t": 8993
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 5,
+    "manques": [
+     {
+      "x": 186.3,
+      "y": 302,
+      "t": 5930
+     },
+     {
+      "x": 182,
+      "y": 166.3,
+      "t": 8993
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 12496
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/le long/3000/trait d'abord",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 320.2,
+      "y": 164.5,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 7,
+    "manques": [
+     {
+      "x": 320.2,
+      "y": 164.5,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "paire 0.7/le long/3000/trait ensuite",
+   "graine": 33001,
+   "b6": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 322,
+      "y": 297.7,
+      "t": 5078
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 8,
+    "comptes": 6,
+    "manques": [
+     {
+      "x": 322,
+      "y": 297.7,
+      "t": 5078
+     },
+     {
+      "x": 317.7,
+      "y": 162,
+      "t": 21696
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 1,
+    "horsCible": 0
+   }
+  }
+ ]
+}

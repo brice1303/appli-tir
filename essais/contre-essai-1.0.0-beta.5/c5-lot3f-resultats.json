@@ -1,0 +1,107 @@
+[
+ {
+  "lot": "3f",
+  "code": "C3-D5 étapes de 1 s : « Pause » touché dix fois à des instants quelconques : les dix sont pris",
+  "resultat": "échec",
+  "detail": "9 sur 10",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 1 s : « Arrêter » puis « Confirmer l'arrêt » une demi-seconde après : arrêté à la 1e tentative ?",
+  "resultat": "réussi",
+  "detail": "1 tentative(s), arrêté : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 1 s : par « Pause », puis « Arrêter » et « Confirmer l'arrêt » : le programme s'arrête",
+  "resultat": "réussi",
+  "detail": "pause obtenue au 1e toucher ; arrêté en 1.2 s",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 1 s : le bouton retour arrête le programme, l'écran écoute de nouveau",
+  "resultat": "réussi",
+  "detail": "Minuteur arrêté.",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 1 s : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "C3-D5 étapes de 2 s : « Pause » touché dix fois à des instants quelconques : les dix sont pris",
+  "resultat": "réussi",
+  "detail": "10 sur 10",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 2 s : « Arrêter » puis « Confirmer l'arrêt » une demi-seconde après : arrêté à la 1e tentative ?",
+  "resultat": "réussi",
+  "detail": "1 tentative(s), arrêté : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 2 s : par « Pause », puis « Arrêter » et « Confirmer l'arrêt » : le programme s'arrête",
+  "resultat": "réussi",
+  "detail": "pause obtenue au 1e toucher ; arrêté en 1.2 s",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 2 s : le bouton retour arrête le programme, l'écran écoute de nouveau",
+  "resultat": "réussi",
+  "detail": "Minuteur arrêté.",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 2 s : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "C3-D5 étapes de 3 s : « Pause » touché dix fois à des instants quelconques : les dix sont pris",
+  "resultat": "réussi",
+  "detail": "10 sur 10",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 3 s : « Arrêter » puis « Confirmer l'arrêt » une demi-seconde après : arrêté à la 1e tentative ?",
+  "resultat": "réussi",
+  "detail": "1 tentative(s), arrêté : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 3 s : par « Pause », puis « Arrêter » et « Confirmer l'arrêt » : le programme s'arrête",
+  "resultat": "réussi",
+  "detail": "pause obtenue au 1e toucher ; arrêté en 1.2 s",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 3 s : le bouton retour arrête le programme, l'écran écoute de nouveau",
+  "resultat": "réussi",
+  "detail": "Minuteur arrêté.",
+  "preuve": ""
+ },
+ {
+  "lot": "3f",
+  "code": "étapes de 3 s : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

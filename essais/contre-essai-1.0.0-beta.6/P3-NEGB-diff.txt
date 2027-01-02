@@ -1,0 +1,4 @@
+123c123
+< const dejaSorti = (ancienne) => (ancienne && ancienne.munition ? { munition: ancienne.munition } : {});
+---
+> const dejaSorti = (ancienne) => ({});   // contrôle négatif du testeur

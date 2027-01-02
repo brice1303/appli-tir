@@ -1,0 +1,22 @@
+Lot                                              faits réussis échecs constats non faits
+A. Matériel, armes                                  67      67      0        0         0
+B. Matériel, munitions                              37      35      0        2         0
+C. Carnet de tir                                    84      82      0        2         0
+D. Photo, mesure des trous et coups annoncés        96      62      6       28         0
+E. Mise à jour bêta 3 → bêta 4                      45      37      1        7         0
+F. Non-régression                                   95      85      2        8         0
+G. Dossier à publier                                25      20      0        5         3
+H. Mots de l'interface                              15      11      0        4         0
+Total                                              464     399      9       56         3
+20 fichiers de résultats : p2_lot_a2_resultats.json, p2_lot_a3_resultats.json, p2_lot_a_resultats.json, p2_lot_b_resultats.json, p2_lot_c_resultats.json, p2_lot_c_resultats_hasard.json, p2_lot_d_resultats_amas.json, p2_lot_d_resultats_bilan.json, p2_lot_d_resultats_gestes.json, p2_lot_d_resultats_mesure.json, p2_lot_d_resultats_reelles.json, p2_lot_e_resultats.json, p2_lot_e_resultats_doublon_suite.json, p2_lot_f_resultats_affichage.json, p2_lot_f_resultats_camera.json, p2_lot_f_resultats_parcours.json, p2_lot_g_resultats.json, p2_lot_g_resultats_complements.json, p2_lot_h_resultats.json, p2_lot_h_resultats_zero_impact.json
+
+Échecs :
+   D05 position des deux impacts d'un doublé compté pour deux, taille indiquée : à moins de 0,3 calibre des vraies balles  [p2_lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (tous ronds), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on annonce un coup de plu  [p2_lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille « Je ne sais pas » : compté pour deux, ou désigné  [p2_lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (tous ronds), taille indiquée : compté pour deux, ou désigné en premier quand on annonce un coup de plus  [p2_lot_d_resultats_bilan.json]
+   D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille indiquée : compté pour deux, ou désigné en premie  [p2_lot_d_resultats_bilan.json]
+   D44 trous de 5,6 mm, taille indiquée 9 mm (écart de 61 %) : l'écran le signale  [p2_lot_d_resultats_gestes.json]
+   E50 P2 : deux onglets de la bêta 4 ouverts au même instant sur une arme laissée par la bêta 3 : une seule fiche « Mon arme », la même pour les deux on  [p2_lot_e_resultats.json]
+   F26 refus, refus_gros_plan_98mm.png : message qui dit quoi faire  [p2_lot_f_resultats_parcours.json]
+   F26 refus, refus_gros_plan_180mm.png : message qui dit quoi faire  [p2_lot_f_resultats_parcours.json]

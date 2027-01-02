@@ -1,0 +1,72 @@
+[
+ {
+  "lot": "3g",
+  "code": "feuille « Sons » fermée, toucher sur « Régler les sons » (dessous) 100 ms après : ignoré (voulu)",
+  "resultat": "réussi",
+  "detail": "toucher 90 ms après la fermeture ; feuille ouverte : None",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "feuille « Sons » fermée, toucher sur « Régler les sons » (dessous) 400 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 392 ms après la fermeture ; feuille ouverte : Sons",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "feuille « Sons » fermée, toucher sur « Régler les sons » (dessous) 500 ms après : pris",
+  "resultat": "réussi",
+  "detail": "toucher 491 ms après la fermeture ; feuille ouverte : Sons",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "feuille ouverte puis fermée, horloge avancée de 10 minutes à chaque fois : aucun voile ne reste",
+  "resultat": "réussi",
+  "detail": "après ouverture : False ; après fermeture : False",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "minuteur : étape passée, horloge avancée de 30 s aussitôt : pas de voile resté, « Pause » obéit",
+  "resultat": "réussi",
+  "detail": "voile : False ; étape CHARGEZ, reste 30 s ; en pause : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "minuteur : onglet caché pendant qu'une étape arrive, revenu : une demi-seconde après, pas de voile, « Pause » obéit",
+  "resultat": "réussi",
+  "detail": "voile : False ; étape ATTENTION ; en pause : True",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "résultat : horloge avancée de 10 minutes aussitôt affiché : pas de voile resté, « plus » obéit",
+  "resultat": "réussi",
+  "detail": "voile : False ; 2 gongs sur 10, 20 points",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "page rechargée sur le résultat, « Voir le résultat », « Garder ce match » : à chaque écran le voile part, le match est gardé",
+  "resultat": "réussi",
+  "detail": "voile : False, False, False",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "bouton retour pendant la préparation : liste affichée, pas de voile resté, un toucher ouvre « Sons »",
+  "resultat": "réussi",
+  "detail": "voile : False",
+  "preuve": ""
+ },
+ {
+  "lot": "3g",
+  "code": "voile : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

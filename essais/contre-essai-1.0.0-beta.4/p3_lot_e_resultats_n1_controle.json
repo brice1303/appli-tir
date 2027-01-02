@@ -1,0 +1,37 @@
+[
+ {
+  "lot": "E",
+  "code": "E74 P3 (défaut N1) deux pages appellent la reprise de l'arme au même signal, 40 fois : une seule fiche, la même arme rendue aux deux",
+  "resultat": "réussi",
+  "detail": "code servi : troisième contrôle (une seule transaction) ; essais avec doublon : 0 sur 40 ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E75 P3 (défaut N1) une page lance deux reprises en même temps, 20 fois : une seule fiche",
+  "resultat": "réussi",
+  "detail": "code servi : troisième contrôle (une seule transaction) ; essais avec doublon : 0 sur 20 ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E76 P3 contrôle négatif : le scénario E74, sur le code du second passage, produit le doublon",
+  "resultat": "réussi",
+  "detail": "code servi : second passage ; essais avec doublon : 31 sur 40",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E77 P3 contrôle négatif : le scénario E75, sur le code du second passage, produit le doublon",
+  "resultat": "réussi",
+  "detail": "code servi : second passage ; essais avec doublon : 20 sur 20",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E78 constat P3 : rechargement simultané de deux onglets sur le code du second passage, 60 essais de plus",
+  "resultat": "constat",
+  "detail": "code servi : second passage ; essais avec doublon : 4 sur 60 (plus les 0 sur 20 de E73) : ce scénario-là dépend de l'instant",
+  "preuve": ""
+ }
+]

@@ -1,0 +1,8 @@
+OK      Entrée frappée sur « Ajouter une arme », Espace sur « Ajouter un lot » : la feuille s'ouvre | Nouvelle arme ; Nouveau lot de munitions
+OK      Entrée frappée dans le nom d'une arme remplie : la fiche est enregistrée, une fois, la feuille se ferme | ['Carabine'] ; feuille : None
+Traceback (most recent call last):
+  File "/home/claude/clone-tir/essais/contre-essai-1.0.0-beta.5/c5-lot9-entree-normale.py", line 30, in <module>
+    note(L, 'Entrée frappée dans le stock d\'un lot rempli : le lot est enregistré, une fois, la feuille se ferme', len(l) == 1 and l[0]['stock'] == 100 and tl is None, f'{[(x["nom"], x["stock"]) for x in l]} ; feuille : {tl}')
+                                                                                                                                                                              ~^^^^^^^
+KeyError: 'nom'
+fini 1

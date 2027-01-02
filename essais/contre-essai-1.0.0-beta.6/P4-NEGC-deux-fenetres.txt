@@ -1,0 +1,3 @@
+Q4 ÉCHEC  Série interrompue de 3 impacts affichée dans deux fenêtres, gardée dans la seconde, puis gardée de nouveau dans la première (bloc resté à l'écran) : une série, 3 cartouches sorties une seule fois — après la seconde fenêtre : [{'n': 3, 'mode': 'direct', 'simule': False, 'arme': 'Arme K', 'coups': None, 'lot': 'Lot K', 'sorties': 3, 'cartouches': 3}], stock {'Lot K': 197} ; bloc encore affiché dans la première : True ; après elle : [{'n': 3, 'mode': 'direct', 'simule': False, 'arme': 'Arme K', 'coups': None, 'lot': 'Lot K', 'sorties': 3, 'cartouches': 3}], stock {'Lot K': 194} ; écran « Résult
+
+P4-A15-un-seul-bloc-NEGC : 1 contrôles, 0 réussis, 1 échecs, 0 non lancés — P4-A15-un-seul-bloc-NEGC.json

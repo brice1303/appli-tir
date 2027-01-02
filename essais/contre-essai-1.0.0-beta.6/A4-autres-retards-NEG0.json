@@ -1,0 +1,66 @@
+{
+ "nom": "A4-autres-retards-NEG0",
+ "date": "2026-12-30T07:41:49+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 17.3,
+ "faits": 6,
+ "reussis": 5,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "N01",
+   "quoi": "Défaut D95 rejoué par les moyens du testeur (réponse du règlement retenue au niveau du réseau, relâchée une fois Matériel affiché) : Minuteur, puis Matériel",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; réseau : epreuves-tar.json retenu ; onglet Minuteur ; 0,15 s : onglet Matériel ; Matériel affiché ; 0,5 s : relâcher la réponse ; attendre 2,5 s"
+  },
+  {
+   "id": "N02",
+   "quoi": "Règlement retenu : Minuteur, Tir, puis Minuteur de nouveau ; le règlement arrive : la liste du minuteur, complète",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur",
+   "preuve": null,
+   "etapes": "réseau retenu ; onglet Minuteur ; 0,15 s : onglet Tir ; accueil affiché : onglet Minuteur ; 0,6 s : relâcher les réponses ; attendre 3 s"
+  },
+  {
+   "id": "N03",
+   "quoi": "Suite : sur cette liste, une épreuve démarre (bouton avec effet après un retard ; 3 demandes du règlement étaient en attente)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "PRÉPARATION",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "N04",
+   "quoi": "Règlement qui échoue (réseau coupé) après que Progression a été ouvert : pas d'écran d'erreur par-dessus Progression",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/progression, seul",
+   "obtenu": "écran « Progression », adresse #/progression",
+   "preuve": null,
+   "etapes": "réseau : epreuves-tar.json retenu ; onglet Minuteur ; 0,15 s : onglet Progression ; Progression affichée ; 0,5 s : couper la réponse ; attendre 2,5 s"
+  },
+  {
+   "id": "N05",
+   "quoi": "Règlement injoignable et on reste sur le minuteur : un message en français qui dit quoi faire",
+   "resultat": "échec",
+   "attendu": "« Les épreuves du TAR n'ont pas pu être chargées. Vérifie ta connexion, puis recharge la page. »",
+   "obtenu": "écran « Un souci » ; message : « Failed to fetch » ; onglet signalé : #/tir ; adresse #/minuteur",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/N05.png",
+   "etapes": "page neuve, C50 ; réseau : epreuves-tar.json coupé ; onglet Minuteur"
+  },
+  {
+   "id": "N06",
+   "quoi": "Suite : le réseau revenu, l'onglet Minuteur s'ouvre sans recharger la page",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

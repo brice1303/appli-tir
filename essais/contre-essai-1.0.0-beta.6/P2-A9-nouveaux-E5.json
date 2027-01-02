@@ -1,0 +1,30 @@
+{
+ "nom": "P2-A9-nouveaux-E5",
+ "date": "2026-12-30T10:41:43+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 16.9,
+ "faits": 2,
+ "reussis": 2,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "E5a",
+   "quoi": "« Garder ce match » (écritures lentes, 2,5 s), puis retour : une fois l'enregistrement fini, la liste affichée montre le match gardé (ou le dit)",
+   "resultat": "réussi",
+   "attendu": "le match gardé visible dans « Mes matchs »",
+   "obtenu": "en base : 1 match gardé, match en cours None ; à l'écran : 1 match dans « Mes matchs », annonce « aucune »",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; écritures retardées de 2,5 s ; « Garder ce match » ; 0,3 s : retour ; attendre 9 s"
+  },
+  {
+   "id": "E5b",
+   "quoi": "Suite : l'onglet Minuteur touché de nouveau montre le match et son annonce",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "1 match dans « Mes matchs » ; annonce « Match gardé : 0 sur 200, précision à compléter. »",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

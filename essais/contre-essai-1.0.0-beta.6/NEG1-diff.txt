@@ -1,0 +1,4 @@
+87c87
+<   if (moi !== o.tour()) return;
+---
+>   // contrôle négatif du testeur : protection retirée

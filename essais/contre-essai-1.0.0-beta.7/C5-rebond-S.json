@@ -1,0 +1,102 @@
+{
+ "nom": "C5-rebond-S",
+ "date": "2026-12-30T20:33:35+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 30.8,
+ "faits": 10,
+ "reussis": 10,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "G-temoin",
+   "quoi": "Témoin : un seul toucher sur « Garder … » : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "0 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "0 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : pistolet-10m ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Garder … »"
+  },
+  {
+   "id": "G-60",
+   "quoi": "« Garder … » touché deux fois, 60 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "0 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "0 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : pistolet-10m ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Garder … » deux fois au même endroit, à 60 ms d'écart"
+  },
+  {
+   "id": "G-150",
+   "quoi": "« Garder … » touché deux fois, 150 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "0 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "0 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : pistolet-10m ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Garder … » deux fois au même endroit, à 150 ms d'écart"
+  },
+  {
+   "id": "G-250",
+   "quoi": "« Garder … » touché deux fois, 250 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "0 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "0 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : pistolet-10m ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Garder … » deux fois au même endroit, à 250 ms d'écart"
+  },
+  {
+   "id": "G-400",
+   "quoi": "« Garder … » touché deux fois, 400 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "0 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "0 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : pistolet-10m ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Garder … » deux fois au même endroit, à 400 ms d'écart"
+  },
+  {
+   "id": "A-temoin",
+   "quoi": "Témoin : un seul toucher sur « Analyser avec … » : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "6 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "6 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : c50 ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Analyser avec … »"
+  },
+  {
+   "id": "A-60",
+   "quoi": "« Analyser avec … » touché deux fois, 60 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "6 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "6 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : c50 ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Analyser avec … » deux fois au même endroit, à 60 ms d'écart"
+  },
+  {
+   "id": "A-150",
+   "quoi": "« Analyser avec … » touché deux fois, 150 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "6 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "6 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : c50 ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Analyser avec … » deux fois au même endroit, à 150 ms d'écart"
+  },
+  {
+   "id": "A-250",
+   "quoi": "« Analyser avec … » touché deux fois, 250 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "6 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "6 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : c50 ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Analyser avec … » deux fois au même endroit, à 250 ms d'écart"
+  },
+  {
+   "id": "A-400",
+   "quoi": "« Analyser avec … » touché deux fois, 400 ms d'écart : l'écran suivant n'a rien reçu du second toucher",
+   "resultat": "réussi",
+   "attendu": "6 impacts, aucun ajouté à la main, vue de près, pas de quart de tour",
+   "obtenu": "6 impacts dont ajoutés à la main : aucun ; vue large : False ; quarts de tour : 0 ; cible de la photo : c50 ; sous le doigt, sur l'écran suivant : photo-resume",
+   "preuve": null,
+   "etapes": "page neuve ; Pistolet 10 m ; photo de synthèse d'une C50 à 6 trous ; sur « Vérifie ta cible », toucher « Analyser avec … » deux fois au même endroit, à 400 ms d'écart"
+  }
+ ]
+}

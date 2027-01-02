@@ -1,0 +1,15 @@
+OK      corriger les gongs (refait) : la saisie revient telle quelle (gongs 1, 2 et 8), la correction remplace la série, notée une seule fois | cochés au retour : ['0', '1', '7'] ; après correction : [0, 7, 9] ; Valider : 3 gongs, 30 points
+INFO    où sont « Série suivante » puis « Pause » à l'écran (hauteur, en points) | « Série suivante » : [505, 561] ; « Pause », qui la remplace : [492, 548]
+OK      320 × 568 : sur le résultat, « Garder ce match » et « Ne pas garder » se touchent sans être sous la barre d'onglets (refait) | {'btn-match-garder': True, 'btn-match-jeter': True}
+OK      320 × 568, texte à 200 % : sur le résultat, « Garder ce match » et « Ne pas garder » se touchent sans être sous la barre d'onglets (refait) | {'btn-match-garder': True, 'btn-match-jeter': True}
+OK      390 × 844, texte à 200 % : sur le résultat, « Garder ce match » et « Ne pas garder » se touchent sans être sous la barre d'onglets (refait) | {'btn-match-garder': True, 'btn-match-jeter': True}
+OK      320 × 568 : « 60:00 » (étape d'une heure) tient dans la largeur de l'écran | {'texte': '60:00', 'largeurTexte': 274, 'page': 320, 'fenetre': 320}
+OK      390 × 844 : « 60:00 » (étape d'une heure) tient dans la largeur de l'écran | {'texte': '60:00', 'largeurTexte': 274, 'page': 390, 'fenetre': 390}
+OK      clavier : repère de focus visible sur « Pause » (bouton blanc) et sur « Arrêter » (texte sur rouge) (refait avec la touche Tab) | ['btn-min-pause', 'solid', '3px', 'rgb(27, 73, 200)', 'rgb(255, 255, 255)'] ; ['btn-min-arreter', 'solid', '3px', 'rgb(255, 255, 255)']
+OK      bouton retour en plein déroulement (refait, cible déjà choisie) : retour à l'onglet Tir, minuteur arrêté et muet, sans question | route #/tir, sons demandés ensuite : 0
+OK      adresse inconnue en plein déroulement (refait) : retour à l'accueil, aucune erreur | #/tir
+INFO    durée écrite « 1h30 » : acceptée sans message et comprise comme 1 min 30 s | Heure 2 étapes · 5 tours · 10 min 50 s
+OK      sans stockage : l'avertissement est sur l'accueil du tir, une fois la cible choisie | Ici, tes séries ne seront pas gardées après la fermeture. Pour les garder, ouvre l'appli dans Safari ou Chrome, hors navigation privée.
+INFO    sans stockage : ni le choix de la cible (premier écran), ni le Minuteur, ni le Matériel ne le disent | choix de la cible : None ; minuteur : None ; matériel : None
+
+10 réussis, 0 échecs, 0 non faits, 3 constats / 13

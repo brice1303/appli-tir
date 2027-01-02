@@ -1,0 +1,292 @@
+[
+ {
+  "code": "N1 I1 rafale (toucher, graine 7) : 10 appuis à 180 ms -> tirs acceptés limités, tous comptés, aucun faux impact",
+  "ok": false,
+  "detail": "tirs acceptés=10 ; impacts comptés=10 ; faux=[] ; bouton désactivé (disabled) pendant la rafale : ['False'] ; aria-disabled vus : ['true'] ; opacité : ['0.45', '0.450224', '0.45023', '0.450239', '0.459044', '0.459131', '0.459135', '0.48386', '0.531258'] ; focus gardé : sans objet"
+ },
+ {
+  "code": "N1 I1 rafale (toucher, graine 7) : 10 appuis à 180 ms -> tirs acceptés limités, tous comptés, aucun faux impact",
+  "ok": false,
+  "detail": "tirs acceptés=10 ; impacts comptés=10 ; faux=[] ; bouton désactivé (disabled) pendant la rafale : ['False'] ; aria-disabled vus : ['true'] ; opacité : ['0.45', '0.450225', '0.459041', '0.459045', '0.459087', '0.459091', '0.459095', '0.459101', '0.459168'] ; focus gardé : sans objet"
+ },
+ {
+  "code": "N1 I1 rafale (toucher, graine 7) : 10 appuis à 180 ms -> tirs acceptés limités, tous comptés, aucun faux impact",
+  "ok": false,
+  "detail": "tirs acceptés=10 ; impacts comptés=10 ; faux=[] ; bouton désactivé (disabled) pendant la rafale : ['False'] ; aria-disabled vus : ['true'] ; opacité : ['0.45', '0.450226', '0.459054', '0.459096', '0.459104', '0.459146', '0.483835', '0.483993', '0.531243'] ; focus gardé : sans objet"
+ },
+ {
+  "code": "N1 I1 rafale (toucher, graine 3) : 10 appuis à 180 ms -> tirs acceptés limités, tous comptés, aucun faux impact",
+  "ok": false,
+  "detail": "tirs acceptés=10 ; impacts comptés=10 ; faux=[] ; bouton désactivé (disabled) pendant la rafale : ['False'] ; aria-disabled vus : ['true'] ; opacité : ['0.45', '0.450227', '0.450237', '0.45024', '0.459122', '0.459141', '0.483933', '0.483941', '0.483991', '0.530915'] ; focus gardé : sans objet"
+ },
+ {
+  "code": "N1 I1 rafale (toucher, graine 11) : 10 appuis à 180 ms -> tirs acceptés limités, tous comptés, aucun faux impact",
+  "ok": false,
+  "detail": "tirs acceptés=10 ; impacts comptés=10 ; faux=[] ; bouton désactivé (disabled) pendant la rafale : ['False'] ; aria-disabled vus : ['true'] ; opacité : ['0.45', '0.450222', '0.450228', '0.45901', '0.459057', '0.459083', '0.459126', '0.483908'] ; focus gardé : sans objet"
+ },
+ {
+  "code": "N1 I1 rafale (clavier, graine 7) : 10 appuis à 180 ms -> tirs acceptés limités, tous comptés, aucun faux impact",
+  "ok": true,
+  "detail": "tirs acceptés=3 ; impacts comptés=3 ; faux=[] ; bouton désactivé (disabled) pendant la rafale : ['False'] ; aria-disabled vus : ['false', 'true'] ; opacité : ['0.45', '0.837901', '0.838098'] ; focus gardé : True"
+ },
+ {
+  "code": "N1 I1 6 touchers à 750 ms d'écart : 6 tirs acceptés, 6 impacts",
+  "ok": true,
+  "detail": "acceptés=6 comptés=6"
+ },
+ {
+  "code": "N2a I2 retour arrière depuis le résultat : accueil, aucun tir relancé, pas de série interrompue",
+  "ok": true,
+  "detail": "résultat #/serie/bf309dda-b22a-4c1a-b01a-d39b6eaf4fa6 -> retour -> route=#/tir tir=non ; Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 13:17 | 3 impacts · groupement 36 mm · 25 points "
+ },
+ {
+  "code": "N2b puis « avancer » : on revoit le résultat, toujours sans tir",
+  "ok": true,
+  "detail": "#/serie/bf309dda-b22a-4c1a-b01a-d39b6eaf4fa6"
+ },
+ {
+  "code": "N2c résultat -> « Nouvelle série » -> « Terminer » -> retour arrière : aucun tir relancé, pas de série interrompue",
+  "ok": true,
+  "detail": "route=#/serie/bf309dda-b22a-4c1a-b01a-d39b6eaf4fa6 ; Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 13:17 · Pistolet précision 25 m et"
+ },
+ {
+  "code": "N2d croix -> « Garder et voir le résultat » -> retour arrière : aucun tir relancé",
+  "ok": true,
+  "detail": "route=#/tir"
+ },
+ {
+  "code": "N2e croix -> « Quitter sans garder » -> retour arrière : aucun tir relancé",
+  "ok": true,
+  "detail": "route=#/tir ; Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc.,"
+ },
+ {
+  "code": "N2f série interrompue gardée -> retour arrière : accueil propre",
+  "ok": true,
+  "detail": "route=#/tir ; Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc.,"
+ },
+ {
+  "code": "N2g au total 4 séries gardées, aucune en double, aucun brouillon restant",
+  "ok": true,
+  "detail": "séries=[2, 2, 3, 2] réglages=['cible_defaut']"
+ },
+ {
+  "code": "N2 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "code": "N2h I2 en direct (vidéo injectée) : retour arrière depuis le résultat ne rouvre pas la caméra",
+  "ok": true,
+  "detail": "impacts=1 ; résultat=#/serie/57dbac23-12ab-489f-810d-5eb5ee917ad0 ; après retour : route=#/tir tir=non pistes caméra=['ended']"
+ },
+ {
+  "code": "N3a deux séries tirées sans arme : aucune ne propose de réglage, l'arme est demandée sur le résultat",
+  "ok": true,
+  "detail": "A : {'score': '25sur 30', 'reglage': 'Réglage Indique ton arme pour avoir le réglage en clics. Indiquer mon arme', 'calcule': None} ; B : {'score': '34sur 40', 'reglage': 'Réglage Indique ton arme pour avoir le réglage en clics. Indiquer mon arme', 'calcule': None}"
+ },
+ {
+  "code": "N3b arme indiquée sur la série B (1/4 de minute, 25 m, 9 mm) : ligne « Calculé pour : … » sous le réglage",
+  "ok": true,
+  "detail": "B : {'score': '37sur 40', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 15 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"}"
+ },
+ {
+  "code": "N3c ce que devient la série A, tirée avant que l'arme soit connue",
+  "ok": null,
+  "detail": "A avant : {'score': '25sur 30', 'reglage': 'Réglage Indique ton arme pour avoir le réglage en clics. Indiquer mon arme', 'calcule': None} ; A après l'arme donnée sur B : {'score': '27sur 30', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"}"
+ },
+ {
+  "code": "N3d M2 score de la liste = score du détail, pour A et pour B",
+  "ok": true,
+  "detail": "liste : {'#/serie/48f14834-ef35-435f-8eee-6369575a8801': '27 déc., 13:18 4 impacts · groupement 53 mm · 37 points Tir simulé', '#/serie/80ae4120-3ce2-4e2d-97e1-0cf5575aad12': '27 déc., 13:18 3 impacts · groupement 35 mm · 27 points Tir simulé'} ; détail A 27sur 30 ; détail B 37sur 40"
+ },
+ {
+  "code": "N3e série C tirée ensuite : l'arme n'est pas redemandée, le réglage est donné avec « Calculé pour : … »",
+  "ok": true,
+  "detail": "C : {'score': '27sur 30', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"}"
+ },
+ {
+  "code": "N3f I4 modifier l'arme de B (0,1 milliradian, 50 m, .45) : B change",
+  "ok": true,
+  "detail": "B avant : {'score': '37sur 40', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 15 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"} ; B après : {'score': '37sur 40', 'reglage': \"Réglage Dérive : 6 clics vers la gauche Hausse : 5 clics vers le bas Calculé pour : 0,1 milliradian, 50 m, .45. Modifier l'arme de cette série\", 'calcule': 'Calculé pour : 0,1 milliradian, 50 m, .45.'}"
+ },
+ {
+  "code": "N3g I4 … et ni A ni C ne changent (réglage, score, ligne « Calculé pour »)",
+  "ok": true,
+  "detail": "A : {'score': '27sur 30', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"} -> {'score': '27sur 30', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"} ; C : {'score': '27sur 30', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"} -> {'score': '27sur 30', 'reglage': \"Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. Modifier l'arme de cette série\", 'calcule': \"Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm.\"}"
+ },
+ {
+  "code": "N3h M2 score de la liste = score du détail pour A, B et C après la modification",
+  "ok": true,
+  "detail": "liste : {'#/serie/3b7f0fed-23f0-4f84-a415-c79f05212d24': '27 déc., 13:18 3 impacts · groupement 36 mm · 27 points Tir simulé', '#/serie/48f14834-ef35-435f-8eee-6369575a8801': '27 déc., 13:18 4 impacts · groupement 53 mm · 37 points Tir simulé', '#/serie/80ae4120-3ce2-4e2d-97e1-0cf5575aad12': '27 déc., 13:18 3 impacts · groupement 35 mm · 27 points Tir simulé'} ; détails : A 27sur 30, B 37sur 40, C 27sur 30"
+ },
+ {
+  "code": "N3i I4 la distance est écrite dans chaque série qui a une arme (B : 50 m ; C : 25 m)",
+  "ok": true,
+  "detail": "{\"A\": {\"arme\": {\"clicValeur\": 0.25, \"clicUnite\": \"moa\", \"distanceM\": 25, \"calibreMm\": 9}, \"distance_m\": 25}, \"B\": {\"arme\": {\"clicValeur\": 0.1, \"clicUnite\": \"mrad\", \"distanceM\": 50, \"calibreMm\": 11.5}, \"distance_m\": 50}, \"C\": {\"arme\": {\"clicValeur\": 0.25, \"clicUnite\": \"moa\", \"distanceM\": 25, \"calibreMm\": 9}, \"distance_m\": 25}}"
+ },
+ {
+  "code": "N3j série D tirée après la modification de B : quelle arme prend-elle ?",
+  "ok": null,
+  "detail": "D : {'score': '27sur 30', 'reglage': \"Réglage Dérive : 6 clics vers la gauche Hausse : 7 clics vers le bas Calculé pour : 0,1 milliradian, 50 m, .45. Modifier l'arme de cette série\", 'calcule': 'Calculé pour : 0,1 milliradian, 50 m, .45.'} ; arme courante de l'appli : {\"clicValeur\": 0.1, \"clicUnite\": \"mrad\", \"distanceM\": 50, \"calibreMm\": 11.5}"
+ },
+ {
+  "code": "N3k après rechargement : B et C gardent chacune leur arme",
+  "ok": true,
+  "detail": "B : Calculé pour : 0,1 milliradian, 50 m, .45. ; C : Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm."
+ },
+ {
+  "code": "N3 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "code": "N4 M1 distance «  25  »",
+  "ok": true,
+  "detail": "champ=«  25  » ; feuille ouverte=False ; message=«  » ; distance retenue=25.0 ; attendu=25"
+ },
+ {
+  "code": "N4 M1 distance « 25, »",
+  "ok": true,
+  "detail": "champ=« 25, » ; feuille ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance retenue=None ; attendu=refus avec message"
+ },
+ {
+  "code": "N4 M1 distance « ,5 »",
+  "ok": true,
+  "detail": "champ=« ,5 » ; feuille ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance retenue=None ; attendu=refus avec message"
+ },
+ {
+  "code": "N4 M1 distance « 25,555 »",
+  "ok": true,
+  "detail": "champ=« 25,555 » ; feuille ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance retenue=None ; attendu=refus avec message"
+ },
+ {
+  "code": "N4 M1 distance « 25 m »",
+  "ok": true,
+  "detail": "champ=« 25 m » ; feuille ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance retenue=None ; attendu=refus avec message"
+ },
+ {
+  "code": "N4 M1 distance « 2 5 »",
+  "ok": true,
+  "detail": "champ=« 2 5 » ; feuille ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance retenue=None ; attendu=refus avec message"
+ },
+ {
+  "code": "N4 M1 distance « 1000,00 »",
+  "ok": true,
+  "detail": "champ=« 1000,00 » ; feuille ouverte=False ; message=«  » ; distance retenue=1000.0 ; attendu=1000"
+ },
+ {
+  "code": "N4 M1 distance « 0025 »",
+  "ok": true,
+  "detail": "champ=« 0025 » ; feuille ouverte=False ; message=«  » ; distance retenue=25.0 ; attendu=25"
+ },
+ {
+  "code": "N4 M1 distance « +25 »",
+  "ok": true,
+  "detail": "champ=« +25 » ; feuille ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance retenue=None ; attendu=refus avec message"
+ },
+ {
+  "code": "N4 M1 distance « 25.5.5 »",
+  "ok": true,
+  "detail": "champ=« 25.5.5 » ; feuille ouverte=True ; message=« Indique une distance entre 1 et 1000 mètres. » ; distance retenue=None ; attendu=refus avec message"
+ },
+ {
+  "code": "N6a M10 premier écran : plus de « Tu ne le feras qu'une fois. »",
+  "ok": true,
+  "detail": "Ta cible |  | Choisis ta cible. Tu pourras en changer plus tard. |  | Carabine 10 m | Rond noir de 30,5 mm | Dimensions "
+ },
+ {
+  "code": "N6b M5 tir simulé carabine 300 m : la consigne ne parle plus de zoom",
+  "ok": true,
+  "detail": "« Tire quand tu veux. »"
+ },
+ {
+  "code": "N6c M9 série interrompue : la phrase et le bouton emploient le même mot (« garder »)",
+  "ok": true,
+  "detail": "« Série interrompue : 2 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. » ; bouton « Garder et voir le résultat »"
+ },
+ {
+  "code": "N6d M5 plus aucune consigne avec « zoom » dans les textes de app.js",
+  "ok": true,
+  "detail": "lignes : []"
+ },
+ {
+  "code": "N6e M13 message de secours du service worker : sans « cache » ni « ressource », et il dit quoi faire (lu dans sw.js, cas non provoqué)",
+  "ok": true,
+  "detail": "« Hors ligne : cette page n'est pas disponible sans réseau. Reconnecte-toi, puis recharge l'appli. »"
+ },
+ {
+  "code": "N6f règle du projet : VERSION de sw.js changée à cette livraison corrective",
+  "ok": null,
+  "detail": "VERSION = tir-1.0.0-j1 (inchangée depuis la livraison d'avant les corrections)"
+ },
+ {
+  "code": "N7a M14 second onglet pendant un tir : ce qu'il affiche",
+  "ok": null,
+  "detail": "Tir |  | Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. |  | Garder et voir le résultat | Effacer | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tir | Progression | "
+ },
+ {
+  "code": "N7b … « Garder et voir le résultat » dans l'onglet 2",
+  "ok": null,
+  "detail": "route onglet 2 = #/serie/8170814f-8805-401b-bcd7-cc720f8d99c9 ; Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 13:19 · Pistolet précision 25 m et 50 m (C50) |  | 1 | 2 | 3 | G"
+ },
+ {
+  "code": "N7c M14 série gardée dans l'onglet 2 puis terminée dans l'onglet 1 : une seule série, avec les 5 impacts",
+  "ok": true,
+  "detail": "séries=[5] ; impacts en base=5 ; onglet 1 : tir encore en cours avant la fin=oui, tirs non comptés=0, route finale=#/serie/8170814f-8805-401b-bcd7-cc720f8d99c9 ; Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 13:19 · Pistolet précision 25 m et 50 m (C50"
+ },
+ {
+  "code": "N7d l'onglet 2, rechargé sur son résultat, montre la série complète",
+  "ok": true,
+  "detail": "5 impacts ; Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 13:19 · Pistolet précisi"
+ },
+ {
+  "code": "N7e accueil ensuite : pas de série interrompue fantôme",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 13:19 | 5 impacts · groupement 53 mm · 43 points | Tir simulé | Tirer"
+ },
+ {
+  "code": "N7 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "code": "N9a IndexedDB absent : l'appli s'ouvre et prévient sur l'accueil, en disant quoi faire",
+  "ok": true,
+  "detail": "« Ici, tes séries ne seront pas gardées après la fermeture. Pour les garder, ouvre l'appli dans Safari ou Chrome, hors navigation privée. »"
+ },
+ {
+  "code": "N9b IndexedDB absent : parcours complet en mémoire (tir, résultat, arme, Progression)",
+  "ok": true,
+  "detail": "impacts=3 ; réglage=« Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas » ; séries listées=1"
+ },
+ {
+  "code": "N9c IndexedDB absent : aucune erreur non rattrapée",
+  "ok": true,
+  "detail": "[('console', 'warning', 'Form submission canceled because the form is not connected')]"
+ },
+ {
+  "code": "N9a IndexedDB qui refuse de s'ouvrir : l'appli s'ouvre et prévient sur l'accueil, en disant quoi faire",
+  "ok": true,
+  "detail": "« Ici, tes séries ne seront pas gardées après la fermeture. Pour les garder, ouvre l'appli dans Safari ou Chrome, hors navigation privée. »"
+ },
+ {
+  "code": "N9b IndexedDB qui refuse de s'ouvrir : parcours complet en mémoire (tir, résultat, arme, Progression)",
+  "ok": true,
+  "detail": "impacts=3 ; réglage=« Réglage Dérive : 16 clics vers la gauche Hausse : 20 clics vers le bas » ; séries listées=1"
+ },
+ {
+  "code": "N9c IndexedDB qui refuse de s'ouvrir : aucune erreur non rattrapée",
+  "ok": true,
+  "detail": "[('console', 'warning', 'Form submission canceled because the form is not connected')]"
+ },
+ {
+  "code": "N9d appli dans un cadre sans droit caméra : message propre à ce cas, qui dit quoi faire",
+  "ok": false,
+  "detail": "«  » ; boutons ['Placer à la main', 'La cible a bougé ? Recadrer', 'Annuler', 'Terminer']"
+ },
+ {
+  "code": "PANNE dans n9_cadre : essai non mené jusqu'au bout",
+  "ok": false,
+  "detail": "Frame.click: Timeout 8000ms exceeded."
+ }
+]

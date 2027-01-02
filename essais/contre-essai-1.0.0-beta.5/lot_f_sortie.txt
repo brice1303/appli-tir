@@ -1,0 +1,47 @@
+OK      320 × 568 : liste du minuteur sans débordement en largeur | page 320 px ; []
+OK      320 × 568 : feuille de l'épreuve, largeur tenue, dernier bouton atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': True}
+OK      320 × 568 : plein écran « PRÉPARATION 5:00 », rien ne dépasse en largeur, « Arrêter » atteignable | page 320 × 578 (fenêtre 320 × 568) ; hors écran : [] ; coupés : [] ; dernier bouton : {'bas': 554, 'fenetre': 568, 'touche': True} ; défilement : visible/visible/visible 578/578 static
+OK      320 × 568 : plein écran « ATTENTION », largeur tenue, boutons atteignables | hors écran : [] ; {'bas': 493, 'fenetre': 568, 'touche': True}
+ECHEC   320 × 568 : saisie des 10 gongs du 821, tous dans l'écran, assez grands (44 px), « Valider » et « Arrêter » atteignables | gongs hors écran : 0 ; plus petit côté : 40 px ; page 320 × 568 ; {'bas': 523, 'fenetre': 568, 'touche': True} ; petits : ['1 40×56', '2 40×56', '3 40×56', '4 40×56']
+OK      320 × 568 : plein écran « TIREZ », mot et temps entiers | [] []
+ECHEC   320 × 568 : résultat du match, largeur tenue, « Ne pas garder » atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': False}
+OK      320 × 568 : feuille « Sons », largeur tenue, « Fermer » atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': True}
+OK      320 × 568 : feuille « Nouveau programme », largeur tenue, « Annuler » atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': True}
+OK      320 × 568 : console | []
+OK      320 × 568, texte à 200 % : liste du minuteur sans débordement en largeur | page 320 px ; []
+OK      320 × 568, texte à 200 % : feuille de l'épreuve, largeur tenue, dernier bouton atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': True}
+ECHEC   320 × 568, texte à 200 % : plein écran « PRÉPARATION 5:00 », rien ne dépasse en largeur, « Arrêter » atteignable | page 440 × 1147 (fenêtre 320 × 568) ; hors écran : [] ; coupés : [] ; dernier bouton : {'bas': 781, 'fenetre': 781, 'touche': True} ; défilement : visible/visible/visible 1147/1147 static
+OK      320 × 568, texte à 200 % : plein écran « ATTENTION », largeur tenue, boutons atteignables | hors écran : [] ; {'bas': 568, 'fenetre': 568, 'touche': True}
+ECHEC   320 × 568, texte à 200 % : saisie des 10 gongs du 821, tous dans l'écran, assez grands (44 px), « Valider » et « Arrêter » atteignables | gongs hors écran : 0 ; plus petit côté : 30 px ; page 320 × 944 ; {'bas': 568, 'fenetre': 568, 'touche': True} ; petits : ['1 30×58', '2 30×58', '3 30×58', '4 30×58']
+ECHEC   320 × 568, texte à 200 % : plein écran « TIREZ », mot et temps entiers | [] []
+ECHEC   320 × 568, texte à 200 % : résultat du match, largeur tenue, « Ne pas garder » atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': False}
+OK      320 × 568, texte à 200 % : feuille « Sons », largeur tenue, « Fermer » atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': True}
+OK      320 × 568, texte à 200 % : feuille « Nouveau programme », largeur tenue, « Annuler » atteignable | [] ; {'bas': 568, 'fenetre': 568, 'touche': True}
+OK      320 × 568, texte à 200 % : console | []
+OK      390 × 844, texte à 200 % : liste du minuteur sans débordement en largeur | page 390 px ; []
+OK      390 × 844, texte à 200 % : feuille de l'épreuve, largeur tenue, dernier bouton atteignable | [] ; {'bas': 844, 'fenetre': 844, 'touche': True}
+ECHEC   390 × 844, texte à 200 % : plein écran « PRÉPARATION 5:00 », rien ne dépasse en largeur, « Arrêter » atteignable | page 441 × 1051 (fenêtre 390 × 844) ; hors écran : [] ; coupés : [] ; dernier bouton : {'bas': 953, 'fenetre': 953, 'touche': True} ; défilement : visible/visible/visible 1051/1051 static
+OK      390 × 844, texte à 200 % : plein écran « ATTENTION », largeur tenue, boutons atteignables | hors écran : [] ; {'bas': 816, 'fenetre': 844, 'touche': True}
+OK      390 × 844, texte à 200 % : saisie des 10 gongs du 821, tous dans l'écran, assez grands (44 px), « Valider » et « Arrêter » atteignables | gongs hors écran : 0 ; plus petit côté : 44 px ; page 390 × 892 ; {'bas': 844, 'fenetre': 844, 'touche': True} ; petits : []
+ECHEC   390 × 844, texte à 200 % : plein écran « TIREZ », mot et temps entiers | [] []
+ECHEC   390 × 844, texte à 200 % : résultat du match, largeur tenue, « Ne pas garder » atteignable | [] ; {'bas': 844, 'fenetre': 844, 'touche': False}
+OK      390 × 844, texte à 200 % : feuille « Sons », largeur tenue, « Fermer » atteignable | [] ; {'bas': 844, 'fenetre': 844, 'touche': True}
+OK      390 × 844, texte à 200 % : feuille « Nouveau programme », largeur tenue, « Annuler » atteignable | [] ; {'bas': 844, 'fenetre': 844, 'touche': True}
+OK      390 × 844, texte à 200 % : console | []
+OK      clavier : Entrée ouvre la feuille de l'épreuve, le focus y entre et y reste (4 tabulations) | Démarrer l'épreuve → ['Copier en programme libre', 'Fermer', "Démarrer l'épreuve", 'Copier en programme libre']
+OK      clavier : Échap ferme la feuille et rend le focus au bouton d'origine | 821
+OK      clavier : en plein écran le focus est sur le mot, puis Tab atteint Pause, Passer, Arrêter | min-mot → ['btn-min-pause', 'btn-min-passer', 'btn-min-arreter', 'BODY']
+OK      clavier : gongs cochés avec Espace et Entrée, validés avec Entrée | ['true', 'true', 'false', 'false', 'false', 'false', 'false', 'false', 'false', 'false']
+ECHEC   clavier : où va le focus après chaque geste (passer, passer, fin de tir, série suivante, passer, valider) ? | ['PERDU (body)', 'PERDU (body)', 'PERDU (body)', 'PERDU (body)', 'PERDU (body)', 'PERDU (body)'] ; focus perdu après : ['btn-min-passer', 'btn-min-passer', 'btn-min-suite', 'btn-min-passer', 'btn-gongs-valider']
+OK      lecteur d'écran : plein écran = un « main », un titre, une annonce vivante (« STOP. Tir interdit. »), aucun bouton sans nom, page en français | {'main': 'MAIN', 'h1': 1, 'annonce': ['status', 'assertive', 'STOP. Tir interdit.'], 'temps_cache': 'true', 'titre': 'Épreuve 821 · Mouche', 'sans_nom': 0, 'lang': 'fr'}
+INFO    lecteur d'écran : le temps restant est caché (aria-hidden) et jamais annoncé ; l'annonce ne dit ni la série ni la durée | temps aria-hidden = true ; annonce : « STOP. Tir interdit. »
+OK      lecteur d'écran : les gongs forment un groupe nommé, chaque gong dit son rang, sa distance et son état | {'role': 'group', 'nom': 'Précision 30 s, série 1 sur 2 : touche les gongs tombés.', 'boutons': ['Gong 1 à 50 m true', 'Gong 2 à 50 m true']}
+OK      lecteur d'écran : sur le résultat le focus va au titre, chaque champ a son étiquette | H1 Résultat du match []
+OK      barre d'onglets : quatre onglets, « Minuteur » marqué comme l'onglet courant | ['Tir:-', 'Progression:-', 'Matériel:-', 'Minuteur:page']
+OK      feuille « Sons » : dialogue nommé, chaque liste a son étiquette, chaque « Écouter » dit de quel commandement | {'role': 'dialog', 'modal': 'true', 'nom': 'Sons', 'selects': [True, True, True, True], 'ecouter': ['Écouter le son de « Chargez »', 'Écouter le son de « Attention »', 'Écouter le son de « Tirez »', 'Écouter le son de « Stop »'], 'fichier': [-1, 'true']}
+OK      clavier et lecteur d'écran : console | []
+OK      contrastes du texte sur fond rouge, vert et sombre (4,5 pour le texte courant, 3 pour le grand texte) | rouge, préparation : plus faible 6.65 ; vert, tirez : plus faible 5.43 ; sombre, pause : plus faible 7.41 ; rouge, gongs : plus faible 6.65 ; rouge, arrêt à confirmer : plus faible 6.65
+OK      gong non coché : bord et chiffre lisibles sur le rouge (3 au moins pour le bord) | bord rgb(255, 255, 255) épaisseur 2px, contraste 6.65
+ECHEC   repère de focus visible sur fond rouge | ['none', '3px', 'rgb(255, 255, 255)']
+
+33 réussis, 11 échecs, 0 non faits, 1 constats / 45

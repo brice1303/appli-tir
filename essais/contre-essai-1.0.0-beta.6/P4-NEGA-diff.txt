@@ -1,0 +1,4 @@
+435c435
+<   { stock: !infos.simule, lot: etat.arme ? etat.arme.munition_id || null : null, cartouches: infos.coups > 0 ? infos.coups : impacts.length, brouillon: true });
+---
+>   { stock: !infos.simule, lot: etat.arme ? etat.arme.munition_id || null : null, cartouches: infos.coups > 0 ? infos.coups : impacts.length, brouillon: false });   // contrôle négatif du testeur

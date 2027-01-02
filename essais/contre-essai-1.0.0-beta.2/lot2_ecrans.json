@@ -1,0 +1,86 @@
+[
+ {
+  "ecran": "première ouverture : choix de la cible",
+  "titre": "Ta cible · Mouche",
+  "route": "#/cible",
+  "texte": "Ta cible\n\nChoisis ta cible. Tu pourras en changer plus tard.\n\nCarabine 10 m\nRond noir de 30,5 mm\nDimensions à confirmer\nPistolet 10 m\nRond noir de 59,5 mm\nDimensions à confirmer\nPistolet précision 25 m et 50 m (C50)\nRond noir de 200 mm\nPistolet vitesse 25 m\nRond noir de 500 mm\nCarabine 50 m\nRond noir de 112,4 mm\nDimensions à confirmer\nCarabine 300 m\nRond noir de 600 mm\nDimensions à confirmer\n\nLes gongs du TAR et l'ajout de ta propre cible arrivent dans une prochaine version.\n\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "accueil",
+  "titre": "Tir · Mouche",
+  "route": "#/tir",
+  "texte": "Tir\nPistolet précision 25 m et 50 m (C50)\nChanger de cible\nTirer en direct\nEssayer sans caméra\n\nL'essai sans caméra simule une cible et des tirs, pour voir comment ça marche.\n\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "changer de cible",
+  "titre": "Ta cible · Mouche",
+  "route": "#/cible",
+  "texte": "Ta cible\n\nChoisis la cible sur laquelle tu tires.\n\nCarabine 10 m\nRond noir de 30,5 mm\nDimensions à confirmer\nPistolet 10 m\nRond noir de 59,5 mm\nDimensions à confirmer\nPistolet précision 25 m et 50 m (C50)\nRond noir de 200 mm\nPistolet vitesse 25 m\nRond noir de 500 mm\nCarabine 50 m\nRond noir de 112,4 mm\nDimensions à confirmer\nCarabine 300 m\nRond noir de 600 mm\nDimensions à confirmer\n\nLes gongs du TAR et l'ajout de ta propre cible arrivent dans une prochaine version.\n\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "tir (essai sans caméra)",
+  "titre": "Tir en direct · Mouche",
+  "route": "#/essai",
+  "texte": "Tir simulé : pour essayer sans caméra\n\nTire quand tu veux.\n\n0\nimpact\n\nTirer un coup\nTerminer"
+ },
+ {
+  "ecran": "feuille « Quitter »",
+  "titre": "Tir en direct · Mouche",
+  "route": "#/essai",
+  "texte": "Tir simulé : pour essayer sans caméra\n\nTire quand tu veux.\n\n2\nimpacts\n\nTirer un coup\nAnnuler\nTerminer\nQuitter la série ?\n\nTu as 2 impacts comptés.\n\nGarder et voir le résultat\nQuitter sans garder\nContinuer la série"
+ },
+ {
+  "ecran": "résultat",
+  "titre": "Résultat · Mouche",
+  "route": "#/serie/7ccdbed4-f70b-474d-918b-5bd006decde0",
+  "texte": "Résultat\n\nTir simulé : ce n'est pas un résultat de stand.\n\n27 déc., 14:51 · Pistolet précision 25 m et 50 m (C50)\n\n1\n2\nGroupement\n30mm\nPlus grand écart entre deux impacts, de centre à centre.\nImpacts\n2\nScore estimé\n17sur 20\nCompté au centre du trou.\nCentre du groupement\n26 mm à droite et 30 mm en haut\nRéglage\n\nIndique ton arme pour avoir le réglage en clics.\n\nIndiquer mon arme\nNouvelle série\nSupprimer cette série\n\nLes millimètres viennent de la taille connue du rond noir. Le score est une estimation : en compétition, il se compte à la jauge.\n\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "feuille de l'arme",
+  "titre": "Résultat · Mouche",
+  "route": "#/serie/7ccdbed4-f70b-474d-918b-5bd006decde0",
+  "texte": "Résultat\n\nTir simulé : ce n'est pas un résultat de stand.\n\n27 déc., 14:51 · Pistolet précision 25 m et 50 m (C50)\n\n1\n2\nGroupement\n30mm\nPlus grand écart entre deux impacts, de centre à centre.\nImpacts\n2\nScore estimé\n17sur 20\nCompté au centre du trou.\nCentre du groupement\n26 mm à droite et 30 mm en haut\nRéglage\n\nIndique ton arme pour avoir le réglage en clics.\n\nIndiquer mon arme\nNouvelle série\nSupprimer cette série\n\nLes millimètres viennent de la taille connue du rond noir. Le score est une estimation : en compétition, il se compte à la jauge.\n\nTir\nProgression\nMatériel\nMinuteur\nTon arme\n\nPour convertir l'écart en clics et compter les points. Demandé une seule fois.\n\nUn clic de ta visée vaut\n1/4 de minute d'angle\n1/8 de minute d'angle\n1/2 minute d'angle\n1 minute d'angle\n0,1 milliradian\n0,05 milliradian\nDistance de tir, en mètres\nCalibre\n4,5 mm (plomb)\n.22 LR (5,6 mm)\n6,5 mm\n7,62 mm et .308\n7,65 mm\n9 mm\n.38 et .357\n.45\nEnregistrer\nAnnuler"
+ },
+ {
+  "ecran": "feuille de suppression",
+  "titre": "Résultat · Mouche",
+  "route": "#/serie/7ccdbed4-f70b-474d-918b-5bd006decde0",
+  "texte": "Résultat\n\nTir simulé : ce n'est pas un résultat de stand.\n\n27 déc., 14:51 · Pistolet précision 25 m et 50 m (C50)\n\n1\n2\nGroupement\n30mm\nPlus grand écart entre deux impacts, de centre à centre.\nImpacts\n2\nScore estimé\n17sur 20\nCompté au centre du trou.\nCentre du groupement\n26 mm à droite et 30 mm en haut\nRéglage\n\nIndique ton arme pour avoir le réglage en clics.\n\nIndiquer mon arme\nNouvelle série\nSupprimer cette série\n\nLes millimètres viennent de la taille connue du rond noir. Le score est une estimation : en compétition, il se compte à la jauge.\n\nTir\nProgression\nMatériel\nMinuteur\nSupprimer cette série ?\n\nElle sera effacée de ce téléphone. Ce n'est pas réversible.\n\nSupprimer\nGarder la série"
+ },
+ {
+  "ecran": "Progression",
+  "titre": "Progression · Mouche",
+  "route": "#/progression",
+  "texte": "Progression\n\n1 série gardée sur ce téléphone. Les courbes arrivent dans une prochaine version.\n\n27 déc., 14:51\n2 impacts · groupement 30 mm · 17 points\nTir simulé\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "Matériel",
+  "titre": "Matériel · Mouche",
+  "route": "#/materiel",
+  "texte": "Matériel\n\nIci : tes armes, tes munitions et ton carnet de tir.\n\nPas encore construit dans cette version.\n\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "Minuteur",
+  "titre": "Minuteur · Mouche",
+  "route": "#/minuteur",
+  "texte": "Minuteur\n\nIci : le minuteur libre et les épreuves du TAR, avec les gongs.\n\nPas encore construit dans cette version.\n\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "série inexistante",
+  "titre": "Série · Mouche",
+  "route": "#/serie/inexistante",
+  "texte": "Série\n\nCette série n'existe plus.\n\nVoir mes séries\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "tir en direct (aucune caméra ici)",
+  "titre": "Caméra · Mouche",
+  "route": "#/direct",
+  "texte": "Caméra\n\nAucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra.\n\nRéessayer\nEssayer sans caméra\nRetour\nTir\nProgression\nMatériel\nMinuteur"
+ },
+ {
+  "ecran": "adresse inconnue",
+  "titre": "Tir · Mouche",
+  "route": "#/tir",
+  "texte": "Tir\nPistolet précision 25 m et 50 m (C50)\nChanger de cible\nDernière série\n27 déc., 14:51\n2 impacts · groupement 30 mm · 17 points\nTir simulé\nTirer en direct\nEssayer sans caméra\n\nL'essai sans caméra simule une cible et des tirs, pour voir comment ça marche.\n\nTir\nProgression\nMatériel\nMinuteur"
+ }
+]

@@ -1,0 +1,39 @@
+Mon relevé (fait avant lecture) contre replica/cibles-reelles/verite.json. Positions en points de la photo ; un trou de 9 mm fait 18 points.
+  moi (593, 691) sûr       | équipe (593, 691) sûr       | écart 0.0 points
+  moi (637, 683) sûr       | équipe (637, 684) sûr       | écart 1.0 points
+  moi (480, 738) sûr       | équipe (481, 738) sûr       | écart 1.0 points
+  moi (511, 725) sûr       | équipe (511, 726) sûr       | écart 1.0 points
+  moi (543, 724) sûr       | équipe (544, 725) sûr       | écart 1.4 points
+  moi (535, 758) sûr       | équipe (537, 758) sûr       | écart 2.0 points
+  moi (538, 800) sûr       | équipe (539, 802) sûr       | écart 2.2 points
+  moi (485, 809) sûr       | équipe (487, 809) sûr       | écart 2.0 points
+  moi (473, 827) sûr       | équipe (473, 828) sûr       | écart 1.0 points
+  moi (602, 816) sûr       | équipe (602, 816) sûr       | écart 0.0 points
+  moi (666, 826) sûr       | équipe (667, 828) sûr       | écart 2.2 points
+  moi (615, 850) sûr       | équipe (617, 852) sûr       | écart 2.8 points
+  moi (536, 856) sûr       | équipe (537, 857) sûr       | écart 1.4 points
+  moi (519, 889) sûr       | équipe (520, 889) sûr       | écart 1.0 points
+  moi (431, 888) sûr       | équipe (436, 890) sûr       | écart 5.4 points
+  moi (547, 907) sûr       | équipe (548, 909) sûr       | écart 2.2 points
+  moi (599, 900) sûr       | équipe (598, 898) sûr       | écart 2.2 points
+  moi (623, 885) sûr       | équipe (623, 886) sûr       | écart 1.0 points
+  moi (601, 923) sûr       | équipe (605, 924) sûr       | écart 4.1 points
+  moi (527, 964) sûr       | équipe (529, 962) sûr       | écart 2.8 points
+  moi (528, 986) sûr       | équipe (530, 986) sûr       | écart 2.0 points
+  moi (609, 982) sûr       | équipe (610, 984) sûr       | écart 2.2 points
+  moi (634, 1001) sûr       | équipe (634, 1002) sûr       | écart 1.0 points
+  moi (587, 800) sûr       | équipe (586, 798) sûr       | écart 2.2 points
+  moi (574, 817) sûr       | équipe (571, 815) sûr       | écart 3.6 points
+  moi (575, 836) probable  | équipe (576, 835) sûr       | écart 1.4 points  <-- avis différents
+  moi (573, 858) sûr       | équipe (575, 858) sûr       | écart 2.0 points
+  moi (584, 862) probable  | équipe (586, 864) incertain | écart 2.8 points
+  moi (652, 772) sûr       | équipe (655, 768) sûr       | écart 5.0 points
+  moi (654, 786) sûr       | équipe (652, 788) incertain | écart 2.8 points  <-- avis différents
+  moi (647, 804) sûr       | équipe (647, 807) sûr       | écart 3.0 points
+  moi (663, 883) sûr       | équipe (660, 882) sûr       | écart 3.2 points
+  moi (654, 895) sûr       | équipe (656, 899) incertain | écart 4.5 points  <-- avis différents
+  moi (596, 522) sûr       | équipe (596, 520) sûr       | écart 2.0 points
+  moi (404, 982) sûr       | équipe (403, 981) sûr       | écart 1.4 points
+35 trous chez moi, 35 chez l'équipe ; appariés un à un : 35 ; écart moyen 2.2 points, le plus grand 5.4 points (2.7 mm)
+trous de l'équipe sans pareil chez moi : []
+candidat que je n'ai pas compté : [{'x': 664, 'y': 901, 'note': "troisième trou possible dans l'amas du bas à droite : je ne le compte pas"}]

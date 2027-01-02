@@ -1,0 +1,6 @@
+OK      E20 navigateur relancé sans réseau possible : l'appli s'ouvre | témoin hors cache : 503 ; accueil « Mouche · version 1.0 bêta 3 » ; cible choisie avant la coupure retrouvée : c50
+OK      E21 sans réseau : série simulée complète | série de 2 tirs gardée
+OK      E22 sans réseau : écran photo utilisable de bout en bout | photo analysée en 1.0 s, 10 impacts proposés (10 trous), retrait et annulation, validation, photo gardée de 715 px ; 2 séries dans Progression
+OK      E23 sans réseau : rechargement et console | [] (les lignes du témoin sont écartées ; total 1)
+
+4 réussis, 0 échecs, 0 non faits, 0 constats / 4

@@ -1,0 +1,18 @@
+INFO    étapes de 1 s : « Pause » touché dix fois à des instants quelconques : combien de touchers pris ? | 7 sur 10
+ECHEC   étapes de 1 s : « Arrêter » puis « Confirmer l'arrêt » une demi-seconde après : arrêté à la 8e tentative ? | 8 tentative(s), arrêté : True
+OK      étapes de 1 s : par « Pause », puis « Arrêter » et « Confirmer l'arrêt » : le programme s'arrête | pause obtenue au 1e toucher ; arrêté en 1.2 s
+OK      étapes de 1 s : le bouton retour arrête le programme, l'écran écoute de nouveau | Minuteur arrêté.
+OK      étapes de 1 s : console | []
+INFO    étapes de 2 s : « Pause » touché dix fois à des instants quelconques : combien de touchers pris ? | 6 sur 10
+OK      étapes de 2 s : « Arrêter » puis « Confirmer l'arrêt » une demi-seconde après : arrêté à la 1e tentative ? | 1 tentative(s), arrêté : True
+OK      étapes de 2 s : par « Pause », puis « Arrêter » et « Confirmer l'arrêt » : le programme s'arrête | pause obtenue au 1e toucher ; arrêté en 1.2 s
+OK      étapes de 2 s : le bouton retour arrête le programme, l'écran écoute de nouveau | Minuteur arrêté.
+OK      étapes de 2 s : console | []
+INFO    étapes de 3 s : « Pause » touché dix fois à des instants quelconques : combien de touchers pris ? | 7 sur 10
+OK      étapes de 3 s : « Arrêter » puis « Confirmer l'arrêt » une demi-seconde après : arrêté à la 1e tentative ? | 1 tentative(s), arrêté : True
+OK      étapes de 3 s : par « Pause », puis « Arrêter » et « Confirmer l'arrêt » : le programme s'arrête | pause obtenue au 1e toucher ; arrêté en 1.2 s
+OK      étapes de 3 s : le bouton retour arrête le programme, l'écran écoute de nouveau | Minuteur arrêté.
+OK      étapes de 3 s : console | []
+
+11 réussis, 1 échecs, 0 non faits, 3 constats / 15
+fini 0

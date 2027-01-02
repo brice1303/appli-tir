@@ -1,0 +1,75 @@
+{
+ "nom": "P3-A11-troisieme-S6bis",
+ "date": "2026-12-30T12:56:52+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 22.8,
+ "faits": 7,
+ "reussis": 7,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "S6a",
+   "quoi": "Série d'après photo, 5 coups, arme A (lot de 200) : 5 cartouches sorties du lot A",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot B': 100, 'Lot A': 195, 'Lot C': 2} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme A', 'coups': 5, 'lot': 'Lot A', 'sorties': 5, 'cartouches': 5}]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6b",
+   "quoi": "Série passée à l'arme B : les 5 cartouches retournent au lot A et sortent du lot B",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot B': 95, 'Lot A': 200, 'Lot C': 2} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme B', 'coups': 5, 'lot': 'Lot B', 'sorties': 5, 'cartouches': 5}] ; écran : « 5 cartouches sorties du lot « Lot B ». Il en restait 95 après cette série. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6c",
+   "quoi": "Retour à l'arme A, page rechargée 0,9 s après, pendant le bloc d'écriture (lectures des lots retardées de 3 s) : rien n'a bougé, ou tout a bougé",
+   "resultat": "réussi",
+   "attendu": "(A 200, B 95, série sur B) ou (A 195, B 100, série sur A)",
+   "obtenu": "{'Lot B': 95, 'Lot A': 200, 'Lot C': 2} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme B', 'coups': 5, 'lot': 'Lot B', 'sorties': 5, 'cartouches': 5}]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6d",
+   "quoi": "Série passée à l'arme C (lot de 2 cartouches) : le lot C tombe à 0, la série note 2 sorties pour 5 coups, l'écran le dit, les autres lots retrouvent tout",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot B': 100, 'Lot A': 200, 'Lot C': 0} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme C', 'coups': 5, 'lot': 'Lot C', 'sorties': 2, 'cartouches': 5}] ; écran : « 5 coups, mais le lot « Lot C » n'avait plus que 2 cartouches : il est à 0. Corrige le stock dans l'onglet Matériel s'il est faux. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6e",
+   "quoi": "Série passée à l'arme D (sans lot) : les 2 cartouches sorties retournent au lot C, la série ne porte plus de sortie",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot B': 100, 'Lot A': 200, 'Lot C': 2} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme D', 'coups': 5, 'lot': None, 'sorties': None, 'cartouches': None}]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6f",
+   "quoi": "Lot B supprimé alors que la série en porte une sortie, puis série repassée à l'arme A : pas d'erreur, 5 cartouches sortent du lot A",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot A': 195, 'Lot C': 2} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme A', 'coups': 5, 'lot': 'Lot A', 'sorties': 5, 'cartouches': 5}] ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6g",
+   "quoi": "Tir simulé gardé avec une arme liée à un lot : rien ne sort du stock",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot A': 195, 'Lot C': 2} ; ligne de munitions au résultat : False",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

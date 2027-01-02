@@ -1,0 +1,9 @@
+ECHEC   Matériel, « Enregistrer » sous deux touchers collés : une arme, un lot, une séance | armes ['Ma carabine', 'Ma carabine'], lots ['Mon lot'], séances 1
+OK      Matériel, « Enregistrer » sous deux touchers à 150 ms : une arme, un lot, une séance | armes ['Ma carabine'], lots ['Mon lot'], séances 1
+ECHEC   Matériel, « Enregistrer » sous trois touchers (0 puis 120 ms) : une arme, un lot, une séance | armes ['Ma carabine', 'Ma carabine'], lots ['Mon lot'], séances 2
+INFO    même geste sur la bêta 4 (deux touchers collés), pour savoir si c'est nouveau | armes ['Ma carabine'], lots ['Mon lot'], séances 1
+INFO    même geste sur la bêta 4 (deux touchers à 150 ms), pour savoir si c'est nouveau | armes ['Ma carabine'], lots ['Mon lot'], séances 1
+INFO    même geste sur la bêta 4 (trois touchers (0 puis 120 ms)), pour savoir si c'est nouveau | armes ['Ma carabine', 'Ma carabine'], lots ['Mon lot'], séances 1
+ECHEC   Résultat, feuille « Arme de cette série » fermée par « Annuler », puis toucher sur le bouton (là où il se trouve alors) une demi-seconde après : pris (refait) | toucher 515 ms après la fermeture ; bouton à 1201 px avant, 1201 px après (page défilée de 0 à 0) ; feuille : None
+
+1 réussis, 3 échecs, 0 non faits, 3 constats / 7

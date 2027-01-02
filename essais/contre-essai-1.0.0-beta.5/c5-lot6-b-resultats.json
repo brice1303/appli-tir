@@ -1,0 +1,135 @@
+[
+ {
+  "lot": "6",
+  "code": "reprise : « Pause » touché 400 ms après l'affichage de « tirez » (arrivé seul) : pris",
+  "resultat": "réussi",
+  "detail": "toucher 418 ms après l'affichage ; en pause : True",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise : « Pause » touché 500 ms après l'affichage de « tirez » (arrivé seul) : pris",
+  "resultat": "réussi",
+  "detail": "toucher 512 ms après l'affichage ; en pause : True",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "C3-D5 épreuve : « Pause » touché à l'instant où « tirez » s'affiche (arrivé seul) : pris",
+  "resultat": "réussi",
+  "detail": "toucher 7 ms après l'affichage ; en pause : True",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 390 × 844 : toucher visant « Pause » arrivé 30 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 53 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 390 × 844 : toucher visant « Pause » arrivé 200 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 204 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 390 × 844 : toucher visant « Pause » arrivé 330 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 335 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 390 × 844 : toucher visant « Arrêter » arrivé 30 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 53 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 390 × 844 : toucher visant « Arrêter » arrivé 200 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 217 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 390 × 844 : toucher visant « Arrêter » arrivé 330 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 338 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "390 × 844 : « Pause » touché dans les derniers instants du « tirez » : la pause est prise sur « tirez », aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "[{'mot': 'TIREZ', 'pause': True, 'arret': False, 'coches': [], 'valide': False, 'bouton': 'Arrêter'}, {'mot': 'TIREZ', 'pause': True, 'arret': False, 'coches': [], 'valide': False, 'bouton': 'Arrêter'}, {'mot': 'TIREZ', 'pause': True, 'arret': False, 'coches': [], 'valide': False, 'bouton': 'Arrêter'}]",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "390 × 844 : « Arrêter » touché dans les derniers instants du « tirez » : l'arrêt reste armé sur le « stop » qui suit (« Confirmer l'arrêt »), aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "[{'mot': 'STOP', 'pause': False, 'arret': True, 'coches': [], 'valide': False, 'bouton': \"Confirmer l'arrêt\"}, {'mot': 'STOP', 'pause': False, 'arret': True, 'coches': [], 'valide': False, 'bouton': \"Confirmer l'arrêt\"}, {'mot': 'STOP', 'pause': False, 'arret': True, 'coches': [], 'valide': False, 'bouton': \"Confirmer l'arrêt\"}]",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 30 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 35 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 200 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 205 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 330 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "échec",
+  "detail": "toucher 349 ms après ; gongs cochés : [2], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Arrêter » arrivé 30 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 51 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Arrêter » arrivé 200 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 206 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Arrêter » arrivé 330 ms après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 338 ms après ; gongs cochés : [], validé False, arrêt armé False, pause False",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "320 × 568 : « Pause » touché dans les derniers instants du « tirez » : la pause est prise sur « tirez », aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "[{'mot': 'TIREZ', 'pause': True, 'arret': False, 'coches': [], 'valide': False, 'bouton': 'Arrêter'}, {'mot': 'TIREZ', 'pause': True, 'arret': False, 'coches': [], 'valide': False, 'bouton': 'Arrêter'}, {'mot': 'TIREZ', 'pause': True, 'arret': False, 'coches': [], 'valide': False, 'bouton': 'Arrêter'}]",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "320 × 568 : « Arrêter » touché dans les derniers instants du « tirez » : l'arrêt reste armé sur le « stop » qui suit (« Confirmer l'arrêt »), aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "[{'mot': 'STOP', 'pause': False, 'arret': True, 'coches': [], 'valide': False, 'bouton': \"Confirmer l'arrêt\"}, {'mot': 'STOP', 'pause': False, 'arret': True, 'coches': [], 'valide': False, 'bouton': \"Confirmer l'arrêt\"}, {'mot': 'STOP', 'pause': False, 'arret': True, 'coches': [], 'valide': False, 'bouton': \"Confirmer l'arrêt\"}]",
+  "preuve": ""
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "code": "E1a caméra ouverte (mire d'essai de Chromium), l'image s'affiche",
+  "ok": true,
+  "detail": "mode=direct images analysées=74 zone={'x': 420, 'y': 0, 'c': 1080}"
+ },
+ {
+  "code": "E1b sans cible à l'image : consigne claire, pas de comptage",
+  "ok": true,
+  "detail": "consignes vues : [\"J'ouvre la caméra…\", 'Je ne vois pas la cible. Cadre le rond noir dans le carré.']"
+ },
+ {
+  "code": "E1c « Placer à la main » proposé après environ 6 s",
+  "ok": true,
+  "detail": "bouton apparu à 6000 ms après le toucher sur « Tirer en direct » (ouverture de la caméra comprise)"
+ },
+ {
+  "code": "E1d « Terminer » désactivé tant que la cible n'est pas trouvée",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E1e en direct, pas de mention « simulé » ; le bandeau donne la cible",
+  "ok": true,
+  "detail": "Pistolet précision 25 m et 50 m (C50)"
+ },
+ {
+  "code": "E1f placer à la main : consignes « centre » puis « bord »",
+  "ok": true,
+  "detail": "« Touche le centre du rond noir. » puis « Touche maintenant le bord du rond noir. »"
+ },
+ {
+  "code": "E1g bord touché au même endroit que le centre : refus avec un message qui dit quoi faire",
+  "ok": false,
+  "detail": "consigne après le toucher : « Touche maintenant le bord du rond noir. » ; état=cherche manuel=True"
+ },
+ {
+  "code": "E1g2 … et ce message reste affiché",
+  "ok": true,
+  "detail": "1,2 s plus tard : « Touche maintenant le bord du rond noir. »"
+ },
+ {
+  "code": "E1h bord touché à un quart de largeur : cible placée (rayon attendu 120 px d'analyse)",
+  "ok": true,
+  "detail": "géométrie={'x': 240, 'y': 240, 'rayon': 120, 'mmParPixel': 0.8333333333333334, 'rayonCible': 300} état=reference"
+ },
+ {
+  "code": "E1i après placement à la main sur une image qui bouge (mire animée) : ce que fait l'appli",
+  "ok": null,
+  "detail": "état=compte impacts comptés=0 hors cible=0 ; consignes : ['Cible trouvée. Ne touche plus au téléphone.', \"L'image bouge, j'attends.\", 'Tire quand tu veux.'] ; bouton Recadrer visible=False"
+ },
+ {
+  "code": "E1 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "code": "E2 caméra : refus (NotAllowedError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : refus -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. »"
+ },
+ {
+  "code": "E2 « Réessayer » avec la caméra toujours refusée : même écran, pas de blocage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E2 « Essayer sans caméra » depuis l'écran d'erreur lance le tir simulé",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E2 caméra : aucune caméra (NotFoundError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Aucune caméra trouvée sur cet appareil. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : aucune caméra -> le message dit quoi faire",
+  "ok": false,
+  "detail": "« Aucune caméra trouvée sur cet appareil. »"
+ },
+ {
+  "code": "E2 « Retour » depuis l'écran d'erreur ramène à l'accueil",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E2 caméra : caméra occupée (NotReadableError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : caméra occupée -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. »"
+ },
+ {
+  "code": "E2 caméra : contraintes (OverconstrainedError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Aucune caméra trouvée sur cet appareil. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : contraintes -> le message dit quoi faire",
+  "ok": false,
+  "detail": "« Aucune caméra trouvée sur cet appareil. »"
+ },
+ {
+  "code": "E2 caméra : abandon (AbortError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : abandon -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. »"
+ },
+ {
+  "code": "E2 caméra : erreur inconnue (TypeError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« La caméra n'a pas pu démarrer. Ferme les autres applis qui l'utilisent, recharge la page, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : erreur inconnue -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« La caméra n'a pas pu démarrer. Ferme les autres applis qui l'utilisent, recharge la page, puis réessaie. »"
+ },
+ {
+  "code": "E2 caméra : navigateur sans accès caméra (ABSENT) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Ce navigateur ne donne pas accès à la caméra en direct. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : navigateur sans accès caméra -> le message dit quoi faire",
+  "ok": false,
+  "detail": "« Ce navigateur ne donne pas accès à la caméra en direct. »"
+ }
+]

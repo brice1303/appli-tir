@@ -1,0 +1,37 @@
+[
+ {
+  "code": "G1 « Placer à la main », bord touché sur le centre : le message d'erreur reste lisible (au moins 2 s)",
+  "ok": false,
+  "detail": "consignes relevées (ms, texte) : [[15, 'Touche maintenant le bord du rond noir.'], [41, 'Touche le bord du rond noir, pas son centre.'], [90, 'Touche maintenant le bord du rond noir.']] ; durée d'affichage du message : 49 ms"
+ },
+ {
+  "code": "G2 distance « 25,5 » tapée avec une virgule, Chromium lancé en français (--lang=fr-FR) : gardée comme 25,5 m",
+  "ok": false,
+  "detail": "champ lu=« 255 » ; distance gardée=255 ; feuille restée ouverte=False ; fr-FR / 1,5"
+ },
+ {
+  "code": "G2 distance « 25,5 » tapée avec une virgule, Chromium par défaut (interface en anglais, page en fr-FR) : gardée comme 25,5 m",
+  "ok": false,
+  "detail": "champ lu=« 255 » ; distance gardée=255 ; feuille restée ouverte=False ; fr-FR / 1,5"
+ },
+ {
+  "code": "G3a rotation de l'écran en plein tir (portrait -> paysage) : la série continue, impacts gardés, « Terminer » visible",
+  "ok": true,
+  "detail": "impacts=3 état=compte {'terminer': [322, 378, 390], 'vue': [318, 318], 'deborde': False}"
+ },
+ {
+  "code": "G3b un tir en paysage puis retour en portrait : 4 impacts, pas de faux impact",
+  "ok": true,
+  "detail": "impacts=4"
+ },
+ {
+  "code": "G4a quitter le tir en direct par retour arrière : la caméra est bien relâchée",
+  "ok": true,
+  "detail": "pistes pendant le tir : ['live'] ; après : ['ended']"
+ },
+ {
+  "code": "G4b quitter le tir en direct par la croix : la caméra est bien relâchée",
+  "ok": true,
+  "detail": "['ended']"
+ }
+]

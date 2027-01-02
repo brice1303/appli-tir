@@ -1,0 +1,23 @@
+[
+ {
+  "lot": "H",
+  "code": "NR1 photo de biais normale jusqu'au résultat",
+  "resultat": "réussi",
+  "detail": "9 trous sur 9, 0 en trop, écart maximal 0.24 mm, en 3.1 s ; résultat 287mm (recalculé 286.8), 68sur 90 (recalculé 68)",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "NR2 tir en direct sans caméra, 3 tirs, résultat",
+  "resultat": "réussi",
+  "detail": "écart maximal 1.22 mm ; 35mm (recalculé 35.1), 25sur 30 (recalculé 25) ; bandeau simulé présent ; pas de mention « photo » sous le réglage",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "NR3 les deux séries dans Progression, console sans erreur",
+  "resultat": "réussi",
+  "detail": "2 séries ; console [] ; hors appli []",
+  "preuve": ""
+ }
+]

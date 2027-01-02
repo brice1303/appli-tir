@@ -1,0 +1,5 @@
+OK    N9d appli dans un cadre sans droit caméra : message propre à ce cas, qui dit quoi faire | « La caméra n'est pas disponible dans cet aperçu. Elle fonctionne quand l'appli est ouverte à sa propre adresse, dans Safari ou Chrome. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']
+OK    N9e dans un cadre : le tir simulé marche | état=compte
+OK    N9f dans un cadre : « Terminer » ouvre le résultat | #/serie/59001ad1-d35d-4bab-8d1c-650d1cc16628
+
+3 réussis, 0 échecs, 0 constats / 3

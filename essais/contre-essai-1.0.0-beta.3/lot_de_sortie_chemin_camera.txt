@@ -1,0 +1,6 @@
+OK      E30 caméra (film injecté) : cible trouvée seule, rapprochement | prête en 2.5 s ; mode direct ; placée à la main : False ; 1 rapprochement(s) ; zone {'x': 499, 'y': 139, 'c': 403}
+OK      E31 caméra (film injecté) : 3 tirs du film, 3 impacts | 3 impacts ; écart maximal à la vérité du film 2.72 mm
+OK      E32 caméra (film injecté) : résultat, sans bandeau « simulé » | groupement 98mm (recalculé 97.6) ; score 25sur 30 (recalculé 25) ; console []
+OK      E33 caméra refusée : message qui dit quoi faire | « Caméra  La caméra n'a pas pu démarrer. Ferme les autres applis qui l'utilisent, recharge la page, puis réessaie.  Réessayer Essayer sans caméra Retour Tir Progression Matériel Minuteur »
+
+4 réussis, 0 échecs, 0 non faits, 0 constats / 4

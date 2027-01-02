@@ -1,0 +1,51 @@
+[
+ {
+  "lot": "H",
+  "code": "D38 taille « Je ne sais pas », aucune arme : score au centre du trou",
+  "resultat": "réussi",
+  "detail": "affiché 43sur 60 « Compté au centre du trou. » ; recalculé 43",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D38 taille 9 mm choisie sur l'écran photo, aucune arme : le score compte au bord du trou",
+  "resultat": "réussi",
+  "detail": "affiché 45sur 60 «  » ; recalculé 45 avec 9 mm, 43 au centre du trou",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D38 même score après rechargement et dans la liste",
+  "resultat": "réussi",
+  "detail": "détail 45sur 60 ; liste : ['27 déc., 17:36 6 impacts · groupement 229 mm · 45 points Photo', '27 déc., 17:36 6 impacts · groupement 229 mm · 43 points Photo']",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D38 arme indiquée ensuite (5,6 mm) : son calibre l'emporte",
+  "resultat": "réussi",
+  "detail": "affiché 45sur 60 ; recalculé 45 avec 5,6 mm (45 avec 9 mm) ; « Calculé pour : 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D38 cible minuscule : le message parle de la taille",
+  "resultat": "réussi",
+  "detail": "« Je ne trouve pas le rond noir sur cette photo. Vérifie que la cible est bien « Pistolet précision 25 m et 50 m (C50) », entière, bien éclairée et assez grande sur la photo. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D38 cible petite_60px",
+  "resultat": "constat",
+  "detail": "acceptée : redressée True, 0 impacts (cible neuve)",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D38 console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

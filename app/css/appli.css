@@ -1,0 +1,288 @@
+/* Styles de l'appli. Toutes les couleurs, tailles et rayons viennent de jetons.css. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100dvh; background: var(--c-bg); color: var(--c-text);
+  font: var(--t-base); -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none;
+}
+h1, h2, p { margin: 0; }
+h1 { font: var(--t-xl); letter-spacing: -0.01em; }
+h2 { font: var(--t-lg); }
+button, input, select { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+.muet { color: var(--c-text-muted); font: var(--t-sm); }
+.chiffres { font-family: var(--police-chiffres); font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+.sombre :focus-visible { outline-color: var(--c-on-camera); }
+
+/* Mise en page */
+/* Barre d'onglets : elle grandit avec la taille du texte, pour que les noms restent lisibles sur deux lignes. */
+:root { --hauteur-onglets: max(var(--touche-barre), calc(2.6rem + var(--e-5))); }
+.page { max-width: var(--largeur-max); margin: 0 auto; padding: var(--e-5) var(--e-4) calc(var(--hauteur-onglets) + var(--e-6) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: var(--e-5); }
+.page > header { display: flex; align-items: center; gap: var(--e-3); min-height: var(--touche-min); }
+.page > header h1 { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+/* Résultat : le bouton qui ramène aux courbes tient sa propre ligne, au-dessus du titre. */
+.page.resultat > header { flex-wrap: wrap; row-gap: 0; }
+.page > header .fil { flex: 1 0 100%; display: flex; min-width: 0; }
+.page > header .fil .bouton { margin-inline-start: calc(-1 * var(--e-3)); }
+.page > * { min-width: 0; }
+.bloc { display: flex; flex-direction: column; gap: var(--e-3); }
+.pile { display: flex; flex-direction: column; gap: var(--e-2); }
+
+h1:focus { outline: none; }   /* le titre reçoit le focus à chaque changement d'écran, pour les lecteurs d'écran */
+
+/* Accueil : la cible choisie est le seul dessin, les actions sont en bas, sous le pouce */
+.page.accueil { min-height: 100dvh; }
+.heros { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--e-2); text-align: center; }
+.grande-cible { width: min(62vw, 260px); border-radius: var(--r-md); overflow: hidden; border: 1px solid var(--c-border); }
+.grande-cible svg { display: block; width: 100%; height: auto; }
+
+/* Bouton */
+.bouton {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--e-2);
+  min-height: var(--touche-min); padding: var(--e-2) var(--e-5); border-radius: var(--r-md);
+  border: 2px solid transparent; background: var(--c-accent); color: var(--c-on-accent);
+  font: var(--t-base); font-weight: 600; cursor: pointer; width: 100%; min-width: 0; max-width: 100%; overflow-wrap: break-word; text-align: center;
+  transition: transform var(--anim-fast) var(--anim-ease), opacity var(--anim-fast);
+}
+.bouton:active { transform: scale(0.98); }
+.bouton[disabled], .bouton[aria-disabled="true"] { opacity: 0.45; cursor: default; }
+.bouton.secondaire { background: var(--c-surface); color: var(--c-accent); border-color: var(--c-accent); }
+.bouton.discret { background: transparent; color: var(--c-accent); padding-inline: var(--e-3); }
+.bouton.danger { background: var(--c-surface); color: var(--c-danger); border-color: var(--c-danger); }
+.bouton.compact { min-height: var(--touche-compact); width: auto; padding: var(--e-1) var(--e-4); }
+.bouton svg { flex: none; }
+.icone-seule { width: var(--touche-min); min-width: var(--touche-min); padding: 0; }
+.sombre .bouton.secondaire { background: transparent; color: var(--c-on-camera); border-color: var(--c-on-camera); }
+.sombre .bouton.discret { color: var(--c-on-camera); }
+.sombre .bouton.principal-clair { background: var(--c-on-camera); color: var(--c-camera); }
+
+/* Ligne de liste */
+.liste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--e-2); }
+.ligne {
+  display: flex; align-items: center; gap: var(--e-3); width: 100%; min-height: var(--touche-barre); text-align: left;
+  padding: var(--e-2) var(--e-3); background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md); cursor: pointer;
+}
+.ligne[aria-pressed="true"] { border: 2px solid var(--c-accent); }
+.ligne .texte { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ligne .titre { font-weight: 600; overflow-wrap: anywhere; }
+.ligne .fin { color: var(--c-accent); flex: none; display: flex; }
+.ligne.fixe { cursor: default; }
+.vignette { width: var(--touche-vignette); height: var(--touche-vignette); flex: none; border-radius: var(--r-sm); overflow: hidden; }
+.vignette svg { display: block; width: 100%; height: 100%; }
+.etiquette { align-self: flex-start; font: var(--t-xs); color: var(--c-warning); border: 1px solid currentColor; border-radius: var(--r-pill); padding: 0 var(--e-2); }
+
+/* Message et écran vide */
+.message { padding: var(--e-3) var(--e-4); border-radius: var(--r-md); background: var(--c-surface-creux); border-left: 4px solid var(--c-accent); }
+.message.alerte { border-left-color: var(--c-warning); }
+.message.erreur { border-left-color: var(--c-danger); }
+.message.confirme { border-left-color: var(--c-success); display: flex; align-items: flex-start; gap: var(--e-2); }
+.message.confirme svg { color: var(--c-success); flex: none; }
+.message.confirme span { min-width: 0; overflow-wrap: anywhere; }
+.message .pile { margin-top: var(--e-2); }
+.vide { padding: var(--e-6) var(--e-4); text-align: center; display: flex; flex-direction: column; gap: var(--e-4); align-items: center; color: var(--c-text-muted); }
+
+/* Barre d'onglets */
+.onglets {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--c-surface); border-top: 1px solid var(--c-border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.onglets ul { list-style: none; margin: 0 auto; padding: 0; display: flex; max-width: var(--largeur-max); }
+.onglets li { flex: 1; min-width: 0; }
+.onglets a {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: var(--hauteur-onglets);
+  color: var(--c-text-muted); text-decoration: none; font: var(--t-xs); border-top: 3px solid transparent; overflow: hidden; text-align: center; line-height: 1.12;
+}
+.onglets a span { max-width: 100%; overflow-wrap: anywhere; hyphens: auto; }
+.onglets a[aria-current="page"] { color: var(--c-accent); border-top-color: var(--c-accent); font-weight: 700; }
+
+/* Mesures */
+.mesures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: var(--e-2); }
+.mesure { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md); padding: var(--e-3) var(--e-4); display: flex; flex-direction: column; min-width: 0; overflow-wrap: break-word; }
+.mesure.large { grid-column: 1 / -1; }
+.mesure .valeur { font: var(--t-display); letter-spacing: -0.02em; }
+.mesure .valeur small { font: var(--t-lg); margin-left: var(--e-1); }
+.mesure .valeur.moyen { font: var(--t-xl); font-family: var(--police-chiffres); }
+.reglage { display: flex; flex-direction: column; gap: var(--e-2); }
+.reglage .consigne { display: flex; align-items: center; gap: var(--e-3); font: var(--t-lg); min-width: 0; overflow-wrap: anywhere; }
+.reglage .consigne svg { color: var(--c-accent); flex: none; }
+.trace { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md); overflow: hidden; }
+.trace svg { display: block; width: 100%; height: auto; }
+
+/* Écran de tir : la caméra prend toute la place, sur fond bleu nuit */
+.sombre { background: var(--c-camera); color: var(--c-on-camera); min-height: 100dvh; display: flex; flex-direction: column; }
+.tir { max-width: var(--largeur-max); width: 100%; margin: 0 auto; flex: 1; display: flex; flex-direction: column; padding: env(safe-area-inset-top) 0 calc(var(--e-4) + env(safe-area-inset-bottom)); }
+.tir .haut { display: flex; align-items: center; gap: var(--e-2); padding: var(--e-2) var(--e-2); min-height: var(--touche-min); }
+.tir .haut .bandeau { flex: 1; text-align: center; font: var(--t-sm); }
+.tir .cadre { position: relative; width: min(100%, calc(100dvh - 372px)); margin: 0 auto; flex: none; aspect-ratio: 1; background: var(--c-cible-noir); touch-action: manipulation; }
+.tir .cadre canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.tir .consigne { padding: var(--e-3) var(--e-4) 0; font: var(--t-lg); min-height: calc(2 * 26px + var(--e-3)); text-align: center; text-wrap: balance; }
+.tir .compte { display: flex; align-items: baseline; justify-content: center; gap: var(--e-3); flex: 1; min-height: 72px; }
+.tir .compte .nombre { font: var(--t-compteur); line-height: 1; }
+.tir .compte .nombre.saut { animation: saut var(--anim-base) var(--anim-ease); }
+.tir .actions { display: flex; flex-direction: column; gap: var(--e-2); padding: 0 var(--e-4); }
+.tir .actions .rangee { display: flex; flex-wrap: wrap; gap: var(--e-2); }
+.tir .actions .rangee .bouton { flex: 1 1 8rem; }
+@keyframes saut { 0% { transform: scale(1); } 40% { transform: scale(1.18); } 100% { transform: scale(1); } }
+/* Petits écrans : l'image de la cible cède de la place pour que « Terminer » reste visible sans faire défiler. */
+@media (max-height: 700px) and (orientation: portrait) {
+  .tir .cadre { width: min(100%, calc(100dvh - 300px)); margin: 0 auto; }
+  .tir .compte .nombre { font: var(--t-display); }
+  .tir .compte { min-height: 40px; flex: none; }
+  .tir .consigne { font: var(--t-base); font-weight: 600; min-height: calc(2 * 24px + var(--e-2)); padding-top: var(--e-2); }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .tir { flex-direction: row; flex-wrap: wrap; max-width: none; align-content: flex-start; padding-bottom: var(--e-2); }
+  .tir .haut { width: 100%; min-height: var(--touche-compact); padding: 0 var(--e-2); }
+  .tir .cadre { width: min(50vw, calc(100dvh - var(--touche-compact) - var(--e-3))); margin: 0; align-self: flex-start; }
+  .tir .cote { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .tir .consigne { font: var(--t-base); font-weight: 600; min-height: 0; padding-top: var(--e-1); }
+  .tir .compte { min-height: 0; flex: none; }
+  .tir .compte .nombre { font: var(--t-display); }
+}
+
+/* Feuille du bas */
+.voile { position: fixed; inset: 0; z-index: 20; background: color-mix(in srgb, var(--c-camera) 55%, transparent); display: flex; align-items: flex-end; justify-content: center; }
+/* Voile transparent posé un tiers de seconde sur tout l'écran : il absorbe le second toucher d'un doigt qui rebondit. */
+.sourd { position: fixed; inset: 0; z-index: 99; }
+.feuille {
+  width: 100%; max-width: var(--largeur-max); max-height: 92dvh; overflow: hidden auto; overscroll-behavior: contain; background: var(--c-surface); color: var(--c-text);
+  border-radius: var(--r-md) var(--r-md) 0 0; box-shadow: var(--ombre-feuille);
+  padding: var(--e-5) var(--e-4) calc(var(--e-5) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: var(--e-4);
+  /* Au clavier, un champ qui prend le curseur ne reste pas caché sous le bouton collé au bas de la feuille. */
+  scroll-padding-bottom: calc(var(--touche-min) + 3 * var(--e-3) + env(safe-area-inset-bottom));
+}
+
+/* Champ */
+.champ { display: flex; flex-direction: column; gap: var(--e-1); }
+.champ label { font-weight: 600; }
+.champ input, .champ select {
+  min-height: var(--touche-min); padding: 0 var(--e-3); border: 2px solid var(--c-border-input); border-radius: var(--r-sm); background: var(--c-surface); width: 100%;
+}
+.champ .erreur { color: var(--c-danger); font: var(--t-sm); }
+.champ[data-erreur] input { border-color: var(--c-danger); }
+.case { display: flex; align-items: center; gap: var(--e-3); min-height: var(--touche-min); font-weight: 600; }
+.case input { width: var(--e-5); height: var(--e-5); flex: none; accent-color: var(--c-accent); }
+details.replie summary { min-height: var(--touche-compact); display: flex; align-items: center; cursor: pointer; color: var(--c-accent); font-weight: 600; }
+details.replie p { margin: 0; }
+.heros #arme-en-cours { margin: var(--e-2) 0 0; }
+.message p { margin: 0; }
+.message p + p { margin-top: var(--e-2); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Analyse d'une photo */
+.hors-vue { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.conseils { margin: 0; padding-left: var(--e-5); color: var(--c-text-muted); font: var(--t-sm); display: flex; flex-direction: column; gap: var(--e-1); }
+.signature { text-align: center; }
+.etiquette.neutre { color: var(--c-text-muted); }
+.photo-vue { position: relative; width: 100%; aspect-ratio: 1; border-radius: var(--r-md); overflow: hidden; border: 1px solid var(--c-border); background: var(--c-surface-creux); touch-action: manipulation; cursor: crosshair; }
+.photo-vue.lecture { cursor: default; }
+.photo-vue canvas, .photo-vue img { display: block; width: 100%; height: 100%; }
+.photo-vue .marque {
+  position: absolute; aspect-ratio: 1; min-width: var(--e-3); transform: translate(-50%, -50%); border-radius: var(--r-pill); padding: 0; margin: 0;
+  border: 2px solid var(--c-impact); background: transparent; box-shadow: 0 0 0 1px var(--c-on-impact); pointer-events: none;
+}
+.photo-vue .marque.doute { border-style: dashed; }
+.photo-vue .marque.main { border-style: double; border-width: 4px; }
+.photo-vue .marque.double { border-style: dotted; border-width: 3px; outline: 2px solid var(--c-accent); outline-offset: 2px; }
+.photo-vue .repere { position: absolute; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: var(--r-pill); border: 3px dashed var(--c-cadre-ok); box-shadow: 0 0 0 1px var(--c-camera); pointer-events: none; }
+.photo-vue .marque:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 3px; }
+.photo-outils { display: flex; flex-wrap: wrap; gap: var(--e-2); }
+.photo-outils .bouton { flex: 1 1 auto; }
+
+/* --- Minuteur ------------------------------------------------------------------------------------------------- */
+h3 { font: var(--t-base); font-weight: 700; margin: 0; }
+.deroule { margin: 0; padding-left: var(--e-5); display: flex; flex-direction: column; gap: var(--e-1); }
+.score { font: var(--t-display); }
+.etape { border: 1px solid var(--c-border); border-radius: var(--r-md); padding: var(--e-3); margin: 0; display: flex; flex-direction: column; gap: var(--e-3); min-width: 0; }
+.etape legend { font-weight: 700; padding: 0 var(--e-2); }
+.rangee { display: flex; flex-wrap: wrap; gap: var(--e-2); }
+.ligne.fixe .bouton { flex: none; }
+/* Plein écran, sans onglets : vert quand on peut tirer, rouge sinon. Le mot et le temps se lisent sans la couleur. */
+.minuteur-cours {
+  min-height: 100dvh; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--e-3);
+  padding: calc(var(--e-5) + env(safe-area-inset-top)) var(--e-4) calc(var(--e-5) + env(safe-area-inset-bottom)); text-align: center;
+  background: var(--c-interdit); color: var(--c-on-interdit);
+}
+.minuteur-cours.permis { background: var(--c-permis); color: var(--c-on-permis); }
+.minuteur-cours.pause { background: var(--c-camera); color: var(--c-on-camera); }
+.minuteur-cours > * { max-width: var(--largeur-max); width: 100%; min-width: 0; }
+.minuteur-cours > .hors-vue { width: 1px; }
+.minuteur-cours p, .minuteur-cours h1 { overflow-wrap: anywhere; }
+.minuteur-cours .ou, .minuteur-cours .ensuite { font: var(--t-sm); }
+/* Le mot et le temps ne dépassent jamais la largeur de l'écran, même quand le tireur a grossi le texte de son téléphone. */
+.minuteur-cours .mot { font: var(--t-display); font-size: min(var(--taille-display), 12vw); outline-offset: var(--e-1); }
+.minuteur-cours .temps { font: var(--t-compteur); font-size: min(var(--taille-compteur), 26vw); font-variant-numeric: tabular-nums; min-height: 1em; white-space: nowrap; }
+.minuteur-cours .detail, .minuteur-cours .note, .minuteur-cours .question { font: var(--t-lg); }
+.minuteur-cours .actions { display: flex; flex-direction: column; gap: var(--e-2); margin-top: var(--e-4); }
+.minuteur-cours .bouton.discret { color: inherit; text-decoration: underline; }
+/* Le cerne du clavier prend la couleur du texte de l'écran, pas celle du bouton : il se voit sur le vert, le rouge et le sombre. */
+.minuteur-cours { --cerne: var(--c-on-interdit); }
+.minuteur-cours.permis { --cerne: var(--c-on-permis); }
+.minuteur-cours.pause { --cerne: var(--c-on-camera); }
+.minuteur-cours :focus-visible { outline: 3px solid var(--cerne); outline-offset: 3px; }
+.gongs { display: flex; flex-direction: column; gap: var(--e-3); }
+/* La distance se lit au-dessus de sa rangée : chaque gong garde toute la largeur, même sur un petit écran. */
+.gongs .rang { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--e-2); }
+.gongs .distance { font: var(--t-sm); font-weight: 700; flex: 1 0 100%; text-align: left; }
+.gong {
+  flex: 1 1 0; min-width: 0; min-height: var(--touche-min); border-radius: var(--r-md); border: 2px solid var(--c-surface);
+  background: transparent; color: inherit; font: var(--t-lg); cursor: pointer;
+}
+.gong[aria-pressed="true"] { background: var(--c-surface); color: var(--c-text); }
+.gong[aria-pressed="true"]::after { content: " ✓"; }
+.pas { display: flex; gap: var(--e-2); align-items: stretch; }
+.pas input, .pas output { flex: 1; min-width: 0; text-align: center; }
+.pas output { align-self: center; }
+/* Séries d'un match : le nom, puis moins, le compte, plus. */
+.series { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--e-3); }
+.series li { display: flex; flex-direction: column; gap: var(--e-1); }
+.series .nom { font-weight: 600; overflow-wrap: anywhere; }
+/* Deux champs côte à côte ; le champ court garde la place d'une durée. */
+.deux { display: flex; gap: var(--e-3); align-items: flex-start; }
+.deux > .champ { flex: 1; min-width: 0; }
+.deux > .champ.court { flex: 0 0 6.5em; }
+/* Le bouton qui enregistre reste en vue au bas d'une longue feuille. */
+.feuille .pied { position: sticky; bottom: 0; z-index: 1; background: var(--c-surface); padding: var(--e-3) 0 calc(var(--e-3) + env(safe-area-inset-bottom)); box-shadow: 0 -1px 0 var(--c-border); }
+.feuille h2, .feuille p, .feuille li, .message { overflow-wrap: anywhere; }
+.pas .bouton { flex: none; width: var(--touche-min); min-height: var(--touche-min); padding: 0; font: var(--t-lg); }
+.avec-bouton { display: flex; gap: var(--e-2); align-items: center; }
+.avec-bouton select { flex: 1; min-width: 0; }
+.avec-bouton .bouton { flex: none; width: auto; }
+
+/* --- Progression : filtres, courbes, records, séances.
+   Une courbe par mesure. Les traits sont en SVG étiré ; les points, les nombres et les dates sont du texte posé par-dessus,
+   pour suivre la taille de texte du téléphone. */
+.filtres { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--e-3); }
+.filtres > * { min-width: 0; }
+.filtres .champ { flex: 1 1 calc(var(--e-8) * 3); }
+.filtres .champ select { min-height: var(--touche-compact); }
+.segments { display: flex; flex-wrap: wrap; gap: var(--e-1); }
+.segments .bouton { flex: none; background: var(--c-surface); color: var(--c-accent); border-color: var(--c-accent); }
+.segments .bouton[aria-pressed="true"] { background: var(--c-accent); color: var(--c-on-accent); }
+.courbe { display: flex; flex-direction: column; gap: var(--e-2); padding: var(--e-3); background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md); }
+.legende { display: flex; flex-wrap: wrap; gap: var(--e-1) var(--e-4); margin: 0; font: var(--t-xs); color: var(--c-text-muted); }
+.legende > span { display: inline-flex; align-items: center; gap: var(--e-2); }
+.legende .cle { width: var(--e-5); border-top: var(--trait-courbe) solid var(--c-accent); }
+.legende .cle.tirets { border-top: var(--trait-repere) dashed var(--c-text-muted); }
+.cadre-courbe { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: var(--e-2); row-gap: var(--e-2); padding-top: var(--e-3); }
+.marge-fin { visibility: hidden; padding-left: var(--e-3); font: var(--t-xs); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.echelle { position: relative; font: var(--t-xs); color: var(--c-text-muted); font-variant-numeric: tabular-nums; }
+.echelle .gabarit { visibility: hidden; display: block; height: 0; white-space: nowrap; }
+.echelle span:not(.gabarit) { position: absolute; right: 0; transform: translateY(-50%); white-space: nowrap; }
+.trace-courbe { position: relative; min-width: 0; height: calc(var(--e-8) * 2); touch-action: pan-y; cursor: crosshair; border-radius: var(--r-sm); }
+.trace-courbe svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.trace-courbe .grille { stroke: var(--c-border); stroke-width: var(--trait-fin); vector-effect: non-scaling-stroke; }
+.trace-courbe .tendance { stroke: var(--c-text-muted); stroke-width: var(--trait-repere); stroke-dasharray: var(--e-2) var(--e-1); fill: none; vector-effect: non-scaling-stroke; }
+.trace-courbe .trait { stroke: var(--c-accent); stroke-width: var(--trait-courbe); stroke-linejoin: round; stroke-linecap: round; fill: none; vector-effect: non-scaling-stroke; }
+.trace-courbe .curseur { position: absolute; top: 0; bottom: 0; width: 0; border-left: var(--trait-fin) solid var(--c-border-input); pointer-events: none; }
+.trace-courbe .point { position: absolute; width: var(--e-2); height: var(--e-2); margin: calc(var(--e-2) / -2) 0 0 calc(var(--e-2) / -2); border-radius: var(--r-pill); background: var(--c-accent); box-shadow: 0 0 0 var(--trait-courbe) var(--c-surface); pointer-events: none; }
+.trace-courbe .point.choisi { width: var(--e-3); height: var(--e-3); margin: calc(var(--e-3) / -2) 0 0 calc(var(--e-3) / -2); box-shadow: 0 0 0 var(--trait-courbe) var(--c-surface), 0 0 0 calc(var(--trait-courbe) * 2) var(--c-text); }
+.trace-courbe.dense .point:not(.choisi) { visibility: hidden; }
+.trace-courbe .valeur-fin { position: absolute; transform: translate(var(--e-3), -50%); font: var(--t-xs); font-weight: 700; color: var(--c-text); white-space: nowrap; pointer-events: none; font-variant-numeric: tabular-nums; }
+.dates { grid-column: 2; display: flex; justify-content: space-between; gap: var(--e-2); margin: 0; font: var(--t-xs); color: var(--c-text-muted); }
+.jour { display: flex; flex-direction: column; gap: var(--e-2); }
+.jour h3 { display: flex; flex-direction: column; }
+.jour h3:focus { outline: none; }
+.jour h3 .muet { font-weight: 400; }

@@ -1,0 +1,22 @@
+Lot                                              faits réussis échecs constats non faits
+A. Matériel, armes                                  26      26      0        0         0
+B. Matériel, munitions                              32      30      0        2         0
+D. Photo, mesure des trous et coups annoncés       133      90      6       37         0
+E. Mise à jour bêta 3 → bêta 4                      12      11      0        1         0
+F. Non-régression                                   85      75      2        8         0
+G. Dossier à publier                                23      18      0        5         2
+H. Mots de l'interface                              14      11      0        3         0
+Total                                              325     261      8       56         2
+17 fichiers de résultats : p4_lot_a3_resultats.json, p4_lot_b_resultats.json, p4_lot_d_resultats_amas.json, p4_lot_d_resultats_bilan.json, p4_lot_d_resultats_gestes.json, p4_lot_d_resultats_mesure.json, p4_lot_d_resultats_n2.json, p4_lot_d_resultats_n3_etapes.json, p4_lot_d_resultats_n3_n4.json, p4_lot_d_resultats_reelles.json, p4_lot_d_resultats_voisin.json, p4_lot_e_resultats_principal.json, p4_lot_f_resultats_affichage.json, p4_lot_f_resultats_parcours.json, p4_lot_g_resultats.json, p4_lot_g_resultats_dossier.json, p4_lot_h_resultats.json
+
+Échecs et non faits :
+   échec | D05 position des deux impacts d'un doublé compté pour deux, taille indiquée : à moins de 0,3 calibre des vraies balles  [p4_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (tous ronds), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on annonce un coup de plus  [p4_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on  [p4_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (tous ronds), taille indiquée : compté pour deux, ou désigné en premier quand on annonce un coup de plus  [p4_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille indiquée : compté pour deux, ou désigné en premier quand on annonce u  [p4_lot_d_resultats_bilan.json]
+   échec | D44 trous de 5,6 mm, taille indiquée 9 mm (écart de 61 %) : l'écran le signale  [p4_lot_d_resultats_gestes.json]
+   échec | F26 refus, refus_gros_plan_98mm.png : message qui dit quoi faire  [p4_lot_f_resultats_parcours.json]
+   échec | F26 refus, refus_gros_plan_180mm.png : message qui dit quoi faire  [p4_lot_f_resultats_parcours.json]
+   non fait | G81 suite de l'équipe, essais de passage, « npm run banc »  [p4_lot_g_resultats_dossier.json]
+   non fait | G82 nom de famille et nom de club dans les fichiers publics  [p4_lot_g_resultats_dossier.json]

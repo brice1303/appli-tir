@@ -1,0 +1,4 @@
+E5a RÉUSSI « Garder ce match » (écritures lentes, 2,5 s), puis retour : une fois l'enregistrement fini, la liste affichée montre le match gardé (ou le dit) — en base : 1 match gardé, match en cours None ; à l'écran : 1 match dans « Mes matchs », annonce « aucune »
+E5b RÉUSSI Suite : l'onglet Minuteur touché de nouveau montre le match et son annonce — 1 match dans « Mes matchs » ; annonce « Match gardé : 0 sur 200, précision à compléter. »
+
+P2-A9-nouveaux-E5 : 2 contrôles, 2 réussis, 0 échecs, 0 non lancés — P2-A9-nouveaux-E5.json

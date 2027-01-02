@@ -1,0 +1,200 @@
+[
+ {
+  "defaut_remis": "Premier contrôle, I1 : plus de délai après l'apparition d'un bouton",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — toucher double au départ : PRÉPARATION, arrêt armé True, pause False, feuille ouverte False"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M1 : match noté seulement à « Série suivante »",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — match en cours non gardé : None"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M2 : annonce qui élargit la page",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — liste et annonce avec un nom de 40 lettres : dépasse de 332 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M2 : nom long dans le plein écran",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — plein écran avec un nom de 40 lettres : dépasse de 1472 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M3 : nom en double non relu au moment d'enregistrer",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M4 : match gardé deux fois",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — 1 match(s), stock 90 (attendu : 1 match, 100 − 5 = 95) ; seconde fenêtre : « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot jumeau », il en reste 90. »"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M5 : temps trop large à 200 %",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — texte à 200 % : « 5:00 » dépasse de 120 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M6 : distance à côté des gongs",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — texte à 100 % : gongs de [40, 40, 40, 40, 40, 40, 40, 40, 40, 40] points, dépasse de 0"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M7 : cerne de la couleur du bouton",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — cerne sur le rouge : ['rgb(27, 73, 200)', 'solid', 3, True], contraste 1.1"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M7 : curseur perdu après une action",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — après « Pause » au clavier : curseur sur «  », contraste 1.0"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M8 : veille, coups comptés sans tir",
+  "essai": "F54",
+  "detecte": true,
+  "constat": "F54 ÉCHEC      Minuteur : téléphone mis en veille pendant un match — TimeoutError : Page.wait_for_function: Timeout 4000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M9 : abandon en un toucher",
+  "essai": "F48",
+  "detecte": true,
+  "constat": "F48 ÉCHEC      Minuteur : épreuve 821, stock, match interrompu — premier toucher : le bouton doit demander confirmation (« Abandonner ce match »)"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M10 : « 1h30 » accepté",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M11 : Minuteur muet sans stockage",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M13 : série non corrigible",
+  "essai": "F47",
+  "detecte": true,
+  "constat": "F47 ÉCHEC      Minuteur : épreuve 830 jouée en entier — un gong de moins : « 60 sur 200 »"
+ },
+ {
+  "defaut_remis": "Premier contrôle, simplicité : « Enregistrer » hors de vue",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — « Enregistrer » doit rester en vue sans faire défiler : {'contenu': 1376, 'vue': 776, 'bas': 1339, 'haut': 1283, 'ecran': 844}"
+ },
+ {
+  "defaut_remis": "Premier contrôle, simplicité : plein écran sans adresse à lui",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — le plein écran a sa propre adresse (#/minuteur)"
+ },
+ {
+  "defaut_remis": "Second contrôle, D1 : la garde ne repart pas à chaque étape",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — TimeoutError : Page.wait_for_function: Timeout 4000ms exceeded."
+ },
+ {
+  "defaut_remis": "Second contrôle, D2 : gongs et séries qui obéissent dès leur apparition",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — toucher visant « Pause » juste après « stop » : gongs cochés [2]"
+ },
+ {
+  "defaut_remis": "Second contrôle, D3 : confirmation qui cède à un toucher double",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — « Ne pas garder » touché deux fois à 0 ms : le match doit rester (bouton présent, texte, match en attente : (False, None, False))"
+ },
+ {
+  "defaut_remis": "Second contrôle, D4 : série corrigée perdue au rechargement",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — série corrigée non gardée avec le match en cours : {'phase': 1, 'serie': 1, 'nom': 'Précision 30 s, série 1 sur 2', 'rangs': [{'distance_m': 25, 'nombre': 5}, {'distance_m': 50, 'nombre': 5}], 'tombes': [True, True, False, Fals"
+ },
+ {
+  "defaut_remis": "Second contrôle, D5 : match en attente effacé sans le dire",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — un toucher double sur « Démarrer l'épreuve » ne doit pas abandonner le match qui attend"
+ },
+ {
+  "defaut_remis": "Second contrôle, D6 : champ caché sous « Enregistrer » au clavier",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — écran de 320 points, clavier : champs cachés sous « Enregistrer » : ['ph-son-0', 'ecouter:0', 'ph-tir-1', 'ajouter', 'ph-son-0', 'ecouter:0']"
+ },
+ {
+  "defaut_remis": "Second contrôle, D7 : plein écran ouvert décalé",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — liste défilée de 728 points ; plein écran : défilement 224, haut du texte à -200, bas du temps à 29"
+ },
+ {
+  "defaut_remis": "Second contrôle, D8 : formulaire envoyé deux fois",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — armes après cinq touchers doubles : ['Double 0', 'Double 0', 'Double 1', 'Double 1', 'Double 2', 'Double 3', 'Double 4', 'Pistolet A']"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D1 : « Annuler » touché deux fois retire deux impacts",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Annuler » touché deux fois à 0 ms : 4 impacts, puis 2 (attendu 3)"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D2 : un écran qui obéit dès son apparition",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Changer de cible » touché deux fois à 0 ms : route #/tir, cible pistolet-vitesse-25m"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D3 : photo, second toucher au même endroit",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — photo, deux touchers au même endroit : 6 impacts, puis 8 (attendu 7)"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D4 : touche Entrée maintenue",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — Entrée maintenue sur « Ajouter une séance » : 1 séance enregistrée, feuille ouverte : False"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D5 : écran sourd à chaque étape d'un programme rapide",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Pause » touché au début d'une étape d'une seconde : pris 0 fois sur 5"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D1 : Entrée maintenue valide la feuille qui s'ouvre",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — Entrée maintenue sur « Ajouter une séance » : 1 séance enregistrée, feuille ouverte : False"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D2 : chargement arrivé seul, passé par un toucher qui visait la préparation",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — toucher arrivé juste après la fin de la préparation : TIREZ, étape 2 (attendu : CHARGEZ, la minute entière)"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D3 : photo, un toucher ignoré relance le délai",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — trois touchers au même endroit toutes les 300 ms : [6, 6, 6] impacts (attendu [6, 6, 7])"
+ }
+]

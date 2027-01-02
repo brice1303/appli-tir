@@ -1,0 +1,74 @@
+G101 RÉUSSI Première ouverture : l'appli demande la cible, 6 cibles proposées, pas d'onglet « retour » — écran « Ta cible », 6 cibles
+G102 RÉUSSI Cible choisie : accueil avec son nom et la version 1.0 bêta 6 — Pistolet précision 25 m et 50 m (C50) ; Mouche · version 1.0 bêta 6
+G103 RÉUSSI Rechargement : la cible est gardée, pas de nouvelle question — c50
+G104 RÉUSSI Changer de cible : cible en cours cochée, « Retour » ne change rien, changement pris — cochée : true ; puis carabine-50m ; puis c50
+G105 RÉUSSI « Essayer sans caméra » : cible trouvée seule, comptage prêt — prêt en 2.0 s ; consigne « Tire quand tu veux. »
+G106 RÉUSSI Écran de tir : cohérent, ne déborde pas — écran « Tire quand tu veux. », adresse #/essai
+G107 RÉUSSI 5 tirs simulés : 5 impacts, chacun à moins de 2 mm de sa place — 5 impacts, écart maximal 1.25 mm
+G108 RÉUSSI « Annuler » : 4 impacts ; un tir de plus : 5, numérotés 1 à 5 — 4, puis [1, 2, 3, 4, 5]
+G109 RÉUSSI « Terminer » : résultat, 5 impacts, groupement égal au recalcul du testeur à 1 mm près, bandeau « tir simulé » — impacts 5 ; groupement affiché 67mm ; recalculé 66.7 mm ; score 44sur 50
+G110 RÉUSSI Écran du résultat : cohérent, ne déborde pas — écran « Résultat », adresse #/serie/c6e26ab3-1fc8-44a7-a22a-ce57b98f0a41
+G111 RÉUSSI Rechargement sur le résultat : mêmes valeurs — 5 ; 67mm
+G112 RÉUSSI « Indiquer mon arme » : distance 0 refusée avec la consigne, 25 m acceptés, réglage en clics affiché — refus : « Indique une distance entre 1 et 1000 mètres. » ; réglage : Réglage /  / Dérive : 14 clics vers la gauche /  / Hausse : 11 clics vers le bas /  / Calculé pour : Mon arme · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). /  / Changer l'arme ou la distance de cett
+G113 RÉUSSI Retour arrière depuis le résultat : accueil, aucun tir relancé — écran « Tir », adresse #/tir
+G114 RÉUSSI Accueil : « Dernière série » et arme rappelée — Arme : Mon arme
+G115 RÉUSSI Quitter avec 2 impacts : trois choix ; « Continuer » garde la série ; « Quitter sans garder » ramène à l'accueil sans série interrompue — choix : ['Garder et voir le résultat', 'Quitter sans garder', 'Continuer la série'] ; série continuée : True ; série interrompue proposée : False
+G116 RÉUSSI « Terminer » sans impact : rien n'est gardé, l'appli le dit — Aucun impact compté : rien n'a été gardé.
+G117 RÉUSSI Page rechargée en plein tir : 3 impacts proposés, pas de nouveau tir possible (ni bouton ni adresse), « Garder » ouvre un résultat à 3 impacts — « Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  » ; boutons de tir absents : True ; adresse #/essai bloquée : True ; résultat : 3 impacts
+G118 RÉUSSI Série interrompue effacée : elle n'est pas dans Progression (2 séries gardées jusqu'ici) — 2 séries dans Progression
+G119 RÉUSSI Progression : cohérente, ne déborde pas — écran « Progression », adresse #/progression
+G120 RÉUSSI Supprimer une série : « Garder la série » ne supprime rien, « Supprimer » l'efface ; le retour arrière ne rouvre pas la série supprimée — gardée après refus : True ; séries restantes : 1 ; après retour : écran « Progression », adresse #/progression
+G121 RÉUSSI Aucune erreur dans la console, aucune requête hors de l'appli sur ce parcours — aucune erreur ; aucune requête dehors
+G201 RÉUSSI Lot de munitions : nom vide et stock illisible refusés avec la consigne, lot créé — « Donne un nom à ce lot, par exemple la marque et le type. » ; « Indique un nombre entier de cartouches, de 0 à 100 000. » ; lot : Lot du testeur / .22 LR (5,6 mm) · 12 cartouches
+G202 RÉUSSI Arme créée (par défaut d'office), séance contrôlée ajoutée au carnet, résumé mis à jour — arme par défaut : True ; séance : True ; carnet : 1 séance contrôlée compte sur 3. /  / La prochaine comptera à partir du 28 février 2027. /  / Dernière pratique : 30 décembre 2026.
+G203 RÉUSSI Matériel : cohérent, ne déborde pas — écran « Matériel », adresse #/materiel
+G204 RÉUSSI Rechargement sur Matériel : arme, lot et séance toujours là — arme True, lot True, séance True
+G205 RÉUSSI Accueil : l'arme par défaut est rappelée — Arme : Pistolet du testeur
+G206 RÉUSSI Photo : fichier illisible refusé avec la consigne ; photo de synthèse analysée ; 3 impacts ajoutés du doigt ; « Annuler » en retire un — refus : « Je n'arrive pas à lire ce fichier. Choisis une photo. » ; 1 impacts proposés (7 trous sur la photo de synthèse, 6 dans le noir) ; 4 après 3 touchers ; 3 après « Annuler »
+G207 RÉUSSI Écran de correction de la photo : cohérent, ne déborde pas — écran « Vérifie les impacts », adresse #/photo
+G208 RÉUSSI Photo validée : résultat « d'après une photo », coups annoncés gardés, cartouches sorties du lot (pas pour le tir simulé) — tir simulé sans ligne de munitions : True ; coups annoncés : 5 ; « 5 cartouches sorties du lot « Lot du testeur ». Il en restait 7 après cette série. » ; date : « 30 déc., 14:17 · Pistolet précision 25 m et 50 m (C50) · d'après une photo »
+G209 RÉUSSI Date du tir corrigée (20 décembre) ; Matériel : stock du lot baissé du nombre de coups, alerte de stock bas — date : « 20 déc. 2026 · Pistolet précision 25 m et 50 m (C50) · d'après une photo » ; lot : Lot du testeur / .22 LR (5,6 mm) · 7 cartouches / Stock bas
+G210 RÉUSSI Progression : 2 séries, étiquettes « Photo » et « Tir simulé » — 30 déc., 14:17 / 2 impacts · groupement 31 mm · 18 points / Tir simulé || 20 déc. 2026 / 3 impacts · groupement 167 mm · 21 points / Photo
+G211 RÉUSSI « Changer d'arme » depuis l'accueil ; séance supprimée en deux touchers posés (le premier demande confirmation) — Arme : Carabine du testeur ; confirmation demandée : True ; séance restante : False
+G212 RÉUSSI Aucune erreur dans la console sur ce parcours — aucune
+G301 RÉUSSI Minuteur : liste cohérente, ne déborde pas — écran « Minuteur », adresse #/minuteur
+G302 RÉUSSI Épreuves 830, 832, 821 proposées ; la 830 démarre par la préparation (5 minutes), tir interdit, à sa propre adresse — épreuves ['830', '832', '821'] ; PRÉPARATION, reste 300 s ; adresse #/minuteur/cours ; source : Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 10 et 57. Lu le 27 décembre 202
+G303 RÉUSSI « Passer cette attente » deux fois : « tirez », écran d'une autre couleur que la préparation, tir permis, 3 minutes — TIREZ, tir permis : True, reste 180 s ; fond rgb(179, 32, 44) puis rgb(11, 122, 61)
+G304 RÉUSSI Pause : le temps ne descend plus (5 s passées), « Reprendre » repart — reste 179583 ms puis 179583 ms en pause
+G305 RÉUSSI Fin des essais : « stop », 5 coups comptés, attente du tireur — STOP, 5 coups, attente suite
+G306 RÉUSSI Première série sur gongs : « attention » 7 s puis « tirez » 20 s ; 1 gong touché, « Valider : 1 gong, 5 points » — tirez : 19.7 s ; bouton « Valider : 1 gong, 5 points » ; « Gongs notés : 1 gong sur 5, 5 points. »
+G307 RÉUSSI Épreuve déroulée en entier : 35 coups (5 + 10 + 4 × 5), 4 séries sur gongs ; résultat : 10 gongs, 50 points sur 200 — 35 coups ; « 50 sur 200 » ; « Gongs : 10 tombés sur 20, soit 50 points. Précision : à saisir, sur 100. »
+G308 RÉUSSI Résultat du match : ne déborde pas, adresse du plein écran — écran « Résultat du match », adresse #/minuteur/cours
+G309 RÉUSSI « Garder ce match » avec 87 points de précision : 137 sur 200, match dans « Mes matchs » — annonce : « Match gardé : 137 sur 200. » ; matchs : ['830 · 137 sur 200 / 30 décembre 2026']
+G310 RÉUSSI Rechargement : le match est toujours là, aucun match « pas fini » — ['830 · 137 sur 200 / 30 décembre 2026']
+G311 RÉUSSI Programme libre : nom vide refusé ; 2 tours de « Tir » 3 s et « Repos » 2 s se déroulent seuls jusqu'à « terminé » — refus : « Donne un nom à ce programme. » ; étapes vues : ['TIR', 'REPOS', 'TIR', 'REPOS', 'TERMINÉ']
+G312 RÉUSSI « Arrêter » en deux touchers posés : le premier arme, le second arrête ; retour à la liste avec « Minuteur arrêté. » — armé : True ; annonce : « Minuteur arrêté. » ; adresse #/minuteur
+G313 RÉUSSI Retour arrière pendant un programme : liste du minuteur, plus rien ne tourne — écran « Minuteur », adresse #/minuteur
+G314 RÉUSSI Sons : « Trois bips » choisi pour « tirez » et gardé après rechargement ; un fichier son importé est listé et gardé — son de « tirez » après rechargement : triple-bip ; importé : « bip-testeur / 0,3 s / Supprimer » ; encore là : True
+G315 RÉUSSI Pendant l'épreuve, un son a été demandé à chaque commandement : au moins 23 demandes pour 23 étapes (entendre le son se vérifie sur le téléphone) — 23 demandes ; refusées : 0 ([]) ; exemples : [('bip-court', True, ''), ('bip-grave', True, ''), ('bip-long', True, ''), ('double-bip', True, '')]
+G316 RÉUSSI Aucune erreur dans la console sur ce parcours — aucune
+G4a-progression RÉUSSI Onglet ou adresse #/progression : écran cohérent — écran « Progression », adresse #/progression
+G4b-progression RÉUSSI Rechargement sur #/progression : même écran — écran « Progression », adresse #/progression
+G4a-materiel RÉUSSI Onglet ou adresse #/materiel : écran cohérent — écran « Matériel », adresse #/materiel
+G4b-materiel RÉUSSI Rechargement sur #/materiel : même écran — écran « Matériel », adresse #/materiel
+G4a-minuteur RÉUSSI Onglet ou adresse #/minuteur : écran cohérent — écran « Minuteur », adresse #/minuteur
+G4b-minuteur RÉUSSI Rechargement sur #/minuteur : même écran — écran « Minuteur », adresse #/minuteur
+G4a-tir RÉUSSI Onglet ou adresse #/tir : écran cohérent — écran « Tir », adresse #/tir
+G4b-tir RÉUSSI Rechargement sur #/tir : même écran — écran « Tir », adresse #/tir
+G4a-photo RÉUSSI Onglet ou adresse #/photo : écran cohérent — écran « Photo », adresse #/photo
+G4b-photo RÉUSSI Rechargement sur #/photo : même écran — écran « Photo », adresse #/photo
+G4a-cible RÉUSSI Onglet ou adresse #/cible : écran cohérent — écran « Ta cible », adresse #/cible
+G4b-cible RÉUSSI Rechargement sur #/cible : même écran — écran « Ta cible », adresse #/cible
+G4a-materiel RÉUSSI Onglet ou adresse #/materiel : écran cohérent — écran « Matériel », adresse #/materiel
+G4b-materiel RÉUSSI Rechargement sur #/materiel : même écran — écran « Matériel », adresse #/materiel
+G4c-1 RÉUSSI Retour arrière n° 1 : écran #/cible — écran « Ta cible », adresse #/cible
+G4c-2 RÉUSSI Retour arrière n° 2 : écran #/photo — écran « Photo », adresse #/photo
+G4c-3 RÉUSSI Retour arrière n° 3 : écran #/tir — écran « Tir », adresse #/tir
+G4c-4 RÉUSSI Retour arrière n° 4 : écran #/minuteur — écran « Minuteur », adresse #/minuteur
+G4c-5 RÉUSSI Retour arrière n° 5 : écran #/materiel — écran « Matériel », adresse #/materiel
+G4c-6 RÉUSSI Retour arrière n° 6 : écran #/progression — écran « Progression », adresse #/progression
+G4d RÉUSSI Suivant après retour : écran cohérent — écran « Matériel », adresse #/materiel
+G4e RÉUSSI Aucune erreur dans la console sur ce parcours — aucune
+G501 RÉUSSI Sans réseau, après une première visite : l'appli se recharge, une série simulée va jusqu'au résultat, le minuteur s'ouvre (règlement gardé) — caches : [['mouche-1.0.0-beta.6', 32]] ; version affichée hors ligne : « Mouche · version 1.0 bêta 6 » ; résultat : 2 impacts ; minuteur ouvert : True ; erreurs : aucune
+
+P4-A5-regression : 72 contrôles, 72 réussis, 0 échecs, 0 non lancés — P4-A5-regression.json

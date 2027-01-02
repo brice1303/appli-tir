@@ -1,0 +1,8 @@
+Vrais tirs confirmés : 2116. Part moyenne de pixels de trait : médiane 0, 90 % sous 0.08, 99 % sous 0.17, maximum 0.4.
+Les 6 plus fortes parts parmi les vrais tirs (cible, tirage, cadence, aire, part) : [["pistolet-vitesse-25m",26,"irrégulière",18,0.4],["pistolet-vitesse-25m",13,"régulière",41,0.38],["pistolet-vitesse-25m",50,"régulière",26,0.26],["pistolet-vitesse-25m",24,"régulière",18,0.25],["pistolet-vitesse-25m",13,"irrégulière",21,0.25],["pistolet-vitesse-25m",39,"irrégulière",30,0.25]]
+Impacts en trop : 19. Parts, de la plus faible à la plus forte : 0.44 ; 0.48 ; 0.5 ; 0.53 ; 0.56 ; 0.62 ; 0.71 ; 0.72 ; 0.73 ; 0.75 ; 0.76 ; 0.76 ; 0.78 ; 0.78 ; 0.79 ; 0.81 ; 0.83 ; 0.89 ; 0.92.
+Limite retenue : 0.42. Vrais tirs au-dessus : 0. Impacts en trop au-dessous : 0.
+Largeur d'un trou en points d'image : celle qui est annoncée au comptage (ici le calibre par défaut, 5,6 mm) et celle du trou que le simulateur dessine. Seuil de la règle : 6.
+- la règle joue sur : c50 (annoncé 7.0, trou simulé 7.0), carabine-10m (annoncé 22.4, trou simulé 18.0), pistolet-10m (annoncé 14.9, trou simulé 11.9), carabine-50m (annoncé 15.0, trou simulé 15.0). Vrais tirs : 777, part la plus forte 0.15. Impacts en trop : 18, part la plus faible 0.44. Vrais tirs au-dessus de la limite : 0. Impacts en trop au-dessous : 0.
+- la règle ne joue pas sur : pistolet-vitesse-25m (annoncé 4.3, trou simulé 4.3), carabine-300m (annoncé 3.6, trou simulé 5.0). Vrais tirs : 1339, part la plus forte 0.4. Impacts en trop, qui restent comptés : 1, parts 0.5.
+Tirs manqués par le détecteur, règle coupée (défaut antérieur à cette règle) : pistolet-vitesse-25m tirage 64, cadence régulière : 1.

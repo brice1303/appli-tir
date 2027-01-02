@@ -1,0 +1,93 @@
+{
+ "nom": "A2-matrice-350ms-NEG3",
+ "date": "2026-12-30T07:41:32+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 42.6,
+ "faits": 9,
+ "reussis": 7,
+ "echecs": 2,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "M052",
+   "quoi": "Matériel demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/cible ; lectures retardées de 350 ms ; adresse #/materiel ; 40 ms plus tard : adresse #/progression ; attendre 2900 ms"
+  },
+  {
+   "id": "M053",
+   "quoi": "Matériel demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/cible ; lectures retardées de 350 ms ; adresse #/materiel ; 450 ms plus tard : adresse #/progression ; attendre 2900 ms"
+  },
+  {
+   "id": "M054",
+   "quoi": "Matériel demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/cible ; lectures retardées de 350 ms ; adresse #/materiel ; 850 ms plus tard : adresse #/progression ; attendre 2900 ms"
+  },
+  {
+   "id": "M064",
+   "quoi": "Matériel demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "adresse #/photo mais titre « Matériel »",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/M064.png",
+   "etapes": "départ #/cible ; lectures retardées de 350 ms ; adresse #/materiel ; 40 ms plus tard : adresse #/photo ; attendre 2900 ms"
+  },
+  {
+   "id": "M065",
+   "quoi": "Matériel demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/cible ; lectures retardées de 350 ms ; adresse #/materiel ; 450 ms plus tard : adresse #/photo ; attendre 2900 ms"
+  },
+  {
+   "id": "M066",
+   "quoi": "Matériel demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/cible ; lectures retardées de 350 ms ; adresse #/materiel ; 850 ms plus tard : adresse #/photo ; attendre 2900 ms"
+  },
+  {
+   "id": "M070",
+   "quoi": "Matériel demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "attendu": "écran « Choix de la cible », seul",
+   "obtenu": "adresse #/cible mais titre « Matériel » ; adresse #/cible mais onglet signalé #/materiel ; adresse #/cible mais titre de page « Matériel · Mouche »",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/M070.png",
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/materiel ; 40 ms plus tard : adresse #/cible ; attendre 2900 ms"
+  },
+  {
+   "id": "M071",
+   "quoi": "Matériel demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Choix de la cible », seul",
+   "obtenu": "écran « Ta cible »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/materiel ; 450 ms plus tard : adresse #/cible ; attendre 2900 ms"
+  },
+  {
+   "id": "M072",
+   "quoi": "Matériel demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Choix de la cible », seul",
+   "obtenu": "écran « Ta cible »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/materiel ; 850 ms plus tard : adresse #/cible ; attendre 2900 ms"
+  }
+ ]
+}

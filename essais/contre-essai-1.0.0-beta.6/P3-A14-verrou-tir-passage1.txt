@@ -1,0 +1,4 @@
+J1-caméra NON LANCÉ Tir (caméra) quitté pendant la demande du verrou d'écran — je n'ai pas su quitter pendant la demande : verrous avant de quitter [False], après [True]
+J1-essai sans caméra NON LANCÉ Tir (essai sans caméra) quitté pendant la demande du verrou d'écran — je n'ai pas su quitter pendant la demande : verrous avant de quitter [False], après [True]
+
+P3-A14-verrou-tir : 2 contrôles, 0 réussis, 0 échecs, 2 non lancés — P3-A14-verrou-tir.json

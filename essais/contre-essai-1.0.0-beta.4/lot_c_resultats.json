@@ -1,0 +1,506 @@
+[
+ {
+  "lot": "C",
+  "code": "C01 aucune séance",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C02 une séance contrôlée",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 10 janvier 2027.', 'Dernière pratique : 10 novembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C03 deux séances à deux mois pile (15 janvier, 15 mars)",
+  "resultat": "réussi",
+  "detail": "le 2026-04-01 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 15 mai 2026.', 'Dernière pratique : 15 mars 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C04 deux mois moins un jour (15 janvier, 14 mars)",
+  "resultat": "réussi",
+  "detail": "le 2026-04-01 : ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 15 mars 2026.', '1 séance contrôlée ne compte pas : moins de deux mois après la précédente.', 'Dernière pratique : 14 mars 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C05 fin de mois : 31 décembre puis 28 février (année ordinaire)",
+  "resultat": "réussi",
+  "detail": "le 2026-03-10 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 28 avril 2026.', 'Dernière pratique : 28 février 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C06 fin de mois : 31 décembre puis 27 février",
+  "resultat": "réussi",
+  "detail": "le 2026-03-10 : ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 28 février 2026.', '1 séance contrôlée ne compte pas : moins de deux mois après la précédente.', 'Dernière pratique : 27 février 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C07 année bissextile : 31 décembre 2023 puis 28 février 2024 (un jour trop tôt)",
+  "resultat": "réussi",
+  "detail": "le 2024-03-10 : ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 29 février 2024.', '1 séance contrôlée ne compte pas : moins de deux mois après la précédente.', 'Dernière pratique : 28 février 2024.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C08 année bissextile : 31 décembre 2023 puis 29 février 2024",
+  "resultat": "réussi",
+  "detail": "le 2024-03-10 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 29 avril 2024.', 'Dernière pratique : 29 février 2024.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C09 départ un 29 février : 29 février puis 29 avril 2024",
+  "resultat": "réussi",
+  "detail": "le 2024-05-10 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 29 juin 2024.', 'Dernière pratique : 29 avril 2024.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C10 départ un 29 février : 29 février puis 28 avril 2024",
+  "resultat": "réussi",
+  "detail": "le 2024-05-10 : ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 29 avril 2024.', '1 séance contrôlée ne compte pas : moins de deux mois après la précédente.', 'Dernière pratique : 28 avril 2024.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C11 31 août puis 31 octobre",
+  "resultat": "réussi",
+  "detail": "le 2026-11-05 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 31 décembre 2026.', 'Dernière pratique : 31 octobre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C12 31 août puis 30 octobre",
+  "resultat": "réussi",
+  "detail": "le 2026-11-05 : ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 31 octobre 2026.', '1 séance contrôlée ne compte pas : moins de deux mois après la précédente.', 'Dernière pratique : 30 octobre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C13 31 juillet puis 30 septembre (pas de 31 septembre)",
+  "resultat": "réussi",
+  "detail": "le 2026-10-05 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 30 novembre 2026.', 'Dernière pratique : 30 septembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C14 trois séances espacées de deux mois pile",
+  "resultat": "réussi",
+  "detail": "le 2026-06-01 : [\"Les 3 séances contrôlées y sont (10 janvier 2026, 10 mars 2026, 10 mai 2026). Elles restent dans les douze mois jusqu'au 9 janvier 2027.\", 'Dernière pratique : 10 mai 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C14b le 2027-01-09 (dernier jour annoncé) : les 3 séances comptent encore",
+  "resultat": "réussi",
+  "detail": "Les 3 séances contrôlées y sont (10 janvier 2026, 10 mars 2026, 10 mai 2026). Elles restent dans les douze mois jusqu'au 9 janvier 2027.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C14b le 2027-01-10 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes",
+  "resultat": "réussi",
+  "detail": "2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 10 juillet 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C15 cinq séances bien espacées",
+  "resultat": "réussi",
+  "detail": "le 2026-10-01 : [\"Les 3 séances contrôlées y sont (15 mai 2026, 20 juillet 2026, 25 septembre 2026). Elles restent dans les douze mois jusqu'au 14 mai 2027.\", 'Dernière pratique : 25 septembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C15b le 2027-05-14 (dernier jour annoncé) : les 3 séances comptent encore",
+  "resultat": "réussi",
+  "detail": "Les 3 séances contrôlées y sont (15 mai 2026, 20 juillet 2026, 25 septembre 2026). Elles restent dans les douze mois jusqu'au 14 mai 2027.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C15b le 2027-05-15 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes",
+  "resultat": "réussi",
+  "detail": "2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 25 novembre 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C16 six séances dont deux trop proches, saisies dans le désordre",
+  "resultat": "réussi",
+  "detail": "le 2026-08-01 : [\"Les 3 séances contrôlées y sont (12 mars 2026, 15 mai 2026, 20 juillet 2026). Elles restent dans les douze mois jusqu'au 11 mars 2027.\", 'Dernière pratique : 20 juillet 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C16b le 2027-03-11 (dernier jour annoncé) : les 3 séances comptent encore",
+  "resultat": "réussi",
+  "detail": "Les 3 séances contrôlées y sont (12 mars 2026, 15 mai 2026, 20 juillet 2026). Elles restent dans les douze mois jusqu'au 11 mars 2027.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C16b le 2027-03-12 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes",
+  "resultat": "réussi",
+  "detail": "2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 20 septembre 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C17 deux séances contrôlées le même jour, puis une troisième",
+  "resultat": "réussi",
+  "detail": "le 2026-06-01 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 10 juillet 2026.', 'Dernière pratique : 10 mai 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C18 changement d'année : 20 novembre 2025, 20 janvier et 20 mars 2026",
+  "resultat": "réussi",
+  "detail": "le 2026-04-01 : [\"Les 3 séances contrôlées y sont (20 novembre 2025, 20 janvier 2026, 20 mars 2026). Elles restent dans les douze mois jusqu'au 19 novembre 2026.\", 'Dernière pratique : 20 mars 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C18b le 2026-11-19 (dernier jour annoncé) : les 3 séances comptent encore",
+  "resultat": "réussi",
+  "detail": "Les 3 séances contrôlées y sont (20 novembre 2025, 20 janvier 2026, 20 mars 2026). Elles restent dans les douze mois jusqu'au 19 novembre 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C18b le 2026-11-20 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes",
+  "resultat": "réussi",
+  "detail": "2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 20 mai 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C19 la plus ancienne a douze mois pile aujourd'hui (15 juin 2025, vue le 15 juin 2026)",
+  "resultat": "réussi",
+  "detail": "le 2026-06-15 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 1 février 2026.', 'Dernière pratique : 1 décembre 2025.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C20 la même, vue la veille (14 juin 2026)",
+  "resultat": "réussi",
+  "detail": "le 2026-06-14 : [\"Les 3 séances contrôlées y sont (15 juin 2025, 1 septembre 2025, 1 décembre 2025). Elles restent dans les douze mois jusqu'au 14 juin 2026.\", 'Dernière pratique : 1 décembre 2025.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C20b le 2026-06-14 (dernier jour annoncé) : les 3 séances comptent encore",
+  "resultat": "réussi",
+  "detail": "Les 3 séances contrôlées y sont (15 juin 2025, 1 septembre 2025, 1 décembre 2025). Elles restent dans les douze mois jusqu'au 14 juin 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C20b le 2026-06-15 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes",
+  "resultat": "réussi",
+  "detail": "2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 1 février 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C21 la plus ancienne est un 29 février, vue le 27 février de l'année suivante",
+  "resultat": "échec",
+  "detail": "le 2025-02-27 : [\"Les 3 séances contrôlées y sont (29 février 2024, 2 mai 2024, 5 juillet 2024). Elles restent dans les douze mois jusqu'au 27 février 2025.\", 'Dernière pratique : 5 juillet 2024.'] ; ÉCARTS : ['jusquau : écran 2025-02-27, mon calcul 2025-02-28']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C21b le 2025-02-27 (dernier jour annoncé) : les 3 séances comptent encore",
+  "resultat": "réussi",
+  "detail": "Les 3 séances contrôlées y sont (29 février 2024, 2 mai 2024, 5 juillet 2024). Elles restent dans les douze mois jusqu'au 27 février 2025.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C21b le 2025-02-28 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes",
+  "resultat": "échec",
+  "detail": "Les 3 séances contrôlées y sont (29 février 2024, 2 mai 2024, 5 juillet 2024). Elles restent dans les douze mois jusqu'au 27 février 2025.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C22 la même, vue le 28 février",
+  "resultat": "échec",
+  "detail": "le 2025-02-28 : [\"Les 3 séances contrôlées y sont (29 février 2024, 2 mai 2024, 5 juillet 2024). Elles restent dans les douze mois jusqu'au 27 février 2025.\", 'Dernière pratique : 5 juillet 2024.'] ; ÉCARTS : ['jusquau : écran 2025-02-27, mon calcul 2025-02-28']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C23 la même, vue le 1er mars",
+  "resultat": "réussi",
+  "detail": "le 2025-03-01 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 5 septembre 2024.', 'Dernière pratique : 5 juillet 2024.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C24 deux séances de plus de douze mois et une récente",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 1 janvier 2027.', 'Dernière pratique : 1 novembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C25 deux séances non contrôlées seulement",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", 'Dernière pratique : 15 novembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C26 contrôlées et non contrôlées mêlées ; la dernière pratique est une séance libre",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 5 octobre 2026.', 'Dernière pratique : 20 décembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C27 deux séances qui comptent, dont une qui sortira des douze mois avant la date annoncée",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 20 janvier 2027.', 'Dernière pratique : 20 novembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C28 dix mois pile sans pratique (27 février, vu le 27 décembre)",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", \"Dernière pratique : 27 février 2026. Attention : sans pratique d'ici le 27 février 2027, cela fera douze mois.\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C29 dix mois moins un jour sans pratique",
+  "resultat": "réussi",
+  "detail": "le 2026-12-26 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", 'Dernière pratique : 27 février 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C30 dix mois depuis un 30 avril, vus le 28 février",
+  "resultat": "réussi",
+  "detail": "le 2027-02-28 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", \"Dernière pratique : 30 avril 2026. Attention : sans pratique d'ici le 30 avril 2027, cela fera douze mois.\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C31 la même, vue le 27 février",
+  "resultat": "réussi",
+  "detail": "le 2027-02-27 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", 'Dernière pratique : 30 avril 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C32 douze mois pile sans pratique",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", \"Dernière pratique : 27 décembre 2025. Attention : sans pratique d'ici le 27 décembre 2026, cela fera douze mois.\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C33 plus de douze mois sans pratique (1er octobre 2025, vu le 27 décembre 2026)",
+  "resultat": "réussi",
+  "detail": "le 2026-12-27 : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", \"Dernière pratique : 1 octobre 2025. Attention : sans pratique d'ici le 1 octobre 2026, cela fera douze mois.\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C34 quatre séances : la première et la deuxième à deux mois moins un jour, la troisième et la quatrième bien placées",
+  "resultat": "réussi",
+  "detail": "le 2026-09-01 : [\"Les 3 séances contrôlées y sont (30 mars 2026, 31 mai 2026, 31 juillet 2026). Elles restent dans les douze mois jusqu'au 29 mars 2027.\", 'Dernière pratique : 31 juillet 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C34b le 2027-03-29 (dernier jour annoncé) : les 3 séances comptent encore",
+  "resultat": "réussi",
+  "detail": "Les 3 séances contrôlées y sont (30 mars 2026, 31 mai 2026, 31 juillet 2026). Elles restent dans les douze mois jusqu'au 29 mars 2027.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C34b le 2027-03-30 (lendemain du dernier jour annoncé) : les 3 séances ne comptent plus toutes",
+  "resultat": "réussi",
+  "detail": "2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 30 septembre 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C35 trois séances à un mois d'écart",
+  "resultat": "réussi",
+  "detail": "le 2026-06-01 : ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 1 juillet 2026.', '1 séance contrôlée ne compte pas : moins de deux mois après la précédente.', 'Dernière pratique : 1 mai 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C40 la date « La prochaine comptera à partir du » mène bien à une séance de plus qui compte",
+  "resultat": "échec",
+  "detail": "C27 (vu le 2026-12-27) : l'écran dit « 2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 20 janvier 2027. » ; or le 2027-01-20, avec une séance de plus ce jour-là, 2 séance(s) seulement compteraient (la plus ancienne aura plus de douze mois)",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C42 plus de douze mois sans pratique : l'écran ne parle pas d'une échéance déjà passée comme si elle était à venir",
+  "resultat": "échec",
+  "detail": "C33 : vu le 2026-12-27, « Dernière pratique : 1 octobre 2025. Attention : sans pratique d'ici le 1 octobre 2026, cela fera douze mois. »",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C41 constat : date « à partir du » déjà passée",
+  "resultat": "constat",
+  "detail": "C04 : vu le 2026-04-01, « 1 séance contrôlée compte sur 3. La prochaine comptera à partir du 15 mars 2026. » | C06 : vu le 2026-03-10, « 1 séance contrôlée compte sur 3. La prochaine comptera à partir du 28 février 2026. » | C07 : vu le 2024-03-10, « 1 séance contrôlée compte sur 3. La prochaine comptera à partir du 29 février 2024. » | C10 : vu le 2024-05-10, « 1 séance contrôlée compte sur 3. La prochaine comptera à partir du 29 avril 2024. » | C12 : vu le 2026-11-05, « 1 séance contrôlée compte sur 3. La prochaine comptera à partir du 31 octobre 2026. » | C19 : vu le 2026-06-15, « 2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 1 février 2026. » | C23 : vu le 2025-03-01, « 2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 5 septembre 2024. » | C26 : vu le 2026-12-27, « 2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 5 octobre 2026. »",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C50 liste des séances : de la plus récente à la plus ancienne, lieu et étiquette « Contrôlée »",
+  "resultat": "réussi",
+  "detail": "['10 mai 2026 Stand Contrôlée', '10 mars 2026 Stand Contrôlée', '10 janvier 2026 Stand Contrôlée']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C51 modifier une séance (10 mars -> 9 mars) : fiche préremplie, le compte est refait (2 comptent, 1 ne compte pas)",
+  "resultat": "réussi",
+  "detail": "prérempli ('2026-03-10', 'Stand', True, 'Modifier la séance') ; ['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 10 juillet 2026.', '1 séance contrôlée ne compte pas : moins de deux mois après la précédente.', 'Dernière pratique : 10 mai 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C52 décocher « contrôlée » : la séance ne compte plus, sans être dite « trop proche »",
+  "resultat": "réussi",
+  "detail": "['2 séances contrôlées comptent sur 3. La prochaine comptera à partir du 10 juillet 2026.', 'Dernière pratique : 10 mai 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C53 supprimer une séance : deux touchers, annonce, compte refait",
+  "resultat": "réussi",
+  "detail": "Séance supprimée du carnet. ; ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 10 mars 2026.', 'Dernière pratique : 10 mars 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C54 nouvelle séance : date du jour proposée, case non cochée ; une date future est refusée avec un message qui dit quoi faire",
+  "resultat": "réussi",
+  "detail": "proposé : ('2026-06-01', '2026-06-01', False) ; message : ['Cette date est dans le futur. Indique une séance déjà faite.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C55 date vide refusée",
+  "resultat": "réussi",
+  "detail": "['Indique la date de la séance.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C56 constat : une date très ancienne (31 décembre 1899) est acceptée",
+  "resultat": "constat",
+  "detail": "gardée : True ; 3 séances ; ['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 10 mars 2026.', 'Dernière pratique : 10 mars 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C57 lieu et note contenant du code de page : affichés comme du texte",
+  "resultat": "réussi",
+  "detail": "20 mai 2026 <img src=x onerror=\"window.__x=1\"> · <img src=x onerror=\"window.__x=1\">",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C58 après rechargement : le carnet est gardé",
+  "resultat": "réussi",
+  "detail": "4",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C59 console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C60 dernière pratique : la série gardée d'après une photo le 10 mars compte, le tir simulé du 5 mai ne compte pas",
+  "resultat": "réussi",
+  "detail": "[\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", 'Dernière pratique : 10 mars 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C61 dix mois après cette série (10 janvier 2027) : alerte, limite au 10 mars 2027",
+  "resultat": "réussi",
+  "detail": "[\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", \"Dernière pratique : 10 mars 2026. Attention : sans pratique d'ici le 10 mars 2027, cela fera douze mois.\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C62 la veille (9 janvier 2027) : pas d'alerte",
+  "resultat": "réussi",
+  "detail": "[\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", 'Dernière pratique : 10 mars 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C63 constat : la série d'après une photo compte comme pratique le jour où la photo est analysée, pas le jour du tir",
+  "resultat": "constat",
+  "detail": "une photo d'une cible tirée la semaine passée, analysée aujourd'hui, donne « Dernière pratique : aujourd'hui »",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C64 à 0 h 30 heure de Paris le 1er juillet (22 h 30 la veille en temps universel) : le jour proposé est le 1er juillet, et il est accepté",
+  "resultat": "réussi",
+  "detail": "proposé 2026-07-01 ; gardé True",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C65 une série gardée à 0 h 30 compte pour le 1er juillet",
+  "resultat": "réussi",
+  "detail": "['1 séance contrôlée compte sur 3. La prochaine comptera à partir du 1 septembre 2026.', 'Dernière pratique : 1 juillet 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C70 l'écran dit que ce n'est pas un document officiel",
+  "resultat": "réussi",
+  "detail": "Depuis 2020, le carnet de tir n'est plus un document officiel : celui-ci est ton suivi personnel. Pour une première demande d'auto",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C71 l'écran rappelle la règle (3 séances contrôlées en douze mois, espacées d'au moins deux mois ; renouvellement : pas douze mois d'arrêt)",
+  "resultat": "réussi",
+  "detail": "risation : 3 séances contrôlées en douze mois, espacées d'au moins deux mois. Pour un renouvellement : une pratique régulière, sans douze mois d'arrêt. Règle lue le 27 décembre 2026 dans : arrêté du 2",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C72 l'écran dit d'où vient la règle et quand elle a été lue",
+  "resultat": "réussi",
+  "detail": "8 avril 2020 relatif aux avis favorables et aux attestations délivrés par les fédérations de tir, article 3 ; question écrite n° 19003 à l'Assemblée nationale (Journal officiel du 13 octobre 2026). Ton club et la préfecture font foi.",
+  "preuve": ""
+ },
+ {
+  "lot": "C",
+  "code": "C73 l'écran dit que le club et la préfecture font foi",
+  "resultat": "réussi",
+  "detail": "iel du 13 octobre 2026). Ton club et la préfecture font foi.",
+  "preuve": ""
+ }
+]

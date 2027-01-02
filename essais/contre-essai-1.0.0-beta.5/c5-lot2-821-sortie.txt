@@ -1,0 +1,16 @@
+OK      C4-D2 épreuve 821, « Passer cette attente » touché 60 ms après la fin de la préparation arrivée à son terme (essai 1) : on reste au chargement, la minute entière, et le voile est parti ensuite | étape 2 CHARGEZ, reste 59.6 s, pause False, arrêt armé False ; voile une demi-seconde après : False
+OK      C4-D2 épreuve 821, « Passer cette attente » touché 60 ms après la fin de la préparation arrivée à son terme (essai 2) : on reste au chargement, la minute entière, et le voile est parti ensuite | étape 2 CHARGEZ, reste 59.6 s, pause False, arrêt armé False ; voile une demi-seconde après : False
+OK      C4-D2 épreuve 821, « Passer cette attente » touché 250 ms après la fin de la préparation arrivée à son terme (essai 1) : on reste au chargement, la minute entière, et le voile est parti ensuite | étape 2 CHARGEZ, reste 59.4 s, pause False, arrêt armé False ; voile une demi-seconde après : False
+OK      C4-D2 épreuve 821, « Passer cette attente » touché 250 ms après la fin de la préparation arrivée à son terme (essai 2) : on reste au chargement, la minute entière, et le voile est parti ensuite | étape 2 CHARGEZ, reste 59.4 s, pause False, arrêt armé False ; voile une demi-seconde après : False
+OK      C4-D2 épreuve 821, « Passer cette attente » touché 30 ms après l'affichage de « chargez » (arrivé seul) : ignoré, on reste au chargement | toucher 48 ms après ; étape 2 CHARGEZ, reste 59.7 s, pause False, arrêt armé False
+OK      C4-D2 épreuve 821, « Passer cette attente » touché 150 ms après l'affichage de « chargez » (arrivé seul) : ignoré, on reste au chargement | toucher 154 ms après ; étape 2 CHARGEZ, reste 59.6 s, pause False, arrêt armé False
+OK      C4-D2 épreuve 821, « Passer cette attente » touché 300 ms après l'affichage de « chargez » (arrivé seul) : ignoré, on reste au chargement | toucher 309 ms après ; étape 2 CHARGEZ, reste 59.4 s, pause False, arrêt armé False
+OK      épreuve 821, « Passer cette attente » touché 400 ms après l'affichage de « chargez » (arrivé seul), voulu : le chargement est passé | toucher 420 ms après ; étape 3 ATTENTION, reste 6.7 s, pause False, arrêt armé False
+OK      épreuve 821, « Passer cette attente » touché 500 ms après l'affichage de « chargez » (arrivé seul), voulu : le chargement est passé | toucher 518 ms après ; étape 3 ATTENTION, reste 6.7 s, pause False, arrêt armé False
+INFO    épreuve 821, « Pause » touché 100 ms après l'affichage de « chargez » (arrivé seul) : pris ou ignoré ? | toucher 116 ms après ; étape 2 CHARGEZ, reste 59.7 s, pause False, arrêt armé False
+OK      épreuve 821, « Pause » touché 400 ms après l'affichage de « chargez » (arrivé seul) : pris | toucher 422 ms après ; étape 2 CHARGEZ, reste 59.6 s, pause True, arrêt armé False
+OK      épreuve 821, « Arrêter » 1,2 s avant la fin de la préparation, « chargez » arrive seul, « Confirmer l'arrêt » 0,6 s après : arrêté du premier coup | armé avant : True ; sur « chargez » : True, bouton « Confirmer l'arrêt » ; plein écran fermé : True
+OK      épreuve 821, lot 2 : console | []
+
+12 réussis, 0 échecs, 0 non faits, 1 constats / 13
+fini 0

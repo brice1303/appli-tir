@@ -1,0 +1,34 @@
+{
+ "duree_s": 40.0,
+ "mm_par_px": 0.6666666666666666,
+ "centre_px": [
+  487.0,
+  352.0
+ ],
+ "tirs": [
+  {
+   "t_s": 8.0,
+   "xMm": 20.0,
+   "yMm": -30.0
+  },
+  {
+   "t_s": 12.0,
+   "xMm": -45.0,
+   "yMm": 10.0
+  }
+ ],
+ "secousses": [
+  {
+   "de_s": 18.0,
+   "a_s": 20.5,
+   "amplitude_px": 10
+  }
+ ],
+ "decalage_definitif": {
+  "a_partir_de_s": 30.0,
+  "px": [
+   6,
+   2
+  ]
+ }
+}

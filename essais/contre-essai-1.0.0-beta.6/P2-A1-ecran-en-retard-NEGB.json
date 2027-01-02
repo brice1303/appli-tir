@@ -1,0 +1,93 @@
+{
+ "nom": "P2-A1-ecran-en-retard-NEGB",
+ "date": "2026-12-30T10:30:21+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 31.4,
+ "faits": 9,
+ "reussis": 4,
+ "echecs": 5,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "R00a",
+   "quoi": "Préparation : série d'après photo, gardée avec ses munitions",
+   "resultat": "réussi",
+   "attendu": "ligne « cartouches sorties du lot »",
+   "obtenu": "1 impacts proposés ; 1 cartouche sortie du lot « Lot A ». Il en restait 199 après cette série.",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R00b",
+   "quoi": "Préparation : série simulée gardée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "#/serie/b598d6b3-a33b-4953-8cc2-1db4f4b6af14",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R05-1",
+   "quoi": "« Démarrer l'épreuve » touché (lecture des sons lente, 1,2 s), puis onglet Tir dès que l'écran obéit de nouveau : le minuteur ne doit pas démarrer par-dessus l'accueil",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "adresse #/minuteur/cours au lieu de #/tir ; adresse #/minuteur/cours mais pas de minuteur plein écran (titre « Tir ») ; 18 erreur(s) dans la console, dont : exception: Cannot set properties of null (setting 'hidden')",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R05-1.png",
+   "etapes": "page neuve, C50 ; Minuteur ; épreuve 830 ; lecture du magasin « reglages » retardée de 1200 ms ; « Démarrer l'épreuve » ; dès que le voile est parti : onglet Tir ; attendre 3 s"
+  },
+  {
+   "id": "R05-1b",
+   "quoi": "Suite : rien ne tourne derrière l'accueil (ni match en cours gardé, ni erreur répétée)",
+   "resultat": "échec",
+   "attendu": "aucun match en cours, aucune erreur",
+   "obtenu": "match en cours gardé : épreuve 830, étape 0 ; erreurs dans la console : 24, puis 34 une seconde plus tard ; première : exception: Cannot set properties of null (setting 'hidden')",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R05-2",
+   "quoi": "« Démarrer l'épreuve » touché (lecture des sons lente, 0,5 s), puis onglet Tir dès que l'écran obéit de nouveau : le minuteur ne doit pas démarrer par-dessus l'accueil",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "adresse #/minuteur/cours au lieu de #/tir ; adresse #/minuteur/cours mais pas de minuteur plein écran (titre « Tir ») ; 25 erreur(s) dans la console, dont : exception: Cannot set properties of null (setting 'hidden')",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R05-2.png",
+   "etapes": "page neuve, C50 ; Minuteur ; épreuve 830 ; lecture du magasin « reglages » retardée de 500 ms ; « Démarrer l'épreuve » ; dès que le voile est parti : onglet Tir ; attendre 3 s"
+  },
+  {
+   "id": "R05-2b",
+   "quoi": "Suite : rien ne tourne derrière l'accueil (ni match en cours gardé, ni erreur répétée)",
+   "resultat": "échec",
+   "attendu": "aucun match en cours, aucune erreur",
+   "obtenu": "match en cours gardé : épreuve 830, étape 0 ; erreurs dans la console : 31, puis 41 une seconde plus tard ; première : exception: Cannot set properties of null (setting 'hidden')",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R05-3",
+   "quoi": "« Démarrer l'épreuve » touché (lecture lente, 1,2 s), puis bouton retour du navigateur 0,2 s après : pas de minuteur par-dessus l'accueil",
+   "resultat": "échec",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "adresse #/minuteur/cours au lieu de #/tir ; adresse #/minuteur/cours mais pas de minuteur plein écran (titre « Tir ») ; 19 erreur(s) dans la console, dont : exception: Cannot set properties of null (setting 'hidden')",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-R05-3.png",
+   "etapes": "page neuve, C50 ; onglet Minuteur ; épreuve 830 ; « Démarrer l'épreuve » ; 0,2 s plus tard : retour ; attendre 3 s"
+  },
+  {
+   "id": "R05-4",
+   "quoi": "Onglet Matériel touché (stockage lent, 0,9 s), puis l'épreuve 830 touchée sur la liste encore affichée : la feuille de l'épreuve ne doit pas rester sur Matériel",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel, onglet #/materiel",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Minuteur ; toutes les lectures retardées de 900 ms ; onglet Matériel ; 0,12 s plus tard : toucher « 830 » sur la liste encore à l'écran ; attendre 3 s"
+  },
+  {
+   "id": "R99",
+   "quoi": "Aucune erreur dans la console pendant ces scénarios",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

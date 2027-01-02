@@ -1,0 +1,198 @@
+[
+ {
+  "lot": "F",
+  "code": "F70 clavier seul : choisir la cible, essayer sans caméra, tirer deux coups, terminer",
+  "resultat": "réussi",
+  "detail": "appuis sur Tab : cible 3, essai 4, tirer 2, terminer 2 ; curseur à l'arrivée sur l'accueil : h1:Tir ; sur le résultat : h1:Résultat",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F71 clavier seul : feuille « Ton arme » (liste aux flèches, distance tapée, Entrée enregistre), le curseur n'est pas perdu à la fermeture",
+  "resultat": "réussi",
+  "detail": "curseur à l'ouverture : #arme-clic ; clic choisi aux flèches : 0.125|moa ; arme : 50 m ; curseur à la fermeture : h1:Résultat",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F72 clavier seul : ajouter une arme (le curseur arrive dans le premier champ, Tab reste dans la feuille et fait le tour, Entrée enregistre)",
+  "resultat": "réussi",
+  "detail": "arrivée sur Matériel : curseur h1:Matériel ; dans la feuille : #fiche-arme-nom ; tour de Tab : ['#fiche-arme-clic', '#fiche-arme-distance', '#fiche-arme-calibre', '#fiche-arme-lot', 'button[garder]:Enregistrer', 'button[fermer]:Annuler', '#fiche-arme-nom', '#fiche-arme-clic', '#fiche-arme-distance'] ; trois Maj+Tab depuis le nom : button[fermer]:Annuler ; calibre choisi aux flèches : 7.8 ; après Entrée : fermée True, curseur h1:Matériel ; [\"Mon arme 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm) Par défaut\", \"Pistolet du club 1/4 de minute d'angle, 25 m, 7,62 mm et .308\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F73 clavier seul : Échap ferme la fiche et rend le curseur à la ligne d'où l'on vient",
+  "resultat": "réussi",
+  "detail": "curseur après Échap : button:Pistolet du club\n1/4 de minute",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F74 clavier seul : « Prendre comme arme par défaut »",
+  "resultat": "réussi",
+  "detail": "« Pistolet du club » est maintenant ton arme par défaut. ; curseur ensuite : h1:Matériel",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F75 clavier seul : supprimer une arme en deux appuis sur Entrée",
+  "resultat": "réussi",
+  "detail": "après le 1er appui : « Touche encore pour supprimer », curseur button[supprimer]:Touche encore pour supprimer, 2 armes ; après le 2e : 1",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F75b constat : au clavier, le bouton dit « Touche encore pour supprimer »",
+  "resultat": "constat",
+  "detail": "le mot « Touche » parle du doigt ; un lecteur d'écran n'annonce pas le changement de nom du bouton (pas de zone d'annonce)",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F76 clavier seul : ajouter un lot de munitions",
+  "resultat": "réussi",
+  "detail": "['Lot du clavier .22 LR (5,6 mm) · 40 cartouches']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F77 clavier seul : choisir le lot dans la fiche de l'arme",
+  "resultat": "réussi",
+  "detail": "{'id': '035b25f6-4d60-4d82-a8e0-a635485ce2ab', 'nom': 'Pistolet du club', 'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 25, 'calibreMm': 7.8, 'munition_id': 'a6c2d44d-de63-418b-9e80-ab7c93a65667'}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F78 clavier seul : ajouter une séance (date du jour, case « contrôlée » à la barre d'espace)",
+  "resultat": "réussi",
+  "detail": "curseur à l'ouverture : #seance-date ; ['27 décembre 2026 Stand Contrôlée']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F79 clavier seul : le curseur se voit (contour) sur bouton, ligne, onglet, champ, liste, bouton de feuille",
+  "resultat": "réussi",
+  "detail": "{'bouton': 'solid 3px / sans ombre', 'ligne de liste': 'solid 3px / sans ombre', 'onglet': 'solid 3px / sans ombre', 'champ': 'solid 3px / sans ombre', 'liste déroulante': 'solid 3px / sans ombre', 'bouton de feuille': 'solid 3px / sans ombre'}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F80 clavier seul : photo, coups annoncés, « Ajouter le doublé », retirer un rond (Entrée) et l'annuler, quart de tour et l'annuler, valider",
+  "resultat": "réussi",
+  "detail": "impacts : 11 attendu 11, puis 10, puis 11 ; quarts 1 puis 0 ; nom du rond : « Impact 11, doublé ajouté. Entrée pour le retirer. » ; curseur après le retrait : #btn-photo-annuler ; résultat : 11 impacts, « 11 coups annoncés, 11 impacts retenus. », « 11 cartouches sorties du lot « Lot du clavier ». Il en restait 29 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F80b constat : au clavier seul, on ne peut toujours pas ajouter un impact sur la photo",
+  "resultat": "constat",
+  "detail": "la photo elle-même ne reçoit pas le curseur (déjà relevé pour la bêta 3, défaut m5) ; le doublé le plus probable, lui, s'ajoute au clavier",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F81 clavier seul : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F90 320 x 568, texte à 100 % : rien ne déborde, rien n'est coupé, tout bouton de feuille s'atteint, rien ne passe sous la barre d'onglets (20 écrans et feuilles)",
+  "resultat": "réussi",
+  "detail": "écrans vus : ['choix de la cible', 'accueil', 'matériel vide', 'feuille « Nouvelle arme »', 'matériel rempli', \"feuille « Modifier l'arme » (quatre boutons)\", \"feuille arme avec deux messages d'erreur\", 'feuille arme, « Touche encore pour supprimer »', 'feuille « Modifier le lot »', \"feuille lot avec message d'erreur\", 'feuille « Modifier la séance »', 'photo, choix', 'photo, correction avec écart de coups et alerte de taille', 'résultat avec munitions et stock bas', 'feuille « Ton arme »', 'feuille « Supprimer cette série ? »', 'progression', 'minuteur', 'tir simulé en cours', 'feuille « Quitter la série ? »']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F91 320 x 568, texte à 100 % : boutons, champs, lignes et onglets d'au moins 44 px de haut",
+  "resultat": "réussi",
+  "detail": "tous à 44 px ou plus",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F92 320 x 568, texte à 100 % : les trois messages de l'écran photo (écart de coups, bouton doublé, alerte de taille) étaient bien affichés ensemble pendant le contrôle",
+  "resultat": "réussi",
+  "detail": "[True, True, True]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F93 320 x 568, texte à 100 % : constat, nom d'arme de 40 lettres sans espace",
+  "resultat": "constat",
+  "detail": "la page déborde : False (320 px pour 320) ; hors écran : [] ; coupé : []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F90 320 x 568, texte à 200 % : rien ne déborde, rien n'est coupé, tout bouton de feuille s'atteint, rien ne passe sous la barre d'onglets (20 écrans et feuilles)",
+  "resultat": "réussi",
+  "detail": "écrans vus : ['choix de la cible', 'accueil', 'matériel vide', 'feuille « Nouvelle arme »', 'matériel rempli', \"feuille « Modifier l'arme » (quatre boutons)\", \"feuille arme avec deux messages d'erreur\", 'feuille arme, « Touche encore pour supprimer »', 'feuille « Modifier le lot »', \"feuille lot avec message d'erreur\", 'feuille « Modifier la séance »', 'photo, choix', 'photo, correction avec écart de coups et alerte de taille', 'résultat avec munitions et stock bas', 'feuille « Ton arme »', 'feuille « Supprimer cette série ? »', 'progression', 'minuteur', 'tir simulé en cours', 'feuille « Quitter la série ? »']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F92 320 x 568, texte à 200 % : les trois messages de l'écran photo (écart de coups, bouton doublé, alerte de taille) étaient bien affichés ensemble pendant le contrôle",
+  "resultat": "réussi",
+  "detail": "[True, True, True]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F93 320 x 568, texte à 200 % : constat, nom d'arme de 40 lettres sans espace",
+  "resultat": "constat",
+  "detail": "la page déborde : False (320 px pour 320) ; hors écran : [] ; coupé : []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F90 390 x 844, texte à 100 % : rien ne déborde, rien n'est coupé, tout bouton de feuille s'atteint, rien ne passe sous la barre d'onglets (20 écrans et feuilles)",
+  "resultat": "réussi",
+  "detail": "écrans vus : ['choix de la cible', 'accueil', 'matériel vide', 'feuille « Nouvelle arme »', 'matériel rempli', \"feuille « Modifier l'arme » (quatre boutons)\", \"feuille arme avec deux messages d'erreur\", 'feuille arme, « Touche encore pour supprimer »', 'feuille « Modifier le lot »', \"feuille lot avec message d'erreur\", 'feuille « Modifier la séance »', 'photo, choix', 'photo, correction avec écart de coups et alerte de taille', 'résultat avec munitions et stock bas', 'feuille « Ton arme »', 'feuille « Supprimer cette série ? »', 'progression', 'minuteur', 'tir simulé en cours', 'feuille « Quitter la série ? »']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F91 390 x 844, texte à 100 % : boutons, champs, lignes et onglets d'au moins 44 px de haut",
+  "resultat": "réussi",
+  "detail": "tous à 44 px ou plus",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F92 390 x 844, texte à 100 % : les trois messages de l'écran photo (écart de coups, bouton doublé, alerte de taille) étaient bien affichés ensemble pendant le contrôle",
+  "resultat": "réussi",
+  "detail": "[True, True, True]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F93 390 x 844, texte à 100 % : constat, nom d'arme de 40 lettres sans espace",
+  "resultat": "constat",
+  "detail": "la page déborde : False (390 px pour 390) ; hors écran : [] ; coupé : []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F90 390 x 844, texte à 200 % : rien ne déborde, rien n'est coupé, tout bouton de feuille s'atteint, rien ne passe sous la barre d'onglets (20 écrans et feuilles)",
+  "resultat": "réussi",
+  "detail": "écrans vus : ['choix de la cible', 'accueil', 'matériel vide', 'feuille « Nouvelle arme »', 'matériel rempli', \"feuille « Modifier l'arme » (quatre boutons)\", \"feuille arme avec deux messages d'erreur\", 'feuille arme, « Touche encore pour supprimer »', 'feuille « Modifier le lot »', \"feuille lot avec message d'erreur\", 'feuille « Modifier la séance »', 'photo, choix', 'photo, correction avec écart de coups et alerte de taille', 'résultat avec munitions et stock bas', 'feuille « Ton arme »', 'feuille « Supprimer cette série ? »', 'progression', 'minuteur', 'tir simulé en cours', 'feuille « Quitter la série ? »']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F92 390 x 844, texte à 200 % : les trois messages de l'écran photo (écart de coups, bouton doublé, alerte de taille) étaient bien affichés ensemble pendant le contrôle",
+  "resultat": "réussi",
+  "detail": "[True, True, True]",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F93 390 x 844, texte à 200 % : constat, nom d'arme de 40 lettres sans espace",
+  "resultat": "constat",
+  "detail": "la page déborde : False (390 px pour 390) ; hors écran : [] ; coupé : []",
+  "preuve": ""
+ }
+]

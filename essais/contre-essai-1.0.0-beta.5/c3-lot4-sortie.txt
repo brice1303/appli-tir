@@ -1,0 +1,40 @@
+OK      clavier, épreuve 830, Entrée frappée deux fois (collées) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.7 s, curseur sur btn-min-passer
+OK      clavier, épreuve 830, Entrée frappée deux fois (à 100 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.6 s, curseur sur btn-min-passer
+OK      clavier, épreuve 830, Entrée frappée deux fois (à 150 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.5 s, curseur sur btn-min-passer
+OK      clavier, épreuve 830, Entrée frappée deux fois (à 300 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.4 s, curseur sur btn-min-passer
+OK      clavier, épreuve 821, Entrée frappée deux fois (collées) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.7 s, curseur sur btn-min-passer
+OK      clavier, épreuve 821, Entrée frappée deux fois (à 100 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.6 s, curseur sur btn-min-passer
+OK      clavier, épreuve 821, Entrée frappée deux fois (à 150 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.5 s, curseur sur btn-min-passer
+OK      clavier, épreuve 821, Entrée frappée deux fois (à 300 ms) sur « Passer cette attente » pendant la préparation : chargement, une minute | étape 2 CHARGEZ, reste 59.4 s, curseur sur btn-min-passer
+OK      clavier, Entrée frappée une seconde fois 450 ms après (voulu) : le chargement est passé à son tour | étape 3 TIREZ
+ECHEC   clavier, épreuve 830, Entrée MAINTENUE 700 ms sur « Passer cette attente » pendant la préparation (7 appuis répétés) : on doit rester au chargement | étape 3 TIREZ, écran permis, pause False, arrêt armé False, reste 179.3 s, sons demandés : ['bip-court', 'bip-grave', 'bip-long']
+ECHEC   clavier, épreuve 830, Entrée MAINTENUE 1500 ms sur « Passer cette attente » pendant la préparation (29 appuis répétés) : on doit rester au chargement | étape 3 TIREZ, écran permis, pause False, arrêt armé False, reste 178.9 s, sons demandés : ['bip-court', 'bip-grave', 'bip-long']
+ECHEC   clavier, épreuve 821, Entrée MAINTENUE 700 ms sur « Passer cette attente » pendant la préparation (7 appuis répétés) : on doit rester au chargement | étape 3 ATTENTION, écran interdit, pause False, arrêt armé False, reste 6.3 s, sons demandés : ['bip-court', 'bip-grave', 'bip-court']
+ECHEC   clavier, épreuve 821, Entrée MAINTENUE 1500 ms sur « Passer cette attente » pendant la préparation (29 appuis répétés) : on doit rester au chargement | étape 3 ATTENTION, écran interdit, pause False, arrêt armé False, reste 5.9 s, sons demandés : ['bip-court', 'bip-grave', 'bip-court']
+OK      clavier, Entrée frappée deux fois (collées) sur « Valider » : série notée une fois, toujours sur ce « stop » | étape 9 STOP, validée True, curseur sur btn-min-suite
+OK      clavier, Entrée frappée deux fois (collées) sur « Série suivante » : chargement, ni pause ni arrêt armé | étape 10 CHARGEZ, pause False
+OK      clavier, Entrée frappée deux fois (à 150 ms) sur « Valider » : série notée une fois, toujours sur ce « stop » | étape 9 STOP, validée True, curseur sur btn-min-suite
+OK      clavier, Entrée frappée deux fois (à 150 ms) sur « Série suivante » : chargement, ni pause ni arrêt armé | étape 10 CHARGEZ, pause False
+OK      clavier, Entrée frappée deux fois (à 300 ms) sur « Valider » : série notée une fois, toujours sur ce « stop » | étape 9 STOP, validée True, curseur sur btn-min-suite
+OK      clavier, Entrée frappée deux fois (à 300 ms) sur « Série suivante » : chargement, ni pause ni arrêt armé | étape 10 CHARGEZ, pause False
+ECHEC   clavier, Entrée MAINTENUE 1 500 ms sur « Valider » (29 appuis répétés) : la série est notée et on reste sur ce « stop » | étape 10 CHARGEZ (on était à l'étape 9), validée True, pause False, séries notées 1, boutons ['Pause', 'Passer cette attente', 'Arrêter']
+OK      clavier, Entrée maintenue 1 200 ms sur un gong (21 appuis répétés) : le gong est coché, une fois | gongs cochés : [5]
+OK      clavier, Espace frappé deux fois sur un gong : coché puis décoché (voulu) | [5]
+OK      clavier, Entrée frappée deux fois (collées) sur « Arrêter » : confirmation demandée, minuteur toujours en cours | en cours : True, boutons ['Pause', 'Passer cette attente', "Confirmer l'arrêt"]
+OK      clavier, Entrée frappée deux fois (à 150 ms) sur « Arrêter » : confirmation demandée, minuteur toujours en cours | en cours : True, boutons ['Pause', 'Passer cette attente', "Confirmer l'arrêt"]
+OK      clavier, Entrée frappée deux fois (à 300 ms) sur « Arrêter » : confirmation demandée, minuteur toujours en cours | en cours : True, boutons ['Pause', 'Passer cette attente', "Confirmer l'arrêt"]
+ECHEC   clavier, Entrée MAINTENUE 1 200 ms sur « Arrêter » (21 appuis répétés) : le minuteur doit rester en cours | en cours : False ; écran : liste, annonce « Minuteur arrêté. »
+OK      clavier, Entrée frappée deux fois (collées) sur « Ne pas garder » : le résultat est toujours là, confirmation demandée | Confirmer : ne pas garder
+OK      clavier, Entrée une troisième fois, voulue : « Match non gardé. » | Match non gardé.
+OK      clavier, Entrée frappée deux fois (à 150 ms) sur « Ne pas garder » : le résultat est toujours là, confirmation demandée | Confirmer : ne pas garder
+OK      clavier, Entrée frappée deux fois (à 300 ms) sur « Ne pas garder » : le résultat est toujours là, confirmation demandée | Confirmer : ne pas garder
+ECHEC   clavier, Entrée MAINTENUE 1 200 ms sur « Ne pas garder » (21 appuis répétés) : le résultat de 4 séries doit être encore là | résultat encore affiché : False ; Match non gardé.
+OK      clavier, Entrée frappée trois fois sur « Garder ce match » : un seul match gardé | 1 match(s)
+OK      clavier, Entrée frappée deux fois (à 150 ms) sur « Supprimer ce match » : le match est toujours là | 1 match(s)
+INFO    clavier, Entrée MAINTENUE 1 200 ms sur « Confirmer la suppression » d'un match (21 appuis répétés) | matchs restants : 0
+OK      clavier, Entrée MAINTENUE 1 500 ms dans le nom d'une arme (29 appuis répétés) : une seule arme enregistrée | ['Ma carabine'] ; feuille ouverte à la fin : False ; messages : []
+OK      clavier, Entrée MAINTENUE 1 500 ms dans le nom d'un programme (28 appuis répétés) : un seul programme, et aucun minuteur lancé | ['Au clavier'] ; écran à la fin : liste
+OK      clavier, Entrée MAINTENUE 1 500 ms sur « Démarrer l'épreuve » (29 appuis répétés) : l'épreuve démarre et reste à la préparation | étape 1 PRÉPARATION, curseur sur min-mot
+
+29 réussis, 7 échecs, 0 non faits, 1 constats / 37
+fini 0

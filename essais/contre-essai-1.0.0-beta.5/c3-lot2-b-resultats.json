@@ -1,0 +1,100 @@
+[
+ {
+  "lot": "2",
+  "code": "C2-D6 390 × 844, « Nouveau programme » au clavier : chacun des 20 champs et boutons atteints par Tab est visible, au-dessus du bouton collé",
+  "resultat": "réussi",
+  "detail": "en défaut : []",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D6 390 × 844, même feuille avec six étapes : 48 champs et boutons, tous visibles",
+  "resultat": "réussi",
+  "detail": "en défaut : []",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D6 390 × 844, autres feuilles longues au clavier (Sons avec 6 sons, épreuve, arme, lot, séance, fiche d'un match) : chaque champ atteint par Tab est visible",
+  "resultat": "réussi",
+  "detail": "champs parcourus : {'Sons, 6 sons importés': 16, 'Épreuve 830': 3, 'Nouvelle arme': 7, 'Nouveau lot': 6, 'Nouvelle séance': 8, \"Fiche d'un match 830\": 4} ; en défaut : {}",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D6 390 × 844 : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D6 320 × 568, « Nouveau programme » au clavier : chacun des 20 champs et boutons atteints par Tab est visible, au-dessus du bouton collé",
+  "resultat": "réussi",
+  "detail": "en défaut : []",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D6 320 × 568, même feuille avec six étapes : 48 champs et boutons, tous visibles",
+  "resultat": "réussi",
+  "detail": "en défaut : []",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D6 320 × 568, autres feuilles longues au clavier (Sons avec 6 sons, épreuve, arme, lot, séance, fiche d'un match) : chaque champ atteint par Tab est visible",
+  "resultat": "réussi",
+  "detail": "champs parcourus : {'Sons, 6 sons importés': 16, 'Épreuve 830': 3, 'Nouvelle arme': 7, 'Nouveau lot': 6, 'Nouvelle séance': 8, \"Fiche d'un match 830\": 4} ; en défaut : {}",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D6 320 × 568 : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D7 320 × 568, texte à 200 %, liste défilée de 728 px, « Démarrer l'épreuve » : le mot et le temps sont dans l'écran au départ",
+  "resultat": "réussi",
+  "detail": "au départ : {'defilement': 0, 'fenetre': 568, 'mot': [116, 158], 'temps': [170, 253], 'ok': True} ; après « Passer » : {'defilement': 224, 'fenetre': 568, 'mot': [-108, -66], 'temps': [-54, 29], 'ok': False}",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D7 320 × 568, texte à 200 %, programme libre démarré depuis la liste défilée de 1732 px : le mot et le temps sont dans l'écran",
+  "resultat": "réussi",
+  "detail": "{'defilement': 0, 'fenetre': 568, 'mot': [76, 118], 'temps': [130, 213], 'ok': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D7 390 × 844, texte à 200 %, liste défilée de 121 px, « Démarrer l'épreuve » : le mot et le temps sont dans l'écran au départ",
+  "resultat": "réussi",
+  "detail": "au départ : {'defilement': 0, 'fenetre': 844, 'mot': [128, 179], 'temps': [191, 292], 'ok': True} ; après « Passer » : {'defilement': 0, 'fenetre': 844, 'mot': [148, 199], 'temps': [211, 312], 'ok': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D7 390 × 844, texte à 200 %, programme libre démarré depuis la liste défilée de 1266 px : le mot et le temps sont dans l'écran",
+  "resultat": "réussi",
+  "detail": "{'defilement': 0, 'fenetre': 844, 'mot': [190, 241], 'temps': [253, 354], 'ok': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D7 320 × 568, liste défilée de 0 px, « Démarrer l'épreuve » : le mot et le temps sont dans l'écran au départ",
+  "resultat": "réussi",
+  "detail": "au départ : {'defilement': 0, 'fenetre': 568, 'mot': [84, 126], 'temps': [138, 222], 'ok': True} ; après « Passer » : {'defilement': 0, 'fenetre': 568, 'mot': [84, 126], 'temps': [138, 222], 'ok': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "2",
+  "code": "C2-D7 320 × 568, programme libre démarré depuis la liste défilée de 453 px : le mot et le temps sont dans l'écran",
+  "resultat": "réussi",
+  "detail": "{'defilement': 0, 'fenetre': 568, 'mot': [116, 158], 'temps': [170, 254], 'ok': True}",
+  "preuve": ""
+ }
+]

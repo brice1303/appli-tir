@@ -1,0 +1,30 @@
+{
+ "nom": "P3-A11-troisieme-NEGE",
+ "date": "2026-12-30T12:59:02+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 6.7,
+ "faits": 2,
+ "reussis": 1,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "S10a",
+   "quoi": "Doublure du verrou d'écran, accordée 1,5 s après la demande ; minuteur quitté 0,4 s après son départ : le verrou accordé ensuite est rendu",
+   "resultat": "échec",
+   "attendu": "[True]",
+   "obtenu": "verrous accordés, rendus ou non : [False]",
+   "preuve": null,
+   "etapes": "page neuve ; wakeLock.request remplacé par une doublure qui répond après 1,5 s ; épreuve 821 démarrée ; 0,4 s : retour ; attendre 2,2 s"
+  },
+  {
+   "id": "S10b",
+   "quoi": "Témoin : minuteur en marche, le verrou est tenu ; minuteur quitté, il est rendu",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "en marche : [False, False] ; après le retour : [False, True]",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

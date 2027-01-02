@@ -1,0 +1,58 @@
+[
+ {
+  "lot": "8b",
+  "code": "Matériel, Entrée MAINTENUE 1 500 ms sur « Ajouter une arme », « Ajouter un lot », « Ajouter une séance » : rien n'est enregistré",
+  "resultat": "échec",
+  "detail": "{'Ajouter une arme': {'appuis': 29, 'feuille': 'Nouvelle arme', 'messages': ['Donne un nom à cette arme, par exemple « Carabine du club ».'], 'curseur': 'fiche-arme-nom', 'enregistre': {}}, 'Ajouter un lot': {'appuis': 29, 'feuille': 'Nouveau lot de munitions', 'messages': ['Donne un nom à ce lot, par exemple la marque et le type.'], 'curseur': 'lot-nom', 'enregistre': {}}, 'Ajouter une séance': {'appuis': 29, 'feuille': None, 'messages': [], 'curseur': 'H1', 'enregistre': {'carnet_tirs': 1}}}",
+  "preuve": ""
+ },
+ {
+  "lot": "8b",
+  "code": "Matériel, mêmes gestes : la feuille qui s'ouvre n'affiche aucun message d'erreur avant que le tireur ait écrit quoi que ce soit",
+  "resultat": "échec",
+  "detail": "{'Ajouter une arme': ['Donne un nom à cette arme, par exemple « Carabine du club ».'], 'Ajouter un lot': ['Donne un nom à ce lot, par exemple la marque et le type.'], 'Ajouter une séance': []}",
+  "preuve": ""
+ },
+ {
+  "lot": "8b",
+  "code": "Matériel, Entrée MAINTENUE 1 500 ms sur la ligne d'une arme puis d'une séance déjà enregistrées : les fiches ne changent pas, aucune en double",
+  "resultat": "réussi",
+  "detail": "{\"ligne d'une arme\": {'appuis': 29, 'feuille': None, 'messages': [], 'curseur': 'H1'}, \"ligne d'une séance\": {'appuis': 29, 'feuille': None, 'messages': [], 'curseur': 'H1'}}",
+  "preuve": ""
+ },
+ {
+  "lot": "8b",
+  "code": "Matériel, mêmes gestes : la fiche reste ouverte pour être lue (elle ne se referme pas toute seule)",
+  "resultat": "échec",
+  "detail": "{\"ligne d'une arme\": None, \"ligne d'une séance\": None}",
+  "preuve": ""
+ },
+ {
+  "lot": "8b",
+  "code": "Entrée maintenue sur les feuilles du Matériel : console",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright']",
+  "preuve": ""
+ },
+ {
+  "lot": "8b",
+  "code": "Minuteur, Entrée MAINTENUE 1 500 ms sur la ligne de l'épreuve 830 puis sur « Nouveau programme » : aucune épreuve lancée, aucun programme enregistré",
+  "resultat": "réussi",
+  "detail": "{'épreuve 830': {'appuis': 29, 'feuille': 'Épreuve 830', 'messages': [], 'curseur': 'BUTTON', 'en_cours': False, 'programmes': 0}, 'Nouveau programme': {'appuis': 29, 'feuille': 'Nouveau programme', 'messages': ['Donne un nom à ce programme.'], 'curseur': 'prog-nom', 'en_cours': False, 'programmes': 0}}",
+  "preuve": ""
+ },
+ {
+  "lot": "8b",
+  "code": "Minuteur, mêmes gestes : aucun message d'erreur sur la feuille qui s'ouvre",
+  "resultat": "échec",
+  "detail": "{'épreuve 830': [], 'Nouveau programme': ['Donne un nom à ce programme.']}",
+  "preuve": ""
+ },
+ {
+  "lot": "8b",
+  "code": "Entrée maintenue sur les feuilles du minuteur : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

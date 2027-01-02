@@ -1,0 +1,24 @@
+
+pistolet-vitesse-25m, 1.302 mm/px, trou de 4.3 px ; trait de rayon 69.12 px (zone de 180 mm), décalage 0.3 px, graine 9002
+bêta 6 : 8 tirs, 8 comptés, 0 manqué(s), 0 en trop, taches écartées « sur un trait » : 0
+bêta 5 : 8 tirs, 8 comptés, 0 manqué(s), 0 en trop
+  tir 1 à 2423 ms, (320.1 ; 245.3) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 15 px, part sur un trait 0.11
+  tir 2 à 4465 ms, (290.8 ; 289.6) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 19 px, part sur un trait 0.54
+  tir 3 à 6579 ms, (238.7 ; 300.1) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 25 px, part sur un trait 0.30
+  tir 4 à 8342 ms, (194.4 ; 270.8) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 17 px, part sur un trait 0.16
+  tir 5 à 10456 ms, (183.9 ; 218.7) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 17 px, part sur un trait 0.19
+  tir 6 à 12387 ms, (213.2 ; 174.4) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 22 px, part sur un trait 0.11
+  tir 7 à 14737 ms, (265.3 ; 163.9) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 29 px, part sur un trait 0.19
+  tir 8 à 17179 ms, (309.6 ; 193.2) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 16 px, part sur un trait 0.08
+
+pistolet-vitesse-25m, 1.302 mm/px, trou de 4.3 px ; trait de rayon 130.56 px (zone de 340 mm), décalage 0 px, graine 9002
+bêta 6 : 8 tirs, 8 comptés, 0 manqué(s), 0 en trop, taches écartées « sur un trait » : 0
+bêta 5 : 8 tirs, 8 comptés, 0 manqué(s), 0 en trop
+  tir 1 à 2423 ms, (380.2 ; 256.9) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 16 px, part sur un trait 0.29
+  tir 2 à 4465 ms, (325.0 ; 340.3) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 9 px, part sur un trait 0.03
+  tir 3 à 6579 ms, (227.1 ; 360.2) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 18 px, part sur un trait 0.19
+  tir 4 à 8342 ms, (143.7 ; 305.0) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 16 px, part sur un trait 0.11
+  tir 5 à 10456 ms, (123.8 ; 207.1) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 19 px, part sur un trait 0.10
+  tir 6 à 12387 ms, (179.0 ; 123.7) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 20 px, part sur un trait 0.11
+  tir 7 à 14737 ms, (276.9 ; 103.8) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 20 px, part sur un trait 0.12
+  tir 8 à 17179 ms, (360.3 ; 159.0) px : bêta 6 compté, bêta 5 compté ; tache vue par la bêta 5 : 16 px, part sur un trait 0.46

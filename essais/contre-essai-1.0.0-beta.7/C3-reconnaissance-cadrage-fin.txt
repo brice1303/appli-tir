@@ -1,0 +1,610 @@
+Appli : /home/claude/clone-tir/app
+Lecture : ligne = cible vraie de la photo et variante ; colonnes = cible choisie par le tireur. = juste ; Q question juste ; . pas de question ; FQ fausse question ; MP mauvaise proposition ; R refusée.
+cible vraie | variante | car10   pis10   c50     vit25   car50   car300  
+car10   | 3:4 debout, cadre à 1.00 rayon           | R       -       R       -       -       -       
+car10   | 900 x 1100, cadre à 1.00 rayon           | R       -       R       -       -       -       
+car10   | 4:3 couché, cadre à 1.00 rayon           | R       -       R       -       -       -       
+car10   | 9:16 debout, cadre à 1.00 rayon          | R       -       R       -       -       -       
+car10   | 3:4 debout, cadre à 1.03 rayon           | =       -       .       -       -       -       
+car10   | 900 x 1100, cadre à 1.03 rayon           | =       -       .       -       -       -       
+car10   | 4:3 couché, cadre à 1.03 rayon           | =       -       .       -       -       -       
+car10   | 9:16 debout, cadre à 1.03 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.06 rayon           | =       -       .       -       -       -       
+car10   | 900 x 1100, cadre à 1.06 rayon           | =       -       .       -       -       -       
+car10   | 4:3 couché, cadre à 1.06 rayon           | =       -       .       -       -       -       
+car10   | 9:16 debout, cadre à 1.06 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.09 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.09 rayon           | =       -       .       -       -       -       
+car10   | 4:3 couché, cadre à 1.09 rayon           | =       -       .       -       -       -       
+car10   | 9:16 debout, cadre à 1.09 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.12 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.12 rayon           | =       -       .       -       -       -       
+car10   | 4:3 couché, cadre à 1.12 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.12 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.15 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.15 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.15 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.15 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.18 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.18 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.18 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.18 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.21 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.21 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.21 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.21 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.24 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.24 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.24 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.24 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.27 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.27 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.27 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.27 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.30 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.30 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.30 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.30 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.33 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.33 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.33 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.33 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.36 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.36 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.36 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.36 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.39 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.39 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.39 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.39 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.42 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.42 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.42 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.42 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.45 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.45 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.45 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.45 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.48 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.48 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.48 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.48 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.51 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.51 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.51 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.51 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.54 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.54 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.54 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.54 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.57 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.57 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.57 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.57 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.60 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.60 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.60 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.60 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.63 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.63 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.63 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.63 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.66 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.66 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.66 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.66 rayon          | =       -       Q       -       -       -       
+car10   | 3:4 debout, cadre à 1.69 rayon           | =       -       Q       -       -       -       
+car10   | 900 x 1100, cadre à 1.69 rayon           | =       -       Q       -       -       -       
+car10   | 4:3 couché, cadre à 1.69 rayon           | =       -       Q       -       -       -       
+car10   | 9:16 debout, cadre à 1.69 rayon          | =       -       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.00 rayon           | -       R       R       -       -       -       
+pis10   | 900 x 1100, cadre à 1.00 rayon           | -       R       R       -       -       -       
+pis10   | 4:3 couché, cadre à 1.00 rayon           | -       R       R       -       -       -       
+pis10   | 9:16 debout, cadre à 1.00 rayon          | -       R       R       -       -       -       
+pis10   | 3:4 debout, cadre à 1.03 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.03 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.03 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.03 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.06 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.06 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.06 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.06 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.09 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.09 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.09 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.09 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.12 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.12 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.12 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.12 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.15 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.15 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.15 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.15 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.18 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.18 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.18 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.18 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.21 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.21 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.21 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.21 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.24 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.24 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.24 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.24 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.27 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.27 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.27 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.27 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.30 rayon           | -       =       .       -       -       -       
+pis10   | 900 x 1100, cadre à 1.30 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.30 rayon           | -       =       .       -       -       -       
+pis10   | 9:16 debout, cadre à 1.30 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.33 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.33 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.33 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.33 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.36 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.36 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.36 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.36 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.39 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.39 rayon           | -       =       .       -       -       -       
+pis10   | 4:3 couché, cadre à 1.39 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.39 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.42 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.42 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.42 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.42 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.45 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.45 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.45 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.45 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.48 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.48 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.48 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.48 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.51 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.51 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.51 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.51 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.54 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.54 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.54 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.54 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.57 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.57 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.57 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.57 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.60 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.60 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.60 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.60 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.63 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.63 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.63 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.63 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.66 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.66 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.66 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.66 rayon          | -       =       Q       -       -       -       
+pis10   | 3:4 debout, cadre à 1.69 rayon           | -       =       Q       -       -       -       
+pis10   | 900 x 1100, cadre à 1.69 rayon           | -       =       Q       -       -       -       
+pis10   | 4:3 couché, cadre à 1.69 rayon           | -       =       Q       -       -       -       
+pis10   | 9:16 debout, cadre à 1.69 rayon          | -       =       Q       -       -       -       
+c50     | 3:4 debout, cadre à 1.00 rayon           | -       -       R       -       -       -       
+c50     | 900 x 1100, cadre à 1.00 rayon           | -       -       R       -       -       -       
+c50     | 4:3 couché, cadre à 1.00 rayon           | -       -       R       -       -       -       
+c50     | 9:16 debout, cadre à 1.00 rayon          | -       -       R       -       -       -       
+c50     | 3:4 debout, cadre à 1.03 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.03 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.03 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.03 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.06 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.06 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.06 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.06 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.09 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.09 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.09 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.09 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.12 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.12 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.12 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.12 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.15 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.15 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.15 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.15 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.18 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.18 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.18 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.18 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.21 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.21 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.21 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.21 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.24 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.24 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.24 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.24 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.27 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.27 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.27 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.27 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.30 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.30 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.30 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.30 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.33 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.33 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.33 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.33 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.36 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.36 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.36 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.36 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.39 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.39 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.39 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.39 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.42 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.42 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.42 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.42 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.45 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.45 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.45 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.45 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.48 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.48 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.48 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.48 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.51 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.51 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.51 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.51 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.54 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.54 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.54 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.54 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.57 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.57 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.57 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.57 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.60 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.60 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.60 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.60 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.63 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.63 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.63 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.63 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.66 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.66 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.66 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.66 rayon          | -       -       =       -       -       -       
+c50     | 3:4 debout, cadre à 1.69 rayon           | -       -       =       -       -       -       
+c50     | 900 x 1100, cadre à 1.69 rayon           | -       -       =       -       -       -       
+c50     | 4:3 couché, cadre à 1.69 rayon           | -       -       =       -       -       -       
+c50     | 9:16 debout, cadre à 1.69 rayon          | -       -       =       -       -       -       
+vit25   | 3:4 debout, cadre à 1.00 rayon           | -       -       R       R       -       -       
+vit25   | 900 x 1100, cadre à 1.00 rayon           | -       -       R       R       -       -       
+vit25   | 4:3 couché, cadre à 1.00 rayon           | -       -       R       R       -       -       
+vit25   | 9:16 debout, cadre à 1.00 rayon          | -       -       R       R       -       -       
+vit25   | 3:4 debout, cadre à 1.03 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.03 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.03 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.03 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.06 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.06 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.06 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.06 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.09 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.09 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.09 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.09 rayon          | -       -       R       R       -       -       
+vit25   | 3:4 debout, cadre à 1.12 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.12 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.12 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.12 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.15 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.15 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.15 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.15 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.18 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.18 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.18 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.18 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.21 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.21 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.21 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.21 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.24 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.24 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.24 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.24 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.27 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.27 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.27 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.27 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.30 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.30 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.30 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.30 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.33 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.33 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.33 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.33 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.36 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.36 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.36 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.36 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.39 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.39 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.39 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.39 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.42 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.42 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.42 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.42 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.45 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.45 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.45 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.45 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.48 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.48 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.48 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.48 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.51 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.51 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.51 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.51 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.54 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.54 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.54 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.54 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.57 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.57 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.57 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.57 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.60 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.60 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.60 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.60 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.63 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.63 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.63 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.63 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.66 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.66 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.66 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.66 rayon          | -       -       .       =       -       -       
+vit25   | 3:4 debout, cadre à 1.69 rayon           | -       -       .       =       -       -       
+vit25   | 900 x 1100, cadre à 1.69 rayon           | -       -       .       =       -       -       
+vit25   | 4:3 couché, cadre à 1.69 rayon           | -       -       .       =       -       -       
+vit25   | 9:16 debout, cadre à 1.69 rayon          | -       -       .       =       -       -       
+car50   | 3:4 debout, cadre à 1.00 rayon           | -       -       R       -       R       -       
+car50   | 900 x 1100, cadre à 1.00 rayon           | -       -       R       -       R       -       
+car50   | 4:3 couché, cadre à 1.00 rayon           | -       -       R       -       R       -       
+car50   | 9:16 debout, cadre à 1.00 rayon          | -       -       R       -       R       -       
+car50   | 3:4 debout, cadre à 1.03 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.03 rayon           | -       -       .       -       =       -       
+car50   | 4:3 couché, cadre à 1.03 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.03 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.06 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.06 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.06 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.06 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.09 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.09 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.09 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.09 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.12 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.12 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.12 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.12 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.15 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.15 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.15 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.15 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.18 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.18 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.18 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.18 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.21 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.21 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.21 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.21 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.24 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.24 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.24 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.24 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.27 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.27 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.27 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.27 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.30 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.30 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.30 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.30 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.33 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.33 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.33 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.33 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.36 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.36 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.36 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.36 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.39 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.39 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.39 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.39 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.42 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.42 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.42 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.42 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.45 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.45 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.45 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.45 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.48 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.48 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.48 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.48 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.51 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.51 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.51 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.51 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.54 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.54 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.54 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.54 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.57 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.57 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.57 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.57 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.60 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.60 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.60 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.60 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.63 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.63 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.63 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.63 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.66 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.66 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.66 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.66 rayon          | -       -       Q       -       =       -       
+car50   | 3:4 debout, cadre à 1.69 rayon           | -       -       Q       -       =       -       
+car50   | 900 x 1100, cadre à 1.69 rayon           | -       -       Q       -       =       -       
+car50   | 4:3 couché, cadre à 1.69 rayon           | -       -       Q       -       =       -       
+car50   | 9:16 debout, cadre à 1.69 rayon          | -       -       Q       -       =       -       
+car300  | 3:4 debout, cadre à 1.00 rayon           | -       -       R       -       -       R       
+car300  | 900 x 1100, cadre à 1.00 rayon           | -       -       R       -       -       R       
+car300  | 4:3 couché, cadre à 1.00 rayon           | -       -       R       -       -       R       
+car300  | 9:16 debout, cadre à 1.00 rayon          | -       -       R       -       -       R       
+car300  | 3:4 debout, cadre à 1.03 rayon           | -       -       .       -       -       =       
+car300  | 900 x 1100, cadre à 1.03 rayon           | -       -       .       -       -       =       
+car300  | 4:3 couché, cadre à 1.03 rayon           | -       -       .       -       -       =       
+car300  | 9:16 debout, cadre à 1.03 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.06 rayon           | -       -       .       -       -       =       
+car300  | 900 x 1100, cadre à 1.06 rayon           | -       -       .       -       -       =       
+car300  | 4:3 couché, cadre à 1.06 rayon           | -       -       .       -       -       =       
+car300  | 9:16 debout, cadre à 1.06 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.09 rayon           | -       -       MP      -       -       FQ      
+car300  | 900 x 1100, cadre à 1.09 rayon           | -       -       .       -       -       =       
+car300  | 4:3 couché, cadre à 1.09 rayon           | -       -       .       -       -       =       
+car300  | 9:16 debout, cadre à 1.09 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.12 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.12 rayon           | -       -       .       -       -       =       
+car300  | 4:3 couché, cadre à 1.12 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.12 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.15 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.15 rayon           | -       -       .       -       -       =       
+car300  | 4:3 couché, cadre à 1.15 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.15 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.18 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.18 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.18 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.18 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.21 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.21 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.21 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.21 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.24 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.24 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.24 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.24 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.27 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.27 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.27 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.27 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.30 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.30 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.30 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.30 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.33 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.33 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.33 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.33 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.36 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.36 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.36 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.36 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.39 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.39 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.39 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.39 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.42 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.42 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.42 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.42 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.45 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.45 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.45 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.45 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.48 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.48 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.48 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.48 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.51 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.51 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.51 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.51 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.54 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.54 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.54 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.54 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.57 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.57 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.57 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.57 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.60 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.60 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.60 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.60 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.63 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.63 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.63 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.63 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.66 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.66 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.66 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.66 rayon          | -       -       Q       -       -       =       
+car300  | 3:4 debout, cadre à 1.69 rayon           | -       -       Q       -       -       =       
+car300  | 900 x 1100, cadre à 1.69 rayon           | -       -       Q       -       -       =       
+car300  | 4:3 couché, cadre à 1.69 rayon           | -       -       Q       -       -       =       
+car300  | 9:16 debout, cadre à 1.69 rayon          | -       -       Q       -       -       =       
+
+Bilan : juste 550 ; FAUSSE QUESTION 1 ; question juste 314 ; MAUVAISE PROPOSITION 1 ; pas de question 144 ; refusée 46
+
+Cas fautifs, et photos refusées avec la bonne cible :
+  refusée | photo car10, 3:4 debout, cadre à 1.00 rayon | cible choisie car10 | coupee
+  refusée | photo car10, 900 x 1100, cadre à 1.00 rayon | cible choisie car10 | coupee
+  refusée | photo car10, 4:3 couché, cadre à 1.00 rayon | cible choisie car10 | coupee
+  refusée | photo car10, 9:16 debout, cadre à 1.00 rayon | cible choisie car10 | coupee
+  refusée | photo pis10, 3:4 debout, cadre à 1.00 rayon | cible choisie pis10 | coupee
+  refusée | photo pis10, 900 x 1100, cadre à 1.00 rayon | cible choisie pis10 | coupee
+  refusée | photo pis10, 4:3 couché, cadre à 1.00 rayon | cible choisie pis10 | coupee
+  refusée | photo pis10, 9:16 debout, cadre à 1.00 rayon | cible choisie pis10 | coupee
+  refusée | photo c50, 3:4 debout, cadre à 1.00 rayon | cible choisie c50 | coupee
+  refusée | photo c50, 900 x 1100, cadre à 1.00 rayon | cible choisie c50 | coupee
+  refusée | photo c50, 4:3 couché, cadre à 1.00 rayon | cible choisie c50 | coupee
+  refusée | photo c50, 9:16 debout, cadre à 1.00 rayon | cible choisie c50 | coupee
+  refusée | photo vit25, 3:4 debout, cadre à 1.00 rayon | cible choisie vit25 | coupee
+  refusée | photo vit25, 900 x 1100, cadre à 1.00 rayon | cible choisie vit25 | coupee
+  refusée | photo vit25, 4:3 couché, cadre à 1.00 rayon | cible choisie vit25 | coupee
+  refusée | photo vit25, 9:16 debout, cadre à 1.00 rayon | cible choisie vit25 | coupee
+  refusée | photo vit25, 9:16 debout, cadre à 1.09 rayon | cible choisie vit25 | coupee
+  refusée | photo car50, 3:4 debout, cadre à 1.00 rayon | cible choisie car50 | coupee
+  refusée | photo car50, 900 x 1100, cadre à 1.00 rayon | cible choisie car50 | coupee
+  refusée | photo car50, 4:3 couché, cadre à 1.00 rayon | cible choisie car50 | coupee
+  refusée | photo car50, 9:16 debout, cadre à 1.00 rayon | cible choisie car50 | coupee
+  refusée | photo car300, 3:4 debout, cadre à 1.00 rayon | cible choisie car300 | coupee
+  refusée | photo car300, 900 x 1100, cadre à 1.00 rayon | cible choisie car300 | coupee
+  refusée | photo car300, 4:3 couché, cadre à 1.00 rayon | cible choisie car300 | coupee
+  refusée | photo car300, 9:16 debout, cadre à 1.00 rayon | cible choisie car300 | coupee
+  MAUVAISE PROPOSITION | photo car300, 3:4 debout, cadre à 1.09 rayon | cible choisie c50 | propose car10 ; car10 colle 0.936px 4/3, pis10 non -px 2/2, c50 non -px 1/2, vit25 non -px 0/0, car50 non -px 2/3, car300 non 0.191px 3/3
+  FAUSSE QUESTION | photo car300, 3:4 debout, cadre à 1.09 rayon | cible choisie car300 | propose car10 ; car10 colle 0.936px 4/3, pis10 non -px 2/2, c50 non -px 1/2, vit25 non -px 0/0, car50 non -px 2/3, car300 non 0.191px 3/3

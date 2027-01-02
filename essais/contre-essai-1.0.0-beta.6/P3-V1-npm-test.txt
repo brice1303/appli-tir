@@ -1,0 +1,998 @@
+
+> mouche@1.0.0-beta.6 test
+> node --test essais/node/*.test.mjs
+
+TAP version 13
+# Subtest: la version de la base reste 1 : une page d'une version précédente doit pouvoir continuer à lire et écrire
+ok 1 - la version de la base reste 1 : une page d'une version précédente doit pouvoir continuer à lire et écrire
+  ---
+  duration_ms: 2.547081
+  type: 'test'
+  ...
+# Subtest: fiches : créer, lister dans l'ordre de création, modifier sans doublon, supprimer
+ok 2 - fiches : créer, lister dans l'ordre de création, modifier sans doublon, supprimer
+  ---
+  duration_ms: 8.2012
+  type: 'test'
+  ...
+# Subtest: munitions d'une série : le stock baisse du nombre de coups, jamais sous zéro, et la série dit ce qui est vraiment sorti
+ok 3 - munitions d'une série : le stock baisse du nombre de coups, jamais sous zéro, et la série dit ce qui est vraiment sorti
+  ---
+  duration_ms: 1.748031
+  type: 'test'
+  ...
+# Subtest: munitions d'une série : reprise après un enregistrement coupé, les cartouches ne sortent pas une seconde fois
+ok 4 - munitions d'une série : reprise après un enregistrement coupé, les cartouches ne sortent pas une seconde fois
+  ---
+  duration_ms: 1.221519
+  type: 'test'
+  ...
+# Subtest: munitions d'une série : changer de lot rend les cartouches à l'ancien et les sort du nouveau ; sans lot, elles retournent
+ok 5 - munitions d'une série : changer de lot rend les cartouches à l'ancien et les sort du nouveau ; sans lot, elles retournent
+  ---
+  duration_ms: 6.577083
+  type: 'test'
+  ...
+# Subtest: match : gardé d'un seul bloc avec la sortie de ses cartouches, une seule fois, sans effacer le match en attente d'un autre
+ok 6 - match : gardé d'un seul bloc avec la sortie de ses cartouches, une seule fois, sans effacer le match en attente d'un autre
+  ---
+  duration_ms: 1.33374
+  type: 'test'
+  ...
+# Subtest: nom libre : « Mon arme », puis « Mon arme (2) », sans tenir compte des majuscules
+ok 7 - nom libre : « Mon arme », puis « Mon arme (2) », sans tenir compte des majuscules
+  ---
+  duration_ms: 0.766521
+  type: 'test'
+  ...
+# Subtest: reprise : sans arme, rien n'est créé
+ok 8 - reprise : sans arme, rien n'est créé
+  ---
+  duration_ms: 1.080832
+  type: 'test'
+  ...
+# Subtest: reprise : l'arme sans nom d'une version précédente devient la fiche « Mon arme », et le réglage pointe vers elle
+ok 9 - reprise : l'arme sans nom d'une version précédente devient la fiche « Mon arme », et le réglage pointe vers elle
+  ---
+  duration_ms: 1.171189
+  type: 'test'
+  ...
+# Subtest: reprise : rejouée, elle ne crée pas de doublon
+ok 10 - reprise : rejouée, elle ne crée pas de doublon
+  ---
+  duration_ms: 1.122796
+  type: 'test'
+  ...
+# Subtest: reprise : une ancienne page réécrit le réglage sans identifiant, mêmes valeurs : la fiche existante est reprise
+ok 11 - reprise : une ancienne page réécrit le réglage sans identifiant, mêmes valeurs : la fiche existante est reprise
+  ---
+  duration_ms: 1.21168
+  type: 'test'
+  ...
+# Subtest: reprise : une ancienne page change la distance, une seule fiche : la fiche est mise à jour, pas doublée
+ok 12 - reprise : une ancienne page change la distance, une seule fiche : la fiche est mise à jour, pas doublée
+  ---
+  duration_ms: 0.961828
+  type: 'test'
+  ...
+# Subtest: reprise : plusieurs fiches et un réglage sans identifiant aux valeurs inconnues : une fiche de plus, au nom libre, sans toucher aux autres
+ok 13 - reprise : plusieurs fiches et un réglage sans identifiant aux valeurs inconnues : une fiche de plus, au nom libre, sans toucher aux autres
+  ---
+  duration_ms: 1.066148
+  type: 'test'
+  ...
+# Subtest: reprise : plusieurs fiches et un réglage sans identifiant aux valeurs d'une fiche : c'est elle qui est reprise, avec son lot
+ok 14 - reprise : plusieurs fiches et un réglage sans identifiant aux valeurs d'une fiche : c'est elle qui est reprise, avec son lot
+  ---
+  duration_ms: 1.136775
+  type: 'test'
+  ...
+# Subtest: matchs et programmes du minuteur : gardés comme des fiches, dans leur propre magasin
+ok 15 - matchs et programmes du minuteur : gardés comme des fiches, dans leur propre magasin
+  ---
+  duration_ms: 0.946315
+  type: 'test'
+  ...
+# Subtest: date d'une série : le jour corrigé remplace celui de l'analyse, à midi, et la série le dit
+ok 16 - date d'une série : le jour corrigé remplace celui de l'analyse, à midi, et la série le dit
+  ---
+  duration_ms: 1.105922
+  type: 'test'
+  ...
+# Subtest: bilan : groupement à droite et en haut, réglage vers la gauche et le bas
+ok 17 - bilan : groupement à droite et en haut, réglage vers la gauche et le bas
+  ---
+  duration_ms: 1.274645
+  type: 'test'
+  ...
+# Subtest: bilan : sans arme, pas de réglage ; un seul impact, pas de groupement ; aucun impact
+ok 18 - bilan : sans arme, pas de réglage ; un seul impact, pas de groupement ; aucun impact
+  ---
+  duration_ms: 0.21558
+  type: 'test'
+  ...
+# Subtest: bilan : groupement centré, rien à toucher
+ok 19 - bilan : groupement centré, rien à toucher
+  ---
+  duration_ms: 0.128012
+  type: 'test'
+  ...
+# Subtest: écriture : millimètres et écart
+ok 20 - écriture : millimètres et écart
+  ---
+  duration_ms: 0.302004
+  type: 'test'
+  ...
+# Subtest: ajouterMois : passage d'année, fin de mois, année bissextile, mois négatifs
+ok 21 - ajouterMois : passage d'année, fin de mois, année bissextile, mois négatifs
+  ---
+  duration_ms: 1.608866
+  type: 'test'
+  ...
+# Subtest: la règle codée est celle qui a été lue : 3 séances, 2 mois d'écart, 12 mois
+ok 22 - la règle codée est celle qui a été lue : 3 séances, 2 mois d'écart, 12 mois
+  ---
+  duration_ms: 0.540156
+  type: 'test'
+  ...
+# Subtest: aucune séance : 3 manquantes, pas d'échéance
+ok 23 - aucune séance : 3 manquantes, pas d'échéance
+  ---
+  duration_ms: 0.408975
+  type: 'test'
+  ...
+# Subtest: trois séances espacées de deux mois : le compte y est, jusqu'à la veille des douze mois de la plus ancienne
+ok 24 - trois séances espacées de deux mois : le compte y est, jusqu'à la veille des douze mois de la plus ancienne
+  ---
+  duration_ms: 1.054277
+  type: 'test'
+  ...
+# Subtest: quatre séances espacées : on retient les trois plus récentes, valables plus longtemps ; aucune n'est dite « non comptée »
+ok 25 - quatre séances espacées : on retient les trois plus récentes, valables plus longtemps ; aucune n'est dite « non comptée »
+  ---
+  duration_ms: 0.156791
+  type: 'test'
+  ...
+# Subtest: le compte y est même si la plus récente est trop proche de la précédente
+ok 26 - le compte y est même si la plus récente est trop proche de la précédente
+  ---
+  duration_ms: 0.191191
+  type: 'test'
+  ...
+# Subtest: une séance trop proche de la précédente ne compte pas ; la prochaine date utile est donnée
+ok 27 - une séance trop proche de la précédente ne compte pas ; la prochaine date utile est donnée
+  ---
+  duration_ms: 0.162297
+  type: 'test'
+  ...
+# Subtest: exactement deux mois d'écart compte ; un jour de moins ne compte pas
+ok 28 - exactement deux mois d'écart compte ; un jour de moins ne compte pas
+  ---
+  duration_ms: 0.172164
+  type: 'test'
+  ...
+# Subtest: une séance de plus de douze mois ne compte plus ; une séance non contrôlée ne compte pas ; une date future non plus
+ok 29 - une séance de plus de douze mois ne compte plus ; une séance non contrôlée ne compte pas ; une date future non plus
+  ---
+  duration_ms: 0.224836
+  type: 'test'
+  ...
+# Subtest: pratique régulière : dernière pratique d'après le carnet et les séries, alerte à dix mois, limite à douze
+ok 30 - pratique régulière : dernière pratique d'après le carnet et les séries, alerte à dix mois, limite à douze
+  ---
+  duration_ms: 0.23577
+  type: 'test'
+  ...
+# Subtest: 29 février : le dernier jour annoncé est bien le dernier où la séance compte encore
+ok 31 - 29 février : le dernier jour annoncé est bien le dernier où la séance compte encore
+  ---
+  duration_ms: 1.097253
+  type: 'test'
+  ...
+# Subtest: une séance qui va sortir des douze mois : l'appli dit qu'il faudra deux séances de plus, pas une
+ok 32 - une séance qui va sortir des douze mois : l'appli dit qu'il faudra deux séances de plus, pas une
+  ---
+  duration_ms: 2.5231
+  type: 'test'
+  ...
+# Subtest: la prochaine date utile n'est jamais dans le passé : si une séance compterait déjà, c'est aujourd'hui
+ok 33 - la prochaine date utile n'est jamais dans le passé : si une séance compterait déjà, c'est aujourd'hui
+  ---
+  duration_ms: 0.133609
+  type: 'test'
+  ...
+# Subtest: plus de douze mois sans pratique : dit comme un dépassement, pas comme une échéance à venir
+ok 34 - plus de douze mois sans pratique : dit comme un dépassement, pas comme une échéance à venir
+  ---
+  duration_ms: 0.100227
+  type: 'test'
+  ...
+# Subtest: le chemin annoncé mène bien à trois séances, et aucun chemin plus court n'existe (300 carnets tirés au hasard, contrôlés par la définition)
+ok 35 - le chemin annoncé mène bien à trois séances, et aucun chemin plus court n'existe (300 carnets tirés au hasard, contrôlés par la définition)
+  ---
+  duration_ms: 551.115772
+  type: 'test'
+  ...
+# Subtest: cercle ajusté : retrouve exactement un cercle connu
+ok 36 - cercle ajusté : retrouve exactement un cercle connu
+  ---
+  duration_ms: 0.876904
+  type: 'test'
+  ...
+# Subtest: catalogue : 6 cibles à zones en V1, toutes avec un visuel
+ok 37 - catalogue : 6 cibles à zones en V1, toutes avec un visuel
+  ---
+  duration_ms: 0.14709
+  type: 'test'
+  ...
+# Subtest: repérage : carabine-10m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+ok 38 - repérage : carabine-10m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+  ---
+  duration_ms: 51.530584
+  type: 'test'
+  ...
+# Subtest: repérage : pistolet-10m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+ok 39 - repérage : pistolet-10m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+  ---
+  duration_ms: 34.197033
+  type: 'test'
+  ...
+# Subtest: repérage : c50, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+ok 40 - repérage : c50, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+  ---
+  duration_ms: 23.060924
+  type: 'test'
+  ...
+# Subtest: repérage : pistolet-vitesse-25m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+ok 41 - repérage : pistolet-vitesse-25m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+  ---
+  duration_ms: 27.201035
+  type: 'test'
+  ...
+# Subtest: repérage : carabine-50m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+ok 42 - repérage : carabine-50m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+  ---
+  duration_ms: 23.22188
+  type: 'test'
+  ...
+# Subtest: repérage : carabine-300m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+ok 43 - repérage : carabine-300m, cible décentrée, centre à moins de 1 px et échelle à moins de 1,5 %
+  ---
+  duration_ms: 24.85075
+  type: 'test'
+  ...
+# Subtest: repérage : plusieurs tailles et positions de la C50
+ok 44 - repérage : plusieurs tailles et positions de la C50
+  ---
+  duration_ms: 249.873778
+  type: 'test'
+  ...
+# Subtest: repérage : 12 impacts déjà dans la cible, dont sur le bord du noir
+ok 45 - repérage : 12 impacts déjà dans la cible, dont sur le bord du noir
+  ---
+  duration_ms: 18.558118
+  type: 'test'
+  ...
+# Subtest: repérage : fond sombre derrière le carton, éclairage en pente, ombre, flou, bruit fort
+ok 46 - repérage : fond sombre derrière le carton, éclairage en pente, ombre, flou, bruit fort
+  ---
+  duration_ms: 111.166942
+  type: 'test'
+  ...
+# Subtest: refus : image unie, bruit seul, cible qui sort du cadre, cible trop petite, cible vue de travers
+ok 47 - refus : image unie, bruit seul, cible qui sort du cadre, cible trop petite, cible vue de travers
+  ---
+  duration_ms: 84.567438
+  type: 'test'
+  ...
+# Subtest: refus : cible sans visuel connu (C200) ; géométrie à la main
+ok 48 - refus : cible sans visuel connu (C200) ; géométrie à la main
+  ---
+  duration_ms: 0.57883
+  type: 'test'
+  ...
+# Subtest: détection : Conditions normales, .22 à 0,5 mm/px — tous les tirs comptés, aucune fausse détection
+ok 49 - détection : Conditions normales, .22 à 0,5 mm/px — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 5323.285371
+  type: 'test'
+  ...
+# Subtest: détection : Fort tremblement (3 px) et éclairage qui varie de 15 % — tous les tirs comptés, aucune fausse détection
+ok 50 - détection : Fort tremblement (3 px) et éclairage qui varie de 15 % — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 5962.688124
+  type: 'test'
+  ...
+# Subtest: détection : Capteur bruité (écart-type 6) — tous les tirs comptés, aucune fausse détection
+ok 51 - détection : Capteur bruité (écart-type 6) — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 7262.249442
+  type: 'test'
+  ...
+# Subtest: détection : Petits trous sur le papier : .22 à 1 mm/px (rayon 2,8 px) — tous les tirs comptés, aucune fausse détection
+ok 52 - détection : Petits trous sur le papier : .22 à 1 mm/px (rayon 2,8 px) — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 5263.249982
+  type: 'test'
+  ...
+# Subtest: détection : Petits trous dans le visuel noir : .22 à 1 mm/px — tous les tirs comptés, aucune fausse détection
+ok 53 - détection : Petits trous dans le visuel noir : .22 à 1 mm/px — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 4180.105517
+  type: 'test'
+  ...
+# Subtest: détection : Gros trous : 9 mm à 0,5 mm/px (rayon 9 px) — tous les tirs comptés, aucune fausse détection
+ok 54 - détection : Gros trous : 9 mm à 0,5 mm/px (rayon 9 px) — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 4274.722414
+  type: 'test'
+  ...
+# Subtest: détection : Tirs groupés dans le visuel noir — tous les tirs comptés, aucune fausse détection
+ok 55 - détection : Tirs groupés dans le visuel noir — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 4278.050292
+  type: 'test'
+  ...
+# Subtest: détection : Tirs rapprochés dans le temps (1 s) — tous les tirs comptés, aucune fausse détection
+ok 56 - détection : Tirs rapprochés dans le temps (1 s) — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 2480.447311
+  type: 'test'
+  ...
+# Subtest: détection : Deux trous qui se touchent, tirés à 3 s d'écart — tous les tirs comptés, aucune fausse détection
+ok 57 - détection : Deux trous qui se touchent, tirés à 3 s d'écart — tous les tirs comptés, aucune fausse détection
+  ---
+  duration_ms: 2427.287668
+  type: 'test'
+  ...
+# Subtest: perturbation : Mouche qui traverse la cible — aucune fausse détection, aucun tir perdu
+ok 58 - perturbation : Mouche qui traverse la cible — aucune fausse détection, aucun tir perdu
+  ---
+  duration_ms: 3337.762774
+  type: 'test'
+  ...
+# Subtest: perturbation : Main devant la cible pendant 2 s — aucune fausse détection, aucun tir perdu
+ok 59 - perturbation : Main devant la cible pendant 2 s — aucune fausse détection, aucun tir perdu
+  ---
+  duration_ms: 3281.6383
+  type: 'test'
+  ...
+# Subtest: limite connue : trous peu contrastés dans le noir — des manques, mais aucune fausse détection
+ok 60 - limite connue : trous peu contrastés dans le noir — des manques, mais aucune fausse détection
+  ---
+  duration_ms: 2093.345071
+  type: 'test'
+  ...
+# Subtest: limite connue : second tir exactement dans le même trou — invisible, sans fausse détection
+ok 61 - limite connue : second tir exactement dans le même trou — invisible, sans fausse détection
+  ---
+  duration_ms: 826.143802
+  type: 'test'
+  ...
+# Subtest: sans référence, le détecteur ne signale rien
+ok 62 - sans référence, le détecteur ne signale rien
+  ---
+  duration_ms: 0.693654
+  type: 'test'
+  ...
+# Subtest: image de mauvaise taille ou trop petite : erreur claire
+ok 63 - image de mauvaise taille ou trop petite : erreur claire
+  ---
+  duration_ms: 1.084351
+  type: 'test'
+  ...
+# Subtest: scène immobile : aucune détection sur 60 images
+ok 64 - scène immobile : aucune détection sur 60 images
+  ---
+  duration_ms: 778.982821
+  type: 'test'
+  ...
+# Subtest: annuler et ajouter à la main
+ok 65 - annuler et ajouter à la main
+  ---
+  duration_ms: 0.488263
+  type: 'test'
+  ...
+# Subtest: un impact annulé n'est pas recompté sur les images suivantes
+ok 66 - un impact annulé n'est pas recompté sur les images suivantes
+  ---
+  duration_ms: 644.33074
+  type: 'test'
+  ...
+# Subtest: conversion en niveaux de gris
+ok 67 - conversion en niveaux de gris
+  ---
+  duration_ms: 0.223825
+  type: 'test'
+  ...
+# Subtest: tir rapide : à 2 tirs par seconde, aucun tir manqué ni compté deux fois (défaut D08)
+ok 68 - tir rapide : à 2 tirs par seconde, aucun tir manqué ni compté deux fois (défaut D08)
+  ---
+  duration_ms: 6049.320123
+  type: 'test'
+  ...
+# Subtest: tir rapide et serré : à 2 tirs par seconde dans 16 mm, aucun tir manqué
+ok 69 - tir rapide et serré : à 2 tirs par seconde dans 16 mm, aucun tir manqué
+  ---
+  duration_ms: 3887.928369
+  type: 'test'
+  ...
+# Subtest: reste de bord : un trou à cheval sur un trait ne fait pas compter un tir de plus (défaut D09)
+ok 70 - reste de bord : un trou à cheval sur un trait ne fait pas compter un tir de plus (défaut D09)
+  ---
+  duration_ms: 28046.369651
+  type: 'test'
+  ...
+# Subtest: second tir très proche : à 1,5 mm du premier sur le papier, il reste compté
+ok 71 - second tir très proche : à 1,5 mm du premier sur le papier, il reste compté
+  ---
+  duration_ms: 2237.195638
+  type: 'test'
+  ...
+# Subtest: cible simulée : la position des tirs ne dépend pas du nombre d'images déjà produites
+ok 72 - cible simulée : la position des tirs ne dépend pas du nombre d'images déjà produites
+  ---
+  duration_ms: 130.116193
+  type: 'test'
+  ...
+# Subtest: reste de bord sur de petits trous : aucun tir en trop dans le visuel noir à 1 mm par pixel (défaut D41)
+ok 73 - reste de bord sur de petits trous : aucun tir en trop dans le visuel noir à 1 mm par pixel (défaut D41)
+  ---
+  duration_ms: 2298.989533
+  type: 'test'
+  ...
+# Subtest: trous minuscules voisins : la règle des restes de bord ne fait perdre aucun tir
+ok 74 - trous minuscules voisins : la règle des restes de bord ne fait perdre aucun tir
+  ---
+  duration_ms: 8536.816427
+  type: 'test'
+  ...
+# Subtest: instant du coup : le passage de l'essai F28 qui comptait 6 impacts pour 5 tirs en compte 5 (défaut D94)
+ok 75 - instant du coup : le passage de l'essai F28 qui comptait 6 impacts pour 5 tirs en compte 5 (défaut D94)
+  ---
+  duration_ms: 2045.102401
+  type: 'test'
+  ...
+# Subtest: instants quelconques : les 4 séries du banc sur la C50 qui comptaient des impacts en trop sont exactes (défaut D94)
+ok 76 - instants quelconques : les 4 séries du banc sur la C50 qui comptaient des impacts en trop sont exactes (défaut D94)
+  ---
+  duration_ms: 15029.398328
+  type: 'test'
+  ...
+# Subtest: petits trous : sous 6 points d'image de large, la règle des taches sur un trait ne joue pas (constat I1 du contre-essai de la 1.0 bêta 6)
+ok 77 - petits trous : sous 6 points d'image de large, la règle des taches sur un trait ne joue pas (constat I1 du contre-essai de la 1.0 bêta 6)
+  ---
+  duration_ms: 6108.837102
+  type: 'test'
+  ...
+# Subtest: largeur attendue d'un trou : la séance l'annonce au détecteur une fois la cible trouvée
+ok 78 - largeur attendue d'un trou : la séance l'annonce au détecteur une fois la cible trouvée
+  ---
+  duration_ms: 185.09172
+  type: 'test'
+  ...
+# Subtest: instants quelconques : 12 séries de plus, deux par cible à zones, sans tir manqué ni en trop
+ok 79 - instants quelconques : 12 séries de plus, deux par cible à zones, sans tir manqué ni en trop
+  ---
+  duration_ms: 18420.597692
+  type: 'test'
+  ...
+# Subtest: seuil de taille : sur les six cibles du banc, la règle joue ou non de la même façon avec le calibre des trous simulés et avec le calibre par défaut
+ok 80 - seuil de taille : sur les six cibles du banc, la règle joue ou non de la même façon avec le calibre des trous simulés et avec le calibre par défaut
+  ---
+  duration_ms: 68.406195
+  type: 'test'
+  ...
+# Subtest: échelle : 200 px pour 100 mm donnent 0,5 mm par pixel
+ok 81 - échelle : 200 px pour 100 mm donnent 0,5 mm par pixel
+  ---
+  duration_ms: 0.714158
+  type: 'test'
+  ...
+# Subtest: échelle : points confondus ou distance nulle refusés
+ok 82 - échelle : points confondus ou distance nulle refusés
+  ---
+  duration_ms: 0.18623
+  type: 'test'
+  ...
+# Subtest: groupement : centre, dispersion maximale, rayon moyen
+ok 83 - groupement : centre, dispersion maximale, rayon moyen
+  ---
+  duration_ms: 0.588972
+  type: 'test'
+  ...
+# Subtest: clic : un quart de MOA vaut 7,27 mm à 100 m et 1,82 mm à 25 m
+ok 84 - clic : un quart de MOA vaut 7,27 mm à 100 m et 1,82 mm à 25 m
+  ---
+  duration_ms: 0.095065
+  type: 'test'
+  ...
+# Subtest: clic : 0,1 MRAD vaut 10 mm à 100 m
+ok 85 - clic : 0,1 MRAD vaut 10 mm à 100 m
+  ---
+  duration_ms: 0.109673
+  type: 'test'
+  ...
+# Subtest: bilan : groupement à droite et en bas, correction vers la gauche et vers le haut
+ok 86 - bilan : groupement à droite et en bas, correction vers la gauche et vers le haut
+  ---
+  duration_ms: 0.198535
+  type: 'test'
+  ...
+# Subtest: bilan : groupement à gauche et en haut, correction vers la droite et vers le bas
+ok 87 - bilan : groupement à gauche et en haut, correction vers la droite et vers le bas
+  ---
+  duration_ms: 0.188912
+  type: 'test'
+  ...
+# Subtest: bilan : sans échelle les valeurs restent en pixels, sans centre il n'y a pas de correction
+ok 88 - bilan : sans échelle les valeurs restent en pixels, sans centre il n'y a pas de correction
+  ---
+  duration_ms: 0.084802
+  type: 'test'
+  ...
+# Subtest: bilan : série vide
+ok 89 - bilan : série vide
+  ---
+  duration_ms: 0.215831
+  type: 'test'
+  ...
+# Subtest: bilan : groupement centré, aucune correction demandée
+ok 90 - bilan : groupement centré, aucune correction demandée
+  ---
+  duration_ms: 0.208752
+  type: 'test'
+  ...
+# Subtest: impacts en millimètres : x vers la droite, y vers le haut
+ok 91 - impacts en millimètres : x vers la droite, y vers le haut
+  ---
+  duration_ms: 0.12994
+  type: 'test'
+  ...
+# Subtest: texte pour le coach : contient les mesures et signale ce qui manque
+ok 92 - texte pour le coach : contient les mesures et signale ce qui manque
+  ---
+  duration_ms: 19.569226
+  type: 'test'
+  ...
+# Subtest: saisie : la virgule et le point sont compris, le reste est refusé
+ok 93 - saisie : la virgule et le point sont compris, le reste est refusé
+  ---
+  duration_ms: 0.208602
+  type: 'test'
+  ...
+# Subtest: écriture : virgule décimale et nombre de décimales fixe
+ok 94 - écriture : virgule décimale et nombre de décimales fixe
+  ---
+  duration_ms: 0.052663
+  type: 'test'
+  ...
+# Subtest: échelle : une distance absurde ou des repères absents sont refusés
+ok 95 - échelle : une distance absurde ou des repères absents sont refusés
+  ---
+  duration_ms: 0.231514
+  type: 'test'
+  ...
+# Subtest: correction : même phrase pour la fiche et le texte, y compris sans correction à faire
+ok 96 - correction : même phrase pour la fiche et le texte, y compris sans correction à faire
+  ---
+  duration_ms: 1.021989
+  type: 'test'
+  ...
+# Subtest: distance décimale : écrite avec une virgule dans la correction et dans le texte
+ok 97 - distance décimale : écrite avec une virgule dans la correction et dans le texte
+  ---
+  duration_ms: 0.147686
+  type: 'test'
+  ...
+# Subtest: étiquettes : aucune ne recouvre une autre, même sur des impacts confondus
+ok 98 - étiquettes : aucune ne recouvre une autre, même sur des impacts confondus
+  ---
+  duration_ms: 0.521788
+  type: 'test'
+  ...
+# Subtest: étiquettes : un impact seul garde la sienne tout près, deux impacts éloignés ne bougent pas
+ok 99 - étiquettes : un impact seul garde la sienne tout près, deux impacts éloignés ne bougent pas
+  ---
+  duration_ms: 0.09634
+  type: 'test'
+  ...
+# Subtest: étiquettes : avec un cadre, aucune ne sort de l'image, même dans un coin ou contre un bord
+ok 100 - étiquettes : avec un cadre, aucune ne sort de l'image, même dans un coin ou contre un bord
+  ---
+  duration_ms: 0.425911
+  type: 'test'
+  ...
+# Subtest: étiquettes : loin des bords, le cadre ne change rien au placement
+ok 101 - étiquettes : loin des bords, le cadre ne change rien au placement
+  ---
+  duration_ms: 0.124675
+  type: 'test'
+  ...
+# Subtest: étiquettes : avec un dégagement, aucune ne cache un impact, et aucune n'en recouvre une autre
+ok 102 - étiquettes : avec un dégagement, aucune ne cache un impact, et aucune n'en recouvre une autre
+  ---
+  duration_ms: 0.987243
+  type: 'test'
+  ...
+# Subtest: durées : « 20 », « 1:30 », « 1m30 » sont comprises ; le reste est refusé
+ok 103 - durées : « 20 », « 1:30 », « 1m30 » sont comprises ; le reste est refusé
+  ---
+  duration_ms: 0.868628
+  type: 'test'
+  ...
+# Subtest: durées écrites : « 20 s », « 1 min », « 1 min 35 s » ; temps restant au dixième sous dix secondes
+ok 104 - durées écrites : « 20 s », « 1 min », « 1 min 35 s » ; temps restant au dixième sous dix secondes
+  ---
+  duration_ms: 0.158483
+  type: 'test'
+  ...
+# Subtest: programme libre : celui qui est proposé est bon dès qu'il a un nom ; chaque champ faux est signalé
+ok 105 - programme libre : celui qui est proposé est bon dès qu'il a un nom ; chaque champ faux est signalé
+  ---
+  duration_ms: 0.917399
+  type: 'test'
+  ...
+# Subtest: programme libre : délai de départ, tours, étape finale
+ok 106 - programme libre : délai de départ, tours, étape finale
+  ---
+  duration_ms: 0.286095
+  type: 'test'
+  ...
+# Subtest: épreuves du TAR : trois épreuves livrées, chacune avec sa source et ses pages
+ok 107 - épreuves du TAR : trois épreuves livrées, chacune avec sa source et ses pages
+  ---
+  duration_ms: 0.209295
+  type: 'test'
+  ...
+# Subtest: épreuve 821 : déroulement, temps, coups et score conformes au règlement
+ok 108 - épreuve 821 : déroulement, temps, coups et score conformes au règlement
+  ---
+  duration_ms: 0.562428
+  type: 'test'
+  ...
+# Subtest: épreuve 830 : déroulement, temps, coups et score conformes au règlement
+ok 109 - épreuve 830 : déroulement, temps, coups et score conformes au règlement
+  ---
+  duration_ms: 0.180022
+  type: 'test'
+  ...
+# Subtest: épreuve 832 : déroulement, temps, coups et score conformes au règlement
+ok 110 - épreuve 832 : déroulement, temps, coups et score conformes au règlement
+  ---
+  duration_ms: 0.169357
+  type: 'test'
+  ...
+# Subtest: épreuves du TAR : les sons choisis par le tireur remplacent ceux d'origine, commandement par commandement
+ok 111 - épreuves du TAR : les sons choisis par le tireur remplacent ceux d'origine, commandement par commandement
+  ---
+  duration_ms: 0.208127
+  type: 'test'
+  ...
+# Subtest: score d'un match : 5 points par gong en 830, 10 en 821, précision sur 100 ; total partiel tant que la précision manque
+ok 112 - score d'un match : 5 points par gong en 830, 10 en 821, précision sur 100 ; total partiel tant que la précision manque
+  ---
+  duration_ms: 1.097169
+  type: 'test'
+  ...
+# Subtest: épreuve recopiée en programme libre : mêmes temps, programme valable
+ok 113 - épreuve recopiée en programme libre : mêmes temps, programme valable
+  ---
+  duration_ms: 0.359788
+  type: 'test'
+  ...
+# Subtest: déroulement : chaque étape part à l'heure, même si l'horloge est lue en retard
+ok 114 - déroulement : chaque étape part à l'heure, même si l'horloge est lue en retard
+  ---
+  duration_ms: 0.155313
+  type: 'test'
+  ...
+# Subtest: déroulement : pause, reprise, étape passée, attente du tireur
+ok 115 - déroulement : pause, reprise, étape passée, attente du tireur
+  ---
+  duration_ms: 0.220782
+  type: 'test'
+  ...
+# Subtest: épreuves du TAR : chaque étape sait à quelle série elle appartient ; la préparation part sur un bip
+ok 116 - épreuves du TAR : chaque étape sait à quelle série elle appartient ; la préparation part sur un bip
+  ---
+  duration_ms: 0.309853
+  type: 'test'
+  ...
+# Subtest: déroulement : après une veille du téléphone, on reprend à une étape donnée, à l'heure du réveil
+ok 117 - déroulement : après une veille du téléphone, on reprend à une étape donnée, à l'heure du réveil
+  ---
+  duration_ms: 0.098352
+  type: 'test'
+  ...
+# Subtest: ajuster retrouve une transformation connue à partir de points exacts
+ok 118 - ajuster retrouve une transformation connue à partir de points exacts
+  ---
+  duration_ms: 6.194439
+  type: 'test'
+  ...
+# Subtest: photo de face : redressée, positions justes à moins de 0,6 mm jusqu'au bord de la cible
+ok 119 - photo de face : redressée, positions justes à moins de 0,6 mm jusqu'au bord de la cible
+  ---
+  duration_ms: 307.706291
+  type: 'test'
+  ...
+# Subtest: photo de biais : le redressement ramène l'écart sous 1 mm, là où le modèle simple se trompe de plus de 4 mm
+ok 120 - photo de biais : le redressement ramène l'écart sous 1 mm, là où le modèle simple se trompe de plus de 4 mm
+  ---
+  duration_ms: 277.456067
+  type: 'test'
+  ...
+# Subtest: cible sans anneau hors du rond noir : pas de redressement, la transformation simple est rendue
+ok 121 - cible sans anneau hors du rond noir : pas de redressement, la transformation simple est rendue
+  ---
+  duration_ms: 291.972827
+  type: 'test'
+  ...
+# Subtest: rond noir qui remplit l'image : refus, jamais avec la raison « petite » ; une zone intérieure n'est pas prise pour le rond
+ok 122 - rond noir qui remplit l'image : refus, jamais avec la raison « petite » ; une zone intérieure n'est pas prise pour le rond
+  ---
+  duration_ms: 116.756907
+  type: 'test'
+  ...
+# Subtest: planche : image carrée en millimètres, centre dans le noir, zones hors de la photo signalées
+ok 123 - planche : image carrée en millimètres, centre dans le noir, zones hors de la photo signalées
+  ---
+  duration_ms: 363.666165
+  type: 'test'
+  ...
+# Subtest: 8 trous clairs bien séparés, de biais : 8 impacts, chacun à moins de 1 mm, aucun douteux
+ok 124 - 8 trous clairs bien séparés, de biais : 8 impacts, chacun à moins de 1 mm, aucun douteux
+  ---
+  duration_ms: 1221.214028
+  type: 'test'
+  ...
+# Subtest: trous à fond brun sombre dans le noir : vus grâce à leur teinte
+ok 125 - trous à fond brun sombre dans le noir : vus grâce à leur teinte
+  ---
+  duration_ms: 823.383181
+  type: 'test'
+  ...
+# Subtest: deux trous qui se chevauchent : deux impacts proposés, marqués douteux
+ok 126 - deux trous qui se chevauchent : deux impacts proposés, marqués douteux
+  ---
+  duration_ms: 811.527458
+  type: 'test'
+  ...
+# Subtest: mesure des trous : deux balles décalées de 30 % du calibre font un trou plus long, compté pour deux
+ok 127 - mesure des trous : deux balles décalées de 30 % du calibre font un trou plus long, compté pour deux
+  ---
+  duration_ms: 783.826132
+  type: 'test'
+  ...
+# Subtest: mesure des trous : deux balles décalées de 12 % seulement ne sont pas séparées, mais le trou est le premier candidat au doublé
+ok 128 - mesure des trous : deux balles décalées de 12 % seulement ne sont pas séparées, mais le trou est le premier candidat au doublé
+  ---
+  duration_ms: 866.667396
+  type: 'test'
+  ...
+# Subtest: mesure des trous : un trou seul, bien rond, n'est ni dédoublé ni candidat
+ok 129 - mesure des trous : un trou seul, bien rond, n'est ni dédoublé ni candidat
+  ---
+  duration_ms: 681.427168
+  type: 'test'
+  ...
+# Subtest: mesure des trous : le candidat au doublé donne les deux bouts du trou, de part et d'autre de l'impact déjà posé
+ok 130 - mesure des trous : le candidat au doublé donne les deux bouts du trou, de part et d'autre de l'impact déjà posé
+  ---
+  duration_ms: 830.189408
+  type: 'test'
+  ...
+# Subtest: mesure des trous : trois trous qui se touchent, taille non indiquée : s'il en manque un, le candidat est dans l'amas
+ok 131 - mesure des trous : trois trous qui se touchent, taille non indiquée : s'il en manque un, le candidat est dans l'amas
+  ---
+  duration_ms: 1151.495676
+  type: 'test'
+  ...
+# Subtest: mesure des trous : un trou rond nettement plus grand que les autres reste un seul impact, à vérifier, même avec la taille indiquée
+ok 132 - mesure des trous : un trou rond nettement plus grand que les autres reste un seul impact, à vérifier, même avec la taille indiquée
+  ---
+  duration_ms: 1295.38376
+  type: 'test'
+  ...
+# Subtest: mesure des trous : trois trous en triangle, aussi larges que longs, ne sont pas pris pour un seul trou rond
+ok 133 - mesure des trous : trois trous en triangle, aussi larges que longs, ne sont pas pris pour un seul trou rond
+  ---
+  duration_ms: 2285.848338
+  type: 'test'
+  ...
+# Subtest: candidats au doublé : chacun porte l'étendue de sa tache et son rang ; dans un amas en ligne, les impacts posés sont dans cette étendue
+ok 134 - candidats au doublé : chacun porte l'étendue de sa tache et son rang ; dans un amas en ligne, les impacts posés sont dans cette étendue
+  ---
+  duration_ms: 1044.916912
+  type: 'test'
+  ...
+# Subtest: doublé probable : sa tache porte-t-elle encore un impact ? Un trou voisin qui ne la touche pas ne compte pas
+ok 135 - doublé probable : sa tache porte-t-elle encore un impact ? Un trou voisin qui ne la touche pas ne compte pas
+  ---
+  duration_ms: 1090.440758
+  type: 'test'
+  ...
+# Subtest: limite connue : un trou noir sur fond noir n'est pas vu ; rien n'est inventé
+ok 136 - limite connue : un trou noir sur fond noir n'est pas vu ; rien n'est inventé
+  ---
+  duration_ms: 653.677285
+  type: 'test'
+  ...
+# Subtest: cible neuve : aucun impact proposé (anneaux et traits ne comptent pas)
+ok 137 - cible neuve : aucun impact proposé (anneaux et traits ne comptent pas)
+  ---
+  duration_ms: 497.677669
+  type: 'test'
+  ...
+# Subtest: pastille de couleur au centre : reconnue, son point central n'est pas un impact, un trou dedans est vu
+ok 138 - pastille de couleur au centre : reconnue, son point central n'est pas un impact, un trou dedans est vu
+  ---
+  duration_ms: 935.819767
+  type: 'test'
+  ...
+# Subtest: photo prise de côté (rond ovale de 12 %) : refusée comme « de travers », pas comme « floue »
+ok 139 - photo prise de côté (rond ovale de 12 %) : refusée comme « de travers », pas comme « floue »
+  ---
+  duration_ms: 323.494782
+  type: 'test'
+  ...
+# Subtest: petite pastille (24 mm) avec un gros point central (8 mm) : le point n'est pas proposé comme impact
+ok 140 - petite pastille (24 mm) avec un gros point central (8 mm) : le point n'est pas proposé comme impact
+  ---
+  duration_ms: 786.834209
+  type: 'test'
+  ...
+# Subtest: calibre inconnu : la taille des trous est estimée et les trous séparés sont trouvés
+ok 141 - calibre inconnu : la taille des trous est estimée et les trous séparés sont trouvés
+  ---
+  duration_ms: 886.080827
+  type: 'test'
+  ...
+# Subtest: aide au pointage : un toucher à 3 mm d'un trou est ramené sur son centre ; loin de tout trou, rien
+ok 142 - aide au pointage : un toucher à 3 mm d'un trou est ramené sur son centre ; loin de tout trou, rien
+  ---
+  duration_ms: 577.928272
+  type: 'test'
+  ...
+# Subtest: points : au centre du trou quand le calibre est inconnu
+ok 143 - points : au centre du trou quand le calibre est inconnu
+  ---
+  duration_ms: 1.651646
+  type: 'test'
+  ...
+# Subtest: points : le bord du trou qui touche une zone donne sa valeur
+ok 144 - points : le bord du trou qui touche une zone donne sa valeur
+  ---
+  duration_ms: 0.103949
+  type: 'test'
+  ...
+# Subtest: série : total, maximum et mouches
+ok 145 - série : total, maximum et mouches
+  ---
+  duration_ms: 0.182676
+  type: 'test'
+  ...
+# Subtest: cible pistolet vitesse : zones de 5 à 10 seulement
+ok 146 - cible pistolet vitesse : zones de 5 à 10 seulement
+  ---
+  duration_ms: 0.069558
+  type: 'test'
+  ...
+# Subtest: carabine 10 m : la mouche compte quand le point blanc du 10 est enlevé en entier
+ok 147 - carabine 10 m : la mouche compte quand le point blanc du 10 est enlevé en entier
+  ---
+  duration_ms: 0.199001
+  type: 'test'
+  ...
+# Subtest: boucle complète sans réglage : carabine-10m, 5 tirs comptés et placés
+ok 148 - boucle complète sans réglage : carabine-10m, 5 tirs comptés et placés
+  ---
+  duration_ms: 1279.42133
+  type: 'test'
+  ...
+# Subtest: boucle complète sans réglage : pistolet-10m, 5 tirs comptés et placés
+ok 149 - boucle complète sans réglage : pistolet-10m, 5 tirs comptés et placés
+  ---
+  duration_ms: 1145.875357
+  type: 'test'
+  ...
+# Subtest: boucle complète sans réglage : c50, 5 tirs comptés et placés
+ok 150 - boucle complète sans réglage : c50, 5 tirs comptés et placés
+  ---
+  duration_ms: 1148.81927
+  type: 'test'
+  ...
+# Subtest: boucle complète sans réglage : pistolet-vitesse-25m, 5 tirs comptés et placés
+ok 151 - boucle complète sans réglage : pistolet-vitesse-25m, 5 tirs comptés et placés
+  ---
+  duration_ms: 1088.885052
+  type: 'test'
+  ...
+# Subtest: boucle complète sans réglage : carabine-50m, 5 tirs comptés et placés
+ok 152 - boucle complète sans réglage : carabine-50m, 5 tirs comptés et placés
+  ---
+  duration_ms: 1121.33644
+  type: 'test'
+  ...
+# Subtest: boucle complète sans réglage : carabine-300m, 5 tirs comptés et placés
+ok 153 - boucle complète sans réglage : carabine-300m, 5 tirs comptés et placés
+  ---
+  duration_ms: 1121.900725
+  type: 'test'
+  ...
+# Subtest: mesures de bout en bout : groupement décalé retrouvé à 2 mm près sur la C50
+ok 154 - mesures de bout en bout : groupement décalé retrouvé à 2 mm près sur la C50
+  ---
+  duration_ms: 1462.002094
+  type: 'test'
+  ...
+# Subtest: un impact hors de la cible n'est pas compté
+ok 155 - un impact hors de la cible n'est pas compté
+  ---
+  duration_ms: 609.552527
+  type: 'test'
+  ...
+# Subtest: annuler le dernier impact, puis continuer
+ok 156 - annuler le dernier impact, puis continuer
+  ---
+  duration_ms: 902.709106
+  type: 'test'
+  ...
+# Subtest: recadrer en cours de série : les impacts déjà comptés sont gardés, pas recomptés
+ok 157 - recadrer en cours de série : les impacts déjà comptés sont gardés, pas recomptés
+  ---
+  duration_ms: 929.378478
+  type: 'test'
+  ...
+# Subtest: cible introuvable : l'aide est proposée après 6 secondes, pas avant
+ok 158 - cible introuvable : l'aide est proposée après 6 secondes, pas avant
+  ---
+  duration_ms: 35.588626
+  type: 'test'
+  ...
+# Subtest: placement à la main : centre puis bord du rond noir, et le comptage part
+ok 159 - placement à la main : centre puis bord du rond noir, et le comptage part
+  ---
+  duration_ms: 392.627079
+  type: 'test'
+  ...
+# Subtest: image qui saute d'une image à l'autre : la cible n'est pas verrouillée
+ok 160 - image qui saute d'une image à l'autre : la cible n'est pas verrouillée
+  ---
+  duration_ms: 706.437267
+  type: 'test'
+  ...
+# Subtest: avertissement : cible trop petite à l'image pour le calibre
+ok 161 - avertissement : cible trop petite à l'image pour le calibre
+  ---
+  duration_ms: 373.211831
+  type: 'test'
+  ...
+# Subtest: zone rapprochée : calculée quand la cible est petite, absente sinon
+ok 162 - zone rapprochée : calculée quand la cible est petite, absente sinon
+  ---
+  duration_ms: 0.315886
+  type: 'test'
+  ...
+# Subtest: tous les modules de l'appli se lisent sans erreur de syntaxe
+ok 163 - tous les modules de l'appli se lisent sans erreur de syntaxe
+  ---
+  duration_ms: 471.33387
+  type: 'test'
+  ...
+# Subtest: tout fichier de l'appli (modules, styles, données, images, page) est dans la liste gardée pour l'usage sans réseau, et rien d'autre
+ok 164 - tout fichier de l'appli (modules, styles, données, images, page) est dans la liste gardée pour l'usage sans réseau, et rien d'autre
+  ---
+  duration_ms: 1.361212
+  type: 'test'
+  ...
+1..164
+# tests 164
+# suites 0
+# pass 164
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 179019.670531

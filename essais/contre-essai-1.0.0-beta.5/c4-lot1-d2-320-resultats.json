@@ -1,0 +1,142 @@
+[
+ {
+  "lot": "1",
+  "code": "C2-D2 (a) 320 × 568, épreuve 821, « Corriger les gongs » touché deux fois (collé) : les trois gongs notés reviennent cochés, rien d'autre ne change",
+  "resultat": "réussi",
+  "detail": "gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 30 points »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (a) 320 × 568, épreuve 821, « Corriger les gongs » touché deux fois (à 150 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change",
+  "resultat": "réussi",
+  "detail": "gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 30 points »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (a) 320 × 568, épreuve 821, « Corriger les gongs » touché deux fois (à 300 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change",
+  "resultat": "réussi",
+  "detail": "gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 30 points »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (a) 320 × 568, épreuve 830, « Corriger les gongs » touché deux fois (collé) : les trois gongs notés reviennent cochés, rien d'autre ne change",
+  "resultat": "réussi",
+  "detail": "gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (a) 320 × 568, épreuve 830, « Corriger les gongs » touché deux fois (à 150 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change",
+  "resultat": "réussi",
+  "detail": "gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (a) 320 × 568, épreuve 830, « Corriger les gongs » touché deux fois (à 300 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change",
+  "resultat": "réussi",
+  "detail": "gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (b) 320 × 568, « Reprendre : noter les gongs » touché deux fois (collé) : sur le « stop », aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (c) 320 × 568, « Voir le résultat » touché deux fois (collé) : résultat affiché, aucune série changée, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; total 80 sur 400",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (b) 320 × 568, « Reprendre : noter les gongs » touché deux fois (à 150 ms) : sur le « stop », aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (c) 320 × 568, « Voir le résultat » touché deux fois (à 150 ms) : résultat affiché, aucune série changée, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; total 80 sur 400",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (b) 320 × 568, « Reprendre : noter les gongs » touché deux fois (à 300 ms) : sur le « stop », aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (c) 320 × 568, « Voir le résultat » touché deux fois (à 300 ms) : résultat affiché, aucune série changée, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; total 80 sur 400",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (d) 320 × 568, toucher visant « Pause » arrivé 30 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé",
+  "resultat": "échec",
+  "detail": "gongs cochés : [], validé False, arrêt armé False",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (d) 320 × 568, toucher visant « Pause » arrivé 200 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : [], validé False, arrêt armé False",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (d) 320 × 568, toucher visant « Arrêter » arrivé 30 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé",
+  "resultat": "échec",
+  "detail": "gongs cochés : [], validé False, arrêt armé True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D2 (d) 320 × 568, toucher visant « Arrêter » arrivé 200 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : [], validé False, arrêt armé False",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "320 × 568, gong touché 419 ms après l'arrivée du « stop » : coché ; retouché 100 ms plus tard : décoché (voulu)",
+  "resultat": "réussi",
+  "detail": "[3] puis []",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "320 × 568, dix gongs touchés d'affilée (un tous les 80 ms environ) : les dix sont cochés, aucun toucher perdu",
+  "resultat": "réussi",
+  "detail": "cochés : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] ; bouton « Valider : 10 gongs, 100 points »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "320 × 568, résultat : « plus » touché trois fois de suite (un toucher tous les 120 ms), une demi-seconde après l'affichage : trois gongs de plus, total à jour",
+  "resultat": "réussi",
+  "detail": "4 gongs sur 10, 40 points ; 160 sur 400",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "320 × 568, gongs et résultat : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

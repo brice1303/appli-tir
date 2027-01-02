@@ -1,0 +1,18 @@
+E nouveau troisième contrôle (une seule transaction) [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+OK      E74 P3 (défaut N1) deux pages appellent la reprise de l'arme au même signal, 40 fois : une seule fiche, la même arme rendue aux deux | code servi : troisième contrôle (une seule transaction) ; essais avec doublon : 0 sur 40 ; console : []
+F nouveau troisième contrôle (une seule transaction) [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+OK      E75 P3 (défaut N1) une page lance deux reprises en même temps, 20 fois : une seule fiche | code servi : troisième contrôle (une seule transaction) ; essais avec doublon : 0 sur 20 ; console : []
+E ancien second passage [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 1, 2, 1, 2, 1]
+OK      E76 P3 contrôle négatif : le scénario E74, sur le code du second passage, produit le doublon | code servi : second passage ; essais avec doublon : 31 sur 40
+F ancien second passage [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+OK      E77 P3 contrôle négatif : le scénario E75, sur le code du second passage, produit le doublon | code servi : second passage ; essais avec doublon : 20 sur 20
+D ancien second passage [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1]
+D ancien second passage [1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+D ancien second passage [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+INFO    E78 constat P3 : rechargement simultané de deux onglets sur le code du second passage, 60 essais de plus | code servi : second passage ; essais avec doublon : 4 sur 60 (plus les 0 sur 20 de E73) : ce scénario-là dépend de l'instant
+
+4 réussis, 0 échecs, 0 non faits, 1 constats / 5
+
+real	1m23.350s
+user	0m9.822s
+sys	0m2.657s

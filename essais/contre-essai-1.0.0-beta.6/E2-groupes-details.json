@@ -1,0 +1,81 @@
+{
+ "total": {
+  "series": 48,
+  "reels": 480,
+  "m6": 0,
+  "f6": 0,
+  "m5": 0,
+  "f5": 3,
+  "ex6": 48,
+  "ex5": 46
+ },
+ "details": [
+  {
+   "cible": "carabine-10m",
+   "cas": "groupes",
+   "graine": 31004,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "enTrop": [],
+    "surTrait": 1,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "enTrop": [
+     {
+      "xMm": -5.2,
+      "yMm": 0,
+      "t": 8297
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-10m",
+   "cas": "groupes",
+   "graine": 31004,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "enTrop": [],
+    "surTrait": 2,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 12,
+    "manques": [],
+    "enTrop": [
+     {
+      "xMm": -37.7,
+      "yMm": -2.3,
+      "t": 8297
+     },
+     {
+      "xMm": 69.8,
+      "yMm": 3,
+      "t": 8297
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  }
+ ]
+}

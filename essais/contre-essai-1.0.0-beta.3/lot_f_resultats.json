@@ -1,0 +1,51 @@
+[
+ {
+  "lot": "F",
+  "code": "F01 bêta 2 installée, 2 séries tirées",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.2', 'ecrit': None, 'caches': {'mouche-1.0.0-beta.2': 23}, 'controle': True, 'photo': False} ; série 1 : 3 impacts, 35mm, 26sur 30, Calculé pour : 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). ; série 2 : 2 impacts, 31mm",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F02 première ouverture après la mise en ligne",
+  "resultat": "constat",
+  "detail": "à l'ouverture : version 1.0.0-beta.2, caches {'mouche-1.0.0-beta.2': 23} ; 2.7 s plus tard : caches ['mouche-1.0.0-beta.3'] ; la page ouverte ne se recharge pas seule (version à l'écran : 1.0.0-beta.2)",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F03 deuxième ouverture : la bêta 3 est là",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.3', 'ecrit': 'Mouche · version 1.0 bêta 3', 'caches': {'mouche-1.0.0-beta.3': 26}, 'controle': True, 'photo': True}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F04 les séries tirées en bêta 2 sont toujours là, identiques",
+  "resultat": "réussi",
+  "detail": "2 séries : ['27 déc., 17:09 2 impacts · groupement 31 mm · 18 points Tir simulé', '27 déc., 17:09 3 impacts · groupement 35 mm · 26 points Tir simulé'] ; première série rouverte : 3 impacts, 35mm, 26sur 30, Calculé pour : 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). ; identique à la bêta 2 : True ; cible c50, arme {'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 25, 'calibreMm': 5.6}",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F05 après la mise à jour, une photo analysée s'ajoute aux séries de la bêta 2",
+  "resultat": "réussi",
+  "detail": "3 séries ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F06 base de données après le passage",
+  "resultat": "constat",
+  "detail": "['tir v1']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F07 bêta 3 mise à jour, puis serveur muet : l'appli s'ouvre encore",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.3', 'ecrit': 'Mouche · version 1.0 bêta 3', 'caches': {'mouche-1.0.0-beta.3': 26}, 'controle': True, 'photo': True} ; 3 séries",
+  "preuve": ""
+ }
+]

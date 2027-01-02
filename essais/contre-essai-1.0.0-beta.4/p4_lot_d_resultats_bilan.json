@@ -1,0 +1,324 @@
+[
+ {
+  "lot": "D",
+  "code": "D01 aucun impact proposé hors d'un trou (rotation d'ensemble retirée), sur les 66 photos et les deux conditions",
+  "resultat": "réussi",
+  "detail": "0 impact(s) proposé(s) à plus d'un calibre de toute balle, sur 1513 proposés",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D02 trous ronds seuls, taille « Je ne sais pas » : un impact proposé par trou",
+  "resultat": "réussi",
+  "detail": "408 sur 408 (100 %) ; fautes : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 trous seuls un peu ovales (10 % et 20 %), taille « Je ne sais pas » : jamais comptés pour deux",
+  "resultat": "réussi",
+  "detail": "faux doublés : 0 sur 44 (0 %) ; trous manqués : 0 ; où : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 trous seuls agrandis (15 % et 30 %), taille « Je ne sais pas » : jamais comptés pour deux",
+  "resultat": "réussi",
+  "detail": "faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 trous seuls déchirés, taille « Je ne sais pas » : jamais comptés pour deux",
+  "resultat": "réussi",
+  "detail": "faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 constat : trous seuls ovales à 30 %, taille « Je ne sais pas »",
+  "resultat": "constat",
+  "detail": "faux doublés : 0 sur 16 (0 %) ; trous manqués : 0 ; où : [] (un ovale de 30 % a la forme d'un doublé décalé de 30 % : je ne le compte pas en échec)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D02 trous ronds seuls, taille indiquée : un impact proposé par trou",
+  "resultat": "réussi",
+  "detail": "408 sur 408 (100 %) ; fautes : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 trous seuls un peu ovales (10 % et 20 %), taille indiquée : jamais comptés pour deux",
+  "resultat": "réussi",
+  "detail": "faux doublés : 0 sur 44 (0 %) ; trous manqués : 0 ; où : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 trous seuls agrandis (15 % et 30 %), taille indiquée : jamais comptés pour deux",
+  "resultat": "réussi",
+  "detail": "faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 trous seuls déchirés, taille indiquée : jamais comptés pour deux",
+  "resultat": "réussi",
+  "detail": "faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D03 constat : trous seuls ovales à 30 %, taille indiquée",
+  "resultat": "constat",
+  "detail": "faux doublés : 1 sur 16 (6 %) ; trous manqués : 0 ; où : [('seuls_5.6_noir', 'ovale', 1.3)] (un ovale de 30 % a la forme d'un doublé décalé de 30 % : je ne le compte pas en échec)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 doublés décalés de 80 % (nettement décalés), taille « Je ne sais pas » : comptés pour deux",
+  "resultat": "réussi",
+  "detail": "comptés pour deux : 24 sur 24 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.38 mm en moyenne, 1.20 mm au plus (0.21 calibre)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 doublés décalés de 50 % (nettement décalés), taille « Je ne sais pas » : comptés pour deux",
+  "resultat": "réussi",
+  "detail": "comptés pour deux : 30 sur 30 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.40 mm en moyenne, 0.85 mm au plus (0.15 calibre)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 constat : doublés décalés de 30 %, taille « Je ne sais pas »",
+  "resultat": "constat",
+  "detail": "comptés pour deux : 9 sur 32 (28 %) ; comptés pour un : 23 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.67 mm en moyenne, 0.99 mm au plus (0.13 calibre)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 constat : doublés décalés de 20 %, taille « Je ne sais pas »",
+  "resultat": "constat",
+  "detail": "comptés pour deux : 0 sur 38 (0 %) ; comptés pour un : 38 ; autre compte : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 constat : doublés décalés de 10 %, taille « Je ne sais pas »",
+  "resultat": "constat",
+  "detail": "comptés pour deux : 0 sur 32 (0 %) ; comptés pour un : 32 ; autre compte : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D05 position des deux impacts d'un doublé compté pour deux, taille « Je ne sais pas » : à moins de 0,3 calibre des vraies balles",
+  "resultat": "réussi",
+  "detail": "63 doublés ; pire cas 1.20 mm pour un calibre de 5.6 mm (doubles_5.6_clair_1_biais, décalage 80 %) ; tous marqués « à vérifier » : True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D05b les doublés comptés pour deux sont marqués « à vérifier », taille « Je ne sais pas »",
+  "resultat": "réussi",
+  "detail": "63 sur 63",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 doublés décalés de 80 % (nettement décalés), taille indiquée : comptés pour deux",
+  "resultat": "réussi",
+  "detail": "comptés pour deux : 24 sur 24 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.48 mm en moyenne, 1.31 mm au plus (0.23 calibre)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 doublés décalés de 50 % (nettement décalés), taille indiquée : comptés pour deux",
+  "resultat": "réussi",
+  "detail": "comptés pour deux : 30 sur 30 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.46 mm en moyenne, 0.94 mm au plus (0.16 calibre)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 constat : doublés décalés de 30 %, taille indiquée",
+  "resultat": "constat",
+  "detail": "comptés pour deux : 15 sur 32 (47 %) ; comptés pour un : 17 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.69 mm en moyenne, 2.51 mm au plus (0.45 calibre)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 constat : doublés décalés de 20 %, taille indiquée",
+  "resultat": "constat",
+  "detail": "comptés pour deux : 0 sur 38 (0 %) ; comptés pour un : 38 ; autre compte : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D04 constat : doublés décalés de 10 %, taille indiquée",
+  "resultat": "constat",
+  "detail": "comptés pour deux : 0 sur 32 (0 %) ; comptés pour un : 32 ; autre compte : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D05 position des deux impacts d'un doublé compté pour deux, taille indiquée : à moins de 0,3 calibre des vraies balles",
+  "resultat": "échec",
+  "detail": "69 doublés ; pire cas 2.51 mm pour un calibre de 5.6 mm (doubles_5.6_noir_1_biais, décalage 30 %) ; tous marqués « à vérifier » : True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D05b les doublés comptés pour deux sont marqués « à vérifier », taille indiquée",
+  "resultat": "réussi",
+  "detail": "69 sur 69",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D06 un doublé parmi neuf trous seuls (tous ronds), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on annonce un coup de plus",
+  "resultat": "échec",
+  "detail": "10 sur 12 (83 %) ; ratés : [('un_double_10_5.6_noir_propre', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_propre', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on annonce un coup de plus",
+  "resultat": "échec",
+  "detail": "8 sur 12 (67 %) ; ratés : [('un_double_10_5.6_noir_leurres', 'proposés sur le doublé : 1, rang 3, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_leurres', 'proposés sur le doublé : 1, rang None, impacts 10 pour 11 balles'), ('un_double_10_9_noir_leurres', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_9_clair_leurres', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D06 un doublé parmi neuf trous seuls (tous ronds), taille indiquée : compté pour deux, ou désigné en premier quand on annonce un coup de plus",
+  "resultat": "échec",
+  "detail": "10 sur 12 (83 %) ; ratés : [('un_double_10_5.6_noir_propre', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_propre', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille indiquée : compté pour deux, ou désigné en premier quand on annonce un coup de plus",
+  "resultat": "échec",
+  "detail": "8 sur 12 (67 %) ; ratés : [('un_double_10_5.6_noir_leurres', 'proposés sur le doublé : 1, rang 3, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_leurres', 'proposés sur le doublé : 1, rang None, impacts 10 pour 11 balles'), ('un_double_10_9_noir_leurres', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_9_clair_leurres', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D07 constat : amas de trois trous, taille « Je ne sais pas »",
+  "resultat": "constat",
+  "detail": "trois impacts proposés : 0 sur 4 (0 %) ; [('amas_5.6_noir', 'triangle', 2, 'dans la liste des doublés probables'), ('amas_5.6_noir', 'ligne', 2, 'dans la liste des doublés probables'), ('amas_9_noir', 'triangle', 2, 'dans la liste des doublés probables'), ('amas_9_noir', 'ligne', 2, 'dans la liste des doublés probables')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D07 amas de trois trous, taille indiquée : trois impacts proposés",
+  "resultat": "réussi",
+  "detail": "4 sur 4 (100 %) ; [('amas_5.6_noir', 'triangle', 3), ('amas_5.6_noir', 'ligne', 3), ('amas_9_noir', 'triangle', 3), ('amas_9_noir', 'ligne', 3)]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D08 trois doublés à 50 % sur la même cible, taille « Je ne sais pas » : tous comptés pour deux, aucun trou seul compté pour deux",
+  "resultat": "réussi",
+  "detail": "6 sur 6",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D09 trois doublés à 20 % sur la même cible, taille « Je ne sais pas » : les trois premiers trous désignés sont les trois doublés",
+  "resultat": "réussi",
+  "detail": "rangs : [('trois_discrets_5.6_noir', 1, 0), ('trois_discrets_5.6_noir', 1, 1), ('trois_discrets_5.6_noir', 1, 2), ('trois_discrets_9_noir', 1, 2), ('trois_discrets_9_noir', 1, 0), ('trois_discrets_9_noir', 1, 1)]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D08 trois doublés à 50 % sur la même cible, taille indiquée : tous comptés pour deux, aucun trou seul compté pour deux",
+  "resultat": "réussi",
+  "detail": "6 sur 6",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D09 trois doublés à 20 % sur la même cible, taille indiquée : les trois premiers trous désignés sont les trois doublés",
+  "resultat": "réussi",
+  "detail": "rangs : [('trois_discrets_5.6_noir', 1, 0), ('trois_discrets_5.6_noir', 1, 1), ('trois_discrets_5.6_noir', 1, 2), ('trois_discrets_9_noir', 1, 2), ('trois_discrets_9_noir', 1, 0), ('trois_discrets_9_noir', 1, 1)]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D10 constat : mêmes cibles vues de biais (12° et 7°) : mêmes comptes que de face ?",
+  "resultat": "constat",
+  "detail": "8 photos ; comptes différents : [('doubles_9_noir_1_biais', 'indiquee', 'comptes par trou [1, 1, 2, 2, 2, 1, 1, 1, 1, 1] contre [1, 1, 1, 2, 2, 1, 1, 1, 1, 1] de face'), ('seuls_5.6_noir_biais', 'indiquee', 'comptes par trou [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] contre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2] de face')] ; écart au plus 2.51 mm (doubles_5.6_noir_1_biais) une fois la rotation d'ensemble retirée",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D10 constat : mêmes cibles vues au cadrage téléphone (3024 x 4032, ramenée à 1600 par l’appli) : mêmes comptes que de face ?",
+  "resultat": "constat",
+  "detail": "4 photos ; comptes différents : aucun ; écart au plus 0.83 mm (doubles_9_noir_1_tel) une fois la rotation d'ensemble retirée",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D11 constat : rotation d'ensemble des photos de biais",
+  "resultat": "constat",
+  "detail": "2.16° à 2.26° : à 200 mm du centre, cela déplace un impact de 7.9 mm. Le groupement et le score n'en dépendent pas ; le sens du réglage, un peu",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D12 P2 (défaut m7) quand il manque vraiment une balle, un trou désigné à tort n'est jamais affirmé : l'écran dit « sans certitude », taille « Je ne sais pas »",
+  "resultat": "réussi",
+  "detail": "trous désignés à tort et affirmés : aucun ; le bon trou est désigné sur 43 photos sur 49, dont 24 affirmés et 19 « sans certitude » ; mauvais trou, dit « sans certitude » : 6",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D12b constat : il ne manque aucune balle et j'annonce quand même un coup de plus, taille « Je ne sais pas »",
+  "resultat": "constat",
+  "detail": "17 photos : aucun trou désigné sur 6, un trou désigné « sans certitude » sur 11, un trou affirmé sur 0 ([] ; trous ronds agrandis de 30 % désignés : 6, dont « sans certitude » : 6)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D13 P2 (défaut m6) trou désigné hors de la vue de près : l'écran le dit et dit comment le voir, taille « Je ne sais pas »",
+  "resultat": "réussi",
+  "detail": "24 photos où le trou désigné est hors de la vue ; messages sans la mention : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D12 P2 (défaut m7) quand il manque vraiment une balle, un trou désigné à tort n'est jamais affirmé : l'écran dit « sans certitude », taille indiquée",
+  "resultat": "réussi",
+  "detail": "trous désignés à tort et affirmés : aucun ; le bon trou est désigné sur 41 photos sur 47, dont 20 affirmés et 21 « sans certitude » ; mauvais trou, dit « sans certitude » : 6",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D12b constat : il ne manque aucune balle et j'annonce quand même un coup de plus, taille indiquée",
+  "resultat": "constat",
+  "detail": "19 photos : aucun trou désigné sur 7, un trou désigné « sans certitude » sur 11, un trou affirmé sur 1 ([('seuls_5.6_noir', 'grand', 1.3, 'touche un trait d’anneau')] ; trous ronds agrandis de 30 % désignés : 6, dont « sans certitude » : 5)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D13 P2 (défaut m6) trou désigné hors de la vue de près : l'écran le dit et dit comment le voir, taille indiquée",
+  "resultat": "réussi",
+  "detail": "22 photos où le trou désigné est hors de la vue ; messages sans la mention : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D14 P2 (défaut m8) la règle du trou rond retire des faux doublés",
+  "resultat": "réussi",
+  "detail": "trous seuls qui ne sont plus comptés pour deux : [('seuls_5.6_noir', 'indiquee', 'grand', 1.3), ('seuls_5.6_noir_biais', 'indiquee', 'grand', 1.3), ('seuls_5.6_noir_biais', 'indiquee', 'ovale', 1.3), ('seuls_5.6_clair', 'indiquee', 'grand', 1.3), ('seuls_5.6_clair_biais', 'indiquee', 'grand', 1.3)]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D15 P2 la règle du trou rond ne fait perdre aucun doublé vrai ni aucune balle d'un amas",
+  "resultat": "réussi",
+  "detail": "doublés ou amas moins bien comptés qu'au premier passage : aucun",
+  "preuve": ""
+ }
+]

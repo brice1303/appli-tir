@@ -1,0 +1,50 @@
+{
+ "total": {
+  "series": 60,
+  "reels": 600,
+  "m6": 0,
+  "f6": 0,
+  "m5": 0,
+  "f5": 2,
+  "ex6": 60,
+  "ex5": 59
+ },
+ "details": [
+  {
+   "cible": "pistolet-10m",
+   "cas": "aleatoire",
+   "graine": 31004,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "enTrop": [],
+    "surTrait": 2,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 12,
+    "manques": [],
+    "enTrop": [
+     {
+      "xMm": -37.7,
+      "yMm": -2.3,
+      "t": 8297
+     },
+     {
+      "xMm": 69.8,
+      "yMm": 3,
+      "t": 8297
+     }
+    ],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "a1_biais_gauche_56": {
+  "w": 1200,
+  "h": 1500,
+  "modele": "c50",
+  "trouMm": 5.6,
+  "impacts": [
+   {
+    "x": -30,
+    "y": -22,
+    "genre": "clair"
+   },
+   {
+    "x": 18,
+    "y": -41,
+    "genre": "clair"
+   },
+   {
+    "x": 52,
+    "y": 12,
+    "genre": "clair"
+   },
+   {
+    "x": -61,
+    "y": 38,
+    "genre": "clair"
+   },
+   {
+    "x": 8,
+    "y": 70,
+    "genre": "clair"
+   },
+   {
+    "x": -12,
+    "y": 9,
+    "genre": "clair"
+   },
+   {
+    "x": 33,
+    "y": -70,
+    "genre": "brun",
+    "teinte": [
+     150,
+     112,
+     78
+    ]
+   },
+   {
+    "x": -75,
+    "y": -20,
+    "genre": "brun",
+    "teinte": [
+     125,
+     90,
+     60
+    ]
+   },
+   {
+    "x": -120,
+    "y": 60,
+    "genre": "sombre",
+    "teinte": [
+     40,
+     38,
+     36
+    ]
+   },
+   {
+    "x": 95,
+    "y": -130,
+    "genre": "sombre",
+    "teinte": [
+     48,
+     42,
+     40
+    ]
+   },
+   {
+    "x": 140,
+    "y": 40,
+    "genre": "brunClair",
+    "teinte": [
+     125,
+     90,
+     60
+    ]
+   },
+   {
+    "x": 20,
+    "y": 30,
+    "genre": "amas"
+   },
+   {
+    "x": 25.5,
+    "y": 31,
+    "genre": "amas"
+   },
+   {
+    "x": 22.5,
+    "y": 35.5,
+    "genre": "amas"
+   },
+   {
+    "x": -45,
+    "y": -60,
+    "genre": "invisible",
+    "teinte": [
+     40,
+     40,
+     42
+    ]
+   }
+  ],
+  "pastille": null
+ },
+ "a2_biais_droit_9": {
+  "w": 1000,
+  "h": 1300,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": -35,
+    "y": -35,
+    "genre": "clair"
+   },
+   {
+    "x": 40,
+    "y": -48,
+    "genre": "clair"
+   },
+   {
+    "x": 62,
+    "y": 25,
+    "genre": "clair"
+   },
+   {
+    "x": -66,
+    "y": 40,
+    "genre": "clair"
+   },
+   {
+    "x": 5,
+    "y": 75,
+    "genre": "clair"
+   },
+   {
+    "x": -22,
+    "y": 18,
+    "genre": "clair"
+   },
+   {
+    "x": -50,
+    "y": -70,
+    "genre": "brun",
+    "teinte": [
+     150,
+     112,
+     78
+    ]
+   },
+   {
+    "x": 75,
+    "y": -30,
+    "genre": "brun",
+    "teinte": [
+     125,
+     90,
+     60
+    ]
+   },
+   {
+    "x": -110,
+    "y": 125,
+    "genre": "sombre",
+    "teinte": [
+     40,
+     38,
+     36
+    ]
+   },
+   {
+    "x": 130,
+    "y": -60,
+    "genre": "sombre",
+    "teinte": [
+     48,
+     42,
+     40
+    ]
+   },
+   {
+    "x": 60,
+    "y": 150,
+    "genre": "brunClair",
+    "teinte": [
+     150,
+     112,
+     78
+    ]
+   },
+   {
+    "x": 28,
+    "y": -12,
+    "genre": "amas"
+   },
+   {
+    "x": 36.5,
+    "y": -8,
+    "genre": "amas"
+   },
+   {
+    "x": -70,
+    "y": -5,
+    "genre": "invisible",
+    "teinte": [
+     40,
+     40,
+     42
+    ]
+   }
+  ],
+  "pastille": {
+   "x": 0,
+   "y": 0,
+   "rayon": 12
+  }
+ },
+ "a3_bas_cisaille_9": {
+  "w": 900,
+  "h": 1100,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": 45,
+    "y": -30,
+    "genre": "clair"
+   },
+   {
+    "x": -48,
+    "y": -52,
+    "genre": "clair"
+   },
+   {
+    "x": 70,
+    "y": 35,
+    "genre": "clair"
+   },
+   {
+    "x": 10,
+    "y": 62,
+    "genre": "clair"
+   },
+   {
+    "x": -70,
+    "y": 10,
+    "genre": "brun",
+    "teinte": [
+     150,
+     112,
+     78
+    ]
+   },
+   {
+    "x": -20,
+    "y": -20,
+    "genre": "amas"
+   },
+   {
+    "x": -11.5,
+    "y": -18,
+    "genre": "amas"
+   },
+   {
+    "x": -16,
+    "y": -11.5,
+    "genre": "amas"
+   },
+   {
+    "x": 120,
+    "y": 90,
+    "genre": "sombre",
+    "teinte": [
+     40,
+     38,
+     36
+    ]
+   },
+   {
+    "x": -140,
+    "y": -80,
+    "genre": "sombre",
+    "teinte": [
+     48,
+     42,
+     40
+    ]
+   },
+   {
+    "x": -90,
+    "y": 150,
+    "genre": "brunClair",
+    "teinte": [
+     125,
+     90,
+     60
+    ]
+   },
+   {
+    "x": 30,
+    "y": 20,
+    "genre": "invisible",
+    "teinte": [
+     40,
+     40,
+     42
+    ]
+   }
+  ],
+  "pastille": {
+   "x": 150,
+   "y": -150,
+   "rayon": 10
+  }
+ },
+ "a4_paysage_56": {
+  "w": 1600,
+  "h": 1100,
+  "modele": "c50",
+  "trouMm": 5.6,
+  "impacts": [
+   {
+    "x": -10,
+    "y": -8,
+    "genre": "clair"
+   },
+   {
+    "x": 12,
+    "y": 5,
+    "genre": "clair"
+   },
+   {
+    "x": -25,
+    "y": 20,
+    "genre": "clair"
+   },
+   {
+    "x": 30,
+    "y": -28,
+    "genre": "clair"
+   },
+   {
+    "x": 0,
+    "y": 40,
+    "genre": "clair"
+   },
+   {
+    "x": -44,
+    "y": -15,
+    "genre": "brun",
+    "teinte": [
+     150,
+     112,
+     78
+    ]
+   },
+   {
+    "x": 48,
+    "y": 30,
+    "genre": "brun",
+    "teinte": [
+     125,
+     90,
+     60
+    ]
+   },
+   {
+    "x": -5,
+    "y": -60,
+    "genre": "clair"
+   },
+   {
+    "x": -115,
+    "y": -40,
+    "genre": "sombre",
+    "teinte": [
+     40,
+     38,
+     36
+    ]
+   },
+   {
+    "x": 20,
+    "y": 118,
+    "genre": "sombre",
+    "teinte": [
+     40,
+     38,
+     36
+    ]
+   }
+  ],
+  "pastille": null
+ },
+ "b_grande_4000x3000": {
+  "w": 4000,
+  "h": 3000,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": -40,
+    "y": -30,
+    "genre": "clair"
+   },
+   {
+    "x": 35,
+    "y": -55,
+    "genre": "clair"
+   },
+   {
+    "x": 60,
+    "y": 20,
+    "genre": "clair"
+   },
+   {
+    "x": -70,
+    "y": 45,
+    "genre": "clair"
+   },
+   {
+    "x": 10,
+    "y": 80,
+    "genre": "clair"
+   },
+   {
+    "x": -20,
+    "y": 15,
+    "genre": "clair"
+   },
+   {
+    "x": -130,
+    "y": 100,
+    "genre": "sombre",
+    "teinte": [
+     40,
+     38,
+     36
+    ]
+   }
+  ],
+  "pastille": null
+ },
+ "b_neuve_biais": {
+  "w": 1000,
+  "h": 1300,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [],
+  "pastille": null
+ },
+ "b_gros_plan_rond_coupe": {
+  "w": 900,
+  "h": 900,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": -20,
+    "y": 30,
+    "genre": "clair"
+   }
+  ],
+  "pastille": null
+ },
+ "b_gros_plan_tout_noir": {
+  "w": 900,
+  "h": 900,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [
+   {
+    "x": -20,
+    "y": 30,
+    "genre": "clair"
+   }
+  ],
+  "pastille": null
+ },
+ "b_gros_plan_trait_epais": {
+  "w": 900,
+  "h": 900,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [],
+  "pastille": null
+ },
+ "b_gros_plan_dix_seul": {
+  "w": 900,
+  "h": 900,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [],
+  "pastille": null
+ },
+ "b_minuscule": {
+  "w": 1200,
+  "h": 1600,
+  "modele": "c50",
+  "trouMm": 9,
+  "impacts": [],
+  "pastille": null
+ },
+ "b_autre_cible_pistolet10": {
+  "w": 1000,
+  "h": 1300,
+  "modele": "pistolet-10m",
+  "trouMm": 4.5,
+  "impacts": [
+   {
+    "x": -10,
+    "y": -8,
+    "genre": "clair"
+   },
+   {
+    "x": 12,
+    "y": 5,
+    "genre": "clair"
+   },
+   {
+    "x": 40,
+    "y": 30,
+    "genre": "sombre",
+    "teinte": [
+     40,
+     38,
+     36
+    ]
+   }
+  ],
+  "pastille": null
+ }
+}

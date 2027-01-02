@@ -1,0 +1,11 @@
+A3 tel quel (biais bas 0,06 ; cisaille 12 ; pastille hors du noir) : REFUS « floue » ovalité 1.13
+sans pastille : REFUS « floue » ovalité 1.13
+sans cisaille : trouvée ovalité 1.00 ; redressée : true ; 5 impacts proposés pour 5 ; écart max 0.34 mm
+cisaille 12 seule : REFUS « floue » ovalité 1.13
+cisaille 6 seule : trouvée ovalité 1.06 ; redressée : true ; 5 impacts proposés pour 5 ; écart max 4.88 mm
+cisaille 9 seule : REFUS « floue » ovalité 1.09
+biais 0,06 + cisaille 6 : trouvée ovalité 1.06 ; redressée : true ; 5 impacts proposés pour 5 ; écart max 4.80 mm
+biais 0,08 seul : trouvée ovalité 1.00 ; redressée : true ; 5 impacts proposés pour 5 ; écart max 0.22 mm
+biais 0,10 seul : trouvée ovalité 1.01 ; redressée : true ; 5 impacts proposés pour 5 ; écart max 0.23 mm
+biais 0,06/0,06 : trouvée ovalité 1.00 ; redressée : true ; 5 impacts proposés pour 5 ; écart max 0.16 mm
+de face, sans rien : trouvée ovalité 1.00 ; redressée : true ; 5 impacts proposés pour 5 ; écart max 0.29 mm

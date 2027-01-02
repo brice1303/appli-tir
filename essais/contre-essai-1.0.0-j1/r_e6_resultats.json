@@ -1,0 +1,97 @@
+[
+ {
+  "code": "F1a service worker installé et actif après la première visite",
+  "ok": true,
+  "detail": "{'scope': 'http://localhost:8090/app/', 'actif': True, 'etat': 'activated', 'controle': True}"
+ },
+ {
+  "code": "F1b tous les fichiers de l'appli sont gardés pour le hors-ligne",
+  "ok": true,
+  "detail": "cache ['tir-1.0.0-j1'] : 23 entrées ; fichiers de app/ : 23 ; absents du cache : []"
+ },
+ {
+  "code": "F1c réseau coupé, rechargement sur le résultat : l'écran s'affiche",
+  "ok": true,
+  "detail": "Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 13:20 · Pistolet précision 25 m et 50 m (C50"
+ },
+ {
+  "code": "F1d réseau coupé, appli relancée dans une nouvelle page : accueil avec la cible et la dernière série",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 13:20 | 3 impacts · groupement 35 mm · 25 points | Tir simulé | Tirer en direct | Essayer sans caméra |  | L'"
+ },
+ {
+  "code": "F1e réseau coupé : parcours complet (cible trouvée, 4 tirs, annuler, terminer, résultat)",
+  "ok": true,
+  "detail": "{\"impacts\": \"3\", \"groupement\": \"66mm\", \"score\": \"26sur 30\", \"ecart\": \"32 mm à droite et 20 mm en haut\"}"
+ },
+ {
+  "code": "F1f réseau coupé : les deux séries sont dans Progression, l'arme s'enregistre",
+  "ok": true,
+  "detail": "2 séries"
+ },
+ {
+  "code": "F1g réseau coupé : adresse avec paramètre (?graine=3) servie depuis le cache",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série "
+ },
+ {
+  "code": "F1h réseau coupé : « Tirer en direct » ouvre la caméra (mire d'essai)",
+  "ok": true,
+  "detail": "images=18 consigne=« Je ne vois pas la cible. Cadre le rond noir dans le carré. »"
+ },
+ {
+  "code": "F1i réseau coupé : aucune requête en échec visible, aucune erreur de console",
+  "ok": true,
+  "detail": "requêtes en échec (mises à jour en arrière-plan du service worker comprises) : 0 ; erreurs console : []"
+ },
+ {
+  "code": "F2a aucun lien vers un autre site dans les fichiers livrés ; appels réseau du code",
+  "ok": true,
+  "detail": "relevé : ['sw.js : fetch(', 'js/app.js : fetch(']"
+ },
+ {
+  "code": "F2b manifeste : nom, affichage plein écran, icônes présentes aux bonnes tailles",
+  "ok": true,
+  "detail": "name=Tir display=standalone start_url=./ orientation=any icônes={'icones/icone-192.png': ('192x192', '192x192'), 'icones/icone-512.png': ('512x512', '512x512'), 'icones/icone.svg': ('any', 'présent')} ; icône iPhone 180 : 180x180"
+ },
+ {
+  "code": "F2c liste du service worker = fichiers réellement livrés",
+  "ok": true,
+  "detail": "23 entrées ; listés mais absents : [] ; livrés mais non listés : [] ; VERSION=tir-1.0.0-j1"
+ },
+ {
+  "code": "F3a singulier dans la feuille « Quitter » avec 1 impact",
+  "ok": true,
+  "detail": "Quitter la série ? |  | Tu as 1 impact compté. |  | Garder et voir le résultat | Quitter sans garder"
+ },
+ {
+  "code": "F3b résultat avec 1 impact : groupement non calculé, et l'appli dit pourquoi",
+  "ok": true,
+  "detail": "Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 13:21 · Pistolet précision 25 m et 50 m (C50) |  | 1 | Groupement | Il faut au moins 2 impacts. | Impacts | 1 | Score estimé | 9sur 10 | Compté au centre du trou. | Centre du groupemen"
+ },
+ {
+  "code": "F3c résultat avec 1 impact : texte de remplacement du tracé au singulier",
+  "ok": true,
+  "detail": "« Tracé de l'impact sur la cible »"
+ },
+ {
+  "code": "F3d réglage avec 1 impact : donné avec la mise en garde « peu sûr »",
+  "ok": true,
+  "detail": "Réglage Dérive : 7 clics vers la gauche Hausse : 13 clics vers le bas Avec moins de 3 impacts, ce réglage est peu sûr. Calculé pour : 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). Modifier l'arme de cette série"
+ },
+ {
+  "code": "F3e Progression avec 1 série d'1 impact : singulier partout",
+  "ok": true,
+  "detail": "Progression |  | 1 série gardée sur ce téléphone. Les courbes arrivent dans une prochaine version. |  | 27 déc., 13:21 | 1 impact · 10 points | Tir simulé | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "F3f série interrompue avec 1 impact : singulier",
+  "ok": true,
+  "detail": "Tir |  | Série interrompue : 1 impact gardé. Garde-la ou efface-la avant d'en tirer une autre. |  | Garder et voir le résultat | Effacer | Pistolet précision 25"
+ },
+ {
+  "code": "F3g série interrompue : la phrase dit « Garde-la », le bouton dit « Voir le résultat »",
+  "ok": null,
+  "detail": "les deux mots ne se répondent pas ; « Garder et voir le résultat » existe déjà dans la feuille « Quitter »"
+ }
+]

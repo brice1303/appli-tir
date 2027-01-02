@@ -1,0 +1,21 @@
+{
+ "nom": "P4-A11-troisieme-NEGA",
+ "date": "2026-12-30T14:23:45+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 4.4,
+ "faits": 1,
+ "reussis": 0,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "S11a",
+   "quoi": "Tir simulé, « Terminer » (écritures lentes, 2,5 s), retour 0,3 s après : l'accueil ne présente pas la série comme « interrompue »",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "bloc « Série interrompue » : True ; bouton « Essayer sans caméra » : False",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

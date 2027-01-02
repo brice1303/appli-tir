@@ -1,0 +1,10 @@
+écrasée 1.03 (vue à 14° de côté) : trouvée, ovalité lue 1.03 ; redressée : true ; 10 proposés pour 10 ; écart max 0.19 mm ; rotation d'ensemble -0.00° ; écart max une fois la rotation retirée 0.19 mm ; groupement 310.6 mm pour 310.6 vrai
+écrasée 1.06 (vue à 19° de côté) : trouvée, ovalité lue 1.06 ; redressée : true ; 10 proposés pour 10 ; écart max 0.25 mm ; rotation d'ensemble -0.00° ; écart max une fois la rotation retirée 0.25 mm ; groupement 310.7 mm pour 310.6 vrai
+écrasée 1.08 (vue à 22° de côté) : REFUS « floue », ovalité lue 1.08
+écrasée 1.1 (vue à 25° de côté) : REFUS « floue », ovalité lue 1.10
+écrasée 1.15 (vue à 30° de côté) : REFUS « floue », ovalité lue 1.15
+écrasée 1.25 (vue à 37° de côté) : REFUS « floue », ovalité lue 1.24
+écrasée 1,06 + perspective 0,04 : trouvée, ovalité lue 1.06 ; redressée : true ; 10 proposés pour 10 ; écart max 0.21 mm ; rotation d'ensemble 0.01° ; écart max une fois la rotation retirée 0.21 mm ; groupement 310.7 mm pour 310.6 vrai
+cisaille 6 (ovale penché, ovalité 1,06) : trouvée, ovalité lue 1.06 ; redressée : true ; 10 proposés pour 10 ; écart max 4.86 mm ; rotation d'ensemble -1.72° ; écart max une fois la rotation retirée 0.23 mm ; groupement 310.7 mm pour 310.6 vrai
+tournée de 5° (photo penchée, rond parfait) : trouvée, ovalité lue 1.00 ; redressée : true ; 10 proposés pour 10 ; écart max 6.81 mm ; rotation d'ensemble 4.99° ; écart max une fois la rotation retirée 0.21 mm ; groupement 310.8 mm pour 310.6 vrai
+tournée de 90° (cible ou téléphone couché) : trouvée, ovalité lue 1.00 ; redressée : true ; 10 proposés pour 10 ; écart max 10.00 mm ; rotation d'ensemble -0.17° ; écart max une fois la rotation retirée 10.01 mm ; groupement 310.6 mm pour 310.6 vrai

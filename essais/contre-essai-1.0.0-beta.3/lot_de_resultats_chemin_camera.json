@@ -1,0 +1,30 @@
+[
+ {
+  "lot": "E",
+  "code": "E30 caméra (film injecté) : cible trouvée seule, rapprochement",
+  "resultat": "réussi",
+  "detail": "prête en 2.5 s ; mode direct ; placée à la main : False ; 1 rapprochement(s) ; zone {'x': 499, 'y': 139, 'c': 403}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E31 caméra (film injecté) : 3 tirs du film, 3 impacts",
+  "resultat": "réussi",
+  "detail": "3 impacts ; écart maximal à la vérité du film 2.72 mm",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E32 caméra (film injecté) : résultat, sans bandeau « simulé »",
+  "resultat": "réussi",
+  "detail": "groupement 98mm (recalculé 97.6) ; score 25sur 30 (recalculé 25) ; console []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E33 caméra refusée : message qui dit quoi faire",
+  "resultat": "réussi",
+  "detail": "« Caméra  La caméra n'a pas pu démarrer. Ferme les autres applis qui l'utilisent, recharge la page, puis réessaie.  Réessayer Essayer sans caméra Retour Tir Progression Matériel Minuteur »",
+  "preuve": ""
+ }
+]

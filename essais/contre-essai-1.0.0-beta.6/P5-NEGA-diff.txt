@@ -1,0 +1,4 @@
+376c376
+<   if (T.fin) return;   // série en cours d'enregistrement : plus rien n'est compté, ce qui est à l'écran est ce qui est gardé
+---
+>   // contrôle négatif du testeur : la boucle compte encore

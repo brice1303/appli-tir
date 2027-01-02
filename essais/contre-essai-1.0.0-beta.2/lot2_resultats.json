@@ -1,0 +1,86 @@
+[
+ {
+  "lot": "lot 2",
+  "code": "Titre écrit dans index.html (avant l'affichage) : « Mouche »",
+  "resultat": "réussi",
+  "detail": "<title>Mouche</title>",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Nom pour l'écran d'accueil de l'iPhone (apple-mobile-web-app-title) : « Mouche »",
+  "resultat": "réussi",
+  "detail": "Mouche",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Manifeste : name et short_name = « Mouche »",
+  "resultat": "réussi",
+  "detail": "name='Mouche', short_name='Mouche', description='Compte tes impacts en direct, mesure ton groupement et règle ta visée.', start_url='./'",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Titre de page sur chacun des 14 écrans : contient « Mouche », jamais « Appli Tir » ni « … · Tir »",
+  "resultat": "réussi",
+  "detail": "{\"première ouverture : choix de la cible\": \"Ta cible · Mouche\", \"accueil\": \"Tir · Mouche\", \"changer de cible\": \"Ta cible · Mouche\", \"tir (essai sans caméra)\": \"Tir en direct · Mouche\", \"feuille « Quitter »\": \"Tir en direct · Mouche\", \"résultat\": \"Résultat · Mouche\", \"feuille de l'arme\": \"Résultat · Mouche\", \"feuille de suppression\": \"Résultat · Mouche\", \"Progression\": \"Progression · Mouche\", \"Matériel\": \"Matériel · Mouche\", \"Minuteur\": \"Minuteur · Mouche\", \"série inexistante\": \"Série · Mouche\", \"tir en direct (aucune caméra ici)\": \"Caméra · Mouche\", \"adresse inconnue\": \"Tir · Mouche\"}",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Texte affiché sur les 14 écrans : aucune trace de « Appli Tir »",
+  "resultat": "réussi",
+  "detail": "aucune occurrence",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Constat : où le mot « Mouche » apparaît dans le texte affiché",
+  "resultat": "constat",
+  "detail": "{\"première ouverture : choix de la cible\": 0, \"accueil\": 0, \"changer de cible\": 0, \"tir (essai sans caméra)\": 0, \"feuille « Quitter »\": 0, \"résultat\": 0, \"feuille de l'arme\": 0, \"feuille de suppression\": 0, \"Progression\": 0, \"Matériel\": 0, \"Minuteur\": 0, \"série inexistante\": 0, \"tir en direct (aucune caméra ici)\": 0, \"adresse inconnue\": 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Version chargée : 1.0.0-beta.2 (import de js/app.js) ; nom porté par le code : « Mouche »",
+  "resultat": "réussi",
+  "detail": "VERSION='1.0.0-beta.2', NOM='Mouche', window.tir.version='1.0.0-beta.2'",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Cache du service worker : un seul, nommé « mouche-1.0.0-beta.2 »",
+  "resultat": "réussi",
+  "detail": "caches : {'mouche-1.0.0-beta.2': 23} ; service worker actif : https://brice1303.github.io/appli-tir/sw.js",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Fichiers servis (21 fichiers texte) : aucune chaîne « Appli Tir », « appli-tir » ni titre « · Tir »",
+  "resultat": "réussi",
+  "detail": "aucune occurrence",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Constat : l'adresse de l'appli contient encore l'ancien nom",
+  "resultat": "constat",
+  "detail": "https://brice1303.github.io/appli-tir/ : « appli-tir » est visible dans la barre d'adresse du navigateur (nom du dépôt), pas une fois l'appli installée sur l'écran d'accueil",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Console sur tout le parcours des écrans",
+  "resultat": "réussi",
+  "detail": "aucune erreur ni avertissement",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 2",
+  "code": "Aucune requête hors de l'adresse de l'appli",
+  "resultat": "réussi",
+  "detail": "17 requêtes, toutes vers l'appli",
+  "preuve": ""
+ }
+]

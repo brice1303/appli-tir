@@ -1,0 +1,386 @@
+[
+ {
+  "defaut_remis": "Premier contrôle, I1 : plus de délai après l'apparition d'un bouton",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — toucher double au départ : PRÉPARATION, arrêt armé True, pause False, feuille ouverte False"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M1 : match noté seulement à « Série suivante »",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — match en cours non gardé : None"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M2 : annonce qui élargit la page",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — liste et annonce avec un nom de 40 lettres : dépasse de 332 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M2 : nom long dans le plein écran",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — plein écran avec un nom de 40 lettres : dépasse de 1472 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M3 : nom en double non relu au moment d'enregistrer",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M4 : match gardé deux fois",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — 1 match(s), stock 90 (attendu : 1 match, 100 − 5 = 95) ; seconde fenêtre : « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot jumeau », il en reste 90. »"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M5 : temps trop large à 200 %",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — texte à 200 % : « 5:00 » dépasse de 120 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M6 : distance à côté des gongs",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — texte à 100 % : gongs de [40, 40, 40, 40, 40, 40, 40, 40, 40, 40] points, dépasse de 0"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M7 : cerne de la couleur du bouton",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — cerne sur le rouge : ['rgb(27, 73, 200)', 'solid', 3, True], contraste 1.1"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M7 : curseur perdu après une action",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — après « Pause » au clavier : curseur sur «  », contraste 1.0"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M8 : veille, coups comptés sans tir",
+  "essai": "F54",
+  "detecte": true,
+  "constat": "F54 ÉCHEC      Minuteur : téléphone mis en veille pendant un match — TimeoutError : Page.wait_for_function: Timeout 4000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M9 : abandon en un toucher",
+  "essai": "F48",
+  "detecte": true,
+  "constat": "F48 ÉCHEC      Minuteur : épreuve 821, stock, match interrompu — premier toucher : le bouton doit demander confirmation (« Abandonner ce match »)"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M10 : « 1h30 » accepté",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M11 : Minuteur muet sans stockage",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M13 : série non corrigible",
+  "essai": "F47",
+  "detecte": true,
+  "constat": "F47 ÉCHEC      Minuteur : épreuve 830 jouée en entier — un gong de moins : « 60 sur 200 »"
+ },
+ {
+  "defaut_remis": "Premier contrôle, simplicité : « Enregistrer » hors de vue",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — « Enregistrer » doit rester en vue sans faire défiler : {'contenu': 1376, 'vue': 776, 'bas': 1339, 'haut': 1283, 'ecran': 844}"
+ },
+ {
+  "defaut_remis": "Premier contrôle, simplicité : plein écran sans adresse à lui",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — le plein écran a sa propre adresse (#/minuteur)"
+ },
+ {
+  "defaut_remis": "Second contrôle, D1 : la garde ne repart pas à chaque étape",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — TimeoutError : Page.wait_for_function: Timeout 4000ms exceeded."
+ },
+ {
+  "defaut_remis": "Second contrôle, D2 : gongs et séries qui obéissent dès leur apparition",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — toucher visant « Pause » juste après « stop » : gongs cochés [2]"
+ },
+ {
+  "defaut_remis": "Second contrôle, D3 : confirmation qui cède à un toucher double",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — « Ne pas garder » touché deux fois à 0 ms : le match doit rester (bouton présent, texte, match en attente : (False, None, False))"
+ },
+ {
+  "defaut_remis": "Second contrôle, D4 : série corrigée perdue au rechargement",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — série corrigée non gardée avec le match en cours : {'phase': 1, 'serie': 1, 'nom': 'Précision 30 s, série 1 sur 2', 'rangs': [{'distance_m': 25, 'nombre': 5}, {'distance_m': 50, 'nombre': 5}], 'tombes': [True, True, False, Fals"
+ },
+ {
+  "defaut_remis": "Second contrôle, D5 : match en attente effacé sans le dire",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — un toucher double sur « Démarrer l'épreuve » ne doit pas abandonner le match qui attend"
+ },
+ {
+  "defaut_remis": "Second contrôle, D6 : champ caché sous « Enregistrer » au clavier",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — écran de 320 points, clavier : champs cachés sous « Enregistrer » : ['ph-son-0', 'ecouter:0', 'ph-tir-1', 'ajouter', 'ph-son-0', 'ecouter:0']"
+ },
+ {
+  "defaut_remis": "Second contrôle, D7 : plein écran ouvert décalé",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — liste défilée de 728 points ; plein écran : défilement 224, haut du texte à -200, bas du temps à 29"
+ },
+ {
+  "defaut_remis": "Second contrôle, D8 : formulaire envoyé deux fois",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — armes après cinq touchers doubles : ['Double 0', 'Double 0', 'Double 1', 'Double 1', 'Double 2', 'Double 3', 'Double 4', 'Pistolet A']"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D1 : « Annuler » touché deux fois retire deux impacts",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Annuler » touché deux fois à 0 ms : 4 impacts, puis 2 (attendu 3)"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D2 : un écran qui obéit dès son apparition",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Changer de cible » touché deux fois à 0 ms : route #/tir, cible pistolet-vitesse-25m"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D3 : photo, second toucher au même endroit",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — photo, deux touchers au même endroit : 6 impacts, puis 8 (attendu 7)"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D4 : touche Entrée maintenue",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — Entrée maintenue sur « Ajouter une séance » : 1 séance enregistrée, feuille ouverte : False"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D5 : écran sourd à chaque étape d'un programme rapide",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Pause » touché au début d'une étape d'une seconde : pris 0 fois sur 5"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D1 : Entrée maintenue valide la feuille qui s'ouvre",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — Entrée maintenue sur « Ajouter une séance » : 1 séance enregistrée, feuille ouverte : False"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D2 : chargement arrivé seul, passé par un toucher qui visait la préparation",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Annuler » touché deux fois à 300 ms : 2 impacts, puis 0 (attendu 1)"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D3 : photo, un toucher ignoré relance le délai",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — trois touchers au même endroit toutes les 300 ms : [6, 6, 6] impacts (attendu [6, 6, 7])"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : écran du minuteur dessiné après qu'un autre onglet a été touché",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — règlement lent : l'écran affiché est « Minuteur » au lieu de « Matériel »"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : écran Matériel dessiné en retard",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — stockage lent : l'écran affiché est « Matériel » au lieu de « Progression »"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : photo analysée après avoir quitté l'écran",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — photo lente : l'écran affiché est « Vérifie les impacts » au lieu de « Tir »"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : erreur de caméra affichée après avoir quitté l'écran",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — caméra lente : l'écran affiché est « Caméra » au lieu de « Tir »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M6 : cible choisie, puis retour forcé à l'accueil",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — cible choisie puis onglet : écran « Tir » à l'adresse #/tir, au lieu de « Minuteur » à #/minuteur"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M6 : série terminée, puis retour forcé au résultat",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — TimeoutError : Page.wait_for_function: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M6 : photo validée, puis retour forcé au résultat",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — photo validée puis onglet : écran « Résultat » à l'adresse #/serie/f2d4a723-11cc-49c1-9c41-8e3ee94bbd42, au lieu de « Matériel » à #/materiel"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M2 : minuteur démarré derrière un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — épreuve démarrée puis onglet : écran « Tir » à l'adresse #/minuteur/cours, au lieu de « Tir » à #/tir"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M3 : feuille des sons ouverte sur un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — feuille des sons puis onglet : une feuille ou un minuteur est resté par-dessus « Tir »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M3 : feuille d'un programme ouverte sur un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — feuille d'un nouveau programme puis onglet : une feuille ou un minuteur est resté par-dessus « Matériel »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M4 : l'écran quitté obéit encore",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — liste d'un écran déjà quitté : une feuille ou un minuteur est resté par-dessus « Matériel »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M1 : résultat d'une série dessiné après la lecture du lot",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — résultat d'une série avec munitions : écran « Résultat » à l'adresse #/tir, au lieu de « Tir » à #/tir"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M3 : feuille de l'arme d'une série ouverte sur un autre écran",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — une feuille s'est ouverte sur l'accueil"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M5 : résultat d'un match dessiné après la lecture du lot",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — résultat d'un match arrêté, lecture du lot lente : écran « Résultat du match » à l'adresse #/minuteur, au lieu de « Minuteur » à #/minuteur"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M5 : résultat d'un match demandé après avoir quitté le minuteur",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — erreurs dans la console : [\"exception: Cannot read properties of null (reading 'ep')\"]"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M7 : règlement injoignable, message du navigateur",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — message : « Un souci"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M7 : onglet touché de nouveau sans effet",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M8 : « Tirer un coup » sans effet quand le groupe est plein",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — 5 tirs partis seulement avant que la cible soit dite pleine (le défaut : plus rien après 5)"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, à vérifier : une photo validée efface la série interrompue",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — la série interrompue a disparu après la validation d'une photo"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, à vérifier : un enregistrement plus ancien arrête le match en cours",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — le match en cours a été arrêté par la fin d'un enregistrement plus ancien"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, à vérifier : un enregistrement plus ancien efface le match en cours",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — un match gardé a effacé ce qui permettait de reprendre un autre match"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : une série enregistrée de nouveau perd la sortie de cartouches déjà notée",
+  "essai": "F63",
+  "detecte": true,
+  "constat": "F63 ÉCHEC      Enregistrement coupé par une fermeture de la page — série déjà gardée, gardée de nouveau : 1 série, stock 54 au lieu de 57 (les cartouches sont sorties deux fois)"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : un match déjà gardé est gardé de nouveau",
+  "essai": "F63",
+  "detecte": true,
+  "constat": "F63 ÉCHEC      Enregistrement coupé par une fermeture de la page — match déjà gardé, repris : « Minuteur"
+ },
+ {
+  "defaut_remis": "Troisième contrôle bêta 6 : la série gardée reste notée « interrompue » après son enregistrement",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — accueil dessiné après « Terminer » puis retour : la série qu'on garde y est présentée comme « interrompue »"
+ },
+ {
+  "defaut_remis": "Troisième contrôle bêta 6 : une série d'après photo est gardée sans ses cartouches",
+  "essai": "F63",
+  "detecte": true,
+  "constat": "F63 ÉCHEC      Enregistrement coupé par une fermeture de la page — série gardée : 1 série, stock 60"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : verrou d'écran gardé quand le minuteur est quitté pendant la demande",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — minuteur quitté pendant la demande du verrou d'écran : 1 pris, 0 rendu"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : verrou d'écran gardé quand le tir est quitté pendant la demande",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — tir quitté pendant la demande du verrou d'écran : 1 pris, 0 rendu"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6, N4 : annonce d'une action finie en retard montrée par un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — annonce d'une action finie en retard, affichée sur un autre écran : « Progression"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6, N1 : en essai sans caméra, trou attendu d'après l'arme par défaut",
+  "essai": "F64",
+  "detecte": true,
+  "constat": "F64 ÉCHEC      Essai sans caméra : taille de trou attendue — pistolet vitesse 25 m, arme de 9 mm : trou attendu 6.9 points, le tir simulé en dessine de 4.3"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle bêta 6, N9 : un coup est encore compté pendant l'enregistrement de la série",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — un coup compté pendant l'enregistrement a récrit la série interrompue : 3 impacts"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle bêta 6, N9 : l'écran de tir obéit encore pendant l'enregistrement de la série",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — « Annuler » pendant l'enregistrement : série interrompue True, résultat « 2 »"
+ }
+]

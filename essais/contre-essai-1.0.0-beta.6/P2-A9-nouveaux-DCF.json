@@ -1,0 +1,237 @@
+{
+ "nom": "P2-A9-nouveaux-DCF",
+ "date": "2026-12-30T10:18:20+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 214.7,
+ "faits": 25,
+ "reussis": 23,
+ "echecs": 2,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "D1a",
+   "quoi": "Règlement injoignable : message en français qui dit quoi faire, onglet Minuteur signalé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Un souci » ; message : « Les épreuves du TAR n'ont pas pu être chargées. Vérifie ta connexion, puis touche de nouveau l'onglet Minuteur. » ; onglet signalé #/minuteur ; adresse #/minuteur",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-D1a.png",
+   "etapes": null
+  },
+  {
+   "id": "D1b",
+   "quoi": "L'onglet Minuteur touché de nouveau recharge : encore l'erreur tant que le réseau manque, la liste dès qu'il revient, sans passer par un autre onglet",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "réseau coupé, second toucher : écran « Un souci » ; réseau revenu, troisième toucher : écran « Minuteur », liste des épreuves : True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D1c",
+   "quoi": "Suite : une épreuve démarre sur cette liste",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "PRÉPARATION",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D2a",
+   "quoi": "carabine-10m, tir simulé jusqu'à 45 tirs : chaque tir parti est compté ; si « Tirer un coup » cesse de répondre, le bouton est éteint et un message le dit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "25 tirs partis, 25 impacts comptés, tirs non comptés (n°, distance au centre en points d'image) : [], en trop : 0 ; consigne : « La cible simulée est pleine : il n'y a plus de place pour un trou de plus. Termine la série. » ; bouton éteint : True",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-D2a.png",
+   "etapes": "?graine=11 ; cible carabine-10m ; « Essayer sans caméra » ; « Tirer un coup » toutes les 0,8 s, jusqu'à 45 fois ou jusqu'à ce qu'il ne réponde plus"
+  },
+  {
+   "id": "D2b",
+   "quoi": "Suite : « Terminer » garde la série, le résultat porte le même nombre d'impacts",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "25 impacts au résultat ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D3a",
+   "quoi": "carabine-50m, tir simulé jusqu'à 45 tirs : chaque tir parti est compté ; si « Tirer un coup » cesse de répondre, le bouton est éteint et un message le dit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "45 tirs partis, 45 impacts comptés, tirs non comptés (n°, distance au centre en points d'image) : [], en trop : 0 ; consigne : « Tire quand tu veux. » ; bouton éteint : False",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-D3a.png",
+   "etapes": "?graine=11 ; cible carabine-50m ; « Essayer sans caméra » ; « Tirer un coup » toutes les 0,8 s, jusqu'à 45 fois ou jusqu'à ce qu'il ne réponde plus"
+  },
+  {
+   "id": "D3b",
+   "quoi": "Suite : « Terminer » garde la série, le résultat porte le même nombre d'impacts",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "45 impacts au résultat ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D4a",
+   "quoi": "pistolet-10m, tir simulé jusqu'à 45 tirs : chaque tir parti est compté ; si « Tirer un coup » cesse de répondre, le bouton est éteint et un message le dit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "45 tirs partis, 45 impacts comptés, tirs non comptés (n°, distance au centre en points d'image) : [], en trop : 0 ; consigne : « Tire quand tu veux. » ; bouton éteint : False",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-D4a.png",
+   "etapes": "?graine=11 ; cible pistolet-10m ; « Essayer sans caméra » ; « Tirer un coup » toutes les 0,8 s, jusqu'à 45 fois ou jusqu'à ce qu'il ne réponde plus"
+  },
+  {
+   "id": "D4b",
+   "quoi": "Suite : « Terminer » garde la série, le résultat porte le même nombre d'impacts",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "45 impacts au résultat ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "D5",
+   "quoi": "Texte de remplacement de la photo gardée : singulier pour 1 impact, pluriel au-delà",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "1 impact : « Photo de la cible, mise à plat, avec l'impact retenu » ; 3 impacts : « Photo de la cible, mise à plat, avec les 3 impacts retenus »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "C1",
+   "quoi": "Tir simulé, 2 impacts ; « Tirer un coup » puis « Terminer » 0,15 s après, écritures lentes (1,5 s) : la série est gardée, et l'accueil ne propose pas une « série interrompue » pour une série déjà gardée",
+   "resultat": "réussi",
+   "attendu": "pas de série interrompue proposée (ou alors pas pour une série déjà gardée)",
+   "obtenu": "résultat : 2 impacts ; séries gardées [{'id': 'ae9d49c5-b326-4575-b674-6d7f666d1720', 'n': 2, 'mode': 'direct', 'simule': True, 'munition': None}] ; série interrompue en base None ; accueil : « pas de série interrompue »",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; écritures retardées de 1,5 s ; « Tirer un coup » ; 0,15 s : « Terminer » ; attendre le résultat ; onglet Tir"
+  },
+  {
+   "id": "C2a",
+   "quoi": "« Copier en programme libre » (écriture lente), puis retour 0,2 s après : l'accueil, sans feuille",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Minuteur ; épreuve 830 ; écritures retardées de 0,9 s ; « Copier en programme libre » ; 0,2 s : retour ; attendre 2,6 s"
+  },
+  {
+   "id": "C2b",
+   "quoi": "Suite : le programme est bien créé ; l'onglet Progression, ouvert ensuite, n'affiche pas l'annonce d'un programme du minuteur",
+   "resultat": "échec",
+   "attendu": "un programme créé ; pas de message de minuteur sur Progression",
+   "obtenu": "programmes créés : ['830, à ma façon'] ; message sur Progression : « Programme « 830, à ma façon » créé. Tu peux le modifier dans « Mes programmes ». »",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P2-C2b.png",
+   "etapes": null
+  },
+  {
+   "id": "C3a",
+   "quoi": "Nouvelle arme « Enregistrer » (écriture lente), puis retour 0,2 s après : l'écran d'avant, sans feuille",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Matériel ; « Ajouter une arme », nom et distance ; écritures retardées de 0,9 s ; « Enregistrer » ; 0,2 s : retour ; attendre 2,6 s"
+  },
+  {
+   "id": "C3b",
+   "quoi": "Suite : l'arme est enregistrée une fois, elle est l'arme en cours, et Matériel la montre",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "armes en base : ['Arme lente'] ; arme en cours : Arme lente ; listée sur Matériel : True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "C4a",
+   "quoi": "« Supprimer cette série » confirmé (écriture lente), puis onglet Matériel : Matériel reste",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": "tir simulé d'un impact gardé ; écritures retardées de 0,9 s ; « Supprimer cette série », « Supprimer » ; dès que l'écran obéit : onglet Matériel ; attendre 2,6 s"
+  },
+  {
+   "id": "C4b",
+   "quoi": "Suite : la série est bien supprimée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries en base : []",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-tir",
+   "quoi": "Onglet Tir touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Tir », défilement 0",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-progression",
+   "quoi": "Onglet Progression touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Progression », défilement 0",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-materiel",
+   "quoi": "Onglet Matériel touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », défilement 0 ; #btn-lot-ajouter ouvre « Nouveau lot de munitions »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F1-minuteur",
+   "quoi": "Onglet Minuteur touché alors qu'on y est déjà : même écran, redessiné, qui obéit",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Minuteur », défilement 0 ; #btn-sons ouvre « Sons »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F2",
+   "quoi": "Onglet Matériel touché deux fois de suite, collé : Matériel, entier",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "écran « Matériel », adresse #/materiel",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F3",
+   "quoi": "Stockage lent, onglets touchés en rafale (Minuteur, Minuteur, Matériel, Minuteur) : la liste du minuteur arrive, une épreuve s'ouvre et démarre",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "minuteur : PRÉPARATION ; adresse #/minuteur/cours",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F4",
+   "quoi": "Un démarrage d'épreuve abandonné (onglet touché pendant une lecture lente) ne bloque pas le suivant : l'épreuve démarre au premier toucher, sans match fantôme à abandonner",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "minuteur : PRÉPARATION ; avertissement « un match n'est pas fini » : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "F",
+   "quoi": "protections et gestes voulus",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "TimeoutError : Page.tap: Timeout 30000ms exceeded.",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

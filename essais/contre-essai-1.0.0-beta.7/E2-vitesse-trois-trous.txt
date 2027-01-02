@@ -1,0 +1,3 @@
+pistolet-vitesse-25m | 900 x 1100 | 153 | 0.50, soit 0.3 | 0/3 trouvés, 0 en trop / 0/3 trouvés, 0 en trop | 3/3 trouvés, 0 en trop / 3/3 trouvés, 0 en trop
+cible | cadre | rond noir (points) | trait (mm, soit points) | bêta 6 : avec taille / sans | bêta 7 : avec taille / sans
+pistolet-vitesse-25m | 1200 x 1600 | 504 | 1.75, soit 3.5 | refusée (floue) | refusée (floue)

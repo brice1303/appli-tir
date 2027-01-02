@@ -1,0 +1,16 @@
+[
+ {
+  "lot": "I",
+  "code": "80 photos de synthèse : la bêta 5 décide et propose comme la bêta 4 (accepte ou refuse, mêmes impacts au dixième de millimètre)",
+  "resultat": "réussi",
+  "detail": "70 acceptées, 10 refusées ; différences : 0 []",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "photos : console de la bêta 5",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright']",
+  "preuve": ""
+ }
+]

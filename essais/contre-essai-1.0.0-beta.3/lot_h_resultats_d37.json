@@ -1,0 +1,51 @@
+[
+ {
+  "lot": "H",
+  "code": "D37 pastille_seule : le point central n'est plus proposé",
+  "resultat": "réussi",
+  "detail": "0 impact(s) dans la pastille ; 6 trous retrouvés sur 6 autour ; pastille vue par l'appli : True, 24 mm",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 pastille_trou_dedans : un vrai trou dans la pastille est proposé",
+  "resultat": "échec",
+  "detail": "1 impact(s) dans la pastille : [(3.3, -2.2, 'sans réserve')] ; trou vrai en (6, -4), écart 3.24 mm ; 6 sur 6 autour",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 pastille_trou_au_centre : un vrai trou dans la pastille est proposé",
+  "resultat": "échec",
+  "detail": "0 impact(s) dans la pastille : [] ; trou vrai en (0, 0), écart nan mm ; 6 sur 6 autour",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 pastille_trou_56_dedans : un vrai trou dans la pastille est proposé",
+  "resultat": "réussi",
+  "detail": "1 impact(s) dans la pastille : [(-5.0, 5.0, 'sans réserve')] ; trou vrai en (-5, 5), écart 0.06 mm ; 6 sur 6 autour",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 pastille_trou_56_dedans (taille 5.6 indiquée) : un vrai trou dans la pastille est proposé",
+  "resultat": "réussi",
+  "detail": "1 impact(s) dans la pastille : [(-5.0, 5.0, 'sans réserve')] ; trou vrai en (-5, 5), écart 0.06 mm ; 6 sur 6 autour",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 pastille_10mm_hors_noir : le point central n'est plus proposé",
+  "resultat": "échec",
+  "detail": "3 impact(s) dans la pastille ; 6 trous retrouvés sur 6 autour ; pastille vue par l'appli : False, None mm",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D37 console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

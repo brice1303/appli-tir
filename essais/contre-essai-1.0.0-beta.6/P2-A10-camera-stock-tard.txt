@@ -1,0 +1,6 @@
+G1a RÉUSSI Vraie série de 3 impacts, lot de 200 ; écritures lentes (2,5 s) ; « Terminer » ; 0,3 s : retour du navigateur : la série est gardée une fois, 3 cartouches sorties — pendant l'enregistrement : accueil « Série interrompue : 3 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. /  », base {'series': [{'id': '55b04c09-43d3-41b9-abbc-b8c155d384f4', 'n': 3, 'simule': False, 'sorties': None, 'reste': None}], 'brouillon': {'id': '55b04c09-43d3-41b9-abbc-b8c155d384f4', 'n': 3}, 'stock': [200]} ; après : {'series': [{'id': '55b04c09-43d3-41b9-abbc-b8c155d
+G1b ÉCHEC  Une fois l'enregistrement fini, l'accueil ne propose plus cette série comme « interrompue » — bloc « série interrompue » encore à l'écran : True ; en base : série interrompue None
+G1c ÉCHEC  Suite : « Garder et voir le résultat » touché sur ce bloc resté à l'écran : les cartouches ne sortent pas une seconde fois — séries [{'id': '55b04c09-43d3-41b9-abbc-b8c155d384f4', 'n': 3, 'simule': False, 'sorties': 3, 'reste': 194}] ; stock [194] (départ 200, 3 coups) ; écran « Résultat »
+G1d RÉUSSI Console sans erreur — aucune
+
+P2-A10-camera-stock-tard : 4 contrôles, 2 réussis, 2 échecs, 0 non lancés — P2-A10-camera-stock-tard.json

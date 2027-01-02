@@ -1,0 +1,4 @@
+29c29
+<   const cle = annonces.has(ecran) ? ecran : '', texte = annonces.get(cle) || null;
+---
+>   const cle = [...annonces.keys()][0] ?? '', texte = annonces.get(cle) || null;   // contrôle négatif du testeur

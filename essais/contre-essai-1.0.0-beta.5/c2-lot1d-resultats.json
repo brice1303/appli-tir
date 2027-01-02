@@ -1,0 +1,128 @@
+[
+ {
+  "lot": "1d",
+  "code": "390 × 844, épreuve 821 : toucher double (collé) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "échec",
+  "detail": "notés : Gongs notés : 3 gongs sur 10, 30 points. ; après le toucher double : gongs cochés [0, 1], bouton « Valider : 2 gongs, 20 points » ; sous le doigt après coup : gong « 3 »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844, épreuve 821 : toucher double (à 150 ms) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "échec",
+  "detail": "notés : Gongs notés : 3 gongs sur 10, 30 points. ; après le toucher double : gongs cochés [0, 1], bouton « Valider : 2 gongs, 20 points » ; sous le doigt après coup : gong « 3 »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844, épreuve 830 : toucher double (collé) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "réussi",
+  "detail": "notés : Gongs notés : 3 gongs sur 5, 15 points. ; après le toucher double : gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points » ; sous le doigt après coup : btn-gongs-valider « Valider : 3 gongs, »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844, épreuve 830 : toucher double (à 150 ms) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "réussi",
+  "detail": "notés : Gongs notés : 3 gongs sur 5, 15 points. ; après le toucher double : gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points » ; sous le doigt après coup : btn-gongs-valider « Valider : 3 gongs, »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844 : toucher double (collé) sur « Reprendre : noter les gongs » (liste) : on arrive sur le « stop », aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : [], validé : False ; sous le doigt : min-detail « Déchargez. »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844 : toucher double (collé) sur « Voir le résultat » (liste) : résultat affiché, aucune série changée, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; sous le doigt : page  « Résultat du matchÉ »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844 : toucher double (à 150 ms) sur « Reprendre : noter les gongs » (liste) : on arrive sur le « stop », aucun gong coché, rien de validé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : [], validé : False ; sous le doigt : min-detail « Déchargez. »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844 : toucher double (à 150 ms) sur « Voir le résultat » (liste) : résultat affiché, aucune série changée, rien de gardé ni de jeté",
+  "resultat": "réussi",
+  "detail": "['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; sous le doigt : page  « Résultat du matchÉ »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "390 × 844 : toucher visant « Pause » qui tombe juste après la fin du « tirez » (le « stop » et ses gongs viennent d'apparaître) : rien n'est coché ni validé",
+  "resultat": "réussi",
+  "detail": "gongs cochés : [], validé : False ; sous le doigt : minuteur-cours « Épreuve 821 · séri »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568, épreuve 821 : toucher double (collé) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "échec",
+  "detail": "notés : Gongs notés : 3 gongs sur 10, 30 points. ; après le toucher double : gongs cochés [0, 1], bouton « Valider : 2 gongs, 20 points » ; sous le doigt après coup : gong « 3 »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568, épreuve 821 : toucher double (à 150 ms) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "échec",
+  "detail": "notés : Gongs notés : 3 gongs sur 10, 30 points. ; après le toucher double : gongs cochés [0, 1], bouton « Valider : 2 gongs, 20 points » ; sous le doigt après coup : gong « 3 »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568, épreuve 830 : toucher double (collé) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "réussi",
+  "detail": "notés : Gongs notés : 3 gongs sur 5, 15 points. ; après le toucher double : gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points » ; sous le doigt après coup : btn-gongs-valider « Valider : 3 gongs, »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568, épreuve 830 : toucher double (à 150 ms) sur « Corriger les gongs » : les trois gongs notés reviennent cochés, aucun autre ne change",
+  "resultat": "réussi",
+  "detail": "notés : Gongs notés : 3 gongs sur 5, 15 points. ; après le toucher double : gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points » ; sous le doigt après coup : btn-gongs-valider « Valider : 3 gongs, »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568 : toucher double (collé) sur « Reprendre : noter les gongs » (liste) : on arrive sur le « stop », aucun gong coché, rien de validé",
+  "resultat": "échec",
+  "detail": "gongs cochés : [7], validé : False ; sous le doigt : gong « 3 »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568 : toucher double (collé) sur « Voir le résultat » (liste) : résultat affiché, aucune série changée, rien de gardé ni de jeté",
+  "resultat": "échec",
+  "detail": "['3 gongs sur 10, 30 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; sous le doigt : match-detail « Gongs : 9 tombés s »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568 : toucher double (à 150 ms) sur « Reprendre : noter les gongs » (liste) : on arrive sur le « stop », aucun gong coché, rien de validé",
+  "resultat": "échec",
+  "detail": "gongs cochés : [7], validé : False ; sous le doigt : gong « 3 »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568 : toucher double (à 150 ms) sur « Voir le résultat » (liste) : résultat affiché, aucune série changée, rien de gardé ni de jeté",
+  "resultat": "échec",
+  "detail": "['3 gongs sur 10, 30 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; sous le doigt : match-detail « Gongs : 9 tombés s »",
+  "preuve": ""
+ },
+ {
+  "lot": "1d",
+  "code": "320 × 568 : toucher visant « Pause » qui tombe juste après la fin du « tirez » (le « stop » et ses gongs viennent d'apparaître) : rien n'est coché ni validé",
+  "resultat": "échec",
+  "detail": "gongs cochés : [2], validé : False ; sous le doigt : gong « 3 »",
+  "preuve": ""
+ }
+]

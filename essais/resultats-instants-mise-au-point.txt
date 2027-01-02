@@ -1,0 +1,48 @@
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| c50 | 120 | 1200 | 1200 | 0 | 0 | 120 | 0 | 13 | 115 |
+| **Total** | 120 | 1200 | 1200 | 0 | 0 | 120 | 0 | 13 | 115 |
+
+Témoin, séries à défaut : c50 tirage 267 (0 manqué, 1 en trop) ; c50 tirage 275 (0 manqué, 1 en trop) ; c50 tirage 232 (0 manqué, 1 en trop) ; c50 tirage 234 (0 manqué, 9 en trop) ; c50 tirage 288 (0 manqué, 1 en trop)
+
+120 séries, une image toutes les 133.3 ms, 2 processus, durée : 384 s
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 30 | 147 | 147 | 0 | 0 | 30 | 0 | 0 | 30 |
+| **Total** | 30 | 147 | 147 | 0 | 0 | 30 | 0 | 0 | 30 |
+
+Témoin, séries à défaut : aucune
+
+30 séries, une image toutes les 133.3 ms, 2 processus, durée : 61 s
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| pistolet-10m | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+| **Total** | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+
+Témoin, séries à défaut : aucune
+
+30 séries, une image toutes les 133.3 ms, 2 processus, durée : 56 s
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| pistolet-vitesse-25m | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+| **Total** | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+
+Témoin, séries à défaut : aucune
+
+30 séries, une image toutes les 133.3 ms, 2 processus, durée : 56 s
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-50m | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+| **Total** | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+
+Témoin, séries à défaut : aucune
+
+30 séries, une image toutes les 133.3 ms, 2 processus, durée : 53 s
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-300m | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+| **Total** | 30 | 300 | 300 | 0 | 0 | 30 | 0 | 0 | 30 |
+
+Témoin, séries à défaut : aucune
+
+30 séries, une image toutes les 133.3 ms, 2 processus, durée : 49 s

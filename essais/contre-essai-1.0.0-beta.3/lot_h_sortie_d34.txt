@@ -1,0 +1,19 @@
+OK      D34 oblique_19deg | acceptée : redressée True, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.25 mm
+OK      D34 oblique_22deg | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+OK      D34 oblique_25deg | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+OK      D34 oblique_30deg | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+OK      D34 oblique_37deg | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+ECHEC   D34 oblique_45deg | refus : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »
+OK      D34 oblique_30deg_autre_axe | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+OK      D34 oblique_cisaille_12 | refus : « La cible est prise trop de biais. Reprends la photo bien en face. »
+OK      D34 photo de face, face_nette | acceptée : redressée True, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.21 mm, 0 à vérifier
+INFO    D34 photo de face, face_floue_sigma2 | acceptée : redressée True, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.60 mm, 0 à vérifier
+INFO    D34 photo de face, face_floue_sigma4 | acceptée : redressée False, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.73 mm, 0 à vérifier
+OK      D34 photo de face, face_floue_sigma8 | refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »
+OK      D34 photo de face, face_floue_sigma16 | refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »
+OK      D34 photo de face, face_floue_sigma30 | refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »
+OK      D34 photo de face, face_bougee_25px | refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »
+OK      D34 une photo vraiment floue, de face, donne encore « floue » | refusées comme floues : ['face_floue_sigma8', 'face_floue_sigma16', 'face_floue_sigma30', 'face_bougee_25px'] ; refusées comme « de biais » : []
+OK      D34 console | []
+
+14 réussis, 1 échecs, 0 non faits, 2 constats / 17

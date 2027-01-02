@@ -1,0 +1,4 @@
+462c462
+<     if (ecran) ecran.inert = false;
+---
+>     // contrôle négatif du testeur : l'écran reste inerte

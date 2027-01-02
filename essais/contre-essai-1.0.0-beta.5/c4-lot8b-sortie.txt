@@ -1,0 +1,11 @@
+ECHEC   Matériel, Entrée MAINTENUE 1 500 ms sur « Ajouter une arme », « Ajouter un lot », « Ajouter une séance » : rien n'est enregistré | {'Ajouter une arme': {'appuis': 29, 'feuille': 'Nouvelle arme', 'messages': ['Donne un nom à cette arme, par exemple « Carabine du club ».'], 'curseur': 'fiche-arme-nom', 'enregistre': {}}, 'Ajouter un lot': {'appuis': 29, 'feuille': 'Nouveau lot de munitions', 'messages': ['Donne un nom à ce lot, par exemple la marque et le type.'], 'curseur': 'lot-nom', 'enregistre': {}}, 'Ajouter une séance': {'appuis': 29, 'feuille': None, 'messages': [], 'curseur': 'H1', 'enregistre': {'carnet_tirs': 1}}}
+ECHEC   Matériel, mêmes gestes : la feuille qui s'ouvre n'affiche aucun message d'erreur avant que le tireur ait écrit quoi que ce soit | {'Ajouter une arme': ['Donne un nom à cette arme, par exemple « Carabine du club ».'], 'Ajouter un lot': ['Donne un nom à ce lot, par exemple la marque et le type.'], 'Ajouter une séance': []}
+OK      Matériel, Entrée MAINTENUE 1 500 ms sur la ligne d'une arme puis d'une séance déjà enregistrées : les fiches ne changent pas, aucune en double | {"ligne d'une arme": {'appuis': 29, 'feuille': None, 'messages': [], 'curseur': 'H1'}, "ligne d'une séance": {'appuis': 29, 'feuille': None, 'messages': [], 'curseur': 'H1'}}
+ECHEC   Matériel, mêmes gestes : la fiche reste ouverte pour être lue (elle ne se referme pas toute seule) | {"ligne d'une arme": None, "ligne d'une séance": None}
+OK      Entrée maintenue sur les feuilles du Matériel : console | ['warning: Service Worker registration blocked by Playwright']
+OK      Minuteur, Entrée MAINTENUE 1 500 ms sur la ligne de l'épreuve 830 puis sur « Nouveau programme » : aucune épreuve lancée, aucun programme enregistré | {'épreuve 830': {'appuis': 29, 'feuille': 'Épreuve 830', 'messages': [], 'curseur': 'BUTTON', 'en_cours': False, 'programmes': 0}, 'Nouveau programme': {'appuis': 29, 'feuille': 'Nouveau programme', 'messages': ['Donne un nom à ce programme.'], 'curseur': 'prog-nom', 'en_cours': False, 'programmes': 0}}
+ECHEC   Minuteur, mêmes gestes : aucun message d'erreur sur la feuille qui s'ouvre | {'épreuve 830': [], 'Nouveau programme': ['Donne un nom à ce programme.']}
+OK      Entrée maintenue sur les feuilles du minuteur : console | []
+
+4 réussis, 4 échecs, 0 non faits, 0 constats / 8
+fini 0

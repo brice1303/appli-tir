@@ -1,0 +1,20 @@
+OK      B01 « Annuler » inactif avant tout geste | 14 impacts proposés
+OK      B02 toucher un rond le retire | 13 impacts, le plus proche de (52 ; 12) à 32.4 mm ; bouton « Valider 13 impacts »
+OK      B03 trois retraits puis trois annulations de suite | après 3 retraits : 11 ; après 3 annulations : 14 impacts, mêmes positions et même ordre qu'au départ : True ; « Annuler » de nouveau inactif : true
+OK      B04 annuler quand il n'y a plus rien à annuler | aucun effet
+OK      B05 ajout ramené sur le trou voisin | toucher à 2,5 mm du centre du trou : impact posé à 0.24 mm du vrai centre, origine manuel
+OK      B06 ajout libre là où l'appli ne voit pas de trou | impact posé à 0.29 mm du point touché ; 15 impacts
+OK      B07 suite mêlée (retrait, ajout, retrait de l'ajout, retrait) puis 4 annulations | 15 impacts avant, 13 au milieu, 15 après ; mêmes positions : True
+OK      B08 « Voir toute la cible » : toutes les marques, retrait et ajout en vue large | demi-vue 256 mm, 15 marques pour 15 impacts ; retrait en vue large : 14 ; remis à 0.04 mm
+OK      B09 retour à la vue de près | « 15 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 3 ronds en pointillés sont à vérifier. 3 hors de cette vue : touche « Voir toute  »
+OK      B10 retour arrière du navigateur en cours de correction, puis retour | retour arrière : route #/tir, travail gardé ; retour avant : route #/photo, écran de correction présent, retouches gardées ; « Annuler » encore possible : True (avant : True)
+OK      B11 changer la taille des trous refait la proposition et efface les retouches | calibre 9 : 12 impacts proposés (14 trous de 5,6 mm visibles), tous d'origine « detecte » ; « Annuler » inactif ; avertissement à l'écran : « Changer la taille refait la proposition et efface tes retouches. »
+OK      B12 revenir à « Je ne sais pas » | 13 impacts, taille estimée 5.9 mm
+INFO    B13 rechargement de la page en cours de correction : que devient le travail ? | route #/photo, travail en cours : PERDU, sans avertissement ; écran : « Photo  Prends en photo ta cible tirée, ou choisis une photo déjà prise. Je repère la cible et je te propose les impacts. » ; rien dans Progression (voir B14)
+OK      B14 après ce rechargement, aucune série fantôme | 0 série(s) dans Progression
+OK      B15 « Choisir une autre photo » repart de zéro | écran de choix, plus de travail en cours
+OK      B16 valider trois fois dans le même instant | 1 série(s) gardée(s) pour une validation (13 impacts)
+OK      B17 double toucher rapide sur « Valider » | 2 séries après la deuxième photo validée (2 attendues)
+OK      B18 console pendant les gestes | [] ; hors appli : []
+
+17 réussis, 0 échecs, 0 non faits, 1 constats / 18

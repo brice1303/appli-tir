@@ -1,0 +1,226 @@
+[
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer : ne pas garder »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer : ne pas garder »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer : ne pas garder »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder » (résultat de 4 séries) : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer l'abandon »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer l'abandon »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer l'abandon »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Abandonner ce match » (1 série notée) : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer » un son importé : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce match » : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ }
+]

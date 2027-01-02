@@ -1,0 +1,15 @@
+OK      G70 P4 empreintes : deux fichiers de app/ ont changé depuis le troisième contrôle, aucun autre, aucun ajouté ni retiré | changés : [('js/ecran-photo.js', '22 h 54 min 13 s', '40517d5132a0bf8e'), ('js/vision/photo.js', '22 h 54 min 13 s', 'e21e689ae437ee3d')] ; 28 fichiers
+OK      G71 P4 app/ n'a pas bougé pendant mon contrôle (empreintes relues maintenant, égales à p4_empreintes_app.txt) | relu à 23 h 34 min 11 s ; différences : aucune
+OK      G72 P4 le code du troisième contrôle servi pour mes contrôles négatifs est bien celui de p3_empreintes_app.txt | 28 fichiers reconstitués dans /tmp ; différences : aucune
+OK      G73 P4 le journal va jusqu'à D55, qui décrit les deux régressions et leur correction | 55 entrées, fichier de 22 h 59 min 09 s ; D55 : « L'analyse donne à chaque doublé probable l'étendue de sa tache (centre et portée) et son rang. L'écran cherche un impact dans toute cette étendue, et un doublé annulé reprend sa place d'après son rang »
+OK      G74 P4 le plan d'actions porte MD51, et MD50 est complété par mes constats D72b, D73b et A83 | fichier de 22 h 59 min 09 s ; MD51 : Troisième contrôle du testeur : la correction MD49 empêchait de proposer le troisième trou d'un amas en ligne, et déplaç… ; MD50, ajouts : « quand le rond du vrai doublé a été retiré, l'écran peut désigner un autre trou… », « 1.000 et 1,000 sont lus 1 mètre »
+INFO    G75 constat P4 : la limite du trou voisin (mon constat D90) dans le dossier | un trou « voisin » (le mot seul, au singulier) : plan d'actions False, journal False. La limite m'a été annoncée par la session principale ; je ne la trouve écrite ni dans le plan d'actions ni dans le journal
+OK      G76 P4 la suite de l'équipe a un essai F45 de plus, réussi dans son rapport | F45 : « Photo : amas de trous, rond retiré, « Annuler » exact », réussi ; test_appli.py du 22 h 57 min 17 s
+OK      G77 P4 les rapports de l'équipe sont postérieurs à la dernière modification de app/ | dernier fichier modifié dans app/ : app/js/ecran-photo.js, 22 h 54 min 13 s ; suite du navigateur : 23 h 06 min 57 s, 45 sur 45 ; passages : [('appli-tir-0.2.2', '23 h 07 min 02 s', '5 sur 5'), ('mouche-1.0.0-beta.3', '23 h 07 min 16 s', '8 sur 8')] ; je n'ai contrôlé que les dates et les totaux
+OK      G78 P4 « npm test » passe sur ce code | 136 tests réussis sur 136 (135 au troisième contrôle), 0 en échec, 0 sautés, en 139 s ; lancé par moi, sortie du 23 h 11 min 45 s
+INFO    G79 constat P4 : docs/preuve-de-test-1.0.0-beta.4.md | présent : False ; le README y renvoie
+INFO    G80 constat P4 : nom du cache et sw.js | VERSION = mouche-1.0.0-beta.4 ; sw.js du 18 h 21 min 32 s, inchangé depuis le premier passage
+NONFAIT G81 suite de l'équipe, essais de passage, « npm run banc » | non lancés par moi : ils écrivent hors de mon dossier
+NONFAIT G82 nom de famille et nom de club dans les fichiers publics | non fait : je ne les connais pas
+
+8 réussis, 0 échecs, 2 non faits, 3 constats / 13

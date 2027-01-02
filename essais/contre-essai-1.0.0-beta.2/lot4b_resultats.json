@@ -1,0 +1,23 @@
+[
+ {
+  "lot": "lot 4",
+  "code": "4 bis. Annuler le dernier impact : 3 impacts, puis 2 ; le tir suivant est compté ; aucun impact en trop ensuite",
+  "resultat": "réussi",
+  "detail": "après 3 tirs : 3 ; après « Annuler » : 2 (compteur « 2 ») ; après un tir de plus : 3, numéros [1, 2, 3] ; 1,5 s plus tard : 3",
+  "preuve": ""
+ },
+ {
+  "lot": "lot 4",
+  "code": "10 bis. Hors ligne RÉEL à l'adresse réelle (navigateur relancé, aucun réseau possible) : l'appli s'ouvre, les 23 fichiers viennent du téléphone, la série d'avant est là, une nouvelle série va au résultat et survit au rechargement",
+  "resultat": "réussi",
+  "detail": "sonde d'un fichier hors cache : 503 text/plain; charset=utf-8 (« Hors ligne : cette page n'est pas disponible sans réseau. Reconnecte-t ») ; titre « Tir · Mouche », version 1.0.0-beta.2, écran #/tir ; fichiers servis identiques à la bêta 2 : 23 sur 23 ; cache avant coupure : 23 entrées ; Progression : ['27 déc., 14:57 3 impacts · groupement 39 mm · 26 points Tir simulé'] ; nouvelle série : 2 impacts, groupement 51mm ; identique après rechargement : True ; console hors ligne (hors sonde) : [('hors ligne', 'error', 'Failed to load resource: the server responded with a status of 503 ()'), ('hors ligne', 'error', 'Failed to load resource: the server responded with a status of 503 ()')]",
+  "preuve": "lot4_07_hors_ligne_reel.png"
+ },
+ {
+  "lot": "lot 4",
+  "code": "Console du complément (première visite en ligne)",
+  "resultat": "réussi",
+  "detail": "aucune erreur ni avertissement",
+  "preuve": ""
+ }
+]

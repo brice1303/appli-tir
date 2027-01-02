@@ -1,0 +1,22 @@
+[
+ {
+  "code": "E4a (passe 1) vidéo secouée : 2 trous vrais -> 2 impacts, aucun faux impact",
+  "ok": true,
+  "detail": "comptés=2 ; faux (n, x, y, distance au centre en mm)=[] ; consignes vues=['Cadre le rond noir dans le carré.', 'Cible trouvée. Ne touche plus au téléphone.', 'Tire quand tu veux.']"
+ },
+ {
+  "code": "E4b (passe 1) après le déplacement définitif de la cible (6 px) : l'appli propose de recadrer",
+  "ok": false,
+  "detail": "bouton « La cible a bougé ? Recadrer » vu : False ; dernière consigne : « Tire quand tu veux. »"
+ },
+ {
+  "code": "E4a (passe 2) vidéo secouée : 2 trous vrais -> 2 impacts, aucun faux impact",
+  "ok": true,
+  "detail": "comptés=2 ; faux (n, x, y, distance au centre en mm)=[] ; consignes vues=['Cadre le rond noir dans le carré.', 'Cible trouvée. Ne touche plus au téléphone.', 'Tire quand tu veux.']"
+ },
+ {
+  "code": "E4b (passe 2) après le déplacement définitif de la cible (6 px) : l'appli propose de recadrer",
+  "ok": false,
+  "detail": "bouton « La cible a bougé ? Recadrer » vu : False ; dernière consigne : « Tire quand tu veux. »"
+ }
+]

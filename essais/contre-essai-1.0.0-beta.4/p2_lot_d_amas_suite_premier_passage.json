@@ -1,0 +1,16 @@
+{
+ "amas_5.6_noir": {
+  "depart": 8,
+  "doubles_ajoutes": 2,
+  "fin": 10,
+  "balles": 10,
+  "message": "Le compte y est : 10 coups, 10 impacts."
+ },
+ "amas_9_noir": {
+  "depart": 8,
+  "doubles_ajoutes": 2,
+  "fin": 10,
+  "balles": 10,
+  "message": "Le compte y est : 10 coups, 10 impacts."
+ }
+}

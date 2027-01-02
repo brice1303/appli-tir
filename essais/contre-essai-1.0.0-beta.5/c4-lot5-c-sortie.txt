@@ -1,0 +1,15 @@
+OK      C3-D5 épreuve : arrêt armé 1,5 s avant un changement d'étape : toujours armé à l'étape suivante, désarmé au bout de 4 s environ | armé à l'étape 2 CHARGEZ ; à l'étape 3 ATTENTION : armé True, « Confirmer l'arrêt » ; désarmé après 4.2 s environ
+OK      C3-D5 épreuve : « Arrêter », l'étape change, « Confirmer l'arrêt » une demi-seconde après : le match s'arrête | « Arrêter » à l'étape 3 ATTENTION, « Confirmer » à l'étape 4 TIREZ ; écran : liste
+INFO    épreuve 830 : un toucher visant « Passer cette attente » qui arrive 60 ms après la fin de la préparation (arrivée seule) : reste-t-on au chargement ? | étape 3 TIREZ, reste 179.7 s
+INFO    épreuve 830 : un toucher visant « Passer cette attente » qui arrive 250 ms après la fin de la préparation (arrivée seule) : reste-t-on au chargement ? | étape 3 TIREZ, reste 179.7 s
+INFO    épreuve 821 : un toucher visant « Passer cette attente » qui arrive 60 ms après la fin de la préparation (arrivée seule) : reste-t-on au chargement ? | étape 3 ATTENTION, reste 6.7 s
+INFO    épreuve 821 : un toucher visant « Passer cette attente » qui arrive 250 ms après la fin de la préparation (arrivée seule) : reste-t-on au chargement ? | étape 3 ATTENTION, reste 6.7 s
+OK      à vérifier 1 : 320 × 568 à 200 % : après avoir défilé pour toucher « Passer cette attente », la nouvelle étape remonte en haut de l'écran ; de même quand une étape arrive seule | au départ {'defilement': 0, 'mot': [116, 158], 'temps': [170, 253], 'ok': True} ; après « Passer » (CHARGEZ) {'defilement': 0, 'mot': [116, 158], 'temps': [170, 253], 'ok': True} ; page défilée de 224 px, puis « ATTENTION » arrive : {'defilement': 0, 'mot': [116, 158], 'temps': [170, 253], 'ok': True}
+OK      à vérifier 1 : pendant une étape, l'écran reste où le tireur l'a fait défiler (il ne remonte pas tout seul à chaque dixième de seconde) | défilement 49 px, 2 s plus tard 49 px
+OK      à vérifier 2 : précision saisie sur le résultat (77), page rechargée : le champ et le total la retrouvent | sans précision 40 sur 200 ; avec 77 : 117 sur 200 ; après rechargement : champ « 77 », total 117 sur 200
+OK      à vérifier 2 : une saisie fausse (101) n'écrase pas la précision gardée ; le champ vidé est gardé vide | après 101 puis rechargement : « 77 » ; après champ vidé puis rechargement : «  », total 40 sur 200
+OK      à vérifier 2 : match gardé ensuite avec 80 : total juste, plus rien en attente | 120 ; Match gardé : 120 sur 200.
+OK      minuteur : console | []
+
+8 réussis, 0 échecs, 0 non faits, 4 constats / 12
+fini 0

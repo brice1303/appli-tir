@@ -1,0 +1,58 @@
+[
+ {
+  "lot": "D",
+  "code": "D90 constat P4 : tache dont tous les ronds sont retirés, trou seul voisin (non relié) qui garde le sien, un coup de plus annoncé : la tache sans rond est-elle encore désignée ?",
+  "resultat": "constat",
+  "detail": "36 cas (18 photos, deux réglages de taille), tous joués : 36 ; tache sans rond encore désignée : 10, dont 5 où le voisin est bien séparé de la tache (['voisin_ligne_5.6_130 (je ne sais pas)', 'voisin_ligne_5.6_145 (je ne sais pas)', 'voisin_ligne_9_115 (je ne sais pas)', 'voisin_ligne_9_130 (je ne sais pas)', 'voisin_ligne_9_145 (je ne sais pas)']) et 5 où l'analyse a fondu le voisin dans la tache (['voisin_double_9_112 (je ne sais pas)', 'voisin_double_9_112 (9)', 'voisin_ligne_5.6_115 (je ne sais pas)', 'voisin_triangle_5.6_125 (je ne sais pas)', 'voisin_triangle_9_125 (je ne sais pas)']) : voisin_double_9_112 (je ne sais pas) : voisin à 5.88 mm du centre de la tache pour une étendue de 13.38 mm, écran : « sans certitude », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_double_9_112 (9) : voisin à 5.88 mm du centre de la tache pour une étendue de 13.03 mm, écran : « sans certitude », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_ligne_5.6_115 (je ne sais pas) : voisin à 4.48 mm du centre de la tache pour une étendue de 9.57 mm, écran : « affirmé », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_ligne_5.6_130 (je ne sais pas) : voisin à 7.31 mm du centre de la tache pour une étendue de 8.83 mm, écran : « sans certitude », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_ligne_5.6_145 (je ne sais pas) : voisin à 8.14 mm du centre de la tache pour une étendue de 8.83 mm, écran : « sans certitude », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_ligne_9_115 (je ne sais pas) : voisin à 10.39 mm du centre de la tache pour une étendue de 13.87 mm, écran : « affirmé », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_ligne_9_130 (je ne sais pas) : voisin à 11.7 mm du centre de la tache pour une étendue de 13.89 mm, écran : « affirmé », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_ligne_9_145 (je ne sais pas) : voisin à 13.06 mm du centre de la tache pour une étendue de 13.89 mm, écran : « affirmé », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_triangle_5.6_125 (je ne sais pas) : voisin à 5.1 mm du centre de la tache pour une étendue de 9.94 mm, écran : « sans certitude », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. » ; voisin_triangle_9_125 (je ne sais pas) : voisin à 7.92 mm du centre de la tache pour une étendue de 15.63 mm, écran : « affirmé », bouton : True, après le bouton : 1 impact(s) sur la tache, voisin : 1, « Le compte y est : 6 coups, 6 impacts. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D90b constat P4 : ce que l'écran dit dans les cas où le voisin est bien séparé",
+  "resultat": "constat",
+  "detail": "voisin_ligne_5.6_130 (je ne sais pas) : « Tu annonces 6 coups, je compte 5 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. » ; après le bouton : 6 impacts dont 1 sur la tache de 3 balles, « Le compte y est : 6 coups, 6 impacts. » | voisin_ligne_5.6_145 (je ne sais pas) : « Tu annonces 6 coups, je compte 5 impacts : il en manque 1. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. » ; après le bouton : 6 impacts dont 1 sur la tache de 3 balles, « Le compte y est : 6 coups, 6 impacts. » | voisin_ligne_9_115 (je ne sais pas) : « Tu annonces 6 coups, je compte 5 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. » ; après le bouton : 6 impacts dont 1 sur la tache de 3 balles, « Le compte y est : 6 coups, 6 impacts. » | voisin_ligne_9_130 (je ne sais pas) : « Tu annonces 6 coups, je compte 5 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. » ; après le bouton : 6 impacts dont 1 sur la tache de 3 balles, « Le compte y est : 6 coups, 6 impacts. » | voisin_ligne_9_145 (je ne sais pas) : « Tu annonces 6 coups, je compte 5 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. » ; après le bouton : 6 impacts dont 1 sur la tache de 3 balles, « Le compte y est : 6 coups, 6 impacts. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D91 constat P4 : les autres cas joués (tache sans rond non désignée)",
+  "resultat": "constat",
+  "detail": "voisin_double_5.6_112 (je ne sais pas) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_double_5.6_112 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_double_5.6_130 (je ne sais pas) : voisin à 7.28 mm, étendue 5.82 mm, écran : « aucun trou désigné » ; voisin_double_5.6_130 (5.6) : voisin à 7.28 mm, étendue 5.54 mm, écran : « aucun trou désigné » ; voisin_double_9_130 (je ne sais pas) : voisin à 11.69 mm, étendue 8.88 mm, écran : « aucun trou désigné » ; voisin_double_9_130 (9) : voisin à 11.69 mm, étendue 8.54 mm, écran : « aucun trou désigné » ; voisin_ligne_5.6_115 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_ligne_5.6_130 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_ligne_5.6_145 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_ligne_5.6_170 (je ne sais pas) : voisin à 9.52 mm, étendue 8.83 mm, écran : « aucun trou désigné » ; voisin_ligne_5.6_170 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_ligne_9_115 (9) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_ligne_9_130 (9) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_ligne_9_145 (9) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_ligne_9_170 (je ne sais pas) : voisin à 15.33 mm, étendue 13.88 mm, écran : « aucun trou désigné » ; voisin_ligne_9_170 (9) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_triangle_5.6_125 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_triangle_5.6_140 (je ne sais pas) : voisin à 7.91 mm, étendue 7.57 mm, écran : « aucun trou désigné » ; voisin_triangle_5.6_140 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_triangle_5.6_170 (je ne sais pas) : voisin à 9.55 mm, étendue 7.56 mm, écran : « aucun trou désigné » ; voisin_triangle_5.6_170 (5.6) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_triangle_9_125 (9) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_triangle_9_140 (je ne sais pas) : voisin à 12.64 mm, étendue 11.81 mm, écran : « aucun trou désigné » ; voisin_triangle_9_140 (9) : voisin à None mm, étendue None mm, écran : « aucun trou désigné » ; voisin_triangle_9_170 (je ne sais pas) : voisin à 15.32 mm, étendue 11.81 mm, écran : « aucun trou désigné » ; voisin_triangle_9_170 (9) : voisin à None mm, étendue None mm, écran : « aucun trou désigné »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D92 constat P4 : cas non joués",
+  "resultat": "constat",
+  "detail": "aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D93 P4 témoin : le rond du voisin retiré aussi, la tache n'est plus désignée",
+  "resultat": "réussi",
+  "detail": "36 cas ; tache encore désignée : aucun ; l'écran dit alors : ['aucun trou désigné']",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D94 P4 voisin à 1,7 calibre (hors de l'étendue) : la tache sans rond n'est pas désignée",
+  "resultat": "réussi",
+  "detail": "8 cas ; [('voisin_ligne_5.6_170 (je ne sais pas)', 'aucun trou désigné'), ('voisin_ligne_5.6_170 (5.6)', 'aucun trou désigné'), ('voisin_ligne_9_170 (je ne sais pas)', 'aucun trou désigné'), ('voisin_ligne_9_170 (9)', 'aucun trou désigné'), ('voisin_triangle_5.6_170 (je ne sais pas)', 'aucun trou désigné'), ('voisin_triangle_5.6_170 (5.6)', 'aucun trou désigné'), ('voisin_triangle_9_170 (je ne sais pas)', 'aucun trou désigné'), ('voisin_triangle_9_170 (9)', 'aucun trou désigné')]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D95 P4 avant tout geste, sur ces photos, la tache est bien proposée quand un coup de plus est annoncé (amas et doublé à 30 %)",
+  "resultat": "réussi",
+  "detail": "tache candidate dans 20 cas sur 36 ; désignée en premier : 20 ; impacts proposés sur la tache : [('double', '5.6', 1), ('double', '5.6', 2), ('double', '9', 1), ('double', 'je ne sais pas', 1), ('ligne', '5.6', 3), ('ligne', '9', 3), ('ligne', 'je ne sais pas', 2), ('triangle', '5.6', 3), ('triangle', '9', 3), ('triangle', 'je ne sais pas', 2)]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D96 P4 console",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ }
+]

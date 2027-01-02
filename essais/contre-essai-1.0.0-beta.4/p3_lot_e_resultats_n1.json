@@ -1,0 +1,44 @@
+[
+ {
+  "lot": "E",
+  "code": "E70 P3 (défaut N1) A. état de la bêta 3 remis à la main, deux onglets rechargés au même instant : une seule fiche « Mon arme », la même arme sur toutes les pages",
+  "resultat": "réussi",
+  "detail": "45 essais ; avec doublon ou armes différentes : 0 ",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E70 P3 (défaut N1) B. vraies données de la bêta 3, deux onglets ouverts sans attendre : une seule fiche « Mon arme », la même arme sur toutes les pages",
+  "resultat": "réussi",
+  "detail": "8 essais ; avec doublon ou armes différentes : 0  ; versions à l'écran (1re ouverture, puis les deux onglets) : [('1.0.0-beta.3', '1.0.0-beta.4', '1.0.0-beta.4')] ; fiches avant l'ouverture des deux onglets : [0]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E70 P3 (défaut N1) C. trois onglets rechargés au même instant : une seule fiche « Mon arme », la même arme sur toutes les pages",
+  "resultat": "réussi",
+  "detail": "10 essais ; avec doublon ou armes différentes : 0 ",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E71 P3 (défaut N1) total : aucun essai avec doublon",
+  "resultat": "réussi",
+  "detail": "63 essais, 0 avec doublon, 0 avec des armes différentes d'une page à l'autre",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E72 P3 console pendant ces essais",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E73 constat P3 : le même scénario A sur le code du second passage (contrôle négatif)",
+  "resultat": "constat",
+  "detail": "1 essais avec doublon sur 20 (code du second passage servi depuis ma copie dans /tmp). Ce scénario dépend de l'instant : au premier lancement de ce script, 0 sur 20 (p3_n1_sortie_premier_lancement.txt, où ce contrôle est noté en échec). Le contrôle négatif qui tranche est dans p3_n1_controle.py (E76, E77)",
+  "preuve": ""
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "lot": "A",
+  "code": "A40 arme : nom vide refusé, puis nom corrigé et distance 0 : le message du nom corrigé disparaît",
+  "resultat": "échec",
+  "detail": "après la 1re tentative : [{'champ': \"Nom de l'arme\", 'erreur': 'Donne un nom à cette arme, par exemple « Carabine du club ».', 'invalide': 'true', 'decrit': None}] ; après la 2e (nom rempli, distance 0) : [{'champ': \"Nom de l'arme\", 'erreur': 'Donne un nom à cette arme, par exemple « Carabine du club ».', 'invalide': 'true', 'decrit': None}, {'champ': 'Distance de tir habituelle, en mètres', 'erreur': 'Indique une distance entre 1 et 1000 mètres.', 'invalide': 'true', 'decrit': None}]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A41 arme : une fois tout corrigé, la fiche est gardée",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A42 lot : nom vide refusé, puis nom corrigé et stock « abc » : le message du nom corrigé disparaît",
+  "resultat": "échec",
+  "detail": "après la 1re : [{'champ': 'Désignation', 'erreur': 'Donne un nom à ce lot, par exemple la marque et le type.', 'invalide': 'true', 'decrit': None}] ; après la 2e : [{'champ': 'Désignation', 'erreur': 'Donne un nom à ce lot, par exemple la marque et le type.', 'invalide': 'true', 'decrit': None}, {'champ': 'Cartouches en stock', 'erreur': 'Indique un nombre entier de cartouches, de 0 à 100 000.', 'invalide': 'true', 'decrit': None}]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A43 lot : stock corrigé, seuil « x » : seul le message du seuil reste",
+  "resultat": "échec",
+  "detail": "[{'champ': 'Désignation', 'erreur': 'Donne un nom à ce lot, par exemple la marque et le type.', 'invalide': 'true', 'decrit': None}, {'champ': 'Cartouches en stock', 'erreur': 'Indique un nombre entier de cartouches, de 0 à 100 000.', 'invalide': 'true', 'decrit': None}, {'champ': 'Me prévenir quand il en reste (facultatif)', 'erreur': 'Indique un nombre entier, ou laisse vide.', 'invalide': 'true', 'decrit': None}]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A44 les champs en erreur sont reliés à leur message pour un lecteur d'écran (aria-describedby)",
+  "resultat": "échec",
+  "detail": "aria-describedby : [None, None, None]",
+  "preuve": ""
+ }
+]

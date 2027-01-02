@@ -1,0 +1,1328 @@
+[
+ {
+  "defaut_remis": "Premier contrôle, I1 : plus de délai après l'apparition d'un bouton",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — toucher double au départ : PRÉPARATION, arrêt armé True, pause False, feuille ouverte False"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M1 : match noté seulement à « Série suivante »",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — match en cours non gardé : None"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M2 : annonce qui élargit la page",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — liste et annonce avec un nom de 40 lettres : dépasse de 332 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M2 : nom long dans le plein écran",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — plein écran avec un nom de 40 lettres : dépasse de 1472 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M3 : nom en double non relu au moment d'enregistrer",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M4 : match gardé deux fois",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — 1 match(s), stock 90 (attendu : 1 match, 100 − 5 = 95) ; seconde fenêtre : « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot jumeau », il en reste 90. »"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M5 : temps trop large à 200 %",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — texte à 200 % : « 5:00 » dépasse de 120 points"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M6 : distance à côté des gongs",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — texte à 100 % : gongs de [40, 40, 40, 40, 40, 40, 40, 40, 40, 40] points, dépasse de 0"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M7 : cerne de la couleur du bouton",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — cerne sur le rouge : ['rgb(27, 73, 200)', 'solid', 3, True], contraste 1.1"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M7 : curseur perdu après une action",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — après « Pause » au clavier : curseur sur «  », contraste 1.0"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M8 : veille, coups comptés sans tir",
+  "essai": "F54",
+  "detecte": true,
+  "constat": "F54 ÉCHEC      Minuteur : téléphone mis en veille pendant un match — TimeoutError : Page.wait_for_function: Timeout 4000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M9 : abandon en un toucher",
+  "essai": "F48",
+  "detecte": true,
+  "constat": "F48 ÉCHEC      Minuteur : épreuve 821, stock, match interrompu — premier toucher : le bouton doit demander confirmation (« Abandonner ce match »)"
+ },
+ {
+  "defaut_remis": "Premier contrôle, M10 : « 1h30 » accepté",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M11 : Minuteur muet sans stockage",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Premier contrôle, M13 : série non corrigible",
+  "essai": "F47",
+  "detecte": true,
+  "constat": "F47 ÉCHEC      Minuteur : épreuve 830 jouée en entier — un gong de moins : « 60 sur 200 »"
+ },
+ {
+  "defaut_remis": "Premier contrôle, simplicité : « Enregistrer » hors de vue",
+  "essai": "F55",
+  "detecte": true,
+  "constat": "F55 ÉCHEC      Minuteur : nom très long, gros texte, petit écran, clavier — « Enregistrer » doit rester en vue sans faire défiler : {'contenu': 1376, 'vue': 776, 'bas': 1339, 'haut': 1283, 'ecran': 844}"
+ },
+ {
+  "defaut_remis": "Premier contrôle, simplicité : plein écran sans adresse à lui",
+  "essai": "F53",
+  "detecte": true,
+  "constat": "F53 ÉCHEC      Minuteur : touchers doubles, page rechargée, bouton retour — le plein écran a sa propre adresse (#/minuteur)"
+ },
+ {
+  "defaut_remis": "Second contrôle, D1 : la garde ne repart pas à chaque étape",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — TimeoutError : Page.wait_for_function: Timeout 4000ms exceeded."
+ },
+ {
+  "defaut_remis": "Second contrôle, D2 : gongs et séries qui obéissent dès leur apparition",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — toucher visant « Pause » juste après « stop » : gongs cochés [2]"
+ },
+ {
+  "defaut_remis": "Second contrôle, D3 : confirmation qui cède à un toucher double",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — « Ne pas garder » touché deux fois à 0 ms : le match doit rester (bouton présent, texte, match en attente : (False, None, False))"
+ },
+ {
+  "defaut_remis": "Second contrôle, D4 : série corrigée perdue au rechargement",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — série corrigée non gardée avec le match en cours : {'phase': 1, 'serie': 1, 'nom': 'Précision 30 s, série 1 sur 2', 'rangs': [{'distance_m': 25, 'nombre': 5}, {'distance_m': 50, 'nombre': 5}], 'tombes': [True, True, False, Fals"
+ },
+ {
+  "defaut_remis": "Second contrôle, D5 : match en attente effacé sans le dire",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — un toucher double sur « Démarrer l'épreuve » ne doit pas abandonner le match qui attend"
+ },
+ {
+  "defaut_remis": "Second contrôle, D6 : champ caché sous « Enregistrer » au clavier",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — écran de 320 points, clavier : champs cachés sous « Enregistrer » : ['ph-son-0', 'ecouter:0', 'ph-tir-1', 'ajouter', 'ph-son-0', 'ecouter:0']"
+ },
+ {
+  "defaut_remis": "Second contrôle, D7 : plein écran ouvert décalé",
+  "essai": "F57",
+  "detecte": true,
+  "constat": "F57 ÉCHEC      Minuteur : second toucher sur ce qui vient d'apparaître — liste défilée de 728 points ; plein écran : défilement 224, haut du texte à -200, bas du temps à 29"
+ },
+ {
+  "defaut_remis": "Second contrôle, D8 : formulaire envoyé deux fois",
+  "essai": "F56",
+  "detecte": true,
+  "constat": "F56 ÉCHEC      Minuteur : deux fenêtres, durées en heures, navigateur sans stockage — armes après cinq touchers doubles : ['Double 0', 'Double 0', 'Double 1', 'Double 1', 'Double 2', 'Double 2', 'Double 3', 'Double 3', 'Double 4', 'Double 4', 'Pistolet A']"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D1 : « Annuler » touché deux fois retire deux impacts",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Annuler » touché deux fois à 0 ms (écart réel 19 ms) : 4 impacts, puis 2 (attendu 3)"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D2 : un écran qui obéit dès son apparition",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — cible touchée deux fois au premier écran : route #/cible, cible c50"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D3 : photo, second toucher au même endroit",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — photo, deux touchers au même endroit : 6 impacts, puis 8 (attendu 7)"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D4 : touche Entrée maintenue",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — Entrée maintenue sur « Ajouter une séance » : 1 séance enregistrée, feuille ouverte : False"
+ },
+ {
+  "defaut_remis": "Troisième contrôle, D5 : écran sourd à chaque étape d'un programme rapide",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — « Pause » touché au début d'une étape d'une seconde : pris 0 fois sur 5"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D1 : Entrée maintenue valide la feuille qui s'ouvre",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — Entrée maintenue sur « Ajouter une séance » : 1 séance enregistrée, feuille ouverte : False"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D2 : chargement arrivé seul, passé par un toucher qui visait la préparation",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — toucher arrivé juste après la fin de la préparation : TIREZ, étape 2 (attendu : CHARGEZ, la minute entière)"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle, D3 : photo, un toucher ignoré relance le délai",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — trois touchers au même endroit toutes les 300 ms : [6, 6, 6] impacts (attendu [6, 6, 7])"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : écran du minuteur dessiné après qu'un autre onglet a été touché",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — règlement lent : l'écran affiché est « Minuteur » au lieu de « Matériel »"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : écran Matériel dessiné en retard",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — stockage lent : l'écran affiché est « Matériel » au lieu de « Progression »"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : photo analysée après avoir quitté l'écran",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — photo lente : l'écran affiché est « Vérifie les impacts » au lieu de « Tir »"
+ },
+ {
+  "defaut_remis": "Après mise en ligne, MD70 : erreur de caméra affichée après avoir quitté l'écran",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — caméra lente : l'écran affiché est « Caméra » au lieu de « Tir »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M6 : cible choisie, puis retour forcé à l'accueil",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — cible choisie puis onglet : écran « Tir » à l'adresse #/tir, au lieu de « Minuteur » à #/minuteur"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M6 : série terminée, puis retour forcé au résultat",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — TimeoutError : Page.wait_for_function: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M6 : photo validée, puis retour forcé au résultat",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — photo validée puis onglet : écran « Résultat » à l'adresse #/serie/5389361b-6012-477d-a059-270667fd540c, au lieu de « Matériel » à #/materiel"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M2 : minuteur démarré derrière un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — épreuve démarrée puis onglet : écran « Tir » à l'adresse #/minuteur/cours, au lieu de « Tir » à #/tir"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M3 : feuille des sons ouverte sur un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — feuille des sons puis onglet : une feuille ou un minuteur est resté par-dessus « Tir »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M3 : feuille d'un programme ouverte sur un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — feuille d'un nouveau programme puis onglet : une feuille ou un minuteur est resté par-dessus « Matériel »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M4 : l'écran quitté obéit encore",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — liste d'un écran déjà quitté : une feuille ou un minuteur est resté par-dessus « Matériel »"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M1 : résultat d'une série dessiné après la lecture du lot",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — résultat d'une série avec munitions : écran « Résultat » à l'adresse #/tir, au lieu de « Tir » à #/tir"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M3 : feuille de l'arme d'une série ouverte sur un autre écran",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — une feuille s'est ouverte sur l'accueil"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M5 : résultat d'un match dessiné après la lecture du lot",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — résultat d'un match arrêté, lecture du lot lente : écran « Résultat du match » à l'adresse #/minuteur, au lieu de « Minuteur » à #/minuteur"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M5 : résultat d'un match demandé après avoir quitté le minuteur",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — erreurs dans la console : [\"exception: Cannot read properties of null (reading 'ep')\"]"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M7 : règlement injoignable, message du navigateur",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — message : « Un souci"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M7 : onglet touché de nouveau sans effet",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, M8 : « Tirer un coup » sans effet quand le groupe est plein",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — 5 tirs partis seulement avant que la cible soit dite pleine (le défaut : plus rien après 5)"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, à vérifier : une photo validée efface la série interrompue",
+  "essai": "F62",
+  "detecte": true,
+  "constat": "F62 ÉCHEC      Règlement injoignable, cible simulée pleine, série interrompue et photo — la série interrompue a disparu après la validation d'une photo"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, à vérifier : un enregistrement plus ancien arrête le match en cours",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — le match en cours a été arrêté par la fin d'un enregistrement plus ancien"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 6, à vérifier : un enregistrement plus ancien efface le match en cours",
+  "essai": "F61",
+  "detecte": true,
+  "constat": "F61 ÉCHEC      Résultat en retard — un match gardé a effacé ce qui permettait de reprendre un autre match"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : une série enregistrée de nouveau perd la sortie de cartouches déjà notée",
+  "essai": "F63",
+  "detecte": true,
+  "constat": "F63 ÉCHEC      Enregistrement coupé par une fermeture de la page — série déjà gardée, gardée de nouveau : 1 série, stock 54 au lieu de 57 (les cartouches sont sorties deux fois)"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : un match déjà gardé est gardé de nouveau",
+  "essai": "F63",
+  "detecte": true,
+  "constat": "F63 ÉCHEC      Enregistrement coupé par une fermeture de la page — match déjà gardé, repris : « Minuteur"
+ },
+ {
+  "defaut_remis": "Troisième contrôle bêta 6 : la série gardée reste notée « interrompue » après son enregistrement",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — accueil dessiné après « Terminer » puis retour : la série qu'on garde y est présentée comme « interrompue »"
+ },
+ {
+  "defaut_remis": "Troisième contrôle bêta 6 : une série d'après photo est gardée sans ses cartouches",
+  "essai": "F63",
+  "detecte": true,
+  "constat": "F63 ÉCHEC      Enregistrement coupé par une fermeture de la page — série gardée : 1 série, stock 60"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : verrou d'écran gardé quand le minuteur est quitté pendant la demande",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — minuteur quitté pendant la demande du verrou d'écran : 1 pris, 0 rendu"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6 : verrou d'écran gardé quand le tir est quitté pendant la demande",
+  "essai": "F59",
+  "detecte": true,
+  "constat": "F59 ÉCHEC      Écran en retard — tir quitté pendant la demande du verrou d'écran : 1 pris, 0 rendu"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6, N4 : annonce d'une action finie en retard montrée par un autre écran",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — annonce d'une action finie en retard, affichée sur un autre écran : « Progression"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 6, N1 : en essai sans caméra, trou attendu d'après l'arme par défaut",
+  "essai": "F64",
+  "detecte": true,
+  "constat": "F64 ÉCHEC      Essai sans caméra : taille de trou attendue — pistolet vitesse 25 m, arme de 9 mm : trou attendu 6.9 points, le tir simulé en dessine de 4.3"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle bêta 6, N9 : un coup est encore compté pendant l'enregistrement de la série",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — un coup compté pendant l'enregistrement a récrit la série interrompue : 3 impacts"
+ },
+ {
+  "defaut_remis": "Quatrième contrôle bêta 6, N9 : l'écran de tir obéit encore pendant l'enregistrement de la série",
+  "essai": "F60",
+  "detecte": true,
+  "constat": "F60 ÉCHEC      Action en retard — « Annuler » pendant l'enregistrement : série interrompue True, résultat « 2 »"
+ },
+ {
+  "defaut_remis": "Bêta 7 : les trous plus sombres que le noir ne sont pas cherchés",
+  "essai": "F67",
+  "detecte": true,
+  "constat": "F67 ÉCHEC      Photo : trous plus sombres que le noir — 1 impacts proposés pour 7 trous (dont 6 sombres dans le noir)"
+ },
+ {
+  "defaut_remis": "Bêta 7 : cible toute noire, écart sombre / clair jamais mesuré",
+  "essai": "F68",
+  "detecte": true,
+  "constat": "F68 ÉCHEC      Photo : cible toute noire — 0 impacts pour 3 trous, écart maximal 99.00 mm — {'contraste': nan, 'pastille': False, 'pastilleMm': None, 'trouHabituelMm': None, 'taches': 0, 'raison': 'contraste'}"
+ },
+ {
+  "defaut_remis": "Bêta 7 : « Voir toute la cible » montré alors qu'il ne change rien",
+  "essai": "F68",
+  "detecte": true,
+  "constat": "F68 ÉCHEC      Photo : cible toute noire — « Voir toute la cible » ne doit pas être montré quand la vue de près montre déjà toute la cible"
+ },
+ {
+  "defaut_remis": "Bêta 7 : la cible reconnue n'est jamais proposée",
+  "essai": "F65",
+  "detecte": true,
+  "constat": "F65 ÉCHEC      Photo : la cible choisie n'est pas celle de la photo — pistolet-vitesse-25m choisie, photo d'une C50 : la question sur la cible doit être posée"
+ },
+ {
+  "defaut_remis": "Bêta 7 : impacts montrés avant la réponse sur la cible",
+  "essai": "F65",
+  "detecte": true,
+  "constat": "F65 ÉCHEC      Photo : la cible choisie n'est pas celle de la photo — pistolet-vitesse-25m choisie, photo d'une C50 : la question sur la cible doit être posée"
+ },
+ {
+  "defaut_remis": "Bêta 7 : la cible acceptée n'est pas gardée",
+  "essai": "F65",
+  "detecte": true,
+  "constat": "F65 ÉCHEC      Photo : la cible choisie n'est pas celle de la photo — après rechargement, cible : pistolet-vitesse-25m"
+ },
+ {
+  "defaut_remis": "Bêta 7 : un modèle dont un anneau attendu manque est quand même retenu",
+  "essai": "F66",
+  "detecte": true,
+  "constat": "F66 ÉCHEC      Photo : garder sa cible, bonne cible, autre photo — le cas ne prouve rien si la carabine 300 m ne se redresse pas sur cette photo, ou si elle colle : {'id': 'carabine-300m', 'redresse': True, 'ecartPx': 0.207, 'cercles': 4, 'attendus': 5, 'colle': True}"
+ },
+ {
+  "defaut_remis": "Bêta 7 : la question sur la cible est oubliée au retour sur l'écran",
+  "essai": "F66",
+  "detecte": true,
+  "constat": "F66 ÉCHEC      Photo : garder sa cible, bonne cible, autre photo — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 7 : « Garder » change quand même la cible du tireur",
+  "essai": "F66",
+  "detecte": true,
+  "constat": "F66 ÉCHEC      Photo : garder sa cible, bonne cible, autre photo — « Garder » : cible carabine-300m, cible du tireur c50"
+ },
+ {
+  "defaut_remis": "Bêta 7 : sans impact, la cible choisie n'est pas rappelée",
+  "essai": "F32",
+  "detecte": true,
+  "constat": "F32 ÉCHEC      Photo : refus et cas limites — sans impact, l'appli doit rappeler la cible choisie et dire quoi faire si ce n'est pas elle : « Je n'ai vu aucun impact. Touche chaque trou pour l'ajouter. »"
+ },
+ {
+  "defaut_remis": "Bêta 7, N10 du contrôle précédent : après un enregistrement refusé, le curseur n'est pas rendu à « Terminer »",
+  "essai": "F70",
+  "detecte": true,
+  "constat": "F70 ÉCHEC      Série refusée par le stockage — après Échap, le curseur doit être sur « Terminer » : il est sur « rien »"
+ },
+ {
+  "defaut_remis": "Bêta 7, N10 du contrôle précédent : l'accueil ne dit pas pourquoi la série attend encore",
+  "essai": "F70",
+  "detecte": true,
+  "constat": "F70 ÉCHEC      Série refusée par le stockage — TimeoutError : Page.wait_for_function: Timeout 20000ms exceeded."
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 7, B7-2 : la photo arrivée sous le doigt après « Garder » obéit au second toucher",
+  "essai": "F66",
+  "detecte": true,
+  "constat": "F66 ÉCHEC      Photo : garder sa cible, bonne cible, autre photo — un impact a été ajouté par le second toucher : [{'xMm': 0, 'yMm': 0.722765363128498, 'doute': False, 'origine': 'manuel'}]"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 7, B7-3 : un modèle qui colle avec 3 cercles n'empêche pas d'en désigner un autre",
+  "essai": "F66",
+  "detecte": true,
+  "constat": "F66 ÉCHEC      Photo : garder sa cible, bonne cible, autre photo — carabine 300 m cadrée de près, carabine-300m choisie : carabine-10m proposée"
+ },
+ {
+  "defaut_remis": "Contre-essai bêta 7 : après « Garder », rien ne rappelle la question",
+  "essai": "F66",
+  "detecte": true,
+  "constat": "F66 ÉCHEC      Photo : garder sa cible, bonne cible, autre photo — TimeoutError : Page.tap: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 7, S-1 : « Choisir une autre photo » obéit pendant l'analyse avec la nouvelle cible",
+  "essai": "F65",
+  "detecte": true,
+  "constat": "F65 ÉCHEC      Photo : la cible choisie n'est pas celle de la photo — pendant l'analyse, « Choisir une autre photo » doit être éteint"
+ },
+ {
+  "defaut_remis": "Second contrôle bêta 7 : le conseil « sans ombre sur le rond noir » n'est pas donné",
+  "essai": "F32",
+  "detecte": true,
+  "constat": "F32 ÉCHEC      Photo : refus et cas limites — les conseils de prise de vue doivent parler du fond clair et de l'ombre : « La cible en entier, bien de face."
+ },
+ {
+  "defaut_remis": "Bêta 7 : choix de la cible, seule la taille du rond noir est écrite",
+  "essai": "F69",
+  "detecte": true,
+  "constat": "F69 ÉCHEC      Choix de la cible : les deux tailles sont écrites — carabine-10m : « Carabine 10 m"
+ },
+ {
+  "defaut_remis": "Bêta 8 : les trous ne sont plus comptés d'après leur noyau",
+  "essai": "F71",
+  "detecte": true,
+  "constat": "F71 ÉCHEC      Photo, carton à fond sombre : trous comptés d'après leur noyau — le carton doit être reconnu « à fond sombre » : {'fondSombre': False, 'noyaux': 0, 'lambeaux': 0}"
+ },
+ {
+  "defaut_remis": "Bêta 8 : deux trous qui partagent un noyau sont comptés pour un",
+  "essai": "F71",
+  "detecte": true,
+  "constat": "F71 ÉCHEC      Photo, carton à fond sombre : trous comptés d'après leur noyau — taille des trous 9 mm : 9 impacts proposés pour 10 trous"
+ },
+ {
+  "defaut_remis": "Bêta 8 : un lambeau de carton déchiré est compté comme un impact",
+  "essai": "F71",
+  "detecte": true,
+  "constat": "F71 ÉCHEC      Photo, carton à fond sombre : trous comptés d'après leur noyau — taille des trous 9 mm : 11 impacts proposés pour 10 trous"
+ },
+ {
+  "defaut_remis": "Bêta 8 : un petit noyau est écarté",
+  "essai": "F71",
+  "detecte": true,
+  "constat": "F71 ÉCHEC      Photo, carton à fond sombre : trous comptés d'après leur noyau — écart maximal au centre d'un trou : 40.49 mm"
+ },
+ {
+  "defaut_remis": "Bêta 8 : le fond perforé cache de nouveau les trous",
+  "essai": "F72",
+  "detecte": true,
+  "constat": "F72 ÉCHEC      Photo, fond perforé vu à travers les trous — 0 impacts proposés pour 5 trous à pois"
+ },
+ {
+  "defaut_remis": "Bêta 8 : l'ombre au bord d'un trou clair passe pour un noyau",
+  "essai": "F73",
+  "detecte": true,
+  "constat": "F73 ÉCHEC      Photo, fond clair : une ombre au bord du trou n'est pas un noyau — le carton ne doit pas être pris pour un carton à fond sombre : {'fondSombre': True, 'noyaux': 6, 'lambeaux': 1}"
+ },
+ {
+  "defaut_remis": "Bêta 8 : un trou rond plus grand que la taille indiquée est compté plusieurs fois",
+  "essai": "F67",
+  "detecte": true,
+  "constat": "F67 ÉCHEC      Photo : trous plus sombres que le noir — taille 5,6 mm indiquée pour des trous de 9 mm : 19 impacts pour 7 trous"
+ },
+ {
+  "defaut_remis": "Bêta 8 : la carabine 300 m est encore proposée dans le choix",
+  "essai": "F74",
+  "detecte": true,
+  "constat": "F74 ÉCHEC      Choix de la cible : carabine 100 m à la place de la 300 m — cibles proposées : ['carabine-10m', 'pistolet-10m', 'c50', 'pistolet-vitesse-25m', 'carabine-50m', 'carabine-300m', 'c200-50']"
+ },
+ {
+  "defaut_remis": "Bêta 8 : la cible retirée du choix disparaît même pour qui l'a pour cible",
+  "essai": "F74",
+  "detecte": true,
+  "constat": "F74 ÉCHEC      Choix de la cible : carabine 100 m à la place de la 300 m — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 8 : la distance proposée pour la carabine 100 m n'est pas 100 m",
+  "essai": "F74",
+  "detecte": true,
+  "constat": "F74 ÉCHEC      Choix de la cible : carabine 100 m à la place de la 300 m — distance proposée :  (100 m attendus pour la carabine 100 m)"
+ },
+ {
+  "defaut_remis": "Bêta 8 : la carabine 100 m n'est pas proposée",
+  "essai": "F74",
+  "detecte": true,
+  "constat": "F74 ÉCHEC      Choix de la cible : carabine 100 m à la place de la 300 m — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 8 : le rond noir de la C200 à 50 % n'est pas celui de la zone 6",
+  "essai": "F74",
+  "detecte": true,
+  "constat": "F74 ÉCHEC      Choix de la cible : carabine 100 m à la place de la 300 m — c50 choisie, photo c200moitie.png : None proposée, c200-50 attendue"
+ },
+ {
+  "defaut_remis": "Bêta 8 : la page des cibles annonce encore les gongs pour plus tard",
+  "essai": "F75",
+  "detecte": true,
+  "constat": "F75 ÉCHEC      Choix de la cible : où sont les gongs — phrase sur les gongs : « Les gongs du TAR arrivent dans une prochaine version. »"
+ },
+ {
+  "defaut_remis": "Bêta 8 : le bouton « Ouvrir le Minuteur » ne mène nulle part",
+  "essai": "F75",
+  "detecte": true,
+  "constat": "F75 ÉCHEC      Choix de la cible : où sont les gongs — TimeoutError : Page.wait_for_function: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 8, contre-essai B8-1 : un groupement serré qui ne fait qu'un trou rond est compté pour un seul impact",
+  "essai": "F76",
+  "detecte": true,
+  "constat": "F76 ÉCHEC      Photo, carton à fond sombre : groupement serré, amas seul — taille 9 mm : 1 impacts dans le groupement de 7 balles (attendu : 5 à 8, et surtout pas 1)"
+ },
+ {
+  "defaut_remis": "Bêta 8, contre-essai B8-6 : un amas seul sur le carton, sans taille indiquée, est compté deux fois",
+  "essai": "F76",
+  "detecte": true,
+  "constat": "F76 ÉCHEC      Photo, carton à fond sombre : groupement serré, amas seul — trois trous en ligne, seuls, sans taille : 6 impacts"
+ },
+ {
+  "defaut_remis": "Bêta 8, second contrôle S2-1 : sans aucune taille connue, un groupement seul est donné pour un impact sûr",
+  "essai": "F76",
+  "detecte": true,
+  "constat": "F76 ÉCHEC      Photo, carton à fond sombre : groupement serré, amas seul — carreseul.png : sans aucune taille connue, tout impact doit être « à vérifier »"
+ },
+ {
+  "defaut_remis": "Bêta 8, contre-essai B8-1 : sans trou à désigner, le message envoie chercher hors du carton seulement",
+  "essai": "F40",
+  "detecte": true,
+  "constat": "F40 ÉCHEC      Photo : coups annoncés et doublé probable — sans autre trou assez grand : « Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. »"
+ },
+ {
+  "defaut_remis": "Bêta 8 : le toucher absorbé par un nouvel écran retire le clavier à son titre",
+  "essai": "F58",
+  "detecte": true,
+  "constat": "F58 ÉCHEC      Second toucher ailleurs dans l'appli, touche maintenue, programme rapide — toucher absorbé par un nouvel écran : le clavier est sur « BODY » (attendu : le titre)"
+ },
+ {
+  "defaut_remis": "Bêta 9 : un tir simulé entre dans les courbes",
+  "essai": "F77",
+  "detecte": true,
+  "constat": "F77 ÉCHEC      Progression : seuls les vrais tirs comptent — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 9 : le tir simulé disparaît de l'historique",
+  "essai": "F77",
+  "detecte": true,
+  "constat": "F77 ÉCHEC      Progression : seuls les vrais tirs comptent — le tir simulé doit rester dans l'historique, sous son jour"
+ },
+ {
+  "defaut_remis": "Bêta 9 : les séries d'une autre cible sont mêlées à la courbe",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — séances : [('2026-11-23', 1, 10, 96, 8.4), ('2026-11-30', 2, 15, 90, 8.733), ('2026-12-07', 1, 10, 90, 8.7), ('2026-12-13', 1, 10, 84.0, 9), ('2026-12-14', 1, 10, 75, 9.2), ('2026-12-21', 1, 10, 79, 9.3), ('2026-12-28', 2, 12, 66, 9.583), "
+ },
+ {
+  "defaut_remis": "Bêta 9 : une série de 2 impacts entre dans le groupement moyen",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — séances : [('2026-11-23', 1, 10, 96, 8.4), ('2026-11-30', 2, 15, 90, 8.733), ('2026-12-07', 1, 10, 90, 8.7), ('2026-12-13', 1, 10, 84.0, 9), ('2026-12-14', 1, 10, 75, 9.2), ('2026-12-21', 1, 10, 79, 9.3), ('2026-12-28', 2, 12, 39, 9.583), "
+ },
+ {
+  "defaut_remis": "Bêta 9 : points par coup calculés comme la moyenne des séries, pas les points du jour divisés par ses coups",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — séances : [('2026-11-23', 1, 10, 96, 8.4), ('2026-11-30', 2, 15, 90, 8.7), ('2026-12-07', 1, 10, 90, 8.7), ('2026-12-13', 1, 10, 84.0, 9), ('2026-12-14', 1, 10, 75, 9.2), ('2026-12-21', 1, 10, 79, 9.3), ('2026-12-28', 2, 12, 66, 9.75), ('2"
+ },
+ {
+  "defaut_remis": "Bêta 9 : la tendance du groupement est dite à l'envers",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — groupement : tendance {'debut': 97.71988388969521, 'fin': 63.838896952104506, 'sens': 'moins-bien', 'nette': True, 'droite': {'debut': 97.71988388969521, 'fin': 63.838896952104506}}, attendu de 97.720 à 63.839 (mieux)"
+ },
+ {
+  "defaut_remis": "Bêta 9 : les points sont dessinés à l'envers (le plus grand en bas)",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — groupement, séance du 2026-11-23 : point à (0, 90) %, attendu (0.00, 10.00) %"
+ },
+ {
+  "defaut_remis": "Bêta 9 : les points sont posés à intervalles égaux, pas à leur date",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — groupement, séance du 2026-11-30 : point à (14.29, 25) %, attendu (17.50, 25.00) %"
+ },
+ {
+  "defaut_remis": "Bêta 9 : la droite de tendance s'arrête à l'avant-dernière séance",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — groupement : tendance {'debut': 97.71988388969521, 'fin': 68.07402031930334, 'sens': 'mieux', 'nette': True, 'droite': {'debut': 97.71988388969521, 'fin': 68.07402031930334}}, attendu de 97.720 à 63.839 (mieux)"
+ },
+ {
+  "defaut_remis": "Bêta 9 : l'échelle ne descend pas jusqu'à la plus petite valeur",
+  "essai": "F78",
+  "detecte": true,
+  "constat": "F78 ÉCHEC      Progression : deux courbes et leur tendance — groupement : graduations [80.0, 100.0]"
+ },
+ {
+  "defaut_remis": "Bêta 9 : un toucher sur la courbe ne tient pas compte de sa place dans l'écran",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — toucher près de la 4e séance : séance choisie 2026-12-21, attendu 2026-12-07"
+ },
+ {
+  "defaut_remis": "Bêta 9 : la séance choisie n'est marquée que sur la courbe touchée",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — à l'ouverture, courbe points : point marqué [], repère à None %"
+ },
+ {
+  "defaut_remis": "Bêta 9 : les flèches du clavier ne font rien sur la courbe",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — flèche droite : séance choisie 2026-11-18, attendu 2026-11-23"
+ },
+ {
+  "defaut_remis": "Bêta 9 : « Voir cette séance » ne donne pas le clavier au jour",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — « Voir cette séance » : {'id': 'btn-evo-seance', 'haut': -1569.90625, 'bas': -1525.90625, 'ecran': 844, 'texte': 'Voir cette séance', 'series': -1}"
+ },
+ {
+  "defaut_remis": "Bêta 9 : un record sur une série de 2 impacts",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — records : {'groupement': {'id': '3ffcec3c-4bef-4b54-afa4-77620eca570f', 'valeur': 12, 'jour': '2026-12-28', 'impacts': 2}, 'points': {'id': '3ffcec3c-4bef-4b54-afa4-77620eca570f', 'valeur': 10, 'jour': '2026-12-28', 'impacts': 2}}, "
+ },
+ {
+  "defaut_remis": "Bêta 9 : à égalité, le record passe à la série la plus récente",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — records : {'groupement': {'id': '6af46060-45fe-4432-8326-f47019884ac8', 'valeur': 62, 'jour': '2027-01-02', 'impacts': 10}, 'points': {'id': '6af46060-45fe-4432-8326-f47019884ac8', 'valeur': 9.7, 'jour': '2027-01-02', 'impacts': 10}"
+ },
+ {
+  "defaut_remis": "Bêta 9 : la période ne filtre rien",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — période 1m : séances [('2026-09-04', 1, 10, 99, 8.5), ('2026-11-23', 1, 10, 96, 8.4), ('2026-11-30', 2, 15, 90, 8.733), ('2026-12-07', 1, 10, 90, 8.7), ('2026-12-13', 1, 10, 84.0, 9), ('2026-12-14', 1, 10, 75, 9.2), ('2026-12-21', 1, 10, 79, 9.3), "
+ },
+ {
+  "defaut_remis": "Bêta 9 : la vue « 1 mois » remonte à deux mois",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — période 1m : séances [('2026-11-23', 1, 10, 96, 8.4), ('2026-11-30', 2, 15, 90, 8.733), ('2026-12-07', 1, 10, 90, 8.7), ('2026-12-13', 1, 10, 84.0, 9), ('2026-12-14', 1, 10, 75, 9.2), ('2026-12-21', 1, 10, 79, 9.3), ('2026-12-28', 2, 12, 66, 9.583)"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-4 du contre-essai : « 1 mois » vaut 30 jours glissants, pas un mois de calendrier",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — TimeoutError : Page.tap: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 9 : le choix de l'arme ne filtre rien",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 9 : regarder une autre cible change la cible de tir",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — regarder une autre cible ne doit pas changer la cible de tir : pistolet-10m, c50"
+ },
+ {
+  "defaut_remis": "Bêta 9 : le clavier est perdu après un changement de filtre",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — période 1m : boutons [['1m', 'true'], ['3m', 'false'], ['tout', 'false']], clavier sur « "
+ },
+ {
+  "defaut_remis": "Bêta 9 : sur une période, la courbe ne s'étend que d'une séance à l'autre",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — 1 mois : la courbe doit s'étendre du 2026-12-02 à aujourd'hui : [0, 23.08, 26.92, 53.85, 80.77, 100]"
+ },
+ {
+  "defaut_remis": "Bêta 9 : le jour d'une séance est celui de Greenwich, pas celui du téléphone",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — Pacific/Kiritimati : séances [('2026-12-30', 1, 10, 80, 9.6), ('2026-12-31', 1, 10, 70.0, 9.8), ('2027-01-01', 1, 10, 50.0, 9.9)], attendu [('2026-12-30', 1, 10, 80.0, 9.6), ('2027-01-01', 2, 20, 60.0, 9.85)]"
+ },
+ {
+  "defaut_remis": "Bêta 9 : l'historique va du plus ancien au plus récent",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — jours de l'historique : ['sans-date', '2026-11-23', '2026-11-30', '2026-12-07', '2026-12-13', '2026-12-14', '2026-12-21', '2026-12-28', '2026-12-30', '2026-12-31', '2027-01-02']"
+ },
+ {
+  "defaut_remis": "Bêta 9 : une série à la date illisible fait planter la liste",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — TimeoutError : Page.wait_for_function: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 9 : l'écran s'ouvre sur la dernière cible tirée, pas sur celle du tireur",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — l'écran doit s'ouvrir sur la cible du tireur, même si une autre a été tirée depuis : pistolet-10m, ['pistolet-10m', 'c50']"
+ },
+ {
+  "defaut_remis": "Bêta 9 : la dernière valeur sort de sa carte quand le texte est grossi",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — 320 px : hors de sa carte ou trop petit : ['courbe-groupement valeur-fin 279..296 / 288', 'courbe-points valeur-fin 279..299 / 288']"
+ },
+ {
+  "defaut_remis": "Bêta 9 : les boutons de période ne passent pas à la ligne",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — 320 px, texte à 200 % : l'écran déborde en largeur de 96 points"
+ },
+ {
+  "defaut_remis": "Bêta 9 : valeurs toutes égales, échelle sans hauteur",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — valeurs égales : « Plus c'est haut, mieux c'est. Tes points sont stables, autour de 8,0 points par coup, sur ces 4 séances. »"
+ },
+ {
+  "defaut_remis": "Bêta 9 : des séances toutes pareilles sont dites variables, jamais stables",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — valeurs égales : « Plus c'est haut, mieux c'est. Tes points varient d'une séance à l'autre, autour de 8,0 points par coup : pas de tendance nette sur ces 4 séances. »"
+ },
+ {
+  "defaut_remis": "Bêta 9 : sans aucun point à toucher, la lecture et son bouton restent là, vides",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — séries sans groupement ni score : [{'jour': '2026-12-25', 'series': 1, 'impacts': 2, 'coups': 2, 'groupementMm': None, 'pointsParCoup': None}, {'jour': '2026-12-29', 'series': 1, 'impacts': 2, 'coups': 2, 'groupementMm': None, 'p"
+ },
+ {
+  "defaut_remis": "Bêta 9 : la lecture invente un groupement pour une séance qui n'en a pas",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — séance sans groupement : « 12 déc. 2026 : groupement moyen 0,0 mm · 8,0 points par coup · 1 série, 2 impacts. », points marqués []"
+ },
+ {
+  "defaut_remis": "Bêta 9, coups tirés : corriger les coups ne fait pas suivre le lot",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — 12 coups : stock 40, série 12, {'id': 'db3b4404-a3cd-4df9-83a5-c49f5f00a3db', 'nom': 'Lot essai', 'cartouches': 12, 'sorties': 12, 'avant': 50, 'reste': 38}"
+ },
+ {
+  "defaut_remis": "Bêta 9, coups tirés : corrigé à la baisse, les cartouches ne retournent pas dans le lot",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — retour à 10 coups : stock 38, {'id': '078504c5-7684-4a84-9044-f857d887ffaf', 'nom': 'Lot essai', 'cartouches': 10, 'sorties': 12, 'avant': 50, 'reste': 38}"
+ },
+ {
+  "defaut_remis": "Bêta 9, coups tirés : moins de coups que d'impacts est accepté",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — saisie « 8 » : erreur «  », stock 42"
+ },
+ {
+  "defaut_remis": "Bêta 9, coups tirés : la feuille repart du nombre d'impacts, pas du nombre déjà corrigé",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — la feuille doit repartir du nombre corrigé"
+ },
+ {
+  "defaut_remis": "Bêta 9, coups tirés : la correction est proposée sur un tir simulé",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — un tir simulé ne doit pas proposer de corriger ses coups"
+ },
+ {
+  "defaut_remis": "Bêta 9, coups tirés : la progression divise les points par les impacts, pas par les coups tirés",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — progression : {'jour': '2027-01-02', 'series': 1, 'impacts': 10, 'coups': 12, 'groupementMm': 40, 'pointsParCoup': 9.8}, « 2 janv. 2027 : groupement moyen 40 mm · 9,8 points par coup · 1 série, 12 coups pour 10 impacts. »"
+ },
+ {
+  "defaut_remis": "Bêta 9, coups tirés : la lecture d'une séance tait les coups sans impact",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — progression : {'jour': '2027-01-02', 'series': 1, 'impacts': 10, 'coups': 12, 'groupementMm': 40, 'pointsParCoup': 8.166666666666666}, « 2 janv. 2027 : groupement moyen 40 mm · 8,2 points par coup · 1 série, 10 impacts. »"
+ },
+ {
+  "defaut_remis": "Bêta 9 : avec deux séances, une droite de tendance est tracée quand même",
+  "essai": "F82",
+  "detecte": true,
+  "constat": "F82 ÉCHEC      Progression : petit écran, gros texte, peu de données — cible sans groupement : « Groupement, en millimètres"
+ },
+ {
+  "defaut_remis": "Bêta 9 : une période sans séance est annoncée comme un mois, quelle qu'elle soit",
+  "essai": "F80",
+  "detecte": true,
+  "constat": "F80 ÉCHEC      Progression : période, cible, arme — trois mois sans séance : « Aucune séance depuis un mois. Touche « Tout » pour voir les plus anciennes. »"
+ },
+ {
+  "defaut_remis": "Bêta 9 : soixante points serrés restent tous affichés, les uns sur les autres",
+  "essai": "F84",
+  "detecte": true,
+  "constat": "F84 ÉCHEC      Progression : un an de séances — points serrés : ligne de 60 valeurs, points visibles [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, "
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-1 du contre-essai : un sens est annoncé dès que la droite bouge de 5 %, même sur des séances en désordre",
+  "essai": "F85",
+  "detecte": true,
+  "constat": "F85 ÉCHEC      Progression : une tendance n'est annoncée que si elle est nette — c50, groupements [53, 50, 43] : l'appli dit « mieux » (nette : True), le recalcul « variable » (nette : False), attendu « variable »"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-1 : sans tendance nette, la droite reste penchée",
+  "essai": "F85",
+  "detecte": true,
+  "constat": "F85 ÉCHEC      Progression : une tendance n'est annoncée que si elle est nette — c50 : sans tendance nette, la droite doit marquer le niveau moyen, à plat : [8.89, 75.56], légende « Chaque séance"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-1 : la droite et la phrase dépassent le maximum de la cible",
+  "essai": "F85",
+  "detecte": true,
+  "constat": "F85 ÉCHEC      Progression : une tendance n'est annoncée que si elle est nette — maximum de la cible : « Plus c'est haut, mieux c'est. Tes points montent : la tendance passe de 9,2 à 10,2 points par coup sur ces 6 séances. », droite [80, -20], graduations [9.0, 9.5, 10.0]"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-1 : « varie » n'est jamais dit, tout ce qui n'est pas net est « stable »",
+  "essai": "F85",
+  "detecte": true,
+  "constat": "F85 ÉCHEC      Progression : une tendance n'est annoncée que si elle est nette — c50, groupements [53, 50, 43] : l'appli dit « stable » (nette : False), le recalcul « variable » (nette : False), attendu « variable »"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-2 : une série sans date est rangée au 1er janvier 1970",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — jours de l'historique : ['2027-01-02', '2026-12-31', '2026-12-30', '2026-12-28', '2026-12-21', '2026-12-14', '2026-12-13', '2026-12-07', '2026-11-30', '2026-11-23', '1970-01-01', 'sans-date']"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-2 : la ligne d'une série sans date affiche 1970",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — séries à la date illisible, absente ou vide : {'jour': 'sans-date', 'titre': 'Date inconnue\\n3 séries · 30 impacts', 'series': ['date-absente', 'date-abimee', 'date-vide'], 'simule': False}"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-3 : une séance datée d'après aujourd'hui disparaît des vues « 1 mois » et « 3 mois »",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — vue 1m : séances [('2026-12-13', 1, 10, 70, 9.6), ('2026-12-28', 1, 10, 64, 9.7)]"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-3 : rien ne signale une séance datée d'après aujourd'hui",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — vue tout : l'axe finit à « 12 janv. 2027 », note «  »"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-3 : l'axe dit « aujourd'hui » alors qu'il finit plus tard",
+  "essai": "F81",
+  "detecte": true,
+  "constat": "F81 ÉCHEC      Progression : historique par séance — vue 1m : l'axe finit à « aujourd'hui », note « Une séance est datée d'après aujourd'hui : la date du téléphone était peut-être fausse ce jour-là. »"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-5 : un lot vidé par la correction des coups n'est pas annoncé",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-5 : quatre chiffres tapés sont coupés à trois en silence",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — saisie « 9999 » : erreur «  », stock 0"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-6 : le nom lu de la courbe finit par deux points",
+  "essai": "F86",
+  "detecte": true,
+  "constat": "F86 ÉCHEC      Progression : à d'autres dates du téléphone — 2028-02-29T12:00:00Z, tout : nom lu « Groupement, en millimètres, 8 séances, du 20 janv. au 29 févr.. Flèches gauche et droite : d'une séance à l'autre. »"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-7 : la séance choisie est perdue au retour d'une série",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — retour arrière depuis une série : séance choisie 2027-01-02, attendu 2026-12-07"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-7 : après une nouvelle série, l'écran reste sur l'ancienne séance choisie",
+  "essai": "F79",
+  "detecte": true,
+  "constat": "F79 ÉCHEC      Progression : toucher une séance, clavier, records — après une nouvelle série, la dernière séance doit être choisie : 2026-12-07"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-8 : la ligne d'une série tait ses coups sans impact",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — ligne de la série corrigée : « 2 janv., 10:00"
+ },
+ {
+  "defaut_remis": "Bêta 9, B9-8 : la phrase d'une séance seule tait ses coups sans impact",
+  "essai": "F83",
+  "detecte": true,
+  "constat": "F83 ÉCHEC      Série : corriger le nombre de coups tirés — séance seule : « Une séance pour l'instant, le 2 janv. 2027 : groupement moyen de 40 mm, 8,2 points par coup. La courbe apparaît à la deuxième séance. »"
+ },
+ {
+  "defaut_remis": "Bêta 9, second contrôle : le premier du mois s'écrit « 1 janvier »",
+  "essai": "F86",
+  "detecte": true,
+  "constat": "F86 ÉCHEC      Progression : à d'autres dates du téléphone — 2027-01-01T12:00:00Z : titre du 2027-01-01 : « vendredi 1 janvier 2027"
+ },
+ {
+  "defaut_remis": "Bêta 9, second contrôle : sous un axe à cheval sur deux années, les dates n'ont pas d'année",
+  "essai": "F86",
+  "detecte": true,
+  "constat": "F86 ÉCHEC      Progression : à d'autres dates du téléphone — 2027-01-01T12:00:00Z, tout : dates sous l'axe ['22 nov.', '1er janv.'], attendu du 2026-11-22 à 2027-01-01, année écrite : True"
+ },
+ {
+  "defaut_remis": "Bêta 9, troisième contrôle : la ligne d'une série écrit « 1 janv. » sous le titre « 1er janvier »",
+  "essai": "F86",
+  "detecte": true,
+  "constat": "F86 ÉCHEC      Progression : à d'autres dates du téléphone — 2027-01-01T12:00:00Z : ligne de la série du jour « 1 janv., 10:00 »"
+ },
+ {
+  "defaut_remis": "Bêta 9 : la vue « 3 mois » part d'un mois trop court en fin de février",
+  "essai": "F86",
+  "detecte": true,
+  "constat": "F86 ÉCHEC      Progression : à d'autres dates du téléphone — 2027-03-31T18:00:00Z, vue 1m : places en largeur [7.14, 28.57, 32.14, 57.14, 82.14, 100]"
+ },
+ {
+  "defaut_remis": "Bêta 10, C : le bouton « Tirer ma première série » revient dans Progression vide",
+  "essai": "F87",
+  "detecte": true,
+  "constat": "F87 ÉCHEC      Progression vide : rien à y faire — l'écran vide ne doit porter aucun bouton (il laissait croire à une seconde étape) : ['btn-premiere']"
+ },
+ {
+  "defaut_remis": "Bêta 10, C : Progression vide ne dit plus que les courbes viennent toutes seules",
+  "essai": "F87",
+  "detecte": true,
+  "constat": "F87 ÉCHEC      Progression vide : rien à y faire — phrase de l'écran vide : « Aucune série pour l'instant. Pour tirer, va dans l'onglet Tir. »"
+ },
+ {
+  "defaut_remis": "Bêta 10, C : Progression vide ne dit plus où tirer",
+  "essai": "F87",
+  "detecte": true,
+  "constat": "F87 ÉCHEC      Progression vide : rien à y faire — phrase de l'écran vide : « Aucune série pour l'instant. Tes courbes apparaîtront ici toutes seules, après ta première série. »"
+ },
+ {
+  "defaut_remis": "Bêta 10, C : aucune phrase après l'enregistrement",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 10, C : aucune phrase après un tir à la caméra",
+  "essai": "F16",
+  "detecte": true,
+  "constat": "F16 ÉCHEC      Caméra : cible trouvée, rapprochement automatique, tirs comptés — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 10, C : « Série gardée » redite à chaque ouverture d'un résultat",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — la phrase revient quand on rouvre une série déjà gardée"
+ },
+ {
+  "defaut_remis": "Bêta 10, C : la phrase d'une série s'affiche sur le résultat d'une autre",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — la phrase d'une série s'affiche sur le résultat d'une autre, plus ancienne"
+ },
+ {
+  "defaut_remis": "Bêta 10, C : un tir simulé annonce une progression à jour",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — après un tir simulé : « Série gardée. Ta progression est à jour. »"
+ },
+ {
+  "defaut_remis": "Bêta 10, C : « gardée » dit alors que rien ne sera gardé (sans stockage)",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — TimeoutError : Page.inner_text: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 10, C : la phrase « gardée » sous le tracé, hors de vue",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — la phrase « Série gardée » doit se lire avant le tracé"
+ },
+ {
+  "defaut_remis": "Bêta 10, D : le résultat n'a pas de bouton vers les courbes",
+  "essai": "F89",
+  "detecte": true,
+  "constat": "F89 ÉCHEC      Résultat : « Mes courbes » ramène aux courbes — Error : Page.eval_on_selector: Failed to find element matching selector \"#btn-courbes\""
+ },
+ {
+  "defaut_remis": "Bêta 10, D : « Mes courbes » ramène à l'onglet Tir",
+  "essai": "F89",
+  "detecte": true,
+  "constat": "F89 ÉCHEC      Résultat : « Mes courbes » ramène aux courbes — TimeoutError : Page.wait_for_function: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 10, D : « Mes courbes » remplace l'écran : le retour du navigateur ne ramène plus au résultat",
+  "essai": "F89",
+  "detecte": true,
+  "constat": "F89 ÉCHEC      Résultat : « Mes courbes » ramène aux courbes — TimeoutError : Page.wait_for_selector: Timeout 30000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 10, D : « Mes courbes » sur la ligne du titre",
+  "essai": "F89",
+  "detecte": true,
+  "constat": "F89 ÉCHEC      Résultat : « Mes courbes » ramène aux courbes — le bouton doit être au-dessus du titre, visible sans faire défiler : {'texte': 'Mes courbes', 'balise': 'BUTTON', 'gauche': 4, 'droite': 179.03125, 'haut': 129.875, 'bas': 173.875, 'titre': 24, 'avant': True, 'icone': True}"
+ },
+ {
+  "defaut_remis": "Bêta 10, D : bouton « Mes courbes » sans sa flèche",
+  "essai": "F89",
+  "detecte": true,
+  "constat": "F89 ÉCHEC      Résultat : « Mes courbes » ramène aux courbes — bouton attendu : « Mes courbes », avec sa flèche : {'texte': 'Mes courbes', 'balise': 'BUTTON', 'gauche': 4, 'droite': 147.03125, 'haut': 24, 'bas': 68, 'titre': 68, 'avant': True, 'icone': False}"
+ },
+ {
+  "defaut_remis": "Bêta 10, D : bouton « Mes courbes » plus petit que le doigt",
+  "essai": "F89",
+  "detecte": true,
+  "constat": "F89 ÉCHEC      Résultat : « Mes courbes » ramène aux courbes — cible du doigt trop petite : 175 × 28"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : vignettes de l'historique sans impacts",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — série de 3 impacts : la vignette en montre 0, ou pas aux bonnes places"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : « Dernière série » sans impacts",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — « Dernière série » : [], attendu [{'xMm': 3.0, 'yMm': 4.0, 't': None, 'origine': 'detecte', 'points': 10}]"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : toutes les vignettes portent les impacts de la même série",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — série de 3 impacts : la vignette en montre 1, ou pas aux bonnes places"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : impacts placés de travers dans les vignettes (x et y échangés)",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — série de 3 impacts : la vignette en montre 3, ou pas aux bonnes places"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : vignettes avec des numéros illisibles",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — « Dernière série » : [{'x': 3, 'y': 4, 'large': 4.799995422363281, 'dedans': True}], attendu [{'xMm': 3.0, 'yMm': 4.0, 't': None, 'origine': 'detecte', 'points': 10}]"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : points de vignette trop petits pour se voir",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — série de 3 impacts : taille des points à l'écran [1.2, 1.2, 1.2] px pour une vignette de 48 px"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : le tracé du résultat perd ses numéros",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — le tracé du résultat doit garder ses 5 impacts numérotés"
+ },
+ {
+  "defaut_remis": "Bêta 10, G : une lecture par série, l'une après l'autre, pour l'historique",
+  "essai": "F90",
+  "detecte": true,
+  "constat": "F90 ÉCHEC      Vignettes : chaque série montre ses impacts — 300 séries : l'onglet Progression met 150903 ms à s'afficher"
+ },
+ {
+  "defaut_remis": "Bêta 10, contre-essai B10-1 : deux messages empilés sur un tir simulé",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — un tir simulé doit porter un seul message, celui du bandeau « Tir simulé », complété : [\"Tir simulé : ce n'est pas un résultat de stand.\", 'Essai gardé. Il ne compte pas dans ta progression.']"
+ },
+ {
+  "defaut_remis": "Bêta 10, contre-essai B10-2 : sans stockage, l'avertissement du résultat ne s'affiche qu'une fois",
+  "essai": "F88",
+  "detecte": true,
+  "constat": "F88 ÉCHEC      Résultat : la série est gardée, et l'écran le dit — sans stockage : l'avertissement du résultat disparaît après un aller et retour"
+ },
+ {
+  "defaut_remis": "Bêta 10, série refusée : une photo refusée par le stockage, et rien ne le dit",
+  "essai": "F91",
+  "detecte": true,
+  "constat": "F91 ÉCHEC      Série refusée par le stockage : photo et série interrompue — TimeoutError : Page.wait_for_selector: Timeout 8000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 10, série refusée : après une photo refusée, « Valider » reste éteint",
+  "essai": "F91",
+  "detecte": true,
+  "constat": "F91 ÉCHEC      Série refusée par le stockage : photo et série interrompue — après la feuille : 7 impacts sur 7, « Valider » éteint : true"
+ },
+ {
+  "defaut_remis": "Bêta 10, série refusée : une série interrompue refusée par le stockage, et rien ne le dit",
+  "essai": "F91",
+  "detecte": true,
+  "constat": "F91 ÉCHEC      Série refusée par le stockage : photo et série interrompue — TimeoutError : Page.wait_for_selector: Timeout 8000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 10, série refusée : après un refus, le bouton de la série interrompue reste sans effet",
+  "essai": "F91",
+  "detecte": true,
+  "constat": "F91 ÉCHEC      Série refusée par le stockage : photo et série interrompue — la série interrompue doit rester proposée, son bouton prêt, et rien n'être gardé"
+ },
+ {
+  "defaut_remis": "Bêta 10, contre-essai B10-7 : la feuille montre le texte brut de l'erreur du navigateur",
+  "essai": "F91",
+  "detecte": true,
+  "constat": "F91 ÉCHEC      Série refusée par le stockage : photo et série interrompue — la feuille doit dire la cause en clair, sans le texte brut de l'erreur du navigateur : « La série n'a pas pu être gardée Plus de place sur le téléphone (essai). Ta photo et tes impacts sont toujours là. Libère un peu de plac"
+ },
+ {
+  "defaut_remis": "Bêta 10, contre-essai B10-7 : même texte brut après « Terminer »",
+  "essai": "F70",
+  "detecte": true,
+  "constat": "F70 ÉCHEC      Série refusée par le stockage — la feuille doit dire la cause en clair, sans le texte brut de l'erreur du navigateur : « La série n'a pas pu être gardée"
+ },
+ {
+  "defaut_remis": "Bêta 10, contre-essai B10-8 : photo refusée après avoir quitté l'écran, et rien ne le dit",
+  "essai": "F91",
+  "detecte": true,
+  "constat": "F91 ÉCHEC      Série refusée par le stockage : photo et série interrompue — écran quitté pendant un enregistrement refusé : ni Matériel ni l'écran suivant ne le disent ([])"
+ },
+ {
+  "defaut_remis": "Bêta 10, contre-essai B10-8 : photo refusée après avoir quitté l'écran, annoncée seulement sur l'accueil",
+  "essai": "F91",
+  "detecte": true,
+  "constat": "F91 ÉCHEC      Série refusée par le stockage : photo et série interrompue — écran quitté pendant un enregistrement refusé : ni Matériel ni l'écran suivant ne le disent ([])"
+ },
+ {
+  "defaut_remis": "Bêta 11, L : la photo est de nouveau réduite à 1600 points",
+  "essai": "F93",
+  "detecte": true,
+  "constat": "F93 ÉCHEC      Photo : grande photo analysée en grand — photo de 2400 × 3200 analysée en {'w': 1200, 'h': 1600}, attendu 1950 × 2600"
+ },
+ {
+  "defaut_remis": "Bêta 11, L : une petite photo est agrandie",
+  "essai": "F93",
+  "detecte": true,
+  "constat": "F93 ÉCHEC      Photo : grande photo analysée en grand — photo de 900 × 1100 analysée en {'w': 2127, 'h': 2600} : elle ne doit pas changer de taille"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : l'alerte « je vois mal les trous » ne s'affiche jamais",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — l'alerte « je vois mal les trous » doit être affichée (True)"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : l'alerte s'affiche sur toutes les photos",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — trous clairs : aucune alerte attendue (False)"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : l'alerte s'affiche dès que le carton est à fond sombre, même pour de gros trous",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — gros trous sur fond sombre : aucune alerte attendue"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : l'alerte s'affiche pour de petits trous même quand du clair paraît derrière",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — petits trous clairs : aucune alerte attendue"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : la taille indiquée par le tireur n'est pas regardée",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — deux trous, taille 5.6 indiquée : alerte False, attendu True"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : une petite taille indiquée l'emporte même quand l'analyse voit de gros trous",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — gros trous, taille 5,6 mm indiquée : toujours aucune alerte"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : sans taille vue, la taille par défaut de l'analyse déclenche l'alerte (B11-1)",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — deux trous, taille inconnue : aucune alerte attendue"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : l'alerte n'est pas refaite quand la taille des trous change",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — deux trous, taille 5.6 indiquée : alerte False, attendu True"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : la limite des petits trous est montée à 12 mm",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — gros trous sur fond sombre : aucune alerte attendue"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : la limite des petits trous est descendue à 5 mm",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — l'alerte « je vois mal les trous » doit être affichée (False)"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : l'alerte reste affichée après une autre photo",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — trous clairs : aucune alerte attendue (True)"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : l'alerte est placée sous la photo",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — l'alerte doit être entre le compte et la photo : {'sous': True, 'avant': False, 'hauteur': 120, 'photoVisible': True}"
+ },
+ {
+  "defaut_remis": "Bêta 11, K : le conseil de la feuille a disparu de l'alerte",
+  "essai": "F92",
+  "detecte": true,
+  "constat": "F92 ÉCHEC      Photo : l'appli dit quand elle voit mal les trous — texte de l'alerte : « Petits trous et rien de clair derrière : je les vois mal, il peut en manquer beaucoup. »"
+ },
+ {
+  "defaut_remis": "Bêta 11, N : pas de bouton « Mes courbes » en bas de la série",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — un bouton « Mes courbes » est attendu en bas de la série"
+ },
+ {
+  "defaut_remis": "Bêta 11, N : le bouton du bas ne fait rien",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — TimeoutError : Page.wait_for_function: Timeout 5000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 11, N : le bouton du bas mène à l'onglet Tir",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — TimeoutError : Page.wait_for_function: Timeout 5000ms exceeded."
+ },
+ {
+  "defaut_remis": "Bêta 11, N : le bouton du bas est placé sous « Supprimer cette série »",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — ordre attendu en bas : Mes courbes, Nouvelle série, Supprimer (1405, 1269, 1337)"
+ },
+ {
+  "defaut_remis": "Bêta 11, N : le bouton du bas est un second bouton principal",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — « Nouvelle série » reste le seul bouton principal : « bouton », « bouton »"
+ },
+ {
+  "defaut_remis": "Bêta 11, N : le bouton du bas dit « Retour »",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — mêmes mots en haut et en bas : « Mes courbes » et « Retour »"
+ },
+ {
+  "defaut_remis": "Bêta 11, N : pas de bouton du bas sur une série d'essai simulée (contre-essai T3-1)",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — sur une série d'essai simulée, le bouton du bas est attendu aussi"
+ },
+ {
+  "defaut_remis": "Bêta 11, N : le bouton du bas remplace la page au lieu de l'ouvrir (contre-essai T3-1)",
+  "essai": "F94",
+  "detecte": true,
+  "constat": "F94 ÉCHEC      Résultat : « Mes courbes » aussi en bas de la série — TimeoutError : Page.wait_for_function: Timeout 5000ms exceeded."
+ }
+]

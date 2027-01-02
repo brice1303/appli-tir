@@ -1,0 +1,44 @@
+[
+ {
+  "lot": "A",
+  "code": "A50 constat : l'accueil rappelle-t-il l'arme par défaut en cours (celle qui servira à la prochaine série) ? non",
+  "resultat": "constat",
+  "detail": "accueil : « Tir Pistolet précision 25 m et 50 m (C50) Changer de cible Tirer en direct Analyser une photo Essayer sans caméra  L'essai sans caméra simule une cible et des tirs, pour voir comment ça marche.  Mouche · version 1.0 bêta 4 »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A51 constat : l'écran photo (avant ou après l'analyse) dit-il avec quelle arme la série sera comptée ? non",
+  "resultat": "constat",
+  "detail": "taille des trous préremplie : 9 ; alerte de taille : None ; 12 impacts proposés pour 15 balles ; le nom de l'arme n'apparaît nulle part sur ces deux écrans",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A52 constat : la série est comptée pour l'arme par défaut (9 mm), le lot de 9 mm baisse",
+  "resultat": "constat",
+  "detail": "« Calculé pour : Pistolet 9 · 1/4 de minute d'angle, 25 m, 9 mm. » ; score 95sur 120 (avec des trous de 9 mm : 95 ; avec des trous de 5,6 mm : 94) ; stocks : {'Lot 22': 100, 'Lot 9': 88} ; « 12 cartouches sorties du lot « Lot 9 ». Il en restait 88 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A53 constat : corriger « l'arme de cette série » permet-il de choisir l'autre arme (sa fiche) ? non",
+  "resultat": "constat",
+  "detail": "boutons du résultat : [\"Modifier l'arme de cette série\"] ; champs de la feuille « Ton arme » : ['Un clic de ta visée vaut', 'Distance de tir, en mètres', 'Calibre'] (pas de choix parmi les fiches)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A54 « Modifier l'arme de cette série » ne change que cette série : la fiche de l'arme par défaut reste intacte",
+  "resultat": "échec",
+  "detail": "après correction (1/8 de minute, 50 m, .22) : fiche « Pistolet 9 » = 0.125 moa, 50 m, calibre 5.6 mm, lot Lot 9 ; arme par défaut : Pistolet 9, 5.6 mm ; série : « Calculé pour : Pistolet 9 · 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm). » ; stocks inchangés : {'Lot 22': 100, 'Lot 9': 88}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "A55 constat : liste des armes après cette correction",
+  "resultat": "constat",
+  "detail": "[\"Pistolet 9 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm) Par défaut\", \"Carabine 22 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm)\"]",
+  "preuve": ""
+ }
+]

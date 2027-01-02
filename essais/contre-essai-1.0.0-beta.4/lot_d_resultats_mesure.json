@@ -1,0 +1,16 @@
+[
+ {
+  "lot": "D",
+  "code": "D00 toutes mes photos de synthèse sont acceptées par l'écran photo",
+  "resultat": "réussi",
+  "detail": "66 acceptées ; refusées : []",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D00b console et requêtes hors de l'appli pendant les analyses",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ }
+]

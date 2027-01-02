@@ -1,0 +1,14 @@
+OK      C3-D4 tir simulé, 4 impacts, Entrée MAINTENUE 1 200 ms sur « Annuler » (19 appuis répétés) : un seul impact retiré | 3 impacts restants
+OK      tir simulé : Entrée frappée de nouveau ensuite (voulu) : un impact de plus retiré | 2 impacts restants
+OK      C3-D4 tir simulé, Entrée MAINTENUE 1 500 ms sur « Terminer » (29 appuis répétés) : une série gardée, résultat affiché, aucune feuille ouverte derrière | 1 série(s) ; écran #/serie/ ; feuille : None
+OK      C3-D4 résultat, Entrée MAINTENUE 1 500 ms sur « Supprimer » (29 appuis répétés) : la question est posée, la série est toujours là | 1 série(s) ; feuille : Supprimer cette série ?
+OK      C3-D4 accueil, Entrée MAINTENUE 1 500 ms sur « Changer de cible » (29 appuis répétés) : la liste est affichée, la cible n'a pas changé | ('#/cible', 'c50')
+ECHEC   C3-D4 Matériel, Entrée MAINTENUE 1 500 ms sur « Ajouter une arme » (29 appuis répétés) : la feuille est ouverte, aucune arme enregistrée, aucun message d'erreur | feuille : Nouvelle arme ; armes : 0 ; messages : ['Donne un nom à cette arme, par exemple « Carabine du club ».']
+OK      Entrée maintenue, tir et Matériel : console | []
+OK      C3-D4 photo, trois ronds retirés, Entrée MAINTENUE 1 200 ms sur « Annuler » (21 appuis répétés) : un seul geste annulé | 12 → 9 → 10
+OK      photo, Entrée maintenue 1 000 ms sur « Un coup de plus » (14 appuis répétés) : le nombre monte à chaque répétition (voulu) | 10 → 24
+OK      C3-D4 photo, Entrée MAINTENUE 1 500 ms sur « Valider » (29 appuis répétés) : une série gardée, résultat affiché, aucune feuille ouverte derrière | 1 série(s) ; écran #/serie/ ; feuille : None
+OK      Entrée maintenue, photo : console | []
+
+10 réussis, 1 échecs, 0 non faits, 0 constats / 11
+fini 0

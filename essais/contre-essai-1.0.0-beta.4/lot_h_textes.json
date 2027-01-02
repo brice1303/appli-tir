@@ -1,0 +1,1459 @@
+{
+ "Matériel vide": {
+  "champs": [],
+  "boutons": [
+   {
+    "nom": "Ajouter une arme",
+    "id": "btn-arme-ajouter"
+   },
+   {
+    "nom": "Ajouter un lot",
+    "id": "btn-lot-ajouter"
+   },
+   {
+    "nom": "Ajouter une séance",
+    "id": "btn-seance-ajouter"
+   }
+  ],
+  "phrases": [
+   "Matériel",
+   "Armes",
+   "Aucune arme. Ajoute la tienne pour avoir le réglage en clics et le score à ton calibre.",
+   "Munitions",
+   "Aucun lot. Ajoute tes munitions, puis choisis le lot dans la fiche de ton arme : le stock baissera à chaque série gardée.",
+   "Carnet de tir",
+   "Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.",
+   "Depuis 2020, le carnet de tir n'est plus un document officiel : celui-ci est ton suivi personnel. Pour une première demande d'autorisation : 3 séances contrôlées en douze mois, espacées d'au moins deux mois. Pour un renouvellement : une pratique régulière, sans douze mois d'arrêt. Règle lue le 27 décembre 2026 dans : arrêté du 28 avril 2020 relatif aux avis favorables et aux attestations délivrés par les fédérations de tir, article 3 ; question écrite n° 19003 à l'Assemblée nationale (Journal officiel du 13 octobre 2026). Ton club et la préfecture font foi."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "feuille Nouveau lot": {
+  "champs": [
+   {
+    "id": "lot-nom",
+    "etiquette": "Désignation",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "lot-calibre",
+    "etiquette": "Calibre",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "lot-stock",
+    "etiquette": "Cartouches en stock",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "lot-seuil",
+    "etiquette": "Me prévenir quand il en reste (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Nouveau lot de munitions",
+   "Désignation",
+   "Calibre",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Cartouches en stock",
+   "Me prévenir quand il en reste (facultatif)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Nouveau lot de munitions"
+  },
+  "langue": "fr"
+ },
+ "feuille lot, erreurs": {
+  "champs": [
+   {
+    "id": "lot-nom",
+    "etiquette": "Désignation",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "lot-calibre",
+    "etiquette": "Calibre",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "lot-stock",
+    "etiquette": "Cartouches en stock",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "lot-seuil",
+    "etiquette": "Me prévenir quand il en reste (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Nouveau lot de munitions",
+   "Désignation",
+   "Donne un nom à ce lot, par exemple la marque et le type.",
+   "Calibre",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Cartouches en stock",
+   "Indique un nombre entier de cartouches, de 0 à 100 000.",
+   "Me prévenir quand il en reste (facultatif)",
+   "Indique un nombre entier, ou laisse vide."
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Nouveau lot de munitions"
+  },
+  "langue": "fr"
+ },
+ "feuille Nouvelle arme": {
+  "champs": [
+   {
+    "id": "fiche-arme-nom",
+    "etiquette": "Nom de l'arme",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-clic",
+    "etiquette": "Un clic de ta visée vaut",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-distance",
+    "etiquette": "Distance de tir habituelle, en mètres",
+    "type": "text",
+    "clavier": "decimal"
+   },
+   {
+    "id": "fiche-arme-calibre",
+    "etiquette": "Calibre",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-lot",
+    "etiquette": "Munitions utilisées",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Nouvelle arme",
+   "Nom de l'arme",
+   "Un clic de ta visée vaut",
+   "1/4 de minute d'angle",
+   "1/8 de minute d'angle",
+   "1/2 minute d'angle",
+   "1 minute d'angle",
+   "0,1 milliradian",
+   "0,05 milliradian",
+   "Distance de tir habituelle, en mètres",
+   "Calibre",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Munitions utilisées",
+   "Aucun lot : le stock n'est pas suivi",
+   "Lot A (12 cartouches)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Nouvelle arme"
+  },
+  "langue": "fr"
+ },
+ "feuille arme, erreurs": {
+  "champs": [
+   {
+    "id": "fiche-arme-nom",
+    "etiquette": "Nom de l'arme",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-clic",
+    "etiquette": "Un clic de ta visée vaut",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-distance",
+    "etiquette": "Distance de tir habituelle, en mètres",
+    "type": "text",
+    "clavier": "decimal"
+   },
+   {
+    "id": "fiche-arme-calibre",
+    "etiquette": "Calibre",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-lot",
+    "etiquette": "Munitions utilisées",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Nouvelle arme",
+   "Nom de l'arme",
+   "Donne un nom à cette arme, par exemple « Carabine du club ».",
+   "Un clic de ta visée vaut",
+   "1/4 de minute d'angle",
+   "1/8 de minute d'angle",
+   "1/2 minute d'angle",
+   "1 minute d'angle",
+   "0,1 milliradian",
+   "0,05 milliradian",
+   "Distance de tir habituelle, en mètres",
+   "Indique une distance entre 1 et 1000 mètres.",
+   "Calibre",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Munitions utilisées",
+   "Aucun lot : le stock n'est pas suivi",
+   "Lot A (12 cartouches)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Nouvelle arme"
+  },
+  "langue": "fr"
+ },
+ "feuille Nouvelle séance": {
+  "champs": [
+   {
+    "id": "seance-date",
+    "etiquette": "Date",
+    "type": "date",
+    "clavier": null
+   },
+   {
+    "id": "seance-lieu",
+    "etiquette": "Lieu (facultatif)",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "seance-controlee",
+    "etiquette": "Séance contrôlée par le club",
+    "type": "checkbox",
+    "clavier": null
+   },
+   {
+    "id": "seance-notes",
+    "etiquette": "Note (facultatif)",
+    "type": "text",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Nouvelle séance",
+   "Date",
+   "Lieu (facultatif)",
+   "Séance contrôlée par le club",
+   "Note (facultatif)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Nouvelle séance"
+  },
+  "langue": "fr"
+ },
+ "feuille séance, erreur": {
+  "champs": [
+   {
+    "id": "seance-date",
+    "etiquette": "Date",
+    "type": "date",
+    "clavier": null
+   },
+   {
+    "id": "seance-lieu",
+    "etiquette": "Lieu (facultatif)",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "seance-controlee",
+    "etiquette": "Séance contrôlée par le club",
+    "type": "checkbox",
+    "clavier": null
+   },
+   {
+    "id": "seance-notes",
+    "etiquette": "Note (facultatif)",
+    "type": "text",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Nouvelle séance",
+   "Date",
+   "Cette date est dans le futur. Indique une séance déjà faite.",
+   "Lieu (facultatif)",
+   "Séance contrôlée par le club",
+   "Note (facultatif)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Nouvelle séance"
+  },
+  "langue": "fr"
+ },
+ "Matériel rempli": {
+  "champs": [],
+  "boutons": [
+   {
+    "nom": "Carabine 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm) Par défaut",
+    "id": null
+   },
+   {
+    "nom": "Pistolet 0,1 milliradian, 25 m, 9 mm",
+    "id": null
+   },
+   {
+    "nom": "Ajouter une arme",
+    "id": "btn-arme-ajouter"
+   },
+   {
+    "nom": "Lot A .22 LR (5,6 mm) · 12 cartouches Stock bas",
+    "id": null
+   },
+   {
+    "nom": "Ajouter un lot",
+    "id": "btn-lot-ajouter"
+   },
+   {
+    "nom": "Ajouter une séance",
+    "id": "btn-seance-ajouter"
+   },
+   {
+    "nom": "10 décembre 2026 Sans précision Contrôlée",
+    "id": null
+   },
+   {
+    "nom": "1 décembre 2026 Stand · note Contrôlée",
+    "id": null
+   },
+   {
+    "nom": "1 octobre 2025 Sans précision",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Matériel",
+   "Armes",
+   "Carabine",
+   "1/4 de minute d'angle, 50 m, .22 LR (5,6 mm)",
+   "Par défaut",
+   "Pistolet",
+   "0,1 milliradian, 25 m, 9 mm",
+   "Munitions",
+   "Lot A",
+   ".22 LR (5,6 mm) · 12 cartouches",
+   "Stock bas",
+   "Carnet de tir",
+   "1 séance contrôlée compte sur 3. La prochaine comptera à partir du 1 février 2027.",
+   "1 séance contrôlée ne compte pas : moins de deux mois après la précédente.",
+   "Dernière pratique : 10 décembre 2026.",
+   "10 décembre 2026",
+   "Sans précision",
+   "Contrôlée",
+   "1 décembre 2026",
+   "Stand · note",
+   "Contrôlée",
+   "1 octobre 2025",
+   "Sans précision",
+   "Depuis 2020, le carnet de tir n'est plus un document officiel : celui-ci est ton suivi personnel. Pour une première demande d'autorisation : 3 séances contrôlées en douze mois, espacées d'au moins deux mois. Pour un renouvellement : une pratique régulière, sans douze mois d'arrêt. Règle lue le 27 décembre 2026 dans : arrêté du 28 avril 2020 relatif aux avis favorables et aux attestations délivrés par les fédérations de tir, article 3 ; question écrite n° 19003 à l'Assemblée nationale (Journal officiel du 13 octobre 2026). Ton club et la préfecture font foi."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "feuille Modifier l'arme": {
+  "champs": [
+   {
+    "id": "fiche-arme-nom",
+    "etiquette": "Nom de l'arme",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-clic",
+    "etiquette": "Un clic de ta visée vaut",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-distance",
+    "etiquette": "Distance de tir habituelle, en mètres",
+    "type": "text",
+    "clavier": "decimal"
+   },
+   {
+    "id": "fiche-arme-calibre",
+    "etiquette": "Calibre",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-lot",
+    "etiquette": "Munitions utilisées",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Prendre comme arme par défaut",
+    "id": null
+   },
+   {
+    "nom": "Supprimer cette arme",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Modifier l'arme",
+   "Nom de l'arme",
+   "Un clic de ta visée vaut",
+   "1/4 de minute d'angle",
+   "1/8 de minute d'angle",
+   "1/2 minute d'angle",
+   "1 minute d'angle",
+   "0,1 milliradian",
+   "0,05 milliradian",
+   "Distance de tir habituelle, en mètres",
+   "Calibre",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Munitions utilisées",
+   "Aucun lot : le stock n'est pas suivi",
+   "Lot A (12 cartouches)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Modifier l'arme"
+  },
+  "langue": "fr"
+ },
+ "feuille arme, confirmation de suppression": {
+  "champs": [
+   {
+    "id": "fiche-arme-nom",
+    "etiquette": "Nom de l'arme",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-clic",
+    "etiquette": "Un clic de ta visée vaut",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-distance",
+    "etiquette": "Distance de tir habituelle, en mètres",
+    "type": "text",
+    "clavier": "decimal"
+   },
+   {
+    "id": "fiche-arme-calibre",
+    "etiquette": "Calibre",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "fiche-arme-lot",
+    "etiquette": "Munitions utilisées",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Prendre comme arme par défaut",
+    "id": null
+   },
+   {
+    "nom": "Touche encore pour supprimer",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Modifier l'arme",
+   "Nom de l'arme",
+   "Un clic de ta visée vaut",
+   "1/4 de minute d'angle",
+   "1/8 de minute d'angle",
+   "1/2 minute d'angle",
+   "1 minute d'angle",
+   "0,1 milliradian",
+   "0,05 milliradian",
+   "Distance de tir habituelle, en mètres",
+   "Calibre",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Munitions utilisées",
+   "Aucun lot : le stock n'est pas suivi",
+   "Lot A (12 cartouches)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Modifier l'arme"
+  },
+  "langue": "fr"
+ },
+ "Matériel, annonce arme par défaut": {
+  "champs": [],
+  "boutons": [
+   {
+    "nom": "Carabine 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm)",
+    "id": null
+   },
+   {
+    "nom": "Pistolet 0,1 milliradian, 25 m, 9 mm Par défaut",
+    "id": null
+   },
+   {
+    "nom": "Ajouter une arme",
+    "id": "btn-arme-ajouter"
+   },
+   {
+    "nom": "Lot A .22 LR (5,6 mm) · 12 cartouches Stock bas",
+    "id": null
+   },
+   {
+    "nom": "Ajouter un lot",
+    "id": "btn-lot-ajouter"
+   },
+   {
+    "nom": "Ajouter une séance",
+    "id": "btn-seance-ajouter"
+   },
+   {
+    "nom": "10 décembre 2026 Sans précision Contrôlée",
+    "id": null
+   },
+   {
+    "nom": "1 décembre 2026 Stand · note Contrôlée",
+    "id": null
+   },
+   {
+    "nom": "1 octobre 2025 Sans précision",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Matériel",
+   "« Pistolet » est maintenant ton arme par défaut.",
+   "Armes",
+   "Carabine",
+   "1/4 de minute d'angle, 50 m, .22 LR (5,6 mm)",
+   "Pistolet",
+   "0,1 milliradian, 25 m, 9 mm",
+   "Par défaut",
+   "Munitions",
+   "Lot A",
+   ".22 LR (5,6 mm) · 12 cartouches",
+   "Stock bas",
+   "Carnet de tir",
+   "1 séance contrôlée compte sur 3. La prochaine comptera à partir du 1 février 2027.",
+   "1 séance contrôlée ne compte pas : moins de deux mois après la précédente.",
+   "Dernière pratique : 10 décembre 2026.",
+   "10 décembre 2026",
+   "Sans précision",
+   "Contrôlée",
+   "1 décembre 2026",
+   "Stand · note",
+   "Contrôlée",
+   "1 octobre 2025",
+   "Sans précision",
+   "Depuis 2020, le carnet de tir n'est plus un document officiel : celui-ci est ton suivi personnel. Pour une première demande d'autorisation : 3 séances contrôlées en douze mois, espacées d'au moins deux mois. Pour un renouvellement : une pratique régulière, sans douze mois d'arrêt. Règle lue le 27 décembre 2026 dans : arrêté du 28 avril 2020 relatif aux avis favorables et aux attestations délivrés par les fédérations de tir, article 3 ; question écrite n° 19003 à l'Assemblée nationale (Journal officiel du 13 octobre 2026). Ton club et la préfecture font foi."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "feuille Modifier le lot": {
+  "champs": [
+   {
+    "id": "lot-nom",
+    "etiquette": "Désignation",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "lot-calibre",
+    "etiquette": "Calibre",
+    "type": "select-one",
+    "clavier": null
+   },
+   {
+    "id": "lot-stock",
+    "etiquette": "Cartouches en stock",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "lot-seuil",
+    "etiquette": "Me prévenir quand il en reste (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Supprimer ce lot",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Modifier le lot",
+   "Désignation",
+   "Calibre",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Cartouches en stock",
+   "Me prévenir quand il en reste (facultatif)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Modifier le lot"
+  },
+  "langue": "fr"
+ },
+ "feuille Modifier la séance": {
+  "champs": [
+   {
+    "id": "seance-date",
+    "etiquette": "Date",
+    "type": "date",
+    "clavier": null
+   },
+   {
+    "id": "seance-lieu",
+    "etiquette": "Lieu (facultatif)",
+    "type": "text",
+    "clavier": null
+   },
+   {
+    "id": "seance-controlee",
+    "etiquette": "Séance contrôlée par le club",
+    "type": "checkbox",
+    "clavier": null
+   },
+   {
+    "id": "seance-notes",
+    "etiquette": "Note (facultatif)",
+    "type": "text",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Enregistrer",
+    "id": null
+   },
+   {
+    "nom": "Supprimer cette séance",
+    "id": null
+   },
+   {
+    "nom": "Annuler",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Modifier la séance",
+   "Date",
+   "Lieu (facultatif)",
+   "Séance contrôlée par le club",
+   "Note (facultatif)"
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Modifier la séance"
+  },
+  "langue": "fr"
+ },
+ "photo, correction": {
+  "champs": [
+   {
+    "id": "photo-coups",
+    "etiquette": "Coups tirés sur cette cible (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "photo-calibre",
+    "etiquette": "Taille des trous",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Impact 1. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 2. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 3. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 4. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 5. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 6. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 7. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 8. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 9. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 10, à vérifier. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Voir toute la cible",
+    "id": "btn-photo-vue"
+   },
+   {
+    "nom": "Tourner d'un quart de tour",
+    "id": "btn-photo-tourner"
+   },
+   {
+    "nom": "Annuler le dernier geste",
+    "id": "btn-photo-annuler"
+   },
+   {
+    "nom": "Valider 10 impacts",
+    "id": "btn-photo-valider"
+   },
+   {
+    "nom": "Choisir une autre photo",
+    "id": "btn-photo-autre"
+   }
+  ],
+  "phrases": [
+   "Vérifie les impacts",
+   "10 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Le rond en pointillés est à vérifier.",
+   "Coups tirés sur cette cible (facultatif)",
+   "Si tu l'indiques, je te dis s'il manque un impact ou s'il y en a de trop.",
+   "Taille des trous",
+   "Je ne sais pas : estime-la",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Changer la taille refait la proposition et efface tes retouches.",
+   "Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est pris pour le haut de la cible : si elle est de travers, tourne-la.",
+   "Photo redressée d'après les anneaux de la cible. Je propose, tu décides : un trou sombre sur le noir m'échappe, et des trous qui se touchent sont durs à séparer. Pour viser juste, agrandis l'image en écartant deux doigts."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "photo, un coup de plus": {
+  "champs": [
+   {
+    "id": "photo-coups",
+    "etiquette": "Coups tirés sur cette cible (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "photo-calibre",
+    "etiquette": "Taille des trous",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Impact 1. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 2. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 3. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 4. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 5. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 6. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 7. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 8. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 9. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 10, à vérifier. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Voir toute la cible",
+    "id": "btn-photo-vue"
+   },
+   {
+    "nom": "Tourner d'un quart de tour",
+    "id": "btn-photo-tourner"
+   },
+   {
+    "nom": "Annuler le dernier geste",
+    "id": "btn-photo-annuler"
+   },
+   {
+    "nom": "Ajouter le doublé le plus probable",
+    "id": "btn-photo-double"
+   },
+   {
+    "nom": "Valider 10 impacts",
+    "id": "btn-photo-valider"
+   },
+   {
+    "nom": "Choisir une autre photo",
+    "id": "btn-photo-autre"
+   }
+  ],
+  "phrases": [
+   "Vérifie les impacts",
+   "10 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Le rond en pointillés est à vérifier.",
+   "Coups tirés sur cette cible (facultatif)",
+   "Si tu l'indiques, je te dis s'il manque un impact ou s'il y en a de trop.",
+   "Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.",
+   "Taille des trous",
+   "Je ne sais pas : estime-la",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Changer la taille refait la proposition et efface tes retouches.",
+   "Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est pris pour le haut de la cible : si elle est de travers, tourne-la.",
+   "Photo redressée d'après les anneaux de la cible. Je propose, tu décides : un trou sombre sur le noir m'échappe, et des trous qui se touchent sont durs à séparer. Pour viser juste, agrandis l'image en écartant deux doigts."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "photo, coups en trop": {
+  "champs": [
+   {
+    "id": "photo-coups",
+    "etiquette": "Coups tirés sur cette cible (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "photo-calibre",
+    "etiquette": "Taille des trous",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Impact 1. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 2. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 3. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 4. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 5. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 6. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 7. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 8. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 9. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 10, à vérifier. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Voir toute la cible",
+    "id": "btn-photo-vue"
+   },
+   {
+    "nom": "Tourner d'un quart de tour",
+    "id": "btn-photo-tourner"
+   },
+   {
+    "nom": "Annuler le dernier geste",
+    "id": "btn-photo-annuler"
+   },
+   {
+    "nom": "Valider 10 impacts",
+    "id": "btn-photo-valider"
+   },
+   {
+    "nom": "Choisir une autre photo",
+    "id": "btn-photo-autre"
+   }
+  ],
+  "phrases": [
+   "Vérifie les impacts",
+   "10 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Le rond en pointillés est à vérifier.",
+   "Coups tirés sur cette cible (facultatif)",
+   "Si tu l'indiques, je te dis s'il manque un impact ou s'il y en a de trop.",
+   "Tu annonces 8 coups, je compte 10 impacts : 2 de trop. Retire les ronds qui ne sont pas des trous.",
+   "Taille des trous",
+   "Je ne sais pas : estime-la",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Changer la taille refait la proposition et efface tes retouches.",
+   "Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est pris pour le haut de la cible : si elle est de travers, tourne-la.",
+   "Photo redressée d'après les anneaux de la cible. Je propose, tu décides : un trou sombre sur le noir m'échappe, et des trous qui se touchent sont durs à séparer. Pour viser juste, agrandis l'image en écartant deux doigts."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "photo, alerte de taille": {
+  "champs": [
+   {
+    "id": "photo-coups",
+    "etiquette": "Coups tirés sur cette cible (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "photo-calibre",
+    "etiquette": "Taille des trous",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Impact 1. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 2. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 3. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 4. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 5. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 6. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 7. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 8. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 9. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 10. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Voir toute la cible",
+    "id": "btn-photo-vue"
+   },
+   {
+    "nom": "Tourner d'un quart de tour",
+    "id": "btn-photo-tourner"
+   },
+   {
+    "nom": "Annuler le dernier geste",
+    "id": "btn-photo-annuler"
+   },
+   {
+    "nom": "Valider 10 impacts",
+    "id": "btn-photo-valider"
+   },
+   {
+    "nom": "Choisir une autre photo",
+    "id": "btn-photo-autre"
+   }
+  ],
+  "phrases": [
+   "Vérifie les impacts",
+   "10 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer.",
+   "Coups tirés sur cette cible (facultatif)",
+   "Si tu l'indiques, je te dis s'il manque un impact ou s'il y en a de trop.",
+   "Tu annonces 8 coups, je compte 10 impacts : 2 de trop. Retire les ronds qui ne sont pas des trous.",
+   "Les trous de cette photo font environ 6 mm, pas 11,5 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend.",
+   "Taille des trous",
+   "Je ne sais pas : estime-la",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Changer la taille refait la proposition et efface tes retouches.",
+   "Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est pris pour le haut de la cible : si elle est de travers, tourne-la.",
+   "Photo redressée d'après les anneaux de la cible. Je propose, tu décides : un trou sombre sur le noir m'échappe, et des trous qui se touchent sont durs à séparer. Pour viser juste, agrandis l'image en écartant deux doigts."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "photo, doublé ajouté": {
+  "champs": [
+   {
+    "id": "photo-coups",
+    "etiquette": "Coups tirés sur cette cible (facultatif)",
+    "type": "text",
+    "clavier": "numeric"
+   },
+   {
+    "id": "photo-calibre",
+    "etiquette": "Taille des trous",
+    "type": "select-one",
+    "clavier": null
+   }
+  ],
+  "boutons": [
+   {
+    "nom": "Impact 1. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 2. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 3. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 4. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 5. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 6. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 7. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 8. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 9. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 10, à vérifier. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Impact 11, doublé ajouté. Entrée pour le retirer.",
+    "id": null
+   },
+   {
+    "nom": "Voir toute la cible",
+    "id": "btn-photo-vue"
+   },
+   {
+    "nom": "Tourner d'un quart de tour",
+    "id": "btn-photo-tourner"
+   },
+   {
+    "nom": "Annuler le dernier geste",
+    "id": "btn-photo-annuler"
+   },
+   {
+    "nom": "Valider 11 impacts",
+    "id": "btn-photo-valider"
+   },
+   {
+    "nom": "Choisir une autre photo",
+    "id": "btn-photo-autre"
+   }
+  ],
+  "phrases": [
+   "Vérifie les impacts",
+   "11 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 2 ronds en pointillés sont à vérifier.",
+   "Coups tirés sur cette cible (facultatif)",
+   "Si tu l'indiques, je te dis s'il manque un impact ou s'il y en a de trop.",
+   "Le compte y est : 11 coups, 11 impacts.",
+   "Taille des trous",
+   "Je ne sais pas : estime-la",
+   "4,5 mm (plomb)",
+   ".22 LR (5,6 mm)",
+   "6,5 mm",
+   "7,62 mm et .308",
+   "7,65 mm",
+   "9 mm",
+   ".38 et .357",
+   ".45",
+   "Changer la taille refait la proposition et efface tes retouches.",
+   "Cible : Pistolet précision 25 m et 50 m (C50). Le haut de l'image est pris pour le haut de la cible : si elle est de travers, tourne-la.",
+   "Photo redressée d'après les anneaux de la cible. Je propose, tu décides : un trou sombre sur le noir m'échappe, et des trous qui se touchent sont durs à séparer. Pour viser juste, agrandis l'image en écartant deux doigts."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "résultat avec munitions": {
+  "champs": [],
+  "boutons": [
+   {
+    "nom": "Modifier l'arme de cette série",
+    "id": "btn-arme"
+   },
+   {
+    "nom": "Nouvelle série",
+    "id": "btn-nouvelle"
+   },
+   {
+    "nom": "Supprimer cette série",
+    "id": "btn-supprimer"
+   }
+  ],
+  "phrases": [
+   "Résultat",
+   "27 déc., 11:00 · Pistolet précision 25 m et 50 m (C50) · d'après une photo",
+   "Photo",
+   "Réglage",
+   "Hausse : 1 clic vers le haut",
+   "Le sens du réglage suppose que le haut de la cible était en haut de la photo.",
+   "Calculé pour : Carabine · 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm).",
+   "Munitions",
+   "11 coups annoncés, 11 impacts retenus.",
+   "11 cartouches sorties du lot « Lot A ». Il en restait 1 après cette série.",
+   "Stock bas : il reste 1 cartouche du lot « Lot A ».",
+   "Un chiffre à corriger ? Onglet Matériel, puis le lot.",
+   "Les millimètres viennent de la taille connue du rond noir. Le score est une estimation : en compétition, il se compte à la jauge."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ },
+ "feuille Supprimer la série": {
+  "champs": [],
+  "boutons": [
+   {
+    "nom": "Supprimer",
+    "id": null
+   },
+   {
+    "nom": "Garder la série",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Supprimer cette série ?",
+   "Elle sera effacée de ce téléphone. Ce n'est pas réversible. Le stock de munitions ne change pas."
+  ],
+  "dialogue": {
+   "role": "dialog",
+   "modal": "true",
+   "titre": "Supprimer cette série ?"
+  },
+  "langue": "fr"
+ },
+ "Matériel, plus de douze mois sans pratique": {
+  "champs": [],
+  "boutons": [
+   {
+    "nom": "Carabine 1/4 de minute d'angle, 50 m, .22 LR (5,6 mm) Par défaut",
+    "id": null
+   },
+   {
+    "nom": "Pistolet 0,1 milliradian, 25 m, 9 mm",
+    "id": null
+   },
+   {
+    "nom": "Ajouter une arme",
+    "id": "btn-arme-ajouter"
+   },
+   {
+    "nom": "Lot A .22 LR (5,6 mm) · 1 cartouche Stock bas",
+    "id": null
+   },
+   {
+    "nom": "Ajouter un lot",
+    "id": "btn-lot-ajouter"
+   },
+   {
+    "nom": "Ajouter une séance",
+    "id": "btn-seance-ajouter"
+   },
+   {
+    "nom": "10 décembre 2026 Sans précision Contrôlée",
+    "id": null
+   },
+   {
+    "nom": "1 décembre 2026 Stand · note Contrôlée",
+    "id": null
+   },
+   {
+    "nom": "1 octobre 2025 Sans précision",
+    "id": null
+   }
+  ],
+  "phrases": [
+   "Matériel",
+   "Armes",
+   "Carabine",
+   "1/4 de minute d'angle, 50 m, .22 LR (5,6 mm)",
+   "Par défaut",
+   "Pistolet",
+   "0,1 milliradian, 25 m, 9 mm",
+   "Munitions",
+   "Lot A",
+   ".22 LR (5,6 mm) · 1 cartouche",
+   "Stock bas",
+   "Carnet de tir",
+   "Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.",
+   "Dernière pratique : 27 décembre 2026. Attention : sans pratique d'ici le 27 décembre 2027, cela fera douze mois.",
+   "10 décembre 2026",
+   "Sans précision",
+   "Contrôlée",
+   "1 décembre 2026",
+   "Stand · note",
+   "Contrôlée",
+   "1 octobre 2025",
+   "Sans précision",
+   "Depuis 2020, le carnet de tir n'est plus un document officiel : celui-ci est ton suivi personnel. Pour une première demande d'autorisation : 3 séances contrôlées en douze mois, espacées d'au moins deux mois. Pour un renouvellement : une pratique régulière, sans douze mois d'arrêt. Règle lue le 27 décembre 2026 dans : arrêté du 28 avril 2020 relatif aux avis favorables et aux attestations délivrés par les fédérations de tir, article 3 ; question écrite n° 19003 à l'Assemblée nationale (Journal officiel du 13 octobre 2026). Ton club et la préfecture font foi."
+  ],
+  "dialogue": null,
+  "langue": "fr"
+ }
+}

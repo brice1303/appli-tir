@@ -1,0 +1,16 @@
+[
+ {
+  "lot": "6",
+  "code": "reprise : accueil, « Essayer sans caméra » touché deux fois (collé, 150 ms, 300 ms) : une fois l'essai prêt, même état qu'avec un seul toucher, aucun tir parti",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/essai', 'tir': 'compte', 'impacts': 0, 'titre': 'Tire quand tu veux.', 'feuille': None, 'console': []} ; différences : {}",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "reprise : page rechargée pendant que le voile est posé : au retour le voile part en moins d'une demi-seconde, puis l'écran répond",
+  "resultat": "réussi",
+  "detail": "voile posé avant de recharger : True ; parti 337 ms après l'affichage ; feuille ouverte ensuite : Nouvelle arme",
+  "preuve": ""
+ }
+]

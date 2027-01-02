@@ -1,0 +1,3 @@
+OK      C90 300 carnets tirés au hasard : les phrases de l'appli disent ce que donne ma lecture de la règle (compte, séances retenues, dernier jour, date utile, séances à faire, séance qui sortira, pratique) | 300 carnets sans écart sur 300 ; situations rencontrées : {'complet': 36, 'attention': 27, 'depasse': 12, 'alerte': 19, 'aujourdhui': 154, 'non_comptees': 60, 'aucune': 72} ; premiers écarts : []
+
+1 réussis, 0 échecs, 0 non faits, 0 constats / 1

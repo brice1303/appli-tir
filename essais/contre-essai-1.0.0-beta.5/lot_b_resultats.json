@@ -1,0 +1,338 @@
+[
+ {
+  "lot": "B",
+  "code": "pause pendant TIREZ : écran sombre, mot PAUSE, temps figé 45 s",
+  "resultat": "réussi",
+  "detail": "{'cl': 'minuteur-cours pause', 'fond': 'rgb(13, 27, 46)', 'mot': 'PAUSE', 'temps': '2:00', 'boutons': ['Reprendre', 'Arrêter']} ; reste avant 119957 ms, après 45 s de pause 119903 ms",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "en pause : l'écran n'est ni vert ni rouge, et le mot « TIREZ » a disparu (le tireur ne sait plus si le tir est permis)",
+  "resultat": "constat",
+  "detail": "mot affiché : PAUSE ; détail : Essais : 5 coups en 3 min ; boutons : ['Reprendre', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "reprise : même temps restant, écran vert de nouveau",
+  "resultat": "réussi",
+  "detail": "reste 119847 ms",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "reprise après pause : pas de second son « tirez »",
+  "resultat": "réussi",
+  "detail": "1 bip long au journal",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "« Passer cette attente » : préparation et chargement seulement",
+  "resultat": "réussi",
+  "detail": "{'PRÉPARATION': True, 'CHARGEZ': True, 'ATTENTION': False, 'TIREZ': False, 'STOP': False}",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "sur « stop » : ni pause ni passer, la suite attend le tireur",
+  "resultat": "réussi",
+  "detail": "Série suivante Arrêter",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "Arrêter : premier toucher = demande de confirmation, une autre action l'annule",
+  "resultat": "réussi",
+  "detail": "Confirmer l'arrêt / Arrêter",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "demande d'arrêt restée armée après un changement d'étape (6 min 40 plus tard)",
+  "resultat": "constat",
+  "detail": "bouton : « Confirmer l'arrêt » à l'étape TIREZ",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "arrêt avant le premier coup : retour à la liste, rien de gardé",
+  "resultat": "réussi",
+  "detail": "Minuteur arrêté.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "arrêt après des séries tirées : résultat « match arrêté avant la fin », 20 coups comptés (5 + 10 + 5)",
+  "resultat": "réussi",
+  "detail": "coups 20 | Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes · match arrêté avant la fin 10 points sur gongs 2 gongs tombés sur 5 notés. Score de l'épreuve : sur 200. Vitesse 20 s, série 1 sur 2 : 2 gongs sur 5, 10 points Points de la précision sur la cible en carton, sur 100 (facultatif) Tu peux les ajouter plus tard, dans « Mes matchs ». Pour compter tes points : onglet Tir, « Analyser u",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "match arrêté gardé : complet_tir faux, précision à compléter, 20 coups",
+  "resultat": "réussi",
+  "detail": "830 · 10 sur 200, précision à compléter 28 décembre 2026 · match arrêté avant la fin",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "corriger les gongs : la saisie revient telle quelle, la série n'est notée qu'une fois",
+  "resultat": "échec",
+  "detail": "Gongs notés : 3 gongs sur 10, 30 points. → Valider : 3 gongs, 30 points → Gongs notés : 3 gongs sur 10, 30 points.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "821 : gongs nommés avec leur distance pour un lecteur d'écran, rangée de 50 m en haut",
+  "resultat": "réussi",
+  "detail": "['Gong 1 à 50 m', 'Gong 2 à 50 m', 'Gong 3 à 50 m', 'Gong 4 à 50 m', 'Gong 5 à 50 m', 'Gong 1 à 25 m', 'Gong 2 à 25 m', 'Gong 3 à 25 m', 'Gong 4 à 25 m', 'Gong 5 à 25 m']",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "821 : rang des gongs dans la fiche (les cinq premiers = 25 m ?)",
+  "resultat": "constat",
+  "detail": "ordre à l'écran des numéros internes : [5, 6, 7, 8, 9, 0, 1, 2, 3, 4] ; série notée : rangs [{'distance_m': 25, 'nombre': 5}, {'distance_m': 50, 'nombre': 5}]",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant la préparation",
+  "resultat": "réussi",
+  "detail": "avant : étape 1 PRÉPARATION, 0 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant le premier chargement (essais)",
+  "resultat": "réussi",
+  "detail": "avant : étape 2 CHARGEZ, 0 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant le « tirez » des essais (5 coups peut-être déjà tirés)",
+  "resultat": "réussi",
+  "detail": "avant : étape 3 TIREZ, 0 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant le « stop » des essais (5 coups tirés, aucune trace gardée)",
+  "resultat": "réussi",
+  "detail": "avant : étape 4 STOP, 5 coups, 0 série(s) notée(s) ; après rechargement : aucune bannière",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant le chargement de la précision",
+  "resultat": "réussi",
+  "detail": "avant : étape 5 CHARGEZ, 5 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 5 CHARGEZ (Précision : 10 coups en 7 min), 5 coups, 0 série(s), validée : False",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant « attention » (vitesse 20 s, série 1)",
+  "resultat": "réussi",
+  "detail": "avant : étape 9 ATTENTION, 15 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), validée : False",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant « tirez » (vitesse 20 s, série 1)",
+  "resultat": "réussi",
+  "detail": "avant : étape 10 TIREZ, 15 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), validée : False",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "série rejouée après rechargement en plein « tirez » : coups comptés une seule fois (20)",
+  "resultat": "réussi",
+  "detail": "20",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant « stop » avant validation des gongs (vitesse 20 s, série 1)",
+  "resultat": "échec",
+  "detail": "avant : étape 11 STOP, 20 coups, 0 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : aucune série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 8 CHARGEZ (Vitesse 20 s, série 1 sur 2 : 5 coups en 20 s), 15 coups, 0 série(s), validée : False",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement pendant « stop » après validation des gongs (vitesse 20 s, série 1)",
+  "resultat": "réussi",
+  "detail": "avant : étape 11 STOP, 20 coups, 1 série(s) notée(s) ; après rechargement : Un match 830 du 28 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprendre à la série suivante Abandonner ce match ; reprise : étape 11 STOP (Déchargez.), 20 coups, 1 série(s), validée : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "reprise sur un « stop » déjà validé : série non redemandée, gongs gardés (3)",
+  "resultat": "réussi",
+  "detail": "Gongs notés : 3 gongs sur 5, 15 points.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "après deux rechargements : correction possible, une seule série notée, 20 coups",
+  "resultat": "réussi",
+  "detail": "1 série(s), 20 coups, Gongs notés : 1 gong sur 5, 5 points.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "rechargement sur le résultat : bannière « Voir le résultat »",
+  "resultat": "réussi",
+  "detail": "Un match 830 du 28 décembre 2026 n'est pas fini : 4 séries sur gongs notées. Voir le résultat Abandonner ce match",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "résultat retrouvé après rechargement puis gardé : 35 coups, 4 séries, match complet",
+  "resultat": "réussi",
+  "detail": "35 coups, 4 séries, total 5 | Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes 5 points sur gongs 1 gong tombé sur 20 notés. Score de l'épreuve : sur 200. Vitesse 20 s, série 1 sur 2 : 1 gong sur 5, 5 points Vi",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "« Abandonner ce match » : un seul toucher, brouillon effacé, annonce",
+  "resultat": "réussi",
+  "detail": "Match abandonné. (pas de confirmation demandée)",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "« Ne pas garder » : aucun match, brouillon effacé, annonce",
+  "resultat": "réussi",
+  "detail": "Match non gardé.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "précision fausse refusée avec un message (101, abc, -5, 12.5, 12,5, 1e2, chiffre arabe, 999, 0x10)",
+  "resultat": "réussi",
+  "detail": "message : Indique un nombre entier de points, de 0 à 100, ou laisse vide. ; []",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "précision vide : match gardé « 60 sur 200, précision à compléter »",
+  "resultat": "réussi",
+  "detail": "830 · 60 sur 200, précision à compléter 28 décembre 2026",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "précision plus tard : 0 accepté (60 sur 200)",
+  "resultat": "réussi",
+  "detail": "(True, None, 0, 60, '830 · 60 sur 200 28 décembre 2026')",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "précision plus tard : 100 accepté (160 sur 200)",
+  "resultat": "réussi",
+  "detail": "(True, None, 100, 160, '830 · 160 sur 200 28 décembre 2026')",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "précision plus tard : 101 refusé, rien de changé",
+  "resultat": "réussi",
+  "detail": "(False, 'Indique un nombre entier de points, de 0 à 100, ou laisse vide.', 100, 160, '830 · 160 sur 200 28 décembre 2026')",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "précision plus tard : « 50 » avec espaces accepté (110)",
+  "resultat": "réussi",
+  "detail": "(True, None, 50, 110, '830 · 110 sur 200 28 décembre 2026')",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "précision plus tard : vidée, le match redevient « à compléter » (60)",
+  "resultat": "réussi",
+  "detail": "(True, None, None, 60, '830 · 60 sur 200, précision à compléter 28 décembre 2026')",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "fiche d'un match : les gongs d'une série ne se corrigent plus après coup",
+  "resultat": "constat",
+  "detail": "Match 830 du 28 décembre 2026 60 sur 200, précision à compléter Vitesse 20 s, série 1 sur 2 : 3 gongs sur 5, 15 points Vitesse 20 s, série 2 sur 2 : 3 gongs sur 5, 15 points Vitesse 10 s, série 1 sur 2 : 3 gongs sur 5, 15 points Vitesse 10 s, série 2 sur 2 : 3 gongs sur 5, 15 points Points de la précision sur la cible en carton, sur 100 Enregistrer Supprimer ce match Supprimer un match ne change pas le stock de munitions. Fermer",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "supprimer un match : deux touchers, annonce, liste vide",
+  "resultat": "réussi",
+  "detail": "Match 830 du 28 décembre 2026 supprimé.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "console du lot (pause, arrêt, précision, suppression)",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "match sans arme : gardé, aucune cartouche sortie, aucune phrase de stock",
+  "resultat": "réussi",
+  "detail": "Match gardé : 0 sur 200, précision à compléter.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "match avec arme sans lot : gardé, arme notée, aucune cartouche sortie",
+  "resultat": "réussi",
+  "detail": "{'id': '625b7ceb-937f-4f22-b133-a5d9cbcc9dad', 'nom': 'Arme essai'} | Match gardé : 0 sur 200, précision à compléter.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "match 830 avec un lot de 100 : 35 cartouches sorties, il en reste 65",
+  "resultat": "réussi",
+  "detail": "35 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 35 cartouches sorties du lot « Lot essai », il en reste 65.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "match supprimé : le stock reste à 65, comme annoncé sur la fiche",
+  "resultat": "réussi",
+  "detail": "les 35 cartouches ne reviennent pas",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "match 821 avec le même lot : 50 cartouches sorties, il en reste 15",
+  "resultat": "réussi",
+  "detail": "Match gardé : 0 sur 400. 50 cartouches sorties du lot « Lot essai », il en reste 15.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "carnet : la phrase change quand un match est gardé (compte comme pratique)",
+  "resultat": "réussi",
+  "detail": "sans match : Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois. || avec un match : Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois. Dernière pratique : 28 décembre 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "lot plus petit que le match (15 pour 35 coups) : 15 sorties, stock à 0, phrase juste",
+  "resultat": "réussi",
+  "detail": "15 cartouches sortiront du lot « Lot essai » pour 35 coups tirés. | Match gardé : 0 sur 200, précision à compléter. 15 cartouches sorties du lot « Lot essai », il en reste 0.",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "lot supprimé pendant le match (autre onglet) : match gardé sans erreur, aucune cartouche sortie",
+  "resultat": "réussi",
+  "detail": "Match gardé : 0 sur 200, précision à compléter. | []",
+  "preuve": ""
+ }
+]

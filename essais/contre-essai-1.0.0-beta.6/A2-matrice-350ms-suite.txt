@@ -1,0 +1,26 @@
+M193 RÉUSSI Choix de la cible demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M194 RÉUSSI Choix de la cible demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M195 RÉUSSI Choix de la cible demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms) — écran « Tir »
+M196 RÉUSSI Choix de la cible demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M197 RÉUSSI Choix de la cible demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M198 RÉUSSI Choix de la cible demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms) — écran « Progression »
+M199 RÉUSSI Choix de la cible demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M200 RÉUSSI Choix de la cible demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M201 RÉUSSI Choix de la cible demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms) — écran « Matériel »
+M202 RÉUSSI Choix de la cible demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M203 RÉUSSI Choix de la cible demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M204 RÉUSSI Choix de la cible demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms) — écran « Minuteur »
+M205 RÉUSSI Choix de la cible demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M206 RÉUSSI Choix de la cible demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M207 RÉUSSI Choix de la cible demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M208 RÉUSSI Choix de la cible demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M209 RÉUSSI Choix de la cible demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M210 RÉUSSI Choix de la cible demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms) — écran « Résultat »
+M211 RÉUSSI Choix de la cible demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M212 RÉUSSI Choix de la cible demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M213 RÉUSSI Choix de la cible demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms) — écran « Photo »
+M214 RÉUSSI Choix de la cible demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M215 RÉUSSI Choix de la cible demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+M216 RÉUSSI Choix de la cible demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms) — écran « Tire quand tu veux. »
+
+A2-matrice-350ms-suite : 24 contrôles, 24 réussis, 0 échecs, 0 non lancés — A2-matrice-350ms-suite.json

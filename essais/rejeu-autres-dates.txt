@@ -1,0 +1,59 @@
+Essais rejoués avec la date du téléphone figée à un autre jour (python3 essais/navigateur/rejouer_a_date.py <date> --seulement …).
+Pourquoi : le 1er janvier 2027, l'essai F78 a échoué sans que l'appli soit en cause ; il ne savait pas lire une date écrite avec son année.
+Joué le 1er janvier 2027 sur le code livré de la 1.0 bêta 10, dans Chromium, sur l'ordinateur d'essai. L'essai F86 fige déjà lui-même six dates : il n'est pas rejoué ici.
+Essais rejoués : F10, F11, F38 (séries, carnet de tir) et F77 à F91 sauf F86 (progression, résultat, vignettes, série refusée).
+
+2027-06-15T12:00:00Z : 17 réussis sur 17 en 367.1 s
+  F10 RÉUSSI
+  F11 RÉUSSI
+  F38 RÉUSSI
+  F77 RÉUSSI
+  F78 RÉUSSI
+  F79 RÉUSSI
+  F80 RÉUSSI
+  F81 RÉUSSI
+  F82 RÉUSSI
+  F83 RÉUSSI
+  F84 RÉUSSI
+  F85 RÉUSSI
+  F87 RÉUSSI
+  F88 RÉUSSI
+  F89 RÉUSSI
+  F90 RÉUSSI
+  F91 RÉUSSI
+2027-12-31T20:00:00Z : 17 réussis sur 17 en 349.4 s
+  F10 RÉUSSI
+  F11 RÉUSSI
+  F38 RÉUSSI
+  F77 RÉUSSI
+  F78 RÉUSSI
+  F79 RÉUSSI
+  F80 RÉUSSI
+  F81 RÉUSSI
+  F82 RÉUSSI
+  F83 RÉUSSI
+  F84 RÉUSSI
+  F85 RÉUSSI
+  F87 RÉUSSI
+  F88 RÉUSSI
+  F89 RÉUSSI
+  F90 RÉUSSI
+  F91 RÉUSSI
+2028-02-29T12:00:00Z : 17 réussis sur 17 en 367.5 s
+  F10 RÉUSSI
+  F11 RÉUSSI
+  F38 RÉUSSI
+  F77 RÉUSSI
+  F78 RÉUSSI
+  F79 RÉUSSI
+  F80 RÉUSSI
+  F81 RÉUSSI
+  F82 RÉUSSI
+  F83 RÉUSSI
+  F84 RÉUSSI
+  F85 RÉUSSI
+  F87 RÉUSSI
+  F88 RÉUSSI
+  F89 RÉUSSI
+  F90 RÉUSSI
+  F91 RÉUSSI

@@ -1,0 +1,135 @@
+[
+ {
+  "lot": "5c",
+  "code": "nouveau programme : exemple prêt, nom vide refusé, un nom et « Enregistrer » suffisent",
+  "resultat": "réussi",
+  "detail": "Donne un nom à ce programme. ; Mon premier 2 étapes · 5 tours · 5 min",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "programme libre déroulé : 12 écrans, 11 durées justes, vert pendant « Tir » seulement, total 305 s ; un son par étape, trois bips à la fin",
+  "resultat": "réussi",
+  "detail": "total 304.994 s ; [] ; ligne du haut : Mon premier",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "« Recommencer » repart de la première étape",
+  "resultat": "réussi",
+  "detail": "PRÊT",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "programme arrêté en deux touchers : liste, « Minuteur arrêté. », adresse du minuteur",
+  "resultat": "réussi",
+  "detail": "Minuteur arrêté.",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "limites : tours 0, 51 et vide refusés, 1 et 50 acceptés ; délai 0 et 121 refusés, 120 accepté ; hasard 3 à 3 et 1 à 121 refusés, 2 à 6 accepté",
+  "resultat": "réussi",
+  "detail": "Indique un nombre de tours, de 1 à 50. | Indique un délai en secondes, de 1 à 120. | Le délai le plus long doit dépasser le plus court, sans passer 120 secondes.",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "départ au hasard : 5 départs entre 2 et 6 s, pas toujours le même, temps restant jamais écrit ; le vert arrive à l'heure tirée",
+  "resultat": "réussi",
+  "detail": "[5.5, 2.5, 5.5, 4.5, 5.2] ; tiré 3.4 s, vu 3.399 s",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "« Fermer » sur l'écran « terminé » : liste du minuteur, sans annonce d'arrêt, adresse du minuteur",
+  "resultat": "réussi",
+  "detail": "None",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "noms : balises affichées comme du texte et rien d'exécuté, accents et émojis gardés, doublon (autre casse) refusé",
+  "resultat": "réussi",
+  "detail": "<SCRIPT>WINDOW.__XSS=2</SCRIPT> ; Tu as déjà un programme de ce nom. Choisis-en un autre.",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "30 étapes ajoutées par de vrais touchers (le bouton collé en bas ne gêne pas) : la trentième s'ajoute, « Ajouter une étape » disparaît, enregistrement réussi",
+  "resultat": "réussi",
+  "detail": "Trente 30 étapes · 5 tours · 9 min 40 s ; None",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "modification : 29 étapes retirées, même fiche renommée ; programme d'une étape déroulé : TIR 3 s puis TERMINÉ",
+  "resultat": "réussi",
+  "detail": "[('TIR', 'permis'), ('TERMINÉ', 'interdit')]",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "« Monter » échange deux étapes, « 1:05 » = 65 s ; supprimer un programme : deux touchers, annonce",
+  "resultat": "réussi",
+  "detail": "['Seconde', 'Tir', '1:05'] ; Programme « Une seule » supprimé.",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "épreuve 830 recopiée en programme libre : 22 étapes aux temps du règlement, « stop » de 10 s, 6 étapes vertes",
+  "resultat": "réussi",
+  "detail": "830, à ma façon ; Programme « 830, à ma façon » créé. Tu peux le modifier dans « Mes programmes ».",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "programmes : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "sons : quatre commandements avec leur bip d'origine ; « Écouter » lance le bon nombre de bips ; le choix « trois bips » pour « Tirez » est gardé",
+  "resultat": "réussi",
+  "detail": "{'bip-court': [880], 'double-bip': [880, 880], 'triple-bip': [988, 988, 988], 'bip-grave': [392], 'aucun': []}",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "import : 1 s accepté, 10 s accepté et annoncé « joué 8 s » (lecture demandée pour 8 s), 2 Mo + 2 octets refusé, 2 Mo juste accepté, texte et faux MP3 refusés avec un message",
+  "resultat": "constat",
+  "detail": "Ce son est trop gros (plus de 2 Mo). Choisis un son court : seules les 8 premières secondes sont jouées. | Ce fichier n'est pas un son. Choisis un fichier audio, par exemple un MP3, un M4A ou un WAV. | Ce fichier ne se lit pas sur ce téléphone. Essaie un MP3, un M4A ou un WAV.",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "douze sons importés, le treizième refusé avec un message, douze fichiers gardés",
+  "resultat": "réussi",
+  "detail": "Tu as déjà 12 sons importés. Supprimes-en un pour en ajouter un autre.",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "son importé joué : dans un programme libre après rechargement de la page, et dans une épreuve (« stop » = son de 10 s, « tirez » = trois bips)",
+  "resultat": "réussi",
+  "detail": "{'son': 'son:3fb908d5-10ad-4f5d-b5cd-462ab72b5929', 'ok': True, 'pourquoi': '', 't': 14243} ; [{'t': 53918, 'quoi': 'fichier', 'duree': 10, 'jouee': 8, 'etat': 'running'}] ; [988, 988, 988]",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "sons supprimés (deux touchers chacun) : le commandement « stop » reprend ses deux bips ; le programme affiche « son supprimé » et joue un bip court à la place",
+  "resultat": "réussi",
+  "detail": "{'chargez': 'bip-grave', 'attention': 'bip-court', 'tirez': 'triple-bip', 'stop': 'double-bip'} ; Tir : 3 s, tir permis, son supprimé Repos : 3 s, tir interdit, deux bips ; {'son': 'son:3fb908d5-10ad-4f5d-b5cd-462ab72b5929', 'ok': False, 'pourquoi': 'son introuvable, bip court à la place', 't': 58619}",
+  "preuve": ""
+ },
+ {
+  "lot": "5c",
+  "code": "sons : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

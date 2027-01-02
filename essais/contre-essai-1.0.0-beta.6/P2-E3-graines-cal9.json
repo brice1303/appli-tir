@@ -1,0 +1,326 @@
+{
+ "calibreAnnonceMm": 9,
+ "largeurAnnonceePx": 6.9074106837823415,
+ "graines": 18,
+ "passages": 162,
+ "tirs": 1620,
+ "b6": {
+  "manques": 35,
+  "enTrop": 0,
+  "ecarteesSurTrait": 18
+ },
+ "b5": {
+  "manques": 29,
+  "enTrop": 12
+ },
+ "passagesAvecManqueEnPlus": 6,
+ "passagesDifferents": 14,
+ "lignes": [
+  {
+   "graine": 9,
+   "rythme": 0,
+   "phase": 47.7,
+   "b6": {
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     1
+    ],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.907342622401329
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.907342622401329
+   }
+  },
+  {
+   "graine": 9,
+   "rythme": 1,
+   "phase": 47.7,
+   "b6": {
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     1
+    ],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.907342622401329
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.907342622401329
+   }
+  },
+  {
+   "graine": 9,
+   "rythme": 2,
+   "phase": 47.7,
+   "b6": {
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     1
+    ],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.907342622401329
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.907342622401329
+   }
+  },
+  {
+   "graine": 75,
+   "rythme": 0,
+   "phase": 3.1,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 4,
+    "largeurAnnoncee": 6.910908659289573
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 14,
+    "manques": [],
+    "trop": 4,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.910908659289573
+   }
+  },
+  {
+   "graine": 75,
+   "rythme": 1,
+   "phase": 47.7,
+   "b6": {
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     2
+    ],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.907526358828605
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.907526358828605
+   }
+  },
+  {
+   "graine": 104,
+   "rythme": 0,
+   "phase": 91.3,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.9094071866370745
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "trop": 1,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.9094071866370745
+   }
+  },
+  {
+   "graine": 104,
+   "rythme": 1,
+   "phase": 91.3,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.9094071866370745
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "trop": 1,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.9094071866370745
+   }
+  },
+  {
+   "graine": 104,
+   "rythme": 2,
+   "phase": 91.3,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.9094071866370745
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "trop": 1,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.9094071866370745
+   }
+  },
+  {
+   "graine": 123,
+   "rythme": 2,
+   "phase": 91.3,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.91365428967807
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "trop": 1,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.91365428967807
+   }
+  },
+  {
+   "graine": 137,
+   "rythme": 2,
+   "phase": 3.1,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 2,
+    "largeurAnnoncee": 6.909406722593932
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 12,
+    "manques": [],
+    "trop": 2,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.909406722593932
+   }
+  },
+  {
+   "graine": 195,
+   "rythme": 1,
+   "phase": 3.1,
+   "b6": {
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     6
+    ],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.912098511960316
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.912098511960316
+   }
+  },
+  {
+   "graine": 260,
+   "rythme": 2,
+   "phase": 91.3,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.9140333604496025
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "trop": 1,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.9140333604496025
+   }
+  },
+  {
+   "graine": 261,
+   "rythme": 2,
+   "phase": 47.7,
+   "b6": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.909910963225816
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 11,
+    "manques": [],
+    "trop": 1,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.909910963225816
+   }
+  },
+  {
+   "graine": 272,
+   "rythme": 2,
+   "phase": 91.3,
+   "b6": {
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     10
+    ],
+    "trop": 0,
+    "surTrait": 1,
+    "largeurAnnoncee": 6.9074106837823415
+   },
+   "b5": {
+    "reels": 10,
+    "comptes": 10,
+    "manques": [],
+    "trop": 0,
+    "surTrait": 0,
+    "largeurAnnoncee": 6.9074106837823415
+   }
+  }
+ ]
+}

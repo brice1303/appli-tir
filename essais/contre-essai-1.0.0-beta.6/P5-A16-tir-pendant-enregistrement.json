@@ -1,0 +1,57 @@
+{
+ "nom": "P5-A16-tir-pendant-enregistrement",
+ "date": "2026-12-30T14:59:22+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 47.9,
+ "faits": 5,
+ "reussis": 5,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "U-fin-0",
+   "quoi": "Tir simulé, 2 impacts ; « Tirer un coup », « Terminer » 0,15 s après ; aucun retard : l'accueil ne propose pas de « série interrompue » pour la série qu'on vient de garder",
+   "resultat": "réussi",
+   "attendu": "pas de série interrompue pour une série déjà gardée",
+   "obtenu": "résultat affiché : 2 impacts ; série gardée : [2] impacts ; série interrompue en base : None ; accueil : « pas de série interrompue » ; boutons de tir présents : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; aucun retard ; « Tirer un coup » ; 0,15 s : « Terminer » ; attendre le résultat ; onglet Tir"
+  },
+  {
+   "id": "U-fin-300",
+   "quoi": "Tir simulé, 2 impacts ; « Tirer un coup », « Terminer » 0,15 s après ; fin d'écriture annoncée en retard (300 ms) : l'accueil ne propose pas de « série interrompue » pour la série qu'on vient de garder",
+   "resultat": "réussi",
+   "attendu": "pas de série interrompue pour une série déjà gardée",
+   "obtenu": "résultat affiché : 2 impacts ; série gardée : [2] impacts ; série interrompue en base : None ; accueil : « pas de série interrompue » ; boutons de tir présents : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; fin d'écriture annoncée en retard de 300 ms ; « Tirer un coup » ; 0,15 s : « Terminer » ; attendre le résultat ; onglet Tir"
+  },
+  {
+   "id": "U-fin-600",
+   "quoi": "Tir simulé, 2 impacts ; « Tirer un coup », « Terminer » 0,15 s après ; fin d'écriture annoncée en retard (600 ms) : l'accueil ne propose pas de « série interrompue » pour la série qu'on vient de garder",
+   "resultat": "réussi",
+   "attendu": "pas de série interrompue pour une série déjà gardée",
+   "obtenu": "résultat affiché : 2 impacts ; série gardée : [2] impacts ; série interrompue en base : None ; accueil : « pas de série interrompue » ; boutons de tir présents : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; fin d'écriture annoncée en retard de 600 ms ; « Tirer un coup » ; 0,15 s : « Terminer » ; attendre le résultat ; onglet Tir"
+  },
+  {
+   "id": "U-fin-1000",
+   "quoi": "Tir simulé, 2 impacts ; « Tirer un coup », « Terminer » 0,15 s après ; fin d'écriture annoncée en retard (1000 ms) : l'accueil ne propose pas de « série interrompue » pour la série qu'on vient de garder",
+   "resultat": "réussi",
+   "attendu": "pas de série interrompue pour une série déjà gardée",
+   "obtenu": "résultat affiché : 2 impacts ; série gardée : [2] impacts ; série interrompue en base : None ; accueil : « pas de série interrompue » ; boutons de tir présents : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; fin d'écriture annoncée en retard de 1000 ms ; « Tirer un coup » ; 0,15 s : « Terminer » ; attendre le résultat ; onglet Tir"
+  },
+  {
+   "id": "U-bloc-1500",
+   "quoi": "Tir simulé, 2 impacts ; « Tirer un coup », « Terminer » 0,15 s après ; bloc d'écriture retenu (1500 ms) : l'accueil ne propose pas de « série interrompue » pour la série qu'on vient de garder",
+   "resultat": "réussi",
+   "attendu": "pas de série interrompue pour une série déjà gardée",
+   "obtenu": "résultat affiché : 2 impacts ; série gardée : [2] impacts ; série interrompue en base : None ; accueil : « pas de série interrompue » ; boutons de tir présents : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; bloc d'écriture retenu de 1500 ms ; « Tirer un coup » ; 0,15 s : « Terminer » ; attendre le résultat ; onglet Tir"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Cahier des charges et captures privées : jamais dans un dépôt public.
+replica/
+node_modules/
+__pycache__/
+*.webm
+*.y4m
+*.gray
+.DS_Store
+# Images du contre-essai du testeur : trop lourdes, gardées hors dépôt.
+essais/contre-essai-*/**/*.png
+essais/contre-essai-*/*.png

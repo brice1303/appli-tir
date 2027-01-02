@@ -1,0 +1,19 @@
+OK      B30 fichier qui n'est pas une image : pas_une_image.txt | « Je n'arrive pas à lire ce fichier. Choisis une photo. » ; bouton « Choisir une autre photo »
+OK      B30 fichier qui n'est pas une image : faux.jpg | « Je n'arrive pas à lire ce fichier. Choisis une photo. » ; bouton « Choisir une autre photo »
+OK      B30 fichier qui n'est pas une image : vide.png | « Je n'arrive pas à lire ce fichier. Choisis une photo. » ; bouton « Choisir une autre photo »
+INFO    B31 console après les fichiers refusés | 0 ligne(s) : []
+OK      B32 gros plan, rond noir coupé par les 4 bords | « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. » (0.2 s)
+OK      B32 gros plan, le noir remplit l'image | « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. » (0.1 s)
+ECHEC   B32 cible minuscule (rond de 44 px sur 1600) | « Je ne trouve pas le rond noir sur cette photo. Vérifie que la cible est bien « Pistolet précision 25 m et 50 m (C50) », entière et bien éclairée. » (0.1 s)
+OK      B33 cible neuve : aucun impact inventé, rien à valider | 0 impact(s) proposé(s) ; « Valider » inactif : true ; message : « Je n'ai vu aucun impact. Je ne vois pas un trou sombre sur le noir : touche chaque trou pour l'ajouter, ou reprends la p »
+OK      B34 cible neuve : un impact ajouté à la main rend « Valider » actif | Valider 1 impact
+OK      B35 très grande photo (4000 × 3000, JPEG) | analysée en 1.1 s ; redressée : True ; 7 trous retrouvés sur 7, 0 en trop, écart maximal 0.08 mm
+OK      B36 photo c_oblique_19deg | redressée : True ; 10 retrouvés sur 10, 0 en trop ; écart maximal 0.25 mm ; groupement 310.7 mm (vrai 310.6)
+ECHEC   B36 photo c_oblique_30deg | refusée : « La photo est floue. Reprends-la en tenant le téléphone immobile. ». La photo est nette (synthèse sans flou) : la cause est l'angle de prise de vue, la consigne donnée est fausse.
+INFO    B37 photo c_tournee_5deg : le haut de la photo est pris pour le haut de la cible | 10 impacts pour 10 ; groupement 310.8 mm (vrai 310.6) ; centre affiché « 13 mm à droite et 16 mm en bas » ; centre vrai sur la cible : +11.7 mm à droite, -17.5 mm en haut. Rien à l'écran ne demande de tenir la cible à l'endroit.
+INFO    B37 photo c_tournee_90deg : le haut de la photo est pris pour le haut de la cible | 10 impacts pour 10 ; groupement 310.6 mm (vrai 310.6) ; centre affiché « 17 mm à droite et 12 mm en haut » ; centre vrai sur la cible : +11.7 mm à droite, -17.5 mm en haut. Rien à l'écran ne demande de tenir la cible à l'endroit.
+OK      B38 console (fichiers et cas limites) | []
+ECHEC   B39 photo d'une cible pistolet 10 m alors que la C50 est choisie | ACCEPTÉE sans avertissement : redressée True, 141 impacts proposés, positions calculées à l'échelle de la C50 (rond de 200 mm) alors que le rond photographié fait 59,5 mm : toutes les mesures seraient fausses d'un facteur 3,4. Texte sous la photo : « Changer la taille refait la proposition et efface tes retouches. »
+ECHEC   B40 photo d'une C50 alors que la cible pistolet 10 m est choisie | ACCEPTÉE sans avertissement : redressée True, 0 impacts proposés (10 trous visibles)
+
+10 réussis, 4 échecs, 0 non faits, 3 constats / 17

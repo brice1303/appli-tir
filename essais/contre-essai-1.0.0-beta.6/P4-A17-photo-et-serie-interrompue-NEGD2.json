@@ -1,0 +1,21 @@
+{
+ "nom": "P4-A17-photo-et-serie-interrompue-NEGD2",
+ "date": "2026-12-30T14:26:47+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 7.1,
+ "faits": 1,
+ "reussis": 0,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "W1",
+   "quoi": "Une série interrompue de 2 impacts attend ; une photo est validée : la photo est gardée, et la série interrompue de l'autre tir reste proposée",
+   "resultat": "échec",
+   "attendu": "une série d'après photo, la série interrompue de 2 impacts toujours là",
+   "obtenu": "avant la photo : série interrompue 2 impacts ; après : séries [('photo', 1)], série interrompue None ; proposée sur l'accueil : False",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; recharger la page ; adresse #/photo, photo analysée, « Valider » ; onglet Tir"
+  }
+ ]
+}

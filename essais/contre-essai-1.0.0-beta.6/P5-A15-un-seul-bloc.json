@@ -1,0 +1,111 @@
+{
+ "nom": "P5-A15-un-seul-bloc",
+ "date": "2026-12-30T15:02:27+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 100.3,
+ "faits": 11,
+ "reussis": 11,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "Q1-seancesa",
+   "quoi": "Photo, 5 coups annoncés, lot de 200 : page rechargée 0,9 s après « Valider », le bloc d'écriture étant retenu avant toute écriture (lecture de la séance du jour) : rien n'est écrit",
+   "resultat": "réussi",
+   "attendu": "aucune série, stock 200",
+   "obtenu": "séries [] ; stock {'Lot P': 200} ; à l'écran pendant le bloc : « Vérifie les impacts » (#/photo) ; après rechargement : « Photo » (#/photo)",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme liée ; photo analysée, 5 coups annoncés ; lecture du magasin « seances » retardée de 3 s (le bloc reste ouvert) ; « Valider » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "Q1-seancesb",
+   "quoi": "Suite : la photo validée de nouveau : une série, ses 5 coups annoncés, 5 cartouches sorties",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme P', 'coups': 5, 'lot': 'Lot P', 'sorties': 5, 'cartouches': 5}] ; stock {'Lot P': 195} ; écran : « 5 cartouches sorties du lot « Lot P ». Il en restait 195 après cette série. » ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "Q1-impactsa",
+   "quoi": "Photo, 5 coups annoncés, lot de 200 : page rechargée 0,9 s après « Valider », le bloc d'écriture étant retenu après que la série et le stock ont été demandés à la base, avant la fin du bloc (lecture des anciens impacts) : rien n'est écrit",
+   "resultat": "réussi",
+   "attendu": "aucune série, stock 200",
+   "obtenu": "séries [] ; stock {'Lot P': 200} ; à l'écran pendant le bloc : « Vérifie les impacts » (#/photo) ; après rechargement : « Photo » (#/photo)",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme liée ; photo analysée, 5 coups annoncés ; lecture du magasin « impacts » retardée de 3 s (le bloc reste ouvert) ; « Valider » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "Q1-impactsb",
+   "quoi": "Suite : la photo validée de nouveau : une série, ses 5 coups annoncés, 5 cartouches sorties",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme P', 'coups': 5, 'lot': 'Lot P', 'sorties': 5, 'cartouches': 5}] ; stock {'Lot P': 195} ; écran : « 5 cartouches sorties du lot « Lot P ». Il en restait 195 après cette série. » ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "Q3a",
+   "quoi": "Vraie série de 3 impacts (film), lot de 200 : page rechargée 0,9 s après « Terminer », le bloc étant retenu après que la série et le stock ont été demandés à la base, avant la fin du bloc (lecture des anciens impacts) : rien n'est écrit, la série interrompue reste proposée",
+   "resultat": "réussi",
+   "attendu": "aucune série, stock 200, série interrompue de 3 impacts proposée",
+   "obtenu": "séries [] ; stock {'Lot K': 200} ; série interrompue en base : 3 impacts ; proposée sur l'accueil : True",
+   "preuve": null,
+   "etapes": "film à la place de la caméra, C50, lot de 200 et arme liée ; tir en direct, 3 impacts ; lecture du magasin « impacts » retardée de 3 s ; « Terminer » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "Q3b",
+   "quoi": "« Garder et voir le résultat » : une série, 3 cartouches sorties une fois, plus de série interrompue",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "séries [{'n': 3, 'mode': 'direct', 'simule': False, 'arme': 'Arme K', 'coups': None, 'lot': 'Lot K', 'sorties': 3, 'cartouches': 3}] ; stock {'Lot K': 197} ; série interrompue : None",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "Q3c",
+   "quoi": "Console sans erreur",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "Q4",
+   "quoi": "Série interrompue de 3 impacts affichée dans deux fenêtres, gardée dans la seconde, puis gardée de nouveau dans la première (bloc resté à l'écran) : une série, 3 cartouches sorties une seule fois",
+   "resultat": "réussi",
+   "attendu": "une série, stock 197",
+   "obtenu": "après la seconde fenêtre : [{'n': 3, 'mode': 'direct', 'simule': False, 'arme': 'Arme K', 'coups': None, 'lot': 'Lot K', 'sorties': 3, 'cartouches': 3}], stock {'Lot K': 197} ; bloc encore affiché dans la première : True ; après elle : [{'n': 3, 'mode': 'direct', 'simule': False, 'arme': 'Arme K', 'coups': None, 'lot': 'Lot K', 'sorties': 3, 'cartouches': 3}], stock {'Lot K': 197} ; écran « Résultat » : « 3 cartouches sorties du lot « Lot K ». Il en restait 197 après cette série. » ; erreurs aucune",
+   "preuve": null,
+   "etapes": "film, C50, lot de 200 et arme liée ; tir en direct, 3 impacts ; recharger la page ; ouvrir la même adresse dans une seconde fenêtre ; « Garder et voir le résultat » dans la seconde, puis dans la première"
+  },
+  {
+   "id": "Q5a",
+   "quoi": "Tir simulé, « Terminer » puis retour 0,3 s après, le bloc d'écriture étant retenu 3 s : à aucun moment l'accueil ne présente la série comme « interrompue »",
+   "resultat": "réussi",
+   "attendu": "pas de bloc « Série interrompue », l'accueil arrive quand le bloc finit",
+   "obtenu": "accueil dessiné 3.1 s après « Terminer » ; avant : 0.4 s : adresse #/tir, titre « Tire quand tu veux. », écran de tir encore affiché : True, inerte : True | 1.2 s : adresse #/tir, titre « Tire quand tu veux. », écran de tir encore affiché : True, inerte : True | 2.1 s : adresse #/tir, titre « Tire quand tu veux. », écran de tir encore affiché : True, inerte : True | 2.9 s : adresse #/tir, titre « Tire quand tu veux. », écran de tir encore affiché : True, inerte : True",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P5-Q5-pendant-le-bloc.png",
+   "etapes": "page neuve, C50 ; tir simulé, 1 tir compté ; lecture du magasin « impacts » retardée de 3 s (le bloc reste ouvert) ; « Terminer » ; 0,3 s : retour ; relever l'écran toutes les 0,2 s"
+  },
+  {
+   "id": "Q5b",
+   "quoi": "Dès que l'accueil est là, « Essayer sans caméra » lance un tir ; la série précédente est gardée une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "tir démarré : True ; base : [{'n': 1, 'mode': 'direct', 'simule': True, 'arme': None, 'coups': None, 'lot': None, 'sorties': None, 'cartouches': None}] ; série interrompue : None",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "Q5c",
+   "quoi": "Variante : pendant le bloc, on demande Matériel : Matériel s'affiche quand le bloc finit, seul à l'écran, et la série est gardée une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "Matériel dessiné 3.1 s après « Terminer » ; avant : 0.7 s : #/materiel, « Tire quand tu veux. », écran de tir : True | 1.5 s : #/materiel, « Tire quand tu veux. », écran de tir : True | 2.3 s : #/materiel, « Tire quand tu veux. », écran de tir : True ; à la fin : « Matériel » (#/materiel) ; séries [{'n': 1, 'mode': 'direct', 'simule': True, 'arme': None, 'coups': None, 'lot': None, 'sorties': None, 'cartouches': None}] ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

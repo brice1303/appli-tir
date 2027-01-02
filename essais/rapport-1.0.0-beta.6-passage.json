@@ -1,0 +1,186 @@
+{
+  "version": "1.0.0-beta.6",
+  "passages": [
+    {
+      "depuis": "appli-tir-0.2.2",
+      "vers": "mouche-1.0.0-beta.6",
+      "date": "2026-12-30T14:52:55",
+      "reussis": 5,
+      "total": 5,
+      "etapes": [
+        {
+          "etape": "Ancienne appli ouverte et mise en cache",
+          "reussi": true,
+          "constat": "titre « Appli Tir », caches : ['appli-tir-0.2.2']"
+        },
+        {
+          "etape": "Première ouverture après la mise en ligne",
+          "reussi": true,
+          "constat": "titre affiché « Appli Tir » ; après quelques secondes, caches : ['mouche-1.0.0-beta.6']"
+        },
+        {
+          "etape": "Ouverture suivante : nouvelle appli",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », version chargée : 1.0.0-beta.6, caches : ['mouche-1.0.0-beta.6'], écran : « Ta cible /  / Choisis ta cible. Tu pourras en changer plus tard. /  / Carabine 10 m / Rond noir de 30,5 mm / Pistolet 10 m / Rond noir de 59,5 mm / Pistolet précision 25 m et 5 »"
+        },
+        {
+          "etape": "Sans réseau après le passage (serveur arrêté)",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », version chargée : 1.0.0-beta.6, fichier témoin hors cache : 503"
+        },
+        {
+          "etape": "Données de l'ancienne appli et erreurs",
+          "reussi": true,
+          "constat": "donnée témoin de l'ancienne appli : présent ; erreurs relevées : aucune"
+        }
+      ]
+    },
+    {
+      "depuis": "mouche-1.0.0-beta.3",
+      "vers": "mouche-1.0.0-beta.6",
+      "date": "2026-12-30T14:53:09",
+      "reussis": 8,
+      "total": 8,
+      "etapes": [
+        {
+          "etape": "Ancienne appli ouverte et mise en cache",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », caches : ['mouche-1.0.0-beta.3']"
+        },
+        {
+          "etape": "Ancienne appli utilisée : une série gardée, une arme indiquée",
+          "reussi": true,
+          "constat": "arme sans fiche : {'clicValeur': 0.5, 'clicUnite': 'moa', 'distanceM': 50, 'calibreMm': 5.6} ; résultat : 2 impacts, groupement '42mm'"
+        },
+        {
+          "etape": "Première ouverture après la mise en ligne",
+          "reussi": true,
+          "constat": "titre affiché « Mouche » ; après quelques secondes, caches : ['mouche-1.0.0-beta.6']"
+        },
+        {
+          "etape": "Ouverture suivante : nouvelle appli",
+          "reussi": true,
+          "constat": "titre « Tir · Mouche », version chargée : 1.0.0-beta.6, caches : ['mouche-1.0.0-beta.6'], écran : « Tir / Pistolet précision 25 m et 50 m (C50) / Changer de cible /  / Arme : Mon arme /  / Dernière série / 30 déc., 14:52 / 2 impacts · groupement 42 mm · 18 points / Tir simulé / T »"
+        },
+        {
+          "etape": "Données de l'ancienne version reprises : série à l'identique, arme devenue une fiche",
+          "reussi": true,
+          "constat": "base restée en version 1, 1 série, fiche d'arme : « Mon arme / 1/2 minute d'angle, 50 m, .22 LR (5,6 mm) / Par défaut » ; résultat avant ['2', '42mm'], après ['2', '42mm'] ; mêmes clics : True"
+        },
+        {
+          "etape": "Série tirée dans un onglet resté sur l'ancienne version, après la mise à jour : gardée",
+          "reussi": true,
+          "constat": "onglet en version 1.0.0-beta.3 ; avertissement « sans stockage » dans cet onglet : non ; séries vues par la nouvelle version : 2 (30 déc., 14:53 / 3 impacts · groupement 40 mm · 28 points /  ; 30 déc., 14:52 / 2 impacts · groupement 42 mm · 18 points / ) ; fiches d'arme : 1"
+        },
+        {
+          "etape": "Sans réseau après le passage (serveur arrêté)",
+          "reussi": true,
+          "constat": "titre « Tir · Mouche », version chargée : 1.0.0-beta.6, fichier témoin hors cache : 503"
+        },
+        {
+          "etape": "Données de l'ancienne appli et erreurs",
+          "reussi": true,
+          "constat": "donnée témoin de l'ancienne appli : présent ; erreurs relevées : aucune"
+        }
+      ]
+    },
+    {
+      "depuis": "mouche-1.0.0-beta.4",
+      "vers": "mouche-1.0.0-beta.6",
+      "date": "2026-12-30T14:53:23",
+      "reussis": 8,
+      "total": 8,
+      "etapes": [
+        {
+          "etape": "Ancienne appli ouverte et mise en cache",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », caches : ['mouche-1.0.0-beta.4']"
+        },
+        {
+          "etape": "Ancienne appli utilisée : une série gardée, une arme indiquée",
+          "reussi": true,
+          "constat": "arme déjà rangée en fiche : {'id': 'ba97175e-4a0d-4586-9ef2-5c13b5713330', 'nom': 'Mon arme', 'clicValeur': 0.5, 'clicUnite': 'moa', 'distanceM': 50, 'calibreMm': 5.6, 'munition_id': None} ; résultat : 2 impacts, groupement '45mm'"
+        },
+        {
+          "etape": "Première ouverture après la mise en ligne",
+          "reussi": true,
+          "constat": "titre affiché « Mouche » ; après quelques secondes, caches : ['mouche-1.0.0-beta.6']"
+        },
+        {
+          "etape": "Ouverture suivante : nouvelle appli",
+          "reussi": true,
+          "constat": "titre « Tir · Mouche », version chargée : 1.0.0-beta.6, caches : ['mouche-1.0.0-beta.6'], écran : « Tir / Pistolet précision 25 m et 50 m (C50) / Changer de cible /  / Arme : Mon arme /  / Dernière série / 30 déc., 14:53 / 2 impacts · groupement 45 mm · 18 points / Tir simulé / T »"
+        },
+        {
+          "etape": "Données de l'ancienne version reprises : série à l'identique, arme devenue une fiche",
+          "reussi": true,
+          "constat": "base restée en version 1, 1 série, fiche d'arme : « Mon arme / 1/2 minute d'angle, 50 m, .22 LR (5,6 mm) / Par défaut » ; résultat avant ['2', '45mm'], après ['2', '45mm'] ; mêmes clics : True"
+        },
+        {
+          "etape": "Série tirée dans un onglet resté sur l'ancienne version, après la mise à jour : gardée",
+          "reussi": true,
+          "constat": "onglet en version 1.0.0-beta.4 ; avertissement « sans stockage » dans cet onglet : non ; séries vues par la nouvelle version : 2 (30 déc., 14:53 / 3 impacts · groupement 65 mm · 28 points /  ; 30 déc., 14:53 / 2 impacts · groupement 45 mm · 18 points / ) ; fiches d'arme : 1"
+        },
+        {
+          "etape": "Sans réseau après le passage (serveur arrêté)",
+          "reussi": true,
+          "constat": "titre « Tir · Mouche », version chargée : 1.0.0-beta.6, fichier témoin hors cache : 503"
+        },
+        {
+          "etape": "Données de l'ancienne appli et erreurs",
+          "reussi": true,
+          "constat": "donnée témoin de l'ancienne appli : présent ; erreurs relevées : aucune"
+        }
+      ]
+    },
+    {
+      "depuis": "mouche-1.0.0-beta.5",
+      "vers": "mouche-1.0.0-beta.6",
+      "date": "2026-12-30T14:53:38",
+      "reussis": 8,
+      "total": 8,
+      "etapes": [
+        {
+          "etape": "Ancienne appli ouverte et mise en cache",
+          "reussi": true,
+          "constat": "titre « Ta cible · Mouche », caches : ['mouche-1.0.0-beta.5']"
+        },
+        {
+          "etape": "Ancienne appli utilisée : une série gardée, une arme indiquée",
+          "reussi": true,
+          "constat": "arme déjà rangée en fiche : {'id': 'aa6c44f8-e482-470a-aa62-47c4bf58ebdf', 'nom': 'Mon arme', 'clicValeur': 0.5, 'clicUnite': 'moa', 'distanceM': 50, 'calibreMm': 5.6, 'munition_id': None} ; résultat : 2 impacts, groupement '19mm'"
+        },
+        {
+          "etape": "Première ouverture après la mise en ligne",
+          "reussi": true,
+          "constat": "titre affiché « Mouche » ; après quelques secondes, caches : ['mouche-1.0.0-beta.6']"
+        },
+        {
+          "etape": "Ouverture suivante : nouvelle appli",
+          "reussi": true,
+          "constat": "titre « Tir · Mouche », version chargée : 1.0.0-beta.6, caches : ['mouche-1.0.0-beta.6'], écran : « Tir / Pistolet précision 25 m et 50 m (C50) / Changer de cible /  / Arme : Mon arme /  / Dernière série / 30 déc., 14:53 / 2 impacts · groupement 19 mm · 18 points / Tir simulé / T »"
+        },
+        {
+          "etape": "Données de l'ancienne version reprises : série à l'identique, arme devenue une fiche",
+          "reussi": true,
+          "constat": "base restée en version 1, 1 série, fiche d'arme : « Mon arme / 1/2 minute d'angle, 50 m, .22 LR (5,6 mm) / Par défaut » ; résultat avant ['2', '19mm'], après ['2', '19mm'] ; mêmes clics : True"
+        },
+        {
+          "etape": "Série tirée dans un onglet resté sur l'ancienne version, après la mise à jour : gardée",
+          "reussi": true,
+          "constat": "onglet en version 1.0.0-beta.5 ; avertissement « sans stockage » dans cet onglet : non ; séries vues par la nouvelle version : 2 (30 déc., 14:53 / 3 impacts · groupement 64 mm · 26 points /  ; 30 déc., 14:53 / 2 impacts · groupement 19 mm · 18 points / ) ; fiches d'arme : 1"
+        },
+        {
+          "etape": "Sans réseau après le passage (serveur arrêté)",
+          "reussi": true,
+          "constat": "titre « Tir · Mouche », version chargée : 1.0.0-beta.6, fichier témoin hors cache : 503"
+        },
+        {
+          "etape": "Données de l'ancienne appli et erreurs",
+          "reussi": true,
+          "constat": "donnée témoin de l'ancienne appli : présent ; erreurs relevées : aucune"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+ "total": {
+  "series": 36,
+  "reels": 360,
+  "m6": 4,
+  "f6": 0,
+  "m5": 4,
+  "f5": 0,
+  "ex6": 33,
+  "ex5": 33
+ },
+ "details": [
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "durs",
+   "graine": 31001,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     {
+      "x": 331.8,
+      "y": 292.5,
+      "t": 6698
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     {
+      "x": 331.8,
+      "y": 292.5,
+      "t": 6698
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "cas": "durs",
+   "graine": 31003,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 8,
+    "manques": [
+     {
+      "x": 135.3,
+      "y": 343.9,
+      "t": 2897
+     },
+     {
+      "x": 326.1,
+      "y": 165.6,
+      "t": 8007
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 8,
+    "manques": [
+     {
+      "x": 135.3,
+      "y": 343.9,
+      "t": 2897
+     },
+     {
+      "x": 326.1,
+      "y": 165.6,
+      "t": 8007
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  },
+  {
+   "cible": "carabine-300m",
+   "cas": "durs",
+   "graine": 31001,
+   "b6": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     {
+      "x": 183.3,
+      "y": 339.4,
+      "t": 19099
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   },
+   "b5": {
+    "lance": true,
+    "reels": 10,
+    "comptes": 9,
+    "manques": [
+     {
+      "x": 183.3,
+      "y": 339.4,
+      "t": 19099
+     }
+    ],
+    "enTrop": [],
+    "surTrait": 0,
+    "residus": 0,
+    "horsCible": 0
+   }
+  }
+ ]
+}

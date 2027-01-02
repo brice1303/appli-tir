@@ -1,0 +1,1593 @@
+{
+ "nom": "A2-matrice-350ms",
+ "faits": 216,
+ "reussis": 208,
+ "echecs": 8,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "M001",
+   "quoi": "Tir demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M002",
+   "quoi": "Tir demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M003",
+   "quoi": "Tir demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M004",
+   "quoi": "Tir demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M005",
+   "quoi": "Tir demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M006",
+   "quoi": "Tir demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M007",
+   "quoi": "Tir demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M008",
+   "quoi": "Tir demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M009",
+   "quoi": "Tir demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M010",
+   "quoi": "Tir demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M011",
+   "quoi": "Tir demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M012",
+   "quoi": "Tir demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M013",
+   "quoi": "Tir demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M014",
+   "quoi": "Tir demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M015",
+   "quoi": "Tir demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M016",
+   "quoi": "Tir demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M017",
+   "quoi": "Tir demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M018",
+   "quoi": "Tir demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M019",
+   "quoi": "Tir demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M020",
+   "quoi": "Tir demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M021",
+   "quoi": "Tir demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M022",
+   "quoi": "Tir demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M023",
+   "quoi": "Tir demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M024",
+   "quoi": "Tir demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M025",
+   "quoi": "Progression demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M026",
+   "quoi": "Progression demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M027",
+   "quoi": "Progression demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M028",
+   "quoi": "Progression demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M029",
+   "quoi": "Progression demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M030",
+   "quoi": "Progression demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M031",
+   "quoi": "Progression demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M032",
+   "quoi": "Progression demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M033",
+   "quoi": "Progression demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M034",
+   "quoi": "Progression demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M035",
+   "quoi": "Progression demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M036",
+   "quoi": "Progression demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M037",
+   "quoi": "Progression demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M038",
+   "quoi": "Progression demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M039",
+   "quoi": "Progression demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M040",
+   "quoi": "Progression demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M041",
+   "quoi": "Progression demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M042",
+   "quoi": "Progression demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M043",
+   "quoi": "Progression demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M044",
+   "quoi": "Progression demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M045",
+   "quoi": "Progression demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M046",
+   "quoi": "Progression demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M047",
+   "quoi": "Progression demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M048",
+   "quoi": "Progression demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M049",
+   "quoi": "Matériel demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M050",
+   "quoi": "Matériel demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M051",
+   "quoi": "Matériel demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M052",
+   "quoi": "Matériel demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M053",
+   "quoi": "Matériel demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M054",
+   "quoi": "Matériel demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M055",
+   "quoi": "Matériel demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M056",
+   "quoi": "Matériel demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M057",
+   "quoi": "Matériel demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M058",
+   "quoi": "Matériel demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M059",
+   "quoi": "Matériel demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M060",
+   "quoi": "Matériel demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M061",
+   "quoi": "Matériel demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M062",
+   "quoi": "Matériel demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M063",
+   "quoi": "Matériel demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M064",
+   "quoi": "Matériel demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M065",
+   "quoi": "Matériel demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M066",
+   "quoi": "Matériel demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M067",
+   "quoi": "Matériel demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M068",
+   "quoi": "Matériel demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M069",
+   "quoi": "Matériel demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M070",
+   "quoi": "Matériel demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M071",
+   "quoi": "Matériel demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M072",
+   "quoi": "Matériel demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M073",
+   "quoi": "Minuteur demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M074",
+   "quoi": "Minuteur demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M075",
+   "quoi": "Minuteur demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M076",
+   "quoi": "Minuteur demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M077",
+   "quoi": "Minuteur demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M078",
+   "quoi": "Minuteur demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M079",
+   "quoi": "Minuteur demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M080",
+   "quoi": "Minuteur demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M081",
+   "quoi": "Minuteur demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M082",
+   "quoi": "Minuteur demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M083",
+   "quoi": "Minuteur demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M084",
+   "quoi": "Minuteur demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M085",
+   "quoi": "Minuteur demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M086",
+   "quoi": "Minuteur demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M087",
+   "quoi": "Minuteur demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M088",
+   "quoi": "Minuteur demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M089",
+   "quoi": "Minuteur demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M090",
+   "quoi": "Minuteur demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M091",
+   "quoi": "Minuteur demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M092",
+   "quoi": "Minuteur demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M093",
+   "quoi": "Minuteur demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M094",
+   "quoi": "Minuteur demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M095",
+   "quoi": "Minuteur demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M096",
+   "quoi": "Minuteur demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M097",
+   "quoi": "Résultat (série avec munitions) demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M098",
+   "quoi": "Résultat (série avec munitions) demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M099",
+   "quoi": "Résultat (série avec munitions) demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M100",
+   "quoi": "Résultat (série avec munitions) demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M101",
+   "quoi": "Résultat (série avec munitions) demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M102",
+   "quoi": "Résultat (série avec munitions) demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M103",
+   "quoi": "Résultat (série avec munitions) demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M104",
+   "quoi": "Résultat (série avec munitions) demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M105",
+   "quoi": "Résultat (série avec munitions) demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M106",
+   "quoi": "Résultat (série avec munitions) demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M107",
+   "quoi": "Résultat (série avec munitions) demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M108",
+   "quoi": "Résultat (série avec munitions) demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M109",
+   "quoi": "Résultat (série avec munitions) demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M110",
+   "quoi": "Résultat (série avec munitions) demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M111",
+   "quoi": "Résultat (série avec munitions) demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M112",
+   "quoi": "Résultat (série avec munitions) demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M113",
+   "quoi": "Résultat (série avec munitions) demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M114",
+   "quoi": "Résultat (série avec munitions) demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "adresse #/photo mais titre « Résultat » ; 1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M115",
+   "quoi": "Résultat (série avec munitions) demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M116",
+   "quoi": "Résultat (série avec munitions) demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M117",
+   "quoi": "Résultat (série avec munitions) demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M118",
+   "quoi": "Résultat (série avec munitions) demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M119",
+   "quoi": "Résultat (série avec munitions) demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M120",
+   "quoi": "Résultat (série avec munitions) demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "échec",
+   "obtenu": "adresse #/cible mais titre « Résultat » ; adresse #/cible mais onglet signalé #/progression ; adresse #/cible mais titre de page « Résultat · Mouche » ; 1 erreur(s) dans la console, dont : error: Failed to load resource: net::ERR_FILE_NOT_FOUND",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M121",
+   "quoi": "Résultat (série simulée) demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M122",
+   "quoi": "Résultat (série simulée) demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M123",
+   "quoi": "Résultat (série simulée) demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M124",
+   "quoi": "Résultat (série simulée) demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M125",
+   "quoi": "Résultat (série simulée) demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M126",
+   "quoi": "Résultat (série simulée) demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M127",
+   "quoi": "Résultat (série simulée) demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M128",
+   "quoi": "Résultat (série simulée) demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M129",
+   "quoi": "Résultat (série simulée) demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M130",
+   "quoi": "Résultat (série simulée) demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M131",
+   "quoi": "Résultat (série simulée) demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M132",
+   "quoi": "Résultat (série simulée) demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M133",
+   "quoi": "Résultat (série simulée) demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M134",
+   "quoi": "Résultat (série simulée) demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M135",
+   "quoi": "Résultat (série simulée) demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M136",
+   "quoi": "Résultat (série simulée) demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M137",
+   "quoi": "Résultat (série simulée) demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M138",
+   "quoi": "Résultat (série simulée) demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M139",
+   "quoi": "Résultat (série simulée) demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M140",
+   "quoi": "Résultat (série simulée) demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M141",
+   "quoi": "Résultat (série simulée) demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M142",
+   "quoi": "Résultat (série simulée) demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M143",
+   "quoi": "Résultat (série simulée) demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M144",
+   "quoi": "Résultat (série simulée) demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M145",
+   "quoi": "Photo demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M146",
+   "quoi": "Photo demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M147",
+   "quoi": "Photo demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M148",
+   "quoi": "Photo demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M149",
+   "quoi": "Photo demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M150",
+   "quoi": "Photo demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M151",
+   "quoi": "Photo demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M152",
+   "quoi": "Photo demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M153",
+   "quoi": "Photo demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M154",
+   "quoi": "Photo demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M155",
+   "quoi": "Photo demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M156",
+   "quoi": "Photo demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M157",
+   "quoi": "Photo demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M158",
+   "quoi": "Photo demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M159",
+   "quoi": "Photo demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M160",
+   "quoi": "Photo demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M161",
+   "quoi": "Photo demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M162",
+   "quoi": "Photo demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M163",
+   "quoi": "Photo demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M164",
+   "quoi": "Photo demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M165",
+   "quoi": "Photo demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M166",
+   "quoi": "Photo demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M167",
+   "quoi": "Photo demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M168",
+   "quoi": "Photo demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M169",
+   "quoi": "Tir simulé demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M170",
+   "quoi": "Tir simulé demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M171",
+   "quoi": "Tir simulé demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Tir »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M172",
+   "quoi": "Tir simulé demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M173",
+   "quoi": "Tir simulé demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M174",
+   "quoi": "Tir simulé demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Progression »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M175",
+   "quoi": "Tir simulé demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M176",
+   "quoi": "Tir simulé demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M177",
+   "quoi": "Tir simulé demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Matériel »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M178",
+   "quoi": "Tir simulé demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M179",
+   "quoi": "Tir simulé demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M180",
+   "quoi": "Tir simulé demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Minuteur »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M181",
+   "quoi": "Tir simulé demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M182",
+   "quoi": "Tir simulé demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M183",
+   "quoi": "Tir simulé demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M184",
+   "quoi": "Tir simulé demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M185",
+   "quoi": "Tir simulé demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M186",
+   "quoi": "Tir simulé demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Résultat »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M187",
+   "quoi": "Tir simulé demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M188",
+   "quoi": "Tir simulé demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M189",
+   "quoi": "Tir simulé demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Photo »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M190",
+   "quoi": "Tir simulé demandé, puis Choix de la cible 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M191",
+   "quoi": "Tir simulé demandé, puis Choix de la cible 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M192",
+   "quoi": "Tir simulé demandé, puis Choix de la cible 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "obtenu": "écran « Ta cible »",
+   "source": "A2-matrice-350ms.txt (premier passage, arrêté au contrôle 198 par une erreur du script du testeur)"
+  },
+  {
+   "id": "M193",
+   "quoi": "Choix de la cible demandé, puis Tir 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir », seul",
+   "obtenu": "écran « Tir »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/tir ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M194",
+   "quoi": "Choix de la cible demandé, puis Tir 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir », seul",
+   "obtenu": "écran « Tir »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/tir ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M195",
+   "quoi": "Choix de la cible demandé, puis Tir 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir », seul",
+   "obtenu": "écran « Tir »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/tir ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M196",
+   "quoi": "Choix de la cible demandé, puis Progression 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/materiel ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/progression ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M197",
+   "quoi": "Choix de la cible demandé, puis Progression 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/materiel ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/progression ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M198",
+   "quoi": "Choix de la cible demandé, puis Progression 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Progression », seul",
+   "obtenu": "écran « Progression »",
+   "preuve": null,
+   "etapes": "départ #/materiel ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/progression ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M199",
+   "quoi": "Choix de la cible demandé, puis Matériel 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Matériel », seul",
+   "obtenu": "écran « Matériel »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/materiel ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M200",
+   "quoi": "Choix de la cible demandé, puis Matériel 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Matériel », seul",
+   "obtenu": "écran « Matériel »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/materiel ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M201",
+   "quoi": "Choix de la cible demandé, puis Matériel 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Matériel », seul",
+   "obtenu": "écran « Matériel »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/materiel ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M202",
+   "quoi": "Choix de la cible demandé, puis Minuteur 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Minuteur », seul",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/minuteur ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M203",
+   "quoi": "Choix de la cible demandé, puis Minuteur 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Minuteur », seul",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/minuteur ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M204",
+   "quoi": "Choix de la cible demandé, puis Minuteur 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Minuteur », seul",
+   "obtenu": "écran « Minuteur »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/minuteur ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M205",
+   "quoi": "Choix de la cible demandé, puis Résultat (série avec munitions) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série avec munitions) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/serie/1a2d0d1d-ca06-4e78-847c-13ad1fbe796f ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M206",
+   "quoi": "Choix de la cible demandé, puis Résultat (série avec munitions) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série avec munitions) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/serie/1a2d0d1d-ca06-4e78-847c-13ad1fbe796f ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M207",
+   "quoi": "Choix de la cible demandé, puis Résultat (série avec munitions) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série avec munitions) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/serie/1a2d0d1d-ca06-4e78-847c-13ad1fbe796f ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M208",
+   "quoi": "Choix de la cible demandé, puis Résultat (série simulée) 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série simulée) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/serie/4e0ac6ed-a0db-4090-acce-e5593461fbb0 ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M209",
+   "quoi": "Choix de la cible demandé, puis Résultat (série simulée) 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série simulée) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/serie/4e0ac6ed-a0db-4090-acce-e5593461fbb0 ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M210",
+   "quoi": "Choix de la cible demandé, puis Résultat (série simulée) 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Résultat (série simulée) », seul",
+   "obtenu": "écran « Résultat »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/serie/4e0ac6ed-a0db-4090-acce-e5593461fbb0 ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M211",
+   "quoi": "Choix de la cible demandé, puis Photo 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/photo ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M212",
+   "quoi": "Choix de la cible demandé, puis Photo 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/photo ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M213",
+   "quoi": "Choix de la cible demandé, puis Photo 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Photo », seul",
+   "obtenu": "écran « Photo »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/photo ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M214",
+   "quoi": "Choix de la cible demandé, puis Tir simulé 40 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir simulé », seul",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 40 ms plus tard : adresse #/essai ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M215",
+   "quoi": "Choix de la cible demandé, puis Tir simulé 450 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir simulé », seul",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 450 ms plus tard : adresse #/essai ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  },
+  {
+   "id": "M216",
+   "quoi": "Choix de la cible demandé, puis Tir simulé 850 ms après (chaque lecture retardée de 350 ms)",
+   "resultat": "réussi",
+   "attendu": "écran « Tir simulé », seul",
+   "obtenu": "écran « Tire quand tu veux. »",
+   "preuve": null,
+   "etapes": "départ #/progression ; lectures retardées de 350 ms ; adresse #/cible ; 850 ms plus tard : adresse #/essai ; attendre 2900 ms",
+   "source": "A2-matrice-350ms-suite.json (second passage, écran de départ « Choix de la cible »)"
+  }
+ ]
+}

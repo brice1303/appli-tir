@@ -1,0 +1,9 @@
+OK      D37 pastille_seule : le point central n'est plus proposé | 0 impact(s) dans la pastille ; 6 trous retrouvés sur 6 autour ; pastille vue par l'appli : True, 24 mm
+ECHEC   D37 pastille_trou_dedans : un vrai trou dans la pastille est proposé | 1 impact(s) dans la pastille : [(3.3, -2.2, 'sans réserve')] ; trou vrai en (6, -4), écart 3.24 mm ; 6 sur 6 autour
+ECHEC   D37 pastille_trou_au_centre : un vrai trou dans la pastille est proposé | 0 impact(s) dans la pastille : [] ; trou vrai en (0, 0), écart nan mm ; 6 sur 6 autour
+OK      D37 pastille_trou_56_dedans : un vrai trou dans la pastille est proposé | 1 impact(s) dans la pastille : [(-5.0, 5.0, 'sans réserve')] ; trou vrai en (-5, 5), écart 0.06 mm ; 6 sur 6 autour
+OK      D37 pastille_trou_56_dedans (taille 5.6 indiquée) : un vrai trou dans la pastille est proposé | 1 impact(s) dans la pastille : [(-5.0, 5.0, 'sans réserve')] ; trou vrai en (-5, 5), écart 0.06 mm ; 6 sur 6 autour
+ECHEC   D37 pastille_10mm_hors_noir : le point central n'est plus proposé | 3 impact(s) dans la pastille ; 6 trous retrouvés sur 6 autour ; pastille vue par l'appli : False, None mm
+OK      D37 console | []
+
+4 réussis, 3 échecs, 0 non faits, 0 constats / 7

@@ -1,0 +1,28 @@
+OK      Matériel, feuille « Nouvelle arme » fermée par {'annuler': '« Annuler »', 'echap': 'la touche Échap', 'voile': 'un toucher hors de la feuille'} : toucher aussitôt ignoré, toucher à 0,5 s pris | feuille fermée : True ; toucher 20 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 509 ms après : pris
+OK      Matériel, feuille « Nouvelle arme » fermée par {'annuler': '« Annuler »', 'echap': 'la touche Échap', 'voile': 'un toucher hors de la feuille'} : toucher aussitôt ignoré, toucher à 0,5 s pris | feuille fermée : True ; toucher 14 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris
+OK      Matériel, feuille « Nouvelle arme » fermée par {'annuler': '« Annuler »', 'echap': 'la touche Échap', 'voile': 'un toucher hors de la feuille'} : toucher aussitôt ignoré, toucher à 0,5 s pris | feuille fermée : True ; toucher 16 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 509 ms après : pris
+OK      Matériel, feuille « Nouveau lot de munitions » fermée par « Annuler » : toucher aussitôt ignoré, toucher à 0,5 s pris | feuille fermée : True ; toucher 10 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris
+OK      Matériel, feuille « Nouvelle séance » fermée par « Annuler » : toucher aussitôt ignoré, toucher à 0,5 s pris | feuille fermée : True ; toucher 17 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris
+OK      Matériel, toucher 400 ms après la fermeture (juste après le tiers de seconde) : pris | feuille fermée : True ; toucher 11 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 409 ms après : pris
+OK      Matériel, « Annuler » touché trois fois de suite au même endroit (rebonds) : feuille fermée, rien d'autre ne s'ouvre, même écran | #/materiel
+ECHEC   Matériel, « Enregistrer » une arme touché trois fois (rebonds) : une seule arme, feuille fermée, rien d'autre ne s'ouvre | ["Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut", "Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)"]
+OK      Matériel : arme renommée, stock du lot corrigé, séance modifiée, chaque fiche rouverte une demi-seconde au plus après la fermeture de la précédente | ["Arme renommée 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut", "Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)", 'Lot feuilles .22 LR (5,6 mm) · 75 cartouches', '1er décembre 2026 Stand couvert Contrôlée']
+ECHEC   Matériel : séance puis lot supprimés en deux touchers, l'arme reste et n'a plus de lot | ["Arme renommée 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut", "Arme feuilles 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm)"] ; annonce : Lot « Lot feuilles » supprimé. « Arme renommée », « Arme feuilles » ne suivent plus de stock.
+OK      Matériel : dix ouvertures et fermetures rapprochées, aucun voile ne reste, l'écran répond | 0 voile(s) restant(s)
+INFO    Matériel au clavier : Échap rend le focus au bouton d'origine ; Entrée aussitôt rouvre la feuille (le clavier n'est pas retenu) | focus : btn-arme-ajouter ; feuille rouverte : Nouvelle arme
+OK      Matériel : console | []
+OK      Tir, feuille « Ton arme pour les prochaines séries » fermée : toucher aussitôt sur « Essayer sans caméra » ignoré, à 0,5 s pris | feuille fermée : True ; toucher 18 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 507 ms après : pris
+OK      Tir, « Quitter la série ? » puis « Continuer la série » (touché deux fois) : la série continue ; un tir touché aussitôt est ignoré, un tir une demi-seconde après est compté | feuille : 'Quitter la série ?\n\nTu as 2 impacts comptés.\n\nGarder et voir' ; impacts : 2 → 2 → 3
+OK      Tir, « Garder et voir le résultat » touché deux fois : une seule série de 3 impacts, résultat affiché, aucune feuille ouverte | 1 série(s), 3 impacts, #/serie/
+ECHEC   Résultat, feuille « Arme de cette série » fermée : toucher aussitôt ignoré, à 0,5 s pris | feuille fermée : True ; toucher 12 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 506 ms après : IGNORÉ
+OK      Résultat : l'arme de la série se change depuis la feuille, l'écran suit | choix proposés : ["Arme renommée1/4 de minute d'angle, 25 m", "Arme feuilles1/4 de minute d'angle, 25 m", "Seconde arme1/4 de minute d'angle, 25 m,", 'Autre distance ou autre réglage, pour ce', 'Annuler'] ; après : Calculé pour : Seconde arme · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm). | aucune feuille
+OK      Résultat, feuille « Supprimer cette série ? » fermée : toucher aussitôt ignoré, à 0,5 s pris | feuille fermée : True ; toucher 13 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 507 ms après : pris
+OK      Résultat : série supprimée depuis sa feuille, retour à un écran qui répond | #/progression
+OK      Tir : console | []
+OK      Photo : analyse, un rond retiré, « Annuler », validation : le parcours tient (12 impacts) | 12 → 11 → 12 ; résultat 12
+OK      Photo, feuille « Date du tir » fermée par « Annuler » : toucher aussitôt ignoré, à 0,5 s pris | feuille fermée : True ; toucher 27 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 510 ms après : pris
+OK      Photo, « Enregistrer » la date touché deux fois : date gardée (20 décembre), feuille fermée, rien d'autre ne s'ouvre | 2026-12-20T11:00:00.000Z
+OK      Photo, résultat : feuille « Ton arme » (réglage de la série) fermée : toucher aussitôt ignoré, à 0,5 s pris | feuille fermée : True ; toucher 19 ms après : ignoré ; voiles restants avant le second : 0 ; toucher 507 ms après : pris
+OK      Photo : console | []
+
+22 réussis, 3 échecs, 0 non faits, 1 constats / 26

@@ -1,0 +1,8 @@
+OK      photo, « Valider » : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/serie/…', 'cible': 'c50', 'titre': 'Résultat', 'series': 1, 'armes': 0}
+OK      photo, « Choisir une autre photo » : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/photo', 'cible': 'c50', 'titre': 'Photo', 'series': 0, 'armes': 0}
+OK      photo, résultat, « Ce tir date d'un autre jour ? » : deux touchers au même endroit donnent le même état qu'un seul | un toucher : {'route': '#/serie/…', 'feuille': 'Date du tir', 'cible': 'c50', 'titre': 'Résultat', 'series': 1, 'armes': 0}
+OK      photo, toucher sur un endroit libre (un impact à ajouter) : deux touchers rapprochés font comme un seul | impacts en plus ou en moins : {'un': 1, 'deux collés': 1, 'deux à 150 ms': 1, 'deux à 300 ms': 1}
+OK      photo, toucher sur un rond (un impact à retirer) : deux touchers rapprochés font comme un seul | impacts en plus ou en moins : {'un': -1, 'deux collés': -1, 'deux à 150 ms': -1, 'deux à 300 ms': -1}
+
+5 réussis, 0 échecs, 0 non faits, 0 constats / 5
+fini 0

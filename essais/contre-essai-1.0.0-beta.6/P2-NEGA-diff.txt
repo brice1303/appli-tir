@@ -1,0 +1,4 @@
+749c749
+<     if (moi !== tour) return;   // un autre écran a été demandé pendant la lecture du lot
+---
+>     // contrôle négatif du testeur : protection retirée

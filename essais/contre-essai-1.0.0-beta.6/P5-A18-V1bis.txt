@@ -1,0 +1,10 @@
+V1-bloca RÉUSSI Tir simulé, 2 impacts ; « Terminer » (bloc d'écriture retenu 2,5 s) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge — avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : 2 impacts, 2 tirs partis, 30 images ; feuille ouverte : None ; écran inerte : True
+V1-blocb RÉUSSI Pendant l'enregistrement, plus aucune image n'est analysée — 30 images avant, 30 après 1,8 s
+V1-blocc RÉUSSI Ensuite : le résultat montre 2 impacts, la série est gardée une fois avec 2 impacts, rien n'attend, et l'écran du résultat n'est pas inerte — résultat : 2 impacts ; séries [2] ; série interrompue : None ; inerte : False ; écarts : aucun
+V1-blocd RÉUSSI L'onglet Tir obéit ; l'accueil est sans « Série interrompue » ; un nouveau tir simulé démarre et compte — bloc « Série interrompue » : False ; nouveau tir parti : True ; erreurs aucune
+V1-fina RÉUSSI Tir simulé, 2 impacts ; « Terminer » (fin d'écriture annoncée 3 s en retard) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge — avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : 2 impacts, 2 tirs partis, 30 images ; feuille ouverte : None ; écran inerte : True
+V1-finb RÉUSSI Pendant l'enregistrement, plus aucune image n'est analysée — 30 images avant, 30 après 1,8 s
+V1-finc RÉUSSI Ensuite : le résultat montre 2 impacts, la série est gardée une fois avec 2 impacts, rien n'attend, et l'écran du résultat n'est pas inerte — résultat : 2 impacts ; séries [2] ; série interrompue : None ; inerte : False ; écarts : aucun
+V1-find RÉUSSI L'onglet Tir obéit ; l'accueil est sans « Série interrompue » ; un nouveau tir simulé démarre et compte — bloc « Série interrompue » : False ; nouveau tir parti : True ; erreurs aucune
+
+P5-A18-serie-figee-V1bis : 8 contrôles, 8 réussis, 0 échecs, 0 non lancés — P5-A18-serie-figee-V1bis.json

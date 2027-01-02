@@ -1,0 +1,23 @@
+{
+ "amas_5.6_noir": {
+  "depart": 8,
+  "balles": 10,
+  "doubles_ajoutes": [
+   "affirmé",
+   "sans certitude"
+  ],
+  "fin": 10,
+  "message": "Le compte y est : 10 coups, 10 impacts.",
+  "avec_taille": 10
+ },
+ "amas_9_noir": {
+  "depart": 8,
+  "balles": 10,
+  "doubles_ajoutes": [
+   "affirmé"
+  ],
+  "fin": 9,
+  "message": "Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton.",
+  "avec_taille": 10
+ }
+}

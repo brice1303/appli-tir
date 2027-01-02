@@ -1,0 +1,237 @@
+[
+ {
+  "code": "1.1 première ouverture mène au choix de cible",
+  "ok": true,
+  "detail": "http://localhost:8090/app/?graine=7#/cible"
+ },
+ {
+  "code": "1.2 six cibles proposées",
+  "ok": true,
+  "detail": "['carabine-10m', 'pistolet-10m', 'c50', 'pistolet-vitesse-25m', 'carabine-50m', 'carabine-300m']"
+ },
+ {
+  "code": "1.3 C50 du catalogue = cahier des charges (zones 50…500 mm, mouche 25 mm)",
+  "ok": true,
+  "detail": "zones=[(10, 50), (9, 100), (8, 150), (7, 200), (6, 250), (5, 300), (4, 350), (3, 400), (2, 450), (1, 500)] mouche=25 visuel=200"
+ },
+ {
+  "code": "1.4 #/essai sans cible choisie renvoie au choix de cible",
+  "ok": true,
+  "detail": "#/cible"
+ },
+ {
+  "code": "1.5 #/direct sans cible choisie renvoie au choix de cible",
+  "ok": true,
+  "detail": "#/cible"
+ },
+ {
+  "code": "1.6 choix de la cible mène à l'accueil",
+  "ok": true,
+  "detail": "{\"route\": \"#/tir\", \"cible\": \"c50\", \"arme\": null, \"tir\": null}"
+ },
+ {
+  "code": "1.7 la cible est gardée après rechargement",
+  "ok": true,
+  "detail": "{\"route\": \"#/tir\", \"cible\": \"c50\", \"arme\": null, \"tir\": null}"
+ },
+ {
+  "code": "2.1 accueil : cible, Tirer en direct, Essayer sans caméra",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Tirer en direct | Essayer sans caméra |  | L'essai sans caméra simule une cible et des tirs, pour voir comment ça marche. |  | Tir | Pr"
+ },
+ {
+  "code": "2.2 l'essai est annoncé comme simulé dès l'accueil",
+  "ok": true,
+  "detail": "texte : « L'essai sans caméra simule une cible et des tirs… »"
+ },
+ {
+  "code": "2.3 pas de « Dernière série » tant qu'il n'y en a pas",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "3.1 cible trouvée sans saisie, comptage démarré seul",
+  "ok": true,
+  "detail": "« compte » atteint en 1300 ms ; boutons désactivés avant : [True, True]"
+ },
+ {
+  "code": "3.2 consigne « Tire quand tu veux. »",
+  "ok": true,
+  "detail": "Tire quand tu veux."
+ },
+ {
+  "code": "3.3 centre et échelle trouvés (simulateur : centre 252;232)",
+  "ok": true,
+  "detail": "x=251.5 y=231.2 rayon=125.0px mm/px=0.8001 -> rond noir mesuré 200.0 mm"
+ },
+ {
+  "code": "3.4 cinq tirs simulés -> cinq impacts comptés",
+  "ok": true,
+  "detail": "impacts=5 vérité=5 non comptés=0"
+ },
+ {
+  "code": "3.5 position des impacts à moins de 2 mm de la vérité simulée",
+  "ok": true,
+  "detail": "écarts mm : 0.98, 0.22, 0.42, 0.59, 0.35"
+ },
+ {
+  "code": "3.6 compteur et pluriel",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "3.7 « Annuler » retire le dernier impact",
+  "ok": true,
+  "detail": "4 impacts, compteur 4 impacts"
+ },
+ {
+  "code": "3.8 l'impact annulé n'est pas recompté (le trou reste à l'image)",
+  "ok": true,
+  "detail": "après 4 s : 4 impacts"
+ },
+ {
+  "code": "3.9 un tir après annulation est compté et numéroté 5",
+  "ok": true,
+  "detail": "n=[1, 2, 3, 4, 5] dernier=(6.5;9.4) vérité 6e=(6.5;9.5)"
+ },
+ {
+  "code": "3.10 « Terminer » ouvre le résultat",
+  "ok": true,
+  "detail": "#/serie/6e6924bb-f968-4e81-adab-93316057cf60"
+ },
+ {
+  "code": "5.1 groupement affiché = plus grand écart recalculé (vérité, à 2 mm près)",
+  "ok": true,
+  "detail": "affiché 67.0 mm ; vérité 66.94 ; détecté 66.85"
+ },
+ {
+  "code": "5.2 groupement affiché = arrondi du calcul sur les impacts détectés",
+  "ok": true,
+  "detail": "affiché 67.0 ; calcul 66.85"
+ },
+ {
+  "code": "5.3 nombre d'impacts",
+  "ok": true,
+  "detail": "5"
+ },
+ {
+  "code": "5.4 score (sans calibre, au centre du trou) recalculé",
+  "ok": true,
+  "detail": "affiché « 44sur 50 » ; calcul détecté 44 ; calcul vérité 44 ; mention « 1 mouche. Compté au centre du trou. »"
+ },
+ {
+  "code": "5.5 phrase du centre du groupement",
+  "ok": true,
+  "detail": "affiché « 24 mm à droite et 20 mm en haut » ; attendu « 24 mm à droite et 20 mm en haut » ; vérité « 24 mm à droite et 20 mm en haut »"
+ },
+ {
+  "code": "5.6 mention « Tir simulé : ce n'est pas un résultat de stand »",
+  "ok": true,
+  "detail": "Tir simulé : ce n'est pas un résultat de stand."
+ },
+ {
+  "code": "5.7 l'arme n'a pas été demandée avant le résultat",
+  "ok": true,
+  "detail": "Réglage Indique ton arme pour avoir le réglage en clics. Indiquer mon arme"
+ },
+ {
+  "code": "5.8 tracé : chaque pastille est à la position de l'impact (droite/gauche, haut/bas)",
+  "ok": true,
+  "detail": "tracé=[(11.96, -24.18), (40.34, -36.1), (35.75, -50.76), (27.7, 1.39), (6.53, 9.36)]"
+ },
+ {
+  "code": "5.9 feuille de l'arme : valeurs proposées par défaut (1/4 MOA, 25 m pour la C50)",
+  "ok": true,
+  "detail": "{\"clic\": \"0.25|moa\", \"d\": \"25\", \"cal\": \"5.6\"}"
+ },
+ {
+  "code": "5.10 réglage en clics 1/4 MOA à 25 m (1 clic = 1,818 mm), sens en toutes lettres",
+  "ok": true,
+  "detail": "affiché « Réglage Dérive : 13 clics vers la gauche Hausse : 11 clics vers le bas Modifier mon arme » ; attendu « Dérive : 13 clics vers la gauche » et « Hausse : 11 clics vers le bas » ; d'après la vérité : 13 et 11 clics"
+ },
+ {
+  "code": "5.11 score avec calibre .22 (bord du trou = centre moins 2,8 mm)",
+  "ok": true,
+  "detail": "affiché « 46sur 50 » « 1 mouche. » ; calcul 46 (mouches 1)"
+ },
+ {
+  "code": "5.12 l'arme est gardée",
+  "ok": true,
+  "detail": "{\"clicValeur\": 0.25, \"clicUnite\": \"moa\", \"distanceM\": 25, \"calibreMm\": 5.6}"
+ },
+ {
+  "code": "5.13 réglage en clics 0,1 mrad à 25 m (1 clic = 2,5 mm)",
+  "ok": true,
+  "detail": "affiché « Réglage Dérive : 10 clics vers la gauche Hausse : 8 clics vers le bas Modifier mon arme » ; attendu « Dérive : 10 clics vers la gauche » et « Hausse : 8 clics vers le bas »"
+ },
+ {
+  "code": "6.1 la série est listée dans Progression",
+  "ok": true,
+  "detail": "Progression |  | 1 série gardée sur ce téléphone. Les courbes arrivent dans une prochaine version. |  | 27 déc., 12:01 | 5 impacts · groupement 67 mm · 46 points | Tir simulé | Tir | Progression | Mat"
+ },
+ {
+  "code": "6.2 la série se rouvre depuis la liste",
+  "ok": true,
+  "detail": "#/serie/6e6924bb-f968-4e81-adab-93316057cf60"
+ },
+ {
+  "code": "2.4 l'accueil montre la dernière série",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:01 | 5 impacts · groupement 67 mm · 46 points | Tir simulé | Tirer en direct | Essayer sans caméra |  | L'essai sans caméra simule une cible et des tirs, pour voir comment ça marche. |  | Tir | Progression "
+ },
+ {
+  "code": "6.3 la série est toujours là après rechargement",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "6.4 stockage dans IndexedDB",
+  "ok": true,
+  "detail": "bases=[{'name': 'tir', 'version': 1}] localStorage={'ls': [], 'ss': [], 'cookies': ''}"
+ },
+ {
+  "code": "6.5 suppression : confirmation demandée",
+  "ok": true,
+  "detail": "Supprimer cette série ? |  | Elle sera effacée de ce téléphone. Ce n'est pas réversible. |  | Supprimer | Garder la série"
+ },
+ {
+  "code": "6.6 « Garder la série » ne supprime rien",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "6.7 série supprimée, retour à la liste avec un message",
+  "ok": true,
+  "detail": "Progression |  | Série supprimée. |  | Aucune série pour l'instant. |  | Tirer ma première série | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "6.8 retour arrière après suppression : message clair, pas d'erreur",
+  "ok": true,
+  "detail": "#/serie/6e6924bb-f968-4e81-adab-93316057cf60 : Série |  | Cette série n'existe plus. |  | Voir mes séries | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "9 onglet Matériel : dit qu'il n'est pas construit",
+  "ok": true,
+  "detail": "Matériel |  | Ici : tes armes, tes munitions et ton carnet de tir. |  | Pas encore construit dans cette version. |  | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "9 onglet Minuteur : dit qu'il n'est pas construit",
+  "ok": true,
+  "detail": "Minuteur |  | Ici : le minuteur libre et les épreuves du TAR, avec les gongs. |  | Pas encore construit dans cette version. |  | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "9 quatre onglets : Tir, Progression, Matériel, Minuteur",
+  "ok": true,
+  "detail": "['Tir', 'Progression', 'Matériel', 'Minuteur']"
+ },
+ {
+  "code": "10 aucune requête vers un autre site pendant tout le parcours",
+  "ok": true,
+  "detail": "69 requêtes, externes : []"
+ },
+ {
+  "code": "0 aucune erreur dans la console pendant le parcours",
+  "ok": true,
+  "detail": "[]"
+ }
+]

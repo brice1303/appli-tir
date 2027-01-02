@@ -1,0 +1,723 @@
+{
+ "A": [
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 1",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 2",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 3",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 4",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 5",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 6",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 7",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 8",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 9",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 10",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 11",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 12",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 13",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 14",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 1, deux onglets rechargés au même instant, essai 15",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 1",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 2",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 3",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 4",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 5",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 6",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 7",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 8",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 9",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 10",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 11",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 12",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 13",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 14",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 2, deux onglets rechargés au même instant, essai 15",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 1",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 2",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 3",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 4",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 5",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 6",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 7",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 8",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 9",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 10",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 11",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 12",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 13",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 14",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "A, navigateur 3, deux onglets rechargés au même instant, essai 15",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  }
+ ],
+ "B": [
+  {
+   "cas": "vraies données de la bêta 3, essai 1",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  },
+  {
+   "cas": "vraies données de la bêta 3, essai 2",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  },
+  {
+   "cas": "vraies données de la bêta 3, essai 3",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  },
+  {
+   "cas": "vraies données de la bêta 3, essai 4",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  },
+  {
+   "cas": "vraies données de la bêta 3, essai 5",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  },
+  {
+   "cas": "vraies données de la bêta 3, essai 6",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  },
+  {
+   "cas": "vraies données de la bêta 3, essai 7",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  },
+  {
+   "cas": "vraies données de la bêta 3, essai 8",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true,
+   "versions": [
+    "1.0.0-beta.3",
+    "1.0.0-beta.4",
+    "1.0.0-beta.4"
+   ],
+   "fiches_avant_les_deux_onglets": 0
+  }
+ ],
+ "C": [
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 1",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 2",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 3",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 4",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 5",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 6",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 7",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 8",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 9",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "C, trois onglets rechargés au même instant, essai 10",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  }
+ ],
+ "D": [
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 1",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 2",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 3",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 4",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 5",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 6",
+   "fiches": [
+    "Mon arme",
+    "Mon arme"
+   ],
+   "meme_arme": false,
+   "bon": false
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 7",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 8",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 9",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 10",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 11",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 12",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 13",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 14",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 15",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 16",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 17",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 18",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 19",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  },
+  {
+   "cas": "D, code du second passage, deux onglets rechargés au même instant, essai 20",
+   "fiches": [
+    "Mon arme"
+   ],
+   "meme_arme": true,
+   "bon": true
+  }
+ ]
+}

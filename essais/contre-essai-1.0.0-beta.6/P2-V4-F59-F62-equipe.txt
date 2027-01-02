@@ -1,0 +1,6 @@
+F59 RÉUSSI     Écran en retard — règlement du TAR lent, lecture du stockage lente, photo lente à lire, caméra lente à répondre : chaque fois, l'écran ouvert en dernier reste seul à l'écran
+F60 RÉUSSI     Action en retard — cible choisie, série terminée, photo validée, épreuve démarrée, feuille des sons, liste d'un écran quitté : avec un stockage lent, l'écran demandé en dernier reste seul ; deux séries gardées une fois chacune, aucun minuteur lancé derrière un écran
+F61 RÉUSSI     Résultat en retard — série avec munitions ouverte puis onglet Tir : l'accueil reste ; match arrêté puis retour, lecture du lot lente ou enregistrement lent : la liste du minuteur reste, le match est proposé à la reprise ; match gardé avec un enregistrement lent : pas de reprise pendant qu'il dure, gardé une fois, cartouches sorties une fois ; un match commencé pendant un enregistrement plus ancien n'est ni arrêté ni effacé ; aucune erreur
+F62 RÉUSSI     Règlement injoignable, cible simulée pleine, série interrompue et photo — règlement injoignable : message en français, onglet signalé, second toucher qui recharge ; carabine 10 m simulée : 26 tirs partis et comptés, puis cible dite pleine ; série interrompue toujours proposée après une photo validée, 2 impacts gardés
+
+4 réussis sur 4 en 117.6 s

@@ -1,0 +1,47 @@
+OK      a1_biais_gauche_56.png : cible trouvée | écran de correction en 0.7 s
+OK      a1_biais_gauche_56.png : photo redressée | redresse = True
+ECHEC   a1_biais_gauche_56.png : proposition, taille des trous non indiquée | {"proposes": 13, "doutes": 2, "visibles": 14, "retrouves": 13, "par_genre": {"clair": "6/6", "brun": "2/2", "brunClair": "1/1", "sombre": "2/2", "amas": "2/3"}, "ecart_max": 0.28, "ecart_moyen": 0.13, "inventes": 0, "inventes_ou": [], "sur_pastille": 0, "sur_invisible": 0, "trouMm_appli": 5.9, "redresse": true, "manques": [[25.5, 31, "amas"]], "doutes_justes": 2}
+OK      a1_biais_gauche_56.png : écart à la vérité < 1,5 mm (taille non indiquée) | écart maximal 0.28 mm, moyen 0.13 mm sur 13 trous retrouvés
+OK      a1_biais_gauche_56.png : proposition, taille indiquée (5.6 mm) | {"proposes": 14, "doutes": 3, "visibles": 14, "retrouves": 14, "par_genre": {"clair": "6/6", "brun": "2/2", "brunClair": "1/1", "sombre": "2/2", "amas": "3/3"}, "ecart_max": 0.3, "ecart_moyen": 0.14, "inventes": 0, "inventes_ou": [], "sur_pastille": 0, "sur_invisible": 0, "trouMm_appli": 5.3, "redresse": true, "manques": [], "doutes_justes": 3}
+OK      a1_biais_gauche_56.png : écart à la vérité < 1,5 mm (taille indiquée) | écart maximal 0.3 mm, moyen 0.14 mm
+OK      a1_biais_gauche_56.png : résultat = mon recalcul | affiché : 14 impacts, groupement 287mm, score 107sur 140, « Compté au centre du trou. », centre « 8,3 mm à droite et 3,1 mm en bas » ; recalculé : 14 impacts, groupement 286.80 mm, score 107 sur 140, 0 mouche(s), centre +8.3 mm à droite, -3.1 mm en haut
+INFO    a1_biais_gauche_56.png : résultat comparé à la vérité (sans retouche) | groupement vrai des 14 trous visibles 286.9 mm, affiché 287mm ; score vrai au centre du trou 107, affiché 107sur 140
+OK      a1_biais_gauche_56.png : photo gardée et montrée dans le résultat | 14 marques pour 14 impacts ; mention « d'après une photo » : oui ; bandeau tir simulé : None
+OK      a1_biais_gauche_56.png : série retrouvée dans Progression après rechargement | ligne « 27 déc., 16:59 14 impacts · groupement 287 mm · 107 points Photo » ; mêmes valeurs : True ; photo de 836 px de large
+OK      a1_biais_gauche_56.png : console | console : [] ; requêtes hors appli : []
+OK      a2_biais_droit_9.png : cible trouvée | écran de correction en 0.7 s
+OK      a2_biais_droit_9.png : photo redressée | redresse = True
+ECHEC   a2_biais_droit_9.png : proposition, taille des trous non indiquée | {"proposes": 14, "doutes": 2, "visibles": 13, "retrouves": 11, "par_genre": {"clair": "6/6", "brun": "2/2", "brunClair": "0/1", "sombre": "1/2", "amas": "2/2"}, "ecart_max": 4.33, "ecart_moyen": 2.01, "inventes": 2, "inventes_ou": [[-113.7, 121.6, false], [55.5, 151.8, false]], "sur_pastille": 1, "sur_invisible": 0, "trouMm_appli": 9.5, "redresse": true, "manques": [[-110, 125, "sombre"], [60, 150, "brunClair"]], "doutes_justes": 2}
+ECHEC   a2_biais_droit_9.png : écart à la vérité < 1,5 mm (taille non indiquée) | écart maximal 4.33 mm, moyen 2.01 mm sur 11 trous retrouvés
+ECHEC   a2_biais_droit_9.png : proposition, taille indiquée (9 mm) | {"proposes": 14, "doutes": 2, "visibles": 13, "retrouves": 11, "par_genre": {"clair": "6/6", "brun": "2/2", "brunClair": "0/1", "sombre": "1/2", "amas": "2/2"}, "ecart_max": 4.33, "ecart_moyen": 2.01, "inventes": 2, "inventes_ou": [[-113.7, 121.6, false], [55.5, 151.8, false]], "sur_pastille": 1, "sur_invisible": 0, "trouMm_appli": 8.5, "redresse": true, "manques": [[-110, 125, "sombre"], [60, 150, "brunClair"]], "doutes_justes": 2}
+ECHEC   a2_biais_droit_9.png : écart à la vérité < 1,5 mm (taille indiquée) | écart maximal 4.33 mm, moyen 2.01 mm
+OK      a2_biais_droit_9.png : résultat = mon recalcul | affiché : 14 impacts, groupement 303mm, score 103sur 140, « 1 mouche. Compté au centre du trou. », centre « 11 mm à droite et 12 mm en bas » ; recalculé : 14 impacts, groupement 302.95 mm, score 103 sur 140, 1 mouche(s), centre +10.6 mm à droite, -12.5 mm en haut
+INFO    a2_biais_droit_9.png : résultat comparé à la vérité (sans retouche) | groupement vrai des 13 trous visibles 303.0 mm, affiché 303mm ; score vrai au centre du trou 93, affiché 103sur 140
+OK      a2_biais_droit_9.png : photo gardée et montrée dans le résultat | 14 marques pour 14 impacts ; mention « d'après une photo » : oui ; bandeau tir simulé : None
+OK      a2_biais_droit_9.png : série retrouvée dans Progression après rechargement | ligne « 27 déc., 16:59 14 impacts · groupement 303 mm · 103 points Photo » ; mêmes valeurs : True ; photo de 900 px de large
+OK      a2_biais_droit_9.png : console | console : [] ; requêtes hors appli : []
+OK      a2_biais_droit_9_jpeg.jpg : cible trouvée | écran de correction en 0.7 s
+OK      a2_biais_droit_9_jpeg.jpg : photo redressée | redresse = True
+ECHEC   a2_biais_droit_9_jpeg.jpg : proposition, taille des trous non indiquée | {"proposes": 14, "doutes": 2, "visibles": 13, "retrouves": 11, "par_genre": {"clair": "6/6", "brun": "2/2", "brunClair": "0/1", "sombre": "1/2", "amas": "2/2"}, "ecart_max": 4.32, "ecart_moyen": 2.02, "inventes": 2, "inventes_ou": [[-113.7, 121.6, false], [55.5, 151.8, false]], "sur_pastille": 1, "sur_invisible": 0, "trouMm_appli": 9.5, "redresse": true, "manques": [[-110, 125, "sombre"], [60, 150, "brunClair"]], "doutes_justes": 2}
+ECHEC   a2_biais_droit_9_jpeg.jpg : écart à la vérité < 1,5 mm (taille non indiquée) | écart maximal 4.32 mm, moyen 2.02 mm sur 11 trous retrouvés
+ECHEC   a2_biais_droit_9_jpeg.jpg : proposition, taille indiquée (9 mm) | {"proposes": 14, "doutes": 2, "visibles": 13, "retrouves": 11, "par_genre": {"clair": "6/6", "brun": "2/2", "brunClair": "0/1", "sombre": "1/2", "amas": "2/2"}, "ecart_max": 4.32, "ecart_moyen": 2.02, "inventes": 2, "inventes_ou": [[-113.7, 121.6, false], [55.5, 151.8, false]], "sur_pastille": 1, "sur_invisible": 0, "trouMm_appli": 8.5, "redresse": true, "manques": [[-110, 125, "sombre"], [60, 150, "brunClair"]], "doutes_justes": 2}
+ECHEC   a2_biais_droit_9_jpeg.jpg : écart à la vérité < 1,5 mm (taille indiquée) | écart maximal 4.32 mm, moyen 2.02 mm
+OK      a2_biais_droit_9_jpeg.jpg : résultat = mon recalcul | affiché : 14 impacts, groupement 303mm, score 103sur 140, « 1 mouche. Compté au centre du trou. », centre « 11 mm à droite et 12 mm en bas » ; recalculé : 14 impacts, groupement 302.97 mm, score 103 sur 140, 1 mouche(s), centre +10.6 mm à droite, -12.5 mm en haut
+INFO    a2_biais_droit_9_jpeg.jpg : résultat comparé à la vérité (sans retouche) | groupement vrai des 13 trous visibles 303.0 mm, affiché 303mm ; score vrai au centre du trou 93, affiché 103sur 140
+OK      a2_biais_droit_9_jpeg.jpg : photo gardée et montrée dans le résultat | 14 marques pour 14 impacts ; mention « d'après une photo » : oui ; bandeau tir simulé : None
+OK      a2_biais_droit_9_jpeg.jpg : série retrouvée dans Progression après rechargement | ligne « 27 déc., 16:59 14 impacts · groupement 303 mm · 103 points Photo » ; mêmes valeurs : True ; photo de 900 px de large
+OK      a2_biais_droit_9_jpeg.jpg : console | console : [] ; requêtes hors appli : []
+ECHEC   a3_bas_cisaille_9.png : cible trouvée | refus après 0.1 s : « La photo est floue. Reprends-la en tenant le téléphone immobile. »
+OK      a4_paysage_56.png : cible trouvée | écran de correction en 0.6 s
+OK      a4_paysage_56.png : photo redressée | redresse = True
+OK      a4_paysage_56.png : proposition, taille des trous non indiquée | {"proposes": 10, "doutes": 0, "visibles": 10, "retrouves": 10, "par_genre": {"clair": "6/6", "brun": "2/2", "sombre": "2/2"}, "ecart_max": 0.37, "ecart_moyen": 0.1, "inventes": 0, "inventes_ou": [], "sur_pastille": 0, "sur_invisible": 0, "trouMm_appli": 6, "redresse": true, "manques": [], "doutes_justes": 0}
+OK      a4_paysage_56.png : écart à la vérité < 1,5 mm (taille non indiquée) | écart maximal 0.37 mm, moyen 0.1 mm sur 10 trous retrouvés
+OK      a4_paysage_56.png : proposition, taille indiquée (5.6 mm) | {"proposes": 10, "doutes": 0, "visibles": 10, "retrouves": 10, "par_genre": {"clair": "6/6", "brun": "2/2", "sombre": "2/2"}, "ecart_max": 0.37, "ecart_moyen": 0.1, "inventes": 0, "inventes_ou": [], "sur_pastille": 0, "sur_invisible": 0, "trouMm_appli": 5.3, "redresse": true, "manques": [], "doutes_justes": 0}
+OK      a4_paysage_56.png : écart à la vérité < 1,5 mm (taille indiquée) | écart maximal 0.37 mm, moyen 0.1 mm
+OK      a4_paysage_56.png : résultat = mon recalcul | affiché : 10 impacts, groupement 208mm, score 84sur 100, « Compté au centre du trou. », centre « 9,0 mm à gauche et 6,2 mm en bas » ; recalculé : 10 impacts, groupement 208.02 mm, score 84 sur 100, 0 mouche(s), centre -9.0 mm à droite, -6.2 mm en haut
+INFO    a4_paysage_56.png : résultat comparé à la vérité (sans retouche) | groupement vrai des 10 trous visibles 207.8 mm, affiché 208mm ; score vrai au centre du trou 84, affiché 84sur 100
+OK      a4_paysage_56.png : photo gardée et montrée dans le résultat | 10 marques pour 10 impacts ; mention « d'après une photo » : oui ; bandeau tir simulé : None
+OK      a4_paysage_56.png : série retrouvée dans Progression après rechargement | ligne « 27 déc., 16:59 10 impacts · groupement 208 mm · 84 points Photo » ; mêmes valeurs : True ; photo de 715 px de large
+OK      a4_paysage_56.png : console | console : [] ; requêtes hors appli : []
+
+31 réussis, 10 échecs, 0 non faits, 4 constats / 45

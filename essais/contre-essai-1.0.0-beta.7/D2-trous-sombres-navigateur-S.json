@@ -1,0 +1,84 @@
+{
+ "nom": "D2-trous-sombres-navigateur-S",
+ "date": "2026-12-30T20:37:33+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 76.1,
+ "faits": 8,
+ "reussis": 2,
+ "echecs": 6,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "d-vit25-neuve-petite",
+   "quoi": "Pistolet vitesse 25 m neuve, petite dans la photo (rond noir de 153 points sur 900) : la bêta 7 ne propose pas plus d'impacts inventés que la bêta 6",
+   "resultat": "échec",
+   "attendu": "0 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 0 (0 à vérifier) puis 0 (0 à vérifier) ; bêta 7 16 (12 à vérifier) puis 0 (0 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible pistolet-vitesse-25m ; « Analyser une photo » ; photo de synthèse d-vit25-neuve-petite.png (générateur de l'équipe, retouche du testeur)"
+  },
+  {
+   "id": "d-vit25-neuve-grande",
+   "quoi": "Pistolet vitesse 25 m neuve, grande dans la photo (rond noir de 333 points) : la bêta 7 ne propose pas plus d'impacts inventés que la bêta 6",
+   "resultat": "réussi",
+   "attendu": "0 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 0 (0 à vérifier) puis 0 (0 à vérifier) ; bêta 7 0 (0 à vérifier) puis 0 (0 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible pistolet-vitesse-25m ; « Analyser une photo » ; photo de synthèse d-vit25-neuve-grande.png (générateur de l'équipe, retouche du testeur)"
+  },
+  {
+   "id": "d-c50-neuve-temoin",
+   "quoi": "C50 neuve, témoin sans ombre : la bêta 7 ne propose pas plus d'impacts inventés que la bêta 6",
+   "resultat": "réussi",
+   "attendu": "0 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 0 (0 à vérifier) puis 0 (0 à vérifier) ; bêta 7 0 (0 à vérifier) puis 0 (0 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible c50 ; « Analyser une photo » ; photo de synthèse d-c50-neuve-temoin.png (générateur de l'équipe, retouche du testeur)"
+  },
+  {
+   "id": "d-c50-neuve-bande-8mm",
+   "quoi": "C50 neuve, ombre en bande de 8 mm à bord net, moitié de la lumière : la bêta 7 ne propose pas plus d'impacts inventés que la bêta 6",
+   "resultat": "échec",
+   "attendu": "0 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 0 (0 à vérifier) puis 0 (0 à vérifier) ; bêta 7 38 (38 à vérifier) puis 17 (17 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible c50 ; « Analyser une photo » ; photo de synthèse d-c50-neuve-bande-8mm.png (générateur de l'équipe, retouche du testeur)"
+  },
+  {
+   "id": "d-c50-neuve-bande-8mm-douce",
+   "quoi": "C50 neuve, même bande, bord adouci sur 3 mm : la bêta 7 ne propose pas plus d'impacts inventés que la bêta 6",
+   "resultat": "échec",
+   "attendu": "0 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 0 (0 à vérifier) puis 0 (0 à vérifier) ; bêta 7 31 (31 à vérifier) puis 14 (14 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible c50 ; « Analyser une photo » ; photo de synthèse d-c50-neuve-bande-8mm-douce.png (générateur de l'équipe, retouche du testeur)"
+  },
+  {
+   "id": "d-c50-neuve-ombre-ronde",
+   "quoi": "C50 neuve, ombre ronde de 30 mm, moitié de la lumière : la bêta 7 ne propose pas plus d'impacts inventés que la bêta 6",
+   "resultat": "échec",
+   "attendu": "0 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 2 (1 à vérifier) puis 1 (0 à vérifier) ; bêta 7 21 (20 à vérifier) puis 9 (8 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible c50 ; « Analyser une photo » ; photo de synthèse d-c50-neuve-ombre-ronde.png (générateur de l'équipe, retouche du testeur)"
+  },
+  {
+   "id": "d-c50-gommettes",
+   "quoi": "C50 neuve, 4 gommettes noires de 15 mm plus sombres que l'encre : la bêta 7 ne propose pas plus d'impacts inventés que la bêta 6",
+   "resultat": "échec",
+   "attendu": "0 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 0 (0 à vérifier) puis 0 (0 à vérifier) ; bêta 7 20 (20 à vérifier) puis 4 (4 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible c50 ; « Analyser une photo » ; photo de synthèse d-c50-gommettes.png (générateur de l'équipe, retouche du testeur)"
+  },
+  {
+   "id": "d-c50-six-sombres",
+   "quoi": "C50, 6 trous sombres de 9 mm à bord déchiré : la bêta 7 propose 6 impacts",
+   "resultat": "échec",
+   "attendu": "6 impact(s)",
+   "obtenu": "impacts proposés, sans arme puis avec une arme de 9 mm : bêta 6 0 (0 à vérifier) puis 0 (0 à vérifier) ; bêta 7 7 (2 à vérifier) puis 7 (2 à vérifier)",
+   "preuve": null,
+   "etapes": "page neuve ; cible c50 ; « Analyser une photo » ; photo de synthèse d-c50-six-sombres.png (générateur de l'équipe, retouche du testeur)"
+  }
+ ]
+}

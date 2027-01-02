@@ -1,0 +1,66 @@
+{
+ "nom": "P5-A18-serie-figee-NEGB",
+ "date": "2026-12-30T15:09:17+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 53.8,
+ "faits": 6,
+ "reussis": 0,
+ "echecs": 6,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "V1-bloca",
+   "quoi": "Tir simulé, 2 impacts ; « Terminer » (bloc d'écriture retenu 2,5 s) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge",
+   "resultat": "échec",
+   "attendu": "2 impacts, aucun tir de plus, aucune feuille",
+   "obtenu": "avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : None impacts, None tirs partis, None images ; feuille ouverte : None ; écran inerte : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; bloc d'écriture retenu 2,5 s ; « Terminer » ; 0,25 s après : « Annuler », « Annuler », « Tirer un coup », la croix, Tab, Entrée"
+  },
+  {
+   "id": "V1-blocb",
+   "quoi": "Pendant l'enregistrement, plus aucune image n'est analysée",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "30 images avant, None après 1,8 s",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-bloc",
+   "quoi": "touchers pendant l'enregistrement",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "TimeoutError : Page.wait_for_selector: Timeout 20000ms exceeded.",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-fina",
+   "quoi": "Tir simulé, 2 impacts ; « Terminer » (fin d'écriture annoncée 3 s en retard) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge",
+   "resultat": "échec",
+   "attendu": "2 impacts, aucun tir de plus, aucune feuille",
+   "obtenu": "avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : None impacts, None tirs partis, None images ; feuille ouverte : None ; écran inerte : False",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; fin d'écriture annoncée 3 s en retard ; « Terminer » ; 0,25 s après : « Annuler », « Annuler », « Tirer un coup », la croix, Tab, Entrée"
+  },
+  {
+   "id": "V1-finb",
+   "quoi": "Pendant l'enregistrement, plus aucune image n'est analysée",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "30 images avant, None après 1,8 s",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "V1-fin",
+   "quoi": "touchers pendant l'enregistrement",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "TimeoutError : Page.wait_for_selector: Timeout 20000ms exceeded.",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

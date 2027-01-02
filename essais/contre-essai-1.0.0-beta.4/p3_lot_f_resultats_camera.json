@@ -1,0 +1,107 @@
+[
+ {
+  "lot": "F",
+  "code": "F60 caméra (film injecté) : la cible est trouvée seule, l'appli se rapproche",
+  "resultat": "réussi",
+  "detail": "prête en 2.4 s, 1 rapprochement(s), bandeau « Pistolet précision 25 m et 50 m (C50) »",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F61 caméra (film injecté) : 3 trous apparus, 3 impacts comptés, au bon endroit",
+  "resultat": "réussi",
+  "detail": "3 impacts en 16.0 s ; écart au plus 1.01 mm de la vérité du film",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F62 caméra (film injecté) : résultat sans bandeau « simulé », groupement, score et réglage égaux à mon recalcul",
+  "resultat": "réussi",
+  "detail": "77mm (mon calcul 77.1), 27sur 30 (mon calcul 27), ['Dérive : 11 clics vers la gauche', 'Hausse : 5 clics vers le haut'] (mon calcul ['Dérive : 11 clics vers la gauche', 'Hausse : 5 clics vers le haut']) ; Calculé pour : Pistolet · 1/4 de minute d'angle, 25 m, 9 mm.",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "B40 série à la caméra (film injecté) : le lot de l'arme par défaut baisse du nombre d'impacts",
+  "resultat": "réussi",
+  "detail": "stock 47 ; « 3 cartouches sorties du lot « Lot film ». Il en restait 47 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F63 la série à la caméra est dans Progression, sans étiquette « Tir simulé » ni « Photo »",
+  "resultat": "réussi",
+  "detail": "27 déc., 23:44 3 impacts · groupement 77 mm · 27 points",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F64 elle compte comme pratique dans le carnet",
+  "resultat": "réussi",
+  "detail": "[\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", 'Dernière pratique : 27 décembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F65 console et requêtes hors de l'appli",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F66 caméra : page rechargée en pleine série, l'accueil propose la série interrompue",
+  "resultat": "réussi",
+  "detail": "« Série interrompue : 2 impacts gardés. Garde-la ou efface-la avant d'en tirer une autre. » ; stock avant de la garder : 50",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "B41 série interrompue (caméra) puis gardée : le stock baisse du nombre d'impacts, une seule série",
+  "resultat": "réussi",
+  "detail": "2 impacts ; 1 série ; stock 48 ; « 2 cartouches sorties du lot « Lot film ». Il en restait 48 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "B42 série interrompue (caméra), « Garder et voir le résultat » touché deux fois dans le même instant : une seule série, cartouches sorties une seule fois",
+  "resultat": "réussi",
+  "detail": "2 impacts ; 1 série(s) ; stock 48 (attendu 48) ; écran : « 2 cartouches sorties du lot « Lot film ». Il en restait 48 après cette série. »",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "B43 caméra : « Quitter sans garder » ne garde rien et ne sort aucune cartouche",
+  "resultat": "réussi",
+  "detail": "feuille : Quitter la série ? |  | Tu as 1 impact compté. |  | Garder et voir le résultat | Quitter sans garder | Continuer la série ; 0 série ; stock 50",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F67 aucune caméra sur l'appareil : message qui dit quoi faire, « Réessayer », « Essayer sans caméra », « Retour » ; l'essai sans caméra démarre",
+  "resultat": "réussi",
+  "detail": "« Aucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra. » ; ['Réessayer', 'Essayer sans caméra', 'Retour'] ; essai sans caméra : True",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F68 caméra refusée (refus simulé) : message qui dit quoi faire, « Réessayer », « Essayer sans caméra », « Retour » ; l'essai sans caméra démarre",
+  "resultat": "réussi",
+  "detail": "« Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. » ; ['Réessayer', 'Essayer sans caméra', 'Retour'] ; essai sans caméra : True",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "F69 caméra qui ne démarre pas (erreur inconnue du navigateur) : message qui dit quoi faire, « Réessayer », « Essayer sans caméra », « Retour » ; l'essai sans caméra démarre",
+  "resultat": "réussi",
+  "detail": "« La caméra n'a pas pu démarrer. Ferme les autres applis qui l'utilisent, recharge la page, puis réessaie. » ; ['Réessayer', 'Essayer sans caméra', 'Retour'] ; essai sans caméra : True",
+  "preuve": ""
+ },
+ {
+  "lot": "F",
+  "code": "B44 série interrompue (caméra) : deux vrais touchers rapprochés sur « Garder et voir le résultat » (0, 60, 150, 300 ms d'écart voulu) ne sortent les cartouches qu'une fois",
+  "resultat": "réussi",
+  "detail": "[{'ecart_voulu': 0, 'ecart_mesure': 36, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}, {'ecart_voulu': 60, 'ecart_mesure': 87, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}, {'ecart_voulu': 150, 'ecart_mesure': 164, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}, {'ecart_voulu': 300, 'ecart_mesure': 314, 'impacts': 2, 'series': 1, 'stock': 48, 'ecran': '#/serie/'}]",
+  "preuve": ""
+ }
+]

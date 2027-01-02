@@ -1,0 +1,29 @@
+{'delai': 0, 'depuis_etape': 9, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@24'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 2}
+{'delai': 0, 'depuis_etape': 8, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@22'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 3}
+{'delai': 0, 'depuis_etape': 7, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@22'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 4}
+{'delai': 0, 'depuis_etape': 7, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@22'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 5}
+{'delai': 0, 'depuis_etape': 6, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@22'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 6}
+{'delai': 0, 'depuis_etape': 8, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@22'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 7}
+{'delai': 20, 'depuis_etape': 28, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@33'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 8}
+{'delai': 20, 'depuis_etape': 29, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@34'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 9}
+{'delai': 20, 'depuis_etape': 29, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@33'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 10}
+{'delai': 20, 'depuis_etape': 28, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@33'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 11}
+{'delai': 50, 'depuis_etape': 58, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@64'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 12}
+{'delai': 50, 'depuis_etape': 57, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@62'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 13}
+{'delai': 50, 'depuis_etape': 58, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@62'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 14}
+{'delai': 100, 'depuis_etape': 108, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@112'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 15}
+{'delai': 100, 'depuis_etape': 108, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@117'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 16}
+{'delai': 200, 'depuis_etape': 209, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@214'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 17}
+{'delai': 200, 'depuis_etape': 208, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@212'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 18}
+{'delai': 400, 'depuis_etape': 409, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@415'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 19}
+{'delai': 700, 'depuis_etape': 708, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@714'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 21}
+{'delai': 900, 'depuis_etape': 909, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@916'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 23}
+{'delai': 900, 'depuis_etape': 909, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@913'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 25}
+{'delai': 950, 'depuis_etape': 959, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@965'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 27}
+{'delai': 950, 'depuis_etape': 958, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@964'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 29}
+{'delai': 950, 'depuis_etape': 958, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@963'], 'boutons': 'btn-min-pause,btn-min-arreter', 'etape': 31}
+OK      C3-D5 étapes de 1 s : « Pause » touché 24 fois à des délais choisis après un changement d'étape arrivé seul (de 0 à 950 ms) : tous pris | pris : 24 sur 24 ; perdus : []
+OK      sonde 2 : console | []
+
+2 réussis, 0 échecs, 0 non faits, 0 constats / 2
+fini 0

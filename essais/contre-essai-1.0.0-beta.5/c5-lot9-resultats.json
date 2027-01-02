@@ -1,0 +1,86 @@
+[
+ {
+  "lot": "9",
+  "code": "Entrée frappée sur « Ajouter une arme », Espace sur « Ajouter un lot » : la feuille s'ouvre",
+  "resultat": "réussi",
+  "detail": "Nouvelle arme ; Nouveau lot de munitions",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée dans le nom d'une arme remplie : la fiche est enregistrée, une fois, la feuille se ferme",
+  "resultat": "réussi",
+  "detail": "['Carabine'] ; feuille : None",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée dans le stock d'un lot rempli : le lot est enregistré, une fois, la feuille se ferme",
+  "resultat": "réussi",
+  "detail": "[(['calibreMm', 'cree_le', 'designation', 'id', 'modifie_le', 'seuil_alerte'], 100)] ; feuille : None",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée dans le lieu d'une séance (voulu) : la séance est enregistrée, une fois, la feuille se ferme",
+  "resultat": "réussi",
+  "detail": "1 séance(s), lieu Stand ; feuille : None",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée sur la ligne d'une arme : la fiche s'ouvre ; nom corrigé puis Entrée : la correction est gardée, toujours une seule arme",
+  "resultat": "réussi",
+  "detail": "Modifier l'arme ; ['Carabine corrigée']",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée sur l'onglet « Minuteur » : l'écran change",
+  "resultat": "réussi",
+  "detail": "#/minuteur",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée normale, Matériel : console",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright']",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée sur la ligne de l'épreuve 821 puis sur « Démarrer l'épreuve » : l'épreuve démarre à la préparation",
+  "resultat": "réussi",
+  "detail": "étape 1 PRÉPARATION",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée sur « Passer cette attente », puis de nouveau 450 ms après : la préparation puis le chargement sont passés (voulu)",
+  "resultat": "réussi",
+  "detail": "étape 2 CHARGEZ puis étape 3 ATTENTION",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "résultat du match, Entrée tenue 1 000 ms sur « plus » d'une série (15 appuis répétés) : le nombre de gongs monte à chaque répétition (voulu)",
+  "resultat": "réussi",
+  "detail": "2 gongs sur 10, 20 points → 10 gongs sur 10, 100 points",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée frappée sur « Garder ce match » : un match gardé",
+  "resultat": "réussi",
+  "detail": "1 match(s) ; Match gardé : 160 sur 400.",
+  "preuve": ""
+ },
+ {
+  "lot": "9",
+  "code": "Entrée normale, minuteur : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

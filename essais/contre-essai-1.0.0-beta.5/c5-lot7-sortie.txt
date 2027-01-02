@@ -1,0 +1,5 @@
+OK      photo, deux ronds d'un doublé à moins de 12 points l'un de l'autre, touchés l'un puis l'autre à plus d'un tiers de seconde d'écart : les deux sont retirés | [{'ecart_voulu': 400, 'ecart_mesure': 389, 'ecart_ecran': 4.7, 'vue_deplacee': 0.0, 'retires': 2, 'retires_apres_un_toucher_de_plus': 1}, {'ecart_voulu': 500, 'ecart_mesure': 492, 'ecart_ecran': 4.7, 'vue_deplacee': 0.0, 'retires': 2, 'retires_apres_un_toucher_de_plus': 1}]
+INFO    photo, ces deux mêmes ronds touchés à moins d'un tiers de seconde d'écart (150, 250, 330 ms) : combien sont retirés ? et après un toucher de plus ? | [{'ecart_voulu': 150, 'ecart_mesure': 147, 'ecart_ecran': 4.7, 'vue_deplacee': 0.0, 'retires': 1, 'retires_apres_un_toucher_de_plus': 2}, {'ecart_voulu': 250, 'ecart_mesure': 244, 'ecart_ecran': 4.7, 'vue_deplacee': 0.0, 'retires': 1, 'retires_apres_un_toucher_de_plus': 2}, {'ecart_voulu': 330, 'ecart_mesure': 337, 'ecart_ecran': 4.7, 'vue_deplacee': 0.0, 'retires': 1, 'retires_apres_un_toucher_de_plus': 2}]
+
+1 réussis, 0 échecs, 0 non faits, 1 constats / 2
+fini 0

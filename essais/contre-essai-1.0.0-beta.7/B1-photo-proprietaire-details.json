@@ -1,0 +1,3566 @@
+[
+ {
+  "id": "b7-9mm-c50",
+  "etape": "arrivée",
+  "titre": "Vérifie les impacts",
+  "cible_appli": "c50",
+  "cible_photo": "c50",
+  "autre": null,
+  "venueDe": null,
+  "n": 34,
+  "doute": 13,
+  "redresse": true,
+  "calibreMm": 9,
+  "trouMm": 8.5,
+  "infos": {
+   "contraste": 154,
+   "pastille": false,
+   "pastilleMm": null,
+   "trouHabituelMm": 8.5,
+   "taches": 25,
+   "calibreConnu": true,
+   "trouVuMm": 7.7,
+   "tailleDouteuse": false
+  },
+  "vue": {
+   "demi": 114.99999999999999,
+   "large": false
+  },
+  "bouton_vue": {
+   "cache": false,
+   "texte": "Voir toute la cible"
+  },
+  "reconnue": {
+   "essais": [
+    {
+     "id": "carabine-10m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "pistolet-10m",
+     "redresse": true,
+     "ecartPx": 2.965,
+     "cercles": 6,
+     "attendus": 7,
+     "colle": false
+    },
+    {
+     "id": "c50",
+     "redresse": true,
+     "ecartPx": 0.723,
+     "cercles": 7,
+     "attendus": 7,
+     "colle": true
+    },
+    {
+     "id": "pistolet-vitesse-25m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 0,
+     "attendus": 0,
+     "colle": false
+    },
+    {
+     "id": "carabine-50m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "carabine-300m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    }
+   ],
+   "meilleur": "c50"
+  },
+  "question": null,
+  "etat": null,
+  "resume": "34 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 13 ronds en pointillés sont à vérifier. 1 hors de cette vue : touche « Voir toute la cible ».",
+  "changee": null,
+  "taille": "",
+  "erreur": null,
+  "impacts": [
+   {
+    "xMm": 2.3329815303430226,
+    "yMm": -141.64696569920847,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.37555555555555,
+    "yMm": -66.31333333333335,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 2.444717444717435,
+    "yMm": -61.4894348894349,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -20.385600000000025,
+    "yMm": -45.893866666666646,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -36.11507692307691,
+    "yMm": -45.53784615384616,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -51.041758241758274,
+    "yMm": -40.12967032967031,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 31.8,
+    "yMm": -20.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 30.200000000000003,
+    "yMm": -4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -0.2,
+    "yMm": -12.600000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -5,
+    "yMm": 18.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -3.4000000000000004,
+    "yMm": 3,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -3.4000000000000004,
+    "yMm": -6.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 6.6000000000000005,
+    "yMm": -2.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -8.200000000000001,
+    "yMm": -1.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -9.4,
+    "yMm": 13.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -23.887892376681613,
+    "yMm": -9.925560538116589,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.43766425181862,
+    "yMm": 1.37161340531261,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.47643410883711,
+    "yMm": -6.377515044656912,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 38.94468085106382,
+    "yMm": 3.630496453900696,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 15.435374149659857,
+    "yMm": 16.448979591836725,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -23.935849056603775,
+    "yMm": 16.184905660377353,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 35,
+    "yMm": 35.800000000000004,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 29.8,
+    "yMm": 39.800000000000004,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -73.89032258064518,
+    "yMm": 33.848387096774196,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 18.118604651162787,
+    "yMm": 34.44767441860463,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -31.647091412742384,
+    "yMm": 34.855955678670355,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -20.255445544554462,
+    "yMm": 42.46336633663368,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 40.23139931740616,
+    "yMm": 43.727645051194536,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 9.774339622641492,
+    "yMm": 51.98716981132075,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -26.660759493670867,
+    "yMm": 69.52151898734178,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -87.93002754820937,
+    "yMm": 78.19338842975208,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 12.984146341463429,
+    "yMm": 82.19268292682928,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -27.987559808612424,
+    "yMm": 82.1598086124402,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.621052631578962,
+    "yMm": 91.83684210526317,
+    "doute": false,
+    "origine": "detecte"
+   }
+  ]
+ },
+ {
+  "id": "b7-9mm-pistolet-vitesse-25m",
+  "etape": "arrivée",
+  "titre": "Vérifie ta cible",
+  "cible_appli": "pistolet-vitesse-25m",
+  "cible_photo": "pistolet-vitesse-25m",
+  "autre": "c50",
+  "venueDe": null,
+  "n": 205,
+  "doute": 199,
+  "redresse": false,
+  "calibreMm": 9,
+  "trouMm": 8.5,
+  "infos": {
+   "contraste": 147,
+   "pastille": false,
+   "pastilleMm": null,
+   "trouHabituelMm": 8.5,
+   "taches": 47,
+   "calibreConnu": true,
+   "trouVuMm": 5,
+   "tailleDouteuse": true
+  },
+  "vue": {
+   "demi": 256,
+   "large": false
+  },
+  "bouton_vue": null,
+  "reconnue": {
+   "essais": [
+    {
+     "id": "carabine-10m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "pistolet-10m",
+     "redresse": true,
+     "ecartPx": 2.965,
+     "cercles": 6,
+     "attendus": 7,
+     "colle": false
+    },
+    {
+     "id": "c50",
+     "redresse": true,
+     "ecartPx": 0.723,
+     "cercles": 7,
+     "attendus": 7,
+     "colle": true
+    },
+    {
+     "id": "pistolet-vitesse-25m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 0,
+     "attendus": 0,
+     "colle": false
+    },
+    {
+     "id": "carabine-50m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "carabine-300m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    }
+   ],
+   "meilleur": "c50"
+  },
+  "question": "Cette photo ressemble à la cible « Pistolet précision 25 m et 50 m (C50) ». Tu as choisi « Pistolet vitesse 25 m ». Avec la mauvaise cible, les impacts et les mesures sont faux.",
+  "etat": null,
+  "resume": null,
+  "changee": null,
+  "taille": null,
+  "erreur": null,
+  "impacts": [
+   {
+    "xMm": 12.600000000000001,
+    "yMm": -227,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 2.2,
+    "yMm": -227.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 63,
+    "yMm": -159.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 69,
+    "yMm": -156.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 57,
+    "yMm": -157.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 74.60000000000001,
+    "yMm": -158.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 71.4,
+    "yMm": -148.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 14.200000000000001,
+    "yMm": -149.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 5.800000000000001,
+    "yMm": -148.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 12.200000000000001,
+    "yMm": -158.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 21.8,
+    "yMm": -147,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 11.4,
+    "yMm": -137.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 4.2,
+    "yMm": -139.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 17.8,
+    "yMm": -139.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 56.708800000000025,
+    "yMm": -149.6296,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -49,
+    "yMm": -107.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -39.800000000000004,
+    "yMm": -108.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.800000000000004,
+    "yMm": -111.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -37,
+    "yMm": -101.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.400000000000006,
+    "yMm": -115,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -48.6,
+    "yMm": -100.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -31.400000000000002,
+    "yMm": -108.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -63.400000000000006,
+    "yMm": -110.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -62.6,
+    "yMm": -116.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -60.6,
+    "yMm": -103.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -89,
+    "yMm": -107.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -76.60000000000001,
+    "yMm": -105.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -97,
+    "yMm": -103,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -90.2,
+    "yMm": -115,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -83.4,
+    "yMm": -103.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -125,
+    "yMm": -91,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -125.80000000000001,
+    "yMm": -99,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -130.6,
+    "yMm": -93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 8.200000000000001,
+    "yMm": -87.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -0.2,
+    "yMm": -96.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -125.21070422535212,
+    "yMm": -79.54535211267606,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -51.92256137362979,
+    "yMm": -60.88735402602465,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.92757339725972,
+    "yMm": -70.03232252384059,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -60.2,
+    "yMm": -69.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -58.2,
+    "yMm": -63.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 81,
+    "yMm": -42.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 73,
+    "yMm": -30.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 91.80000000000001,
+    "yMm": -38.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 74.60000000000001,
+    "yMm": -13,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.60000000000001,
+    "yMm": -53.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 93.80000000000001,
+    "yMm": -48.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 71,
+    "yMm": -40.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.60000000000001,
+    "yMm": -33,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 93.80000000000001,
+    "yMm": -28.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 73.4,
+    "yMm": -49.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 67,
+    "yMm": -24.200000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 87.4,
+    "yMm": -22.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 65.4,
+    "yMm": -33,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 77,
+    "yMm": -23.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 88.2,
+    "yMm": -60.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -65.19108280254777,
+    "yMm": -60.15031847133758,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -8.200000000000001,
+    "yMm": 51.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -19,
+    "yMm": 41.800000000000004,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -4.2,
+    "yMm": 13.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -15,
+    "yMm": 60.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -6.6000000000000005,
+    "yMm": -10.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 2.6,
+    "yMm": -17.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -15.4,
+    "yMm": 2.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -7.800000000000001,
+    "yMm": 71.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 11,
+    "yMm": -9,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -0.2,
+    "yMm": 56.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -14.600000000000001,
+    "yMm": 27.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 13,
+    "yMm": 61.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 4.2,
+    "yMm": 66.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -5,
+    "yMm": -29.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 12.600000000000001,
+    "yMm": -27.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.800000000000004,
+    "yMm": -17.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -57.400000000000006,
+    "yMm": -24.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -62.2,
+    "yMm": -19.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -49.800000000000004,
+    "yMm": -5.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -43.400000000000006,
+    "yMm": -15,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -57.400000000000006,
+    "yMm": 0.6000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -119,
+    "yMm": -7.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -135,
+    "yMm": 15.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -126.60000000000001,
+    "yMm": -3.8000000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -136.20000000000002,
+    "yMm": 4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -108.2,
+    "yMm": -5.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -115,
+    "yMm": 5.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -146.6,
+    "yMm": 12.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -139.8,
+    "yMm": 23.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -109.80000000000001,
+    "yMm": 1.4000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -156.20000000000002,
+    "yMm": 1.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -129.4,
+    "yMm": 2.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -143.4,
+    "yMm": 18.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -120.2,
+    "yMm": -1.4000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 86.60000000000001,
+    "yMm": -9,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.60000000000001,
+    "yMm": -1.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 67.8,
+    "yMm": -1.4000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -213.8,
+    "yMm": -8.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -224.60000000000002,
+    "yMm": -9.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -87.4,
+    "yMm": 5,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -91.4,
+    "yMm": -7.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 31.400000000000002,
+    "yMm": 10.600000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 24.6,
+    "yMm": 14.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 35,
+    "yMm": 3.8000000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 103,
+    "yMm": 4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 99,
+    "yMm": 14.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 107.4,
+    "yMm": 19.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.4,
+    "yMm": 26.200000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 109.80000000000001,
+    "yMm": 10.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 93.4,
+    "yMm": 5.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 103.80000000000001,
+    "yMm": 25,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.4,
+    "yMm": -5.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 156.60000000000002,
+    "yMm": 5.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 153.8,
+    "yMm": -0.6000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 165.4,
+    "yMm": 0.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 226.20000000000002,
+    "yMm": -3,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 223.4,
+    "yMm": 3,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 14.592500000000019,
+    "yMm": 6.325,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -123,
+    "yMm": 17,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -128.6,
+    "yMm": 25.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 36.6,
+    "yMm": 44.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 47.800000000000004,
+    "yMm": 43.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 47.400000000000006,
+    "yMm": 52.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 34.2,
+    "yMm": 57,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 41.400000000000006,
+    "yMm": 56.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -61.800000000000004,
+    "yMm": 47,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.800000000000004,
+    "yMm": 44.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -53.800000000000004,
+    "yMm": 62.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.800000000000004,
+    "yMm": 51.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -64.60000000000001,
+    "yMm": 61.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -48.2,
+    "yMm": 57.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -46.2,
+    "yMm": 51,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 91,
+    "yMm": 95.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 94.60000000000001,
+    "yMm": 85,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.80000000000001,
+    "yMm": 115,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 81.4,
+    "yMm": 98.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 107,
+    "yMm": 105.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 75.4,
+    "yMm": 104.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 105.4,
+    "yMm": 84.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 95,
+    "yMm": 102.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 105.4,
+    "yMm": 113.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.2,
+    "yMm": 108.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 101.80000000000001,
+    "yMm": 74.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.80000000000001,
+    "yMm": 91.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 91,
+    "yMm": 78.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 85,
+    "yMm": 91,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 75,
+    "yMm": 95,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -185,
+    "yMm": 90.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -182.20000000000002,
+    "yMm": 82.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -187.8,
+    "yMm": 100.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -176.20000000000002,
+    "yMm": 98.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -193,
+    "yMm": 94.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -173,
+    "yMm": 91.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 47,
+    "yMm": 83.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 53.800000000000004,
+    "yMm": 93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 43,
+    "yMm": 94.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 56.2,
+    "yMm": 86.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 40.6,
+    "yMm": 85.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -74.2,
+    "yMm": 93,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -83.4,
+    "yMm": 93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -78.60000000000001,
+    "yMm": 86.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -75,
+    "yMm": 101,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -67.8,
+    "yMm": 90.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 15.4,
+    "yMm": 98.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 6.2,
+    "yMm": 99.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 24.6,
+    "yMm": 102.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 13,
+    "yMm": 109.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 9,
+    "yMm": 93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 18.2,
+    "yMm": 104.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 31.765296803652973,
+    "yMm": 88.23105022831051,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.400000000000006,
+    "yMm": 111.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -35,
+    "yMm": 120.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -54.2,
+    "yMm": 113.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -52.2,
+    "yMm": 120.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -51.800000000000004,
+    "yMm": 105.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -33,
+    "yMm": 113.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -41.800000000000004,
+    "yMm": 115.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 19.537055837563457,
+    "yMm": 122.31776649746195,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.200000000000003,
+    "yMm": 133.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 25.400000000000002,
+    "yMm": 126.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 28.6,
+    "yMm": 132.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 35.4,
+    "yMm": 133.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 29,
+    "yMm": 140.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 25,
+    "yMm": 145.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -2.2,
+    "yMm": 157,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 1,
+    "yMm": 146.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 6.6000000000000005,
+    "yMm": 151,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -64.2,
+    "yMm": 175,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -69.8,
+    "yMm": 180.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -58.2,
+    "yMm": 180.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -60.6,
+    "yMm": 188.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -68.2,
+    "yMm": 193.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -68.60000000000001,
+    "yMm": 169.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 29.400000000000002,
+    "yMm": 201.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 34.6,
+    "yMm": 213,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 23.400000000000002,
+    "yMm": 211.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 40.2,
+    "yMm": 207.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 39,
+    "yMm": 199.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 25.400000000000002,
+    "yMm": 195.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -67,
+    "yMm": 208.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -70.60000000000001,
+    "yMm": 201.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -69.8,
+    "yMm": 214.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -54.6,
+    "yMm": 210.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -62.2,
+    "yMm": 221,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -54.6,
+    "yMm": 217.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -74.60000000000001,
+    "yMm": 216.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 3.8000000000000003,
+    "yMm": 208.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 1.4000000000000001,
+    "yMm": 214.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 50.37525083612041,
+    "yMm": 230.4434782608696,
+    "doute": false,
+    "origine": "detecte"
+   }
+  ]
+ },
+ {
+  "id": "b7-9mm-pistolet-vitesse-25m",
+  "etape": "garder",
+  "titre": "Vérifie les impacts",
+  "cible_appli": "pistolet-vitesse-25m",
+  "cible_photo": "pistolet-vitesse-25m",
+  "autre": null,
+  "venueDe": null,
+  "n": 205,
+  "doute": 199,
+  "redresse": false,
+  "calibreMm": 9,
+  "trouMm": 8.5,
+  "infos": {
+   "contraste": 147,
+   "pastille": false,
+   "pastilleMm": null,
+   "trouHabituelMm": 8.5,
+   "taches": 47,
+   "calibreConnu": true,
+   "trouVuMm": 5,
+   "tailleDouteuse": true
+  },
+  "vue": {
+   "demi": 256,
+   "large": false
+  },
+  "bouton_vue": {
+   "cache": true,
+   "texte": "Voir toute la cible"
+  },
+  "reconnue": {
+   "essais": [
+    {
+     "id": "carabine-10m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "pistolet-10m",
+     "redresse": true,
+     "ecartPx": 2.965,
+     "cercles": 6,
+     "attendus": 7,
+     "colle": false
+    },
+    {
+     "id": "c50",
+     "redresse": true,
+     "ecartPx": 0.723,
+     "cercles": 7,
+     "attendus": 7,
+     "colle": true
+    },
+    {
+     "id": "pistolet-vitesse-25m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 0,
+     "attendus": 0,
+     "colle": false
+    },
+    {
+     "id": "carabine-50m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "carabine-300m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    }
+   ],
+   "meilleur": "c50"
+  },
+  "question": null,
+  "etat": null,
+  "resume": "205 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 199 ronds en pointillés sont à vérifier.",
+  "changee": null,
+  "taille": "Les trous de cette photo font environ 5 mm : cela ne colle pas à la taille choisie, « 9 mm ». Vérifie la taille des trous, juste en dessous : le compte en dépend.",
+  "erreur": null,
+  "impacts": [
+   {
+    "xMm": 12.600000000000001,
+    "yMm": -227,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 2.2,
+    "yMm": -227.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 63,
+    "yMm": -159.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 69,
+    "yMm": -156.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 57,
+    "yMm": -157.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 74.60000000000001,
+    "yMm": -158.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 71.4,
+    "yMm": -148.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 14.200000000000001,
+    "yMm": -149.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 5.800000000000001,
+    "yMm": -148.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 12.200000000000001,
+    "yMm": -158.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 21.8,
+    "yMm": -147,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 11.4,
+    "yMm": -137.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 4.2,
+    "yMm": -139.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 17.8,
+    "yMm": -139.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 56.708800000000025,
+    "yMm": -149.6296,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -49,
+    "yMm": -107.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -39.800000000000004,
+    "yMm": -108.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.800000000000004,
+    "yMm": -111.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -37,
+    "yMm": -101.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.400000000000006,
+    "yMm": -115,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -48.6,
+    "yMm": -100.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -31.400000000000002,
+    "yMm": -108.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -63.400000000000006,
+    "yMm": -110.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -62.6,
+    "yMm": -116.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -60.6,
+    "yMm": -103.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -89,
+    "yMm": -107.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -76.60000000000001,
+    "yMm": -105.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -97,
+    "yMm": -103,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -90.2,
+    "yMm": -115,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -83.4,
+    "yMm": -103.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -125,
+    "yMm": -91,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -125.80000000000001,
+    "yMm": -99,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -130.6,
+    "yMm": -93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 8.200000000000001,
+    "yMm": -87.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -0.2,
+    "yMm": -96.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -125.21070422535212,
+    "yMm": -79.54535211267606,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -51.92256137362979,
+    "yMm": -60.88735402602465,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.92757339725972,
+    "yMm": -70.03232252384059,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -60.2,
+    "yMm": -69.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -58.2,
+    "yMm": -63.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 81,
+    "yMm": -42.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 73,
+    "yMm": -30.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 91.80000000000001,
+    "yMm": -38.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 74.60000000000001,
+    "yMm": -13,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.60000000000001,
+    "yMm": -53.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 93.80000000000001,
+    "yMm": -48.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 71,
+    "yMm": -40.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.60000000000001,
+    "yMm": -33,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 93.80000000000001,
+    "yMm": -28.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 73.4,
+    "yMm": -49.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 67,
+    "yMm": -24.200000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 87.4,
+    "yMm": -22.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 65.4,
+    "yMm": -33,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 77,
+    "yMm": -23.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 88.2,
+    "yMm": -60.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -65.19108280254777,
+    "yMm": -60.15031847133758,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -8.200000000000001,
+    "yMm": 51.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -19,
+    "yMm": 41.800000000000004,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -4.2,
+    "yMm": 13.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -15,
+    "yMm": 60.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -6.6000000000000005,
+    "yMm": -10.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 2.6,
+    "yMm": -17.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -15.4,
+    "yMm": 2.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -7.800000000000001,
+    "yMm": 71.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 11,
+    "yMm": -9,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -0.2,
+    "yMm": 56.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -14.600000000000001,
+    "yMm": 27.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 13,
+    "yMm": 61.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 4.2,
+    "yMm": 66.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -5,
+    "yMm": -29.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 12.600000000000001,
+    "yMm": -27.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.800000000000004,
+    "yMm": -17.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -57.400000000000006,
+    "yMm": -24.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -62.2,
+    "yMm": -19.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -49.800000000000004,
+    "yMm": -5.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -43.400000000000006,
+    "yMm": -15,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -57.400000000000006,
+    "yMm": 0.6000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -119,
+    "yMm": -7.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -135,
+    "yMm": 15.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -126.60000000000001,
+    "yMm": -3.8000000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -136.20000000000002,
+    "yMm": 4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -108.2,
+    "yMm": -5.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -115,
+    "yMm": 5.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -146.6,
+    "yMm": 12.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -139.8,
+    "yMm": 23.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -109.80000000000001,
+    "yMm": 1.4000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -156.20000000000002,
+    "yMm": 1.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -129.4,
+    "yMm": 2.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -143.4,
+    "yMm": 18.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -120.2,
+    "yMm": -1.4000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 86.60000000000001,
+    "yMm": -9,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.60000000000001,
+    "yMm": -1.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 67.8,
+    "yMm": -1.4000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -213.8,
+    "yMm": -8.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -224.60000000000002,
+    "yMm": -9.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -87.4,
+    "yMm": 5,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -91.4,
+    "yMm": -7.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 31.400000000000002,
+    "yMm": 10.600000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 24.6,
+    "yMm": 14.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 35,
+    "yMm": 3.8000000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 103,
+    "yMm": 4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 99,
+    "yMm": 14.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 107.4,
+    "yMm": 19.400000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.4,
+    "yMm": 26.200000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 109.80000000000001,
+    "yMm": 10.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 93.4,
+    "yMm": 5.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 103.80000000000001,
+    "yMm": 25,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.4,
+    "yMm": -5.800000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 156.60000000000002,
+    "yMm": 5.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 153.8,
+    "yMm": -0.6000000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 165.4,
+    "yMm": 0.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 226.20000000000002,
+    "yMm": -3,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 223.4,
+    "yMm": 3,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 14.592500000000019,
+    "yMm": 6.325,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -123,
+    "yMm": 17,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -128.6,
+    "yMm": 25.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 36.6,
+    "yMm": 44.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 47.800000000000004,
+    "yMm": 43.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 47.400000000000006,
+    "yMm": 52.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 34.2,
+    "yMm": 57,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 41.400000000000006,
+    "yMm": 56.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -61.800000000000004,
+    "yMm": 47,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.800000000000004,
+    "yMm": 44.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -53.800000000000004,
+    "yMm": 62.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.800000000000004,
+    "yMm": 51.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -64.60000000000001,
+    "yMm": 61.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -48.2,
+    "yMm": 57.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -46.2,
+    "yMm": 51,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 91,
+    "yMm": 95.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 94.60000000000001,
+    "yMm": 85,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.80000000000001,
+    "yMm": 115,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 81.4,
+    "yMm": 98.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 107,
+    "yMm": 105.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 75.4,
+    "yMm": 104.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 105.4,
+    "yMm": 84.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 95,
+    "yMm": 102.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 105.4,
+    "yMm": 113.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 82.2,
+    "yMm": 108.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 101.80000000000001,
+    "yMm": 74.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 97.80000000000001,
+    "yMm": 91.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 91,
+    "yMm": 78.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 85,
+    "yMm": 91,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 75,
+    "yMm": 95,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -185,
+    "yMm": 90.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -182.20000000000002,
+    "yMm": 82.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -187.8,
+    "yMm": 100.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -176.20000000000002,
+    "yMm": 98.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -193,
+    "yMm": 94.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -173,
+    "yMm": 91.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 47,
+    "yMm": 83.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 53.800000000000004,
+    "yMm": 93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 43,
+    "yMm": 94.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 56.2,
+    "yMm": 86.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 40.6,
+    "yMm": 85.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -74.2,
+    "yMm": 93,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -83.4,
+    "yMm": 93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -78.60000000000001,
+    "yMm": 86.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -75,
+    "yMm": 101,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -67.8,
+    "yMm": 90.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 15.4,
+    "yMm": 98.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 6.2,
+    "yMm": 99.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 24.6,
+    "yMm": 102.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 13,
+    "yMm": 109.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 9,
+    "yMm": 93.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 18.2,
+    "yMm": 104.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 31.765296803652973,
+    "yMm": 88.23105022831051,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.400000000000006,
+    "yMm": 111.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -35,
+    "yMm": 120.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -54.2,
+    "yMm": 113.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -52.2,
+    "yMm": 120.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -51.800000000000004,
+    "yMm": 105.80000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -33,
+    "yMm": 113.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -41.800000000000004,
+    "yMm": 115.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 19.537055837563457,
+    "yMm": 122.31776649746195,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.200000000000003,
+    "yMm": 133.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 25.400000000000002,
+    "yMm": 126.60000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 28.6,
+    "yMm": 132.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 35.4,
+    "yMm": 133.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 29,
+    "yMm": 140.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 25,
+    "yMm": 145.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -2.2,
+    "yMm": 157,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 1,
+    "yMm": 146.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 6.6000000000000005,
+    "yMm": 151,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -64.2,
+    "yMm": 175,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -69.8,
+    "yMm": 180.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -58.2,
+    "yMm": 180.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -60.6,
+    "yMm": 188.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -68.2,
+    "yMm": 193.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -68.60000000000001,
+    "yMm": 169.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 29.400000000000002,
+    "yMm": 201.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 34.6,
+    "yMm": 213,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 23.400000000000002,
+    "yMm": 211.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 40.2,
+    "yMm": 207.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 39,
+    "yMm": 199.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 25.400000000000002,
+    "yMm": 195.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -67,
+    "yMm": 208.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -70.60000000000001,
+    "yMm": 201.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -69.8,
+    "yMm": 214.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -54.6,
+    "yMm": 210.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -62.2,
+    "yMm": 221,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -54.6,
+    "yMm": 217.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -74.60000000000001,
+    "yMm": 216.60000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 3.8000000000000003,
+    "yMm": 208.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 1.4000000000000001,
+    "yMm": 214.20000000000002,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 50.37525083612041,
+    "yMm": 230.4434782608696,
+    "doute": false,
+    "origine": "detecte"
+   }
+  ]
+ },
+ {
+  "id": "b7-9mm-pistolet-vitesse-25m",
+  "etape": "analyser avec",
+  "titre": "Vérifie les impacts",
+  "cible_appli": "c50",
+  "cible_photo": "c50",
+  "autre": null,
+  "venueDe": "pistolet-vitesse-25m",
+  "n": 34,
+  "doute": 13,
+  "redresse": true,
+  "calibreMm": 9,
+  "trouMm": 8.5,
+  "infos": {
+   "contraste": 154,
+   "pastille": false,
+   "pastilleMm": null,
+   "trouHabituelMm": 8.5,
+   "taches": 25,
+   "calibreConnu": true,
+   "trouVuMm": 7.7,
+   "tailleDouteuse": false
+  },
+  "vue": {
+   "demi": 114.99999999999999,
+   "large": false
+  },
+  "bouton_vue": {
+   "cache": false,
+   "texte": "Voir toute la cible"
+  },
+  "reconnue": {
+   "essais": [
+    {
+     "id": "carabine-10m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "pistolet-10m",
+     "redresse": true,
+     "ecartPx": 2.965,
+     "cercles": 6,
+     "attendus": 7,
+     "colle": false
+    },
+    {
+     "id": "c50",
+     "redresse": true,
+     "ecartPx": 0.723,
+     "cercles": 7,
+     "attendus": 7,
+     "colle": true
+    },
+    {
+     "id": "pistolet-vitesse-25m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 0,
+     "attendus": 0,
+     "colle": false
+    },
+    {
+     "id": "carabine-50m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "carabine-300m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    }
+   ],
+   "meilleur": "c50"
+  },
+  "question": null,
+  "etat": null,
+  "resume": "34 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 13 ronds en pointillés sont à vérifier. 1 hors de cette vue : touche « Voir toute la cible ».",
+  "changee": "Photo analysée avec « Pistolet précision 25 m et 50 m (C50) ». C'est maintenant ta cible.",
+  "taille": "",
+  "erreur": null,
+  "impacts": [
+   {
+    "xMm": 2.3329815303430226,
+    "yMm": -141.64696569920847,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.37555555555555,
+    "yMm": -66.31333333333335,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 2.444717444717435,
+    "yMm": -61.4894348894349,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -20.385600000000025,
+    "yMm": -45.893866666666646,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -36.11507692307691,
+    "yMm": -45.53784615384616,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -51.041758241758274,
+    "yMm": -40.12967032967031,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 31.8,
+    "yMm": -20.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 30.200000000000003,
+    "yMm": -4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -0.2,
+    "yMm": -12.600000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -5,
+    "yMm": 18.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -3.4000000000000004,
+    "yMm": 3,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -3.4000000000000004,
+    "yMm": -6.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 6.6000000000000005,
+    "yMm": -2.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -8.200000000000001,
+    "yMm": -1.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -9.4,
+    "yMm": 13.4,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -23.887892376681613,
+    "yMm": -9.925560538116589,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.43766425181862,
+    "yMm": 1.37161340531261,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.47643410883711,
+    "yMm": -6.377515044656912,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 38.94468085106382,
+    "yMm": 3.630496453900696,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 15.435374149659857,
+    "yMm": 16.448979591836725,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -23.935849056603775,
+    "yMm": 16.184905660377353,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 35,
+    "yMm": 35.800000000000004,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 29.8,
+    "yMm": 39.800000000000004,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -73.89032258064518,
+    "yMm": 33.848387096774196,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 18.118604651162787,
+    "yMm": 34.44767441860463,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -31.647091412742384,
+    "yMm": 34.855955678670355,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -20.255445544554462,
+    "yMm": 42.46336633663368,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 40.23139931740616,
+    "yMm": 43.727645051194536,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 9.774339622641492,
+    "yMm": 51.98716981132075,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -26.660759493670867,
+    "yMm": 69.52151898734178,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -87.93002754820937,
+    "yMm": 78.19338842975208,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 12.984146341463429,
+    "yMm": 82.19268292682928,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -27.987559808612424,
+    "yMm": 82.1598086124402,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.621052631578962,
+    "yMm": 91.83684210526317,
+    "doute": false,
+    "origine": "detecte"
+   }
+  ]
+ },
+ {
+  "id": "b7-sans-arme-c50",
+  "etape": "arrivée",
+  "titre": "Vérifie les impacts",
+  "cible_appli": "c50",
+  "cible_photo": "c50",
+  "autre": null,
+  "venueDe": null,
+  "n": 39,
+  "doute": 17,
+  "redresse": true,
+  "calibreMm": 0,
+  "trouMm": 7.7,
+  "infos": {
+   "contraste": 154,
+   "pastille": false,
+   "pastilleMm": null,
+   "trouHabituelMm": 7.7,
+   "taches": 27,
+   "calibreConnu": false,
+   "trouVuMm": 7.7,
+   "tailleDouteuse": false
+  },
+  "vue": {
+   "demi": 114.99999999999999,
+   "large": false
+  },
+  "bouton_vue": {
+   "cache": false,
+   "texte": "Voir toute la cible"
+  },
+  "reconnue": {
+   "essais": [
+    {
+     "id": "carabine-10m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "pistolet-10m",
+     "redresse": true,
+     "ecartPx": 2.965,
+     "cercles": 6,
+     "attendus": 7,
+     "colle": false
+    },
+    {
+     "id": "c50",
+     "redresse": true,
+     "ecartPx": 0.723,
+     "cercles": 7,
+     "attendus": 7,
+     "colle": true
+    },
+    {
+     "id": "pistolet-vitesse-25m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 0,
+     "attendus": 0,
+     "colle": false
+    },
+    {
+     "id": "carabine-50m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    },
+    {
+     "id": "carabine-300m",
+     "redresse": false,
+     "ecartPx": null,
+     "cercles": 2,
+     "attendus": 3,
+     "colle": false
+    }
+   ],
+   "meilleur": "c50"
+  },
+  "question": null,
+  "etat": null,
+  "resume": "39 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 17 ronds en pointillés sont à vérifier. 1 hors de cette vue : touche « Voir toute la cible ». Indique la taille des trous, plus bas : je sépare mieux ceux qui se touchent.",
+  "changee": null,
+  "taille": "",
+  "erreur": null,
+  "impacts": [
+   {
+    "xMm": 2.3329815303430226,
+    "yMm": -141.64696569920847,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.37555555555555,
+    "yMm": -66.31333333333335,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 2.444717444717435,
+    "yMm": -61.4894348894349,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -20.385600000000025,
+    "yMm": -45.893866666666646,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -36.11507692307691,
+    "yMm": -45.53784615384616,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -51.041758241758274,
+    "yMm": -40.12967032967031,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -25.43333333333335,
+    "yMm": -30.525000000000002,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 31.8,
+    "yMm": -20.6,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 30.200000000000003,
+    "yMm": -4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 30.200000000000003,
+    "yMm": -14.200000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -0.2,
+    "yMm": -12.600000000000001,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -5,
+    "yMm": 18.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -3.4000000000000004,
+    "yMm": 3,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -3,
+    "yMm": -6.6000000000000005,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 6.6000000000000005,
+    "yMm": -2.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -7.800000000000001,
+    "yMm": -1.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -9.8,
+    "yMm": 13.8,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 3.4000000000000004,
+    "yMm": 20.200000000000003,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -9,
+    "yMm": 4.2,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -23.887892376681613,
+    "yMm": -9.925560538116589,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -55.43766425181862,
+    "yMm": 1.37161340531261,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -47.47643410883711,
+    "yMm": -6.377515044656912,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 38.94468085106382,
+    "yMm": 3.630496453900696,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 15.435374149659857,
+    "yMm": 16.448979591836725,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -23.935849056603775,
+    "yMm": 16.184905660377353,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 35,
+    "yMm": 35.800000000000004,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 29.8,
+    "yMm": 39.400000000000006,
+    "doute": true,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -73.89032258064518,
+    "yMm": 33.848387096774196,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 18.118604651162787,
+    "yMm": 34.44767441860463,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -31.647091412742384,
+    "yMm": 34.855955678670355,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 4.1414225941422504,
+    "yMm": 38.17991631799164,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -20.255445544554462,
+    "yMm": 42.46336633663368,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 40.23139931740616,
+    "yMm": 43.727645051194536,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 9.774339622641492,
+    "yMm": 51.98716981132075,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -26.660759493670867,
+    "yMm": 69.52151898734178,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -87.93002754820937,
+    "yMm": 78.19338842975208,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 12.984146341463429,
+    "yMm": 82.19268292682928,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": -27.987559808612424,
+    "yMm": 82.1598086124402,
+    "doute": false,
+    "origine": "detecte"
+   },
+   {
+    "xMm": 22.621052631578962,
+    "yMm": 91.83684210526317,
+    "doute": false,
+    "origine": "detecte"
+   }
+  ]
+ }
+]

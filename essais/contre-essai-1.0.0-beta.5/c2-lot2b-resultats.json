@@ -1,0 +1,51 @@
+[
+ {
+  "lot": "2b",
+  "code": "390 × 844, clavier, feuille « Nouveau programme » : chaque champ atteint par la touche Tab reste visible au-dessus du bouton « Enregistrer » collé en bas",
+  "resultat": "échec",
+  "detail": "3 champ(s) en partie ou en entier sous le bouton : ['ph-tir-1 : 742…766, bouton collé à partir de 740', 'ph-son-1 : 788…844, bouton collé à partir de 740', 'Écouter : 794…838, bouton collé à partir de 740'] ; parcours : ['ph-nom-0', 'ph-duree-0', 'ph-tir-0', 'ph-son-0', 'Écouter', 'Retirer', 'ph-nom-1', 'ph-duree-1', 'ph-tir-1', 'ph-son-1', 'Écouter', 'Monter', 'Retirer', 'Ajouter une étape', 'prog-tours', 'prog-depart']",
+  "preuve": ""
+ },
+ {
+  "lot": "2b",
+  "code": "320 × 568, clavier, feuille « Nouveau programme » : chaque champ atteint par la touche Tab reste visible au-dessus du bouton « Enregistrer » collé en bas",
+  "resultat": "échec",
+  "detail": "7 champ(s) en partie ou en entier sous le bouton : ['ph-son-0 : 435…491, bouton collé à partir de 464', 'Écouter : 441…485, bouton collé à partir de 464', 'Retirer : 503…547, bouton collé à partir de 464', 'ph-son-1 : 442…498, bouton collé à partir de 464', 'Écouter : 448…492, bouton collé à partir de 464', 'Monter : 510…554, bouton collé à partir de 464', 'Retirer : 510…554, bouton collé à partir de 464'] ; parcours : ['ph-nom-0', 'ph-duree-0', 'ph-tir-0', 'ph-son-0', 'Écouter', 'Retirer', 'ph-nom-1', 'ph-duree-1', 'ph-tir-1', 'ph-son-1', 'Écouter', 'Monter', 'Retirer', 'Ajouter une étape', 'prog-tours', 'prog-depart']",
+  "preuve": ""
+ },
+ {
+  "lot": "2b",
+  "code": "M12 dans la page servie : carabine 10 m, mouche jusqu'à 2,0 mm avec 4,5 mm, jamais sans calibre ; pistolet 10 m, règle ordinaire (bord du trou dans les 5 mm : centre à 4,75 mm au plus)",
+  "resultat": "réussi",
+  "detail": "{'c10': [[1.9, 10, True], [2, 10, True], [2.05, 10, False], [2.5, 10, False], [2.55, 9, False]], 'sans': False, 'pistolet': [[4.7, True], [4.75, True], [4.8, False]]}",
+  "preuve": ""
+ },
+ {
+  "lot": "2b",
+  "code": "320 × 568, texte à 200 % : épreuve 821 démarrée d'un vrai toucher (la liste a défilé de 728 px pour l'atteindre) : le mot et le temps sont dans l'écran au départ, puis à « attention »",
+  "resultat": "échec",
+  "detail": "au départ : {'defilement': 224, 'fenetre': 568, 'page': 792, 'mot': [-108, -66], 'temps': [-54, 29], 'motVisible': False, 'tempsVisible': False} ; après « Passer » : défilement 224 ; à « attention » : défilement 49, mot [67, 109], temps [121, 204]",
+  "preuve": ""
+ },
+ {
+  "lot": "2b",
+  "code": "390 × 844, texte à 200 % : épreuve 821 démarrée d'un vrai toucher (la liste a défilé de 121 px pour l'atteindre) : le mot et le temps sont dans l'écran au départ, puis à « attention »",
+  "resultat": "réussi",
+  "detail": "au départ : {'defilement': 0, 'fenetre': 844, 'page': 844, 'mot': [128, 179], 'temps': [191, 292], 'motVisible': True, 'tempsVisible': True} ; après « Passer » : défilement 0 ; à « attention » : défilement 0, mot [236, 287], temps [299, 400]",
+  "preuve": ""
+ },
+ {
+  "lot": "2b",
+  "code": "320 × 568, texte normal : épreuve 821 démarrée d'un vrai toucher (la liste a défilé de 0 px pour l'atteindre) : le mot et le temps sont dans l'écran au départ, puis à « attention »",
+  "resultat": "réussi",
+  "detail": "au départ : {'defilement': 0, 'fenetre': 568, 'page': 568, 'mot': [84, 126], 'temps': [138, 222], 'motVisible': True, 'tempsVisible': True} ; après « Passer » : défilement 0 ; à « attention » : défilement 0, mot [116, 158], temps [170, 254]",
+  "preuve": ""
+ },
+ {
+  "lot": "2b",
+  "code": "390 × 844, texte normal : épreuve 821 démarrée d'un vrai toucher (la liste a défilé de 0 px pour l'atteindre) : le mot et le temps sont dans l'écran au départ, puis à « attention »",
+  "resultat": "réussi",
+  "detail": "au départ : {'defilement': 0, 'fenetre': 844, 'page': 844, 'mot': [213, 261], 'temps': [273, 369], 'motVisible': True, 'tempsVisible': True} ; après « Passer » : défilement 0 ; à « attention » : défilement 0, mot [245, 293], temps [305, 401]",
+  "preuve": ""
+ }
+]

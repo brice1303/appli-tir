@@ -1,0 +1,54 @@
+OK      D20 champ « Coups tirés sur cette cible » : étiquette, mention « facultatif », phrase d'aide, clavier de chiffres, vide au départ | {'etiquette': 'Coups tirés sur cette cible (facultatif)', 'aide': "Si tu l'indiques, je te dis s'il manque un impact ou s'il y en a de trop.", 'clavier': 'numeric', 'valeur': ''}
+OK      D21 autant de coups que d'impacts : « Le compte y est » | Le compte y est : 10 coups, 10 impacts.
+OK      D22 moins de coups que d'impacts : l'écran dit combien sont en trop et quoi faire | Tu annonces 8 coups, je compte 10 impacts : 2 de trop. Retire les ronds qui ne sont pas des trous.
+OK      D23 un coup de plus que d'impacts : message, cercle vert sur le vrai doublé, bouton « Ajouter le doublé le plus probable » | Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. ; cercle à 0.04 mm du centre du vrai doublé
+INFO    D23b constat : aspect du cercle | bordure rgb(47, 210, 127), 3px, dashed, 27 px de large à l'écran
+OK      D24 « Ajouter le doublé le plus probable » : un impact de plus, deux impacts sur le vrai doublé à moins de 0,3 calibre des vraies balles, « Le compte y est » | 11 impacts ; 2 sur le doublé, écart au plus 0.04 mm ; « Le compte y est : 11 coups, 11 impacts. » ; « 11 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 2 ronds en pointillés sont à vérifier. Indique la taille des trous, plus bas : je sépare mieux ceux qui se touchent. »
+OK      D25 les deux impacts du doublé ajouté sont marqués « à vérifier » | [('detecte', True), ('double', True)]
+OK      D26 « Annuler le dernier geste » défait le doublé : mêmes impacts qu'avant, au même endroit, le cercle et le bouton reviennent | 10 impacts, identiques : True ; « Tu annonces 11 coups, je compte 10 impacts : il en manque 1. »
+INFO    D27 constat : trois coups de plus annoncés sur cette cible | 2 trou(x) désigné(s) possible(s) au départ ; après un doublé ajouté : « Tu annonces 13 coups, je compte 11 impacts : il en manque 2. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. » ; bouton : Ajouter le doublé le plus probable
+INFO    D28 constat : saisies qui ne sont pas un nombre de coups (lettres, 0, négatif, décimal) | {'abc': (None, 'abc'), '0': (None, '0'), '-3': (None, '-3'), '1,5': (None, '1,5'), '12 ': ('Tu annonces 12 coups, je compte 10 impacts : il en manque 2. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.', '12 '), ' 7': ('Tu annonces 7 coups, je compte 10 impacts : 3 de trop. Retire les ronds qui ne sont pas des trous.', ' 7')} : pas de message d'erreur, la saisie est ignorée en silence sauf quand elle se lit comme un nombre
+OK      D29 champ limité à trois chiffres à la frappe | 123
+OK      D30 le message suit les retouches : un rond retiré, « il en manque 1 » | Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.
+OK      D31 quart de tour : les impacts tournent avec l'image (x, y) -> (-y, x) | quarts 1
+OK      D32 « Annuler le dernier geste » défait un quart de tour seul : image et impacts reviennent | quarts 0 ; écart d'image avec le départ : 1 niveau(x) sur 1 octets parmi 2 560 000 ; après le quart de tour : 1550187 octets
+OK      D33 trois quarts de tour puis trois « Annuler » : retour exact au départ | quarts 3 puis 0
+OK      D34 après un quart de tour : le cercle vert est sur le doublé tourné, et le doublé ajouté tombe sur les vraies balles | cercle à 0.04 mm ; doublé : 2 impacts, écart au plus 0.04 mm
+OK      D35 quart de tour, doublé, quart de tour, puis trois « Annuler » : retour exact au départ | après le 2e quart : écart 0.04 mm ; à la fin : quarts 0, impacts identiques True
+OK      D36 doublé ajouté, un de ses deux ronds retiré, puis deux « Annuler » : retour exact au départ | 10 impacts après le retrait ; identiques à la fin : True
+OK      D37 console sur ces gestes | []
+OK      D38 série validée avec le doublé : impacts, groupement et score égaux à mon recalcul, « 11 coups annoncés, 11 impacts retenus » | 11 impacts, 164mm (mon calcul 164.0), 94sur 110 (mon calcul 94) ; « 11 coups annoncés, 11 impacts retenus. » ; origines gardées : {'detecte': 10, 'double': 1}
+OK      D39 trois_discrets_5.6_noir : trois coups de plus annoncés, les trois trous désignés tour à tour sont les trois doublés, impacts posés à moins de 0,3 calibre | 10 impacts vus pour 13 balles ; trous désignés (0 à 2 = doublés) : [0, 1, 2] ; écarts : [(0.1, 2), (0.17, 2), (0.22, 2)] ; « Le compte y est : 13 coups, 13 impacts. »
+OK      D39 trois_discrets_9_noir : trois coups de plus annoncés, les trois trous désignés tour à tour sont les trois doublés, impacts posés à moins de 0,3 calibre | 10 impacts vus pour 13 balles ; trous désignés (0 à 2 = doublés) : [1, 2, 0] ; écarts : [(0.06, 2), (0.17, 2), (0.09, 2)] ; « Le compte y est : 13 coups, 13 impacts. »
+INFO    D40 constat : dix trous ronds seuls, onze coups annoncés (le onzième est hors du carton) | un trou rond est désigné comme doublé probable dans 2 cas sur 8 : [('ronds_5.6_clair', 'inconnue', 1), ('ronds_5.6_clair', 'indiquee', 1)] ; sinon : «  1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. »
+ECHEC   D41 doublé hors de la vue de près (trou sur le clair) : l'écran parle d'un « trou entouré en vert »; le cercle est-il visible, ou l'écran dit-il d'ouvrir la vue large ? | doublé à (111 ; 127) mm, vue de près : ±115 mm, donc hors de la vue : True ; cercle affiché : False ; message : « Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. » ; résumé : « 10 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. 7 hors de cette vue : touche « Voir toute la cible ». »
+INFO    D41b constat : dans cette vue, « Ajouter le doublé le plus probable » pose un impact qu'on ne voit pas | 11 impacts, 3 ronds visibles ; « 11 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 2 ronds en pointillés sont à vérifier. 8 hors de cette vue : touche « Voir toute la cible ». Indique la taille des trous, plus bas : je sépare mieux ceux qui se touchent. »
+OK      D42 en vue large, le cercle vert est affiché sur le vrai doublé | cercle à 0.11 mm
+  ronds_5.6_noir (vrais trous de 5.6 mm, 10 trous) :
+     taille choisie « Je ne sais pas : estime-la » : 10 impacts proposés ; alerte : None
+     taille choisie « 4,5 mm (plomb) » : 20 impacts proposés ; alerte : Les trous de cette photo font environ 7 mm, pas 4,5 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend.
+     taille choisie « .22 LR (5,6 mm) » : 10 impacts proposés ; alerte : None
+     taille choisie « 6,5 mm » : 10 impacts proposés ; alerte : None
+     taille choisie « 7,62 mm et .308 » : 10 impacts proposés ; alerte : None
+     taille choisie « 7,65 mm » : 10 impacts proposés ; alerte : None
+     taille choisie « 9 mm » : 10 impacts proposés ; alerte : None
+     taille choisie « .38 et .357 » : 10 impacts proposés ; alerte : None
+     taille choisie « .45 » : 10 impacts proposés ; alerte : Les trous de cette photo font environ 7 mm, pas 11,5 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend.
+  ronds_9_noir (vrais trous de 9 mm, 10 trous) :
+     taille choisie « Je ne sais pas : estime-la » : 10 impacts proposés ; alerte : None
+     taille choisie « 4,5 mm (plomb) » : 40 impacts proposés ; alerte : Les trous de cette photo font environ 10 mm, pas 4,5 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend.
+     taille choisie « .22 LR (5,6 mm) » : 30 impacts proposés ; alerte : Les trous de cette photo font environ 10 mm, pas 5,6 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend.
+     taille choisie « 6,5 mm » : 16 impacts proposés ; alerte : Les trous de cette photo font environ 10 mm, pas 6,7 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend.
+     taille choisie « 7,62 mm et .308 » : 10 impacts proposés ; alerte : None
+     taille choisie « 7,65 mm » : 10 impacts proposés ; alerte : None
+     taille choisie « 9 mm » : 10 impacts proposés ; alerte : None
+     taille choisie « .38 et .357 » : 10 impacts proposés ; alerte : None
+     taille choisie « .45 » : 10 impacts proposés ; alerte : None
+OK      D43 trous de 9 mm, taille indiquée 5,6 mm (écart de 61 %) : l'écran le signale et dit quoi faire | 30 impacts proposés pour 10 trous ; « Les trous de cette photo font environ 10 mm, pas 5,6 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend. »
+ECHEC   D44 trous de 5,6 mm, taille indiquée 9 mm (écart de 61 %) : l'écran le signale | 10 impacts proposés pour 10 trous ; alerte : None
+OK      D45 taille juste, ou « Je ne sais pas » : pas d'alerte | 9 mm sur 9 mm : (10, None) ; 5,6 sur 5,6 : (10, None) ; je ne sais pas : (10, None)
+ECHEC   D46 le message d'alerte cite la taille telle que le tireur l'a choisie | taille choisie « 6,5 mm » sur des trous de 9 mm : « Les trous de cette photo font environ 10 mm, pas 6,7 mm. Vérifie la taille des trous, juste en dessous : le compte en dépend. »
+INFO    D48 constat : cible de 5,6 mm (15 balles, dont 5 doublés) analysée avec la taille « 9 mm » | taille 5,6 : 13 impacts ; taille 9 : 12 impacts, alerte de taille : None ; les doublés nets (50 % et 80 %) ne sont plus comptés pour deux et rien ne le signale
+OK      D47 console et requêtes hors de l'appli sur tout le script | [] []
+
+23 réussis, 3 échecs, 0 non faits, 6 constats / 32

@@ -1,0 +1,289 @@
+[
+ {
+  "lot": "E",
+  "code": "E01 bêta 3 installée : une série simulée, une série d'après une photo de synthèse, une arme indiquée",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.3', 'ecrit': 'Mouche · version 1.0 bêta 3', 'caches': {'mouche-1.0.0-beta.3': 26}, 'controle': True, 'base': ['tir v1'], 'sans_stockage': None} ; simulée : 3 impacts, 36mm, 27sur 30, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'], Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. ; photo : 10 impacts, 151mm, 84sur 100, ['Dérive : 1 clic vers la droite', 'Hausse : 6 clics vers le haut'] ; arme : {'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 25, 'calibreMm': 9}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E02 les résultats lus dans la bêta 3 sont ceux de mon recalcul",
+  "resultat": "réussi",
+  "detail": "simulée : 35.8 mm, 27 points, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'] ; photo : 150.7 mm, 84 points, ['Dérive : 1 clic vers la droite', 'Hausse : 6 clics vers le haut']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E03 constat : première ouverture après la mise en ligne",
+  "resultat": "constat",
+  "detail": "à l'ouverture : version 1.0.0-beta.3, caches {'mouche-1.0.0-beta.3': 26}, base ['tir v1'] ; 2.7 s plus tard : caches {'mouche-1.0.0-beta.4': 28}, version à l'écran toujours 1.0.0-beta.3, base ['tir v1'] (la page ouverte ne change pas seule)",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E04 deuxième ouverture : la bêta 4 est à l'écran, 28 fichiers gardés ; P2 : la base reste en version 1",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.4', 'ecrit': 'Mouche · version 1.0 bêta 4', 'caches': {'mouche-1.0.0-beta.4': 28}, 'controle': True, 'base': ['tir v1'], 'sans_stockage': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E05 séries, impacts et séances : identiques champ par champ à ce que la bêta 3 avait gardé",
+  "resultat": "réussi",
+  "detail": "2 séries, 13 impacts ; écarts : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E06 les deux séries s'affichent à l'identique : impacts, groupement, score, centre du groupement, réglage, arme",
+  "resultat": "réussi",
+  "detail": "2 séries ; différences : {'photo': [], 'simulee': []} ; simulée : 27sur 30, ['Dérive : 16 clics vers la gauche', 'Hausse : 20 clics vers le bas'], Calculé pour : 1/4 de minute d'angle, 25 m, 9 mm. ; photo : 84sur 100, ['Dérive : 1 clic vers la droite', 'Hausse : 6 clics vers le haut']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E07 avoir rouvert les séries dans la bêta 4 ne les a pas modifiées",
+  "resultat": "réussi",
+  "detail": "aucun écart",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E08 l'arme de la bêta 3 est devenue une fiche « Mon arme », par défaut, avec les mêmes valeurs",
+  "resultat": "réussi",
+  "detail": "liste : [\"Mon arme 1/4 de minute d'angle, 25 m, 9 mm Par défaut\"] ; fiche : [('Mon arme', 0.25, 'moa', 25, 9)] ; lots : 0, séances : 0 ; carnet : [\"Aucune séance contrôlée ne compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois.\", 'Dernière pratique : 27 décembre 2026.']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E09 trois réouvertures de plus : toujours une seule fiche d'arme, toujours par défaut",
+  "resultat": "réussi",
+  "detail": "1 fiche(s) ; [\"Mon arme 1/4 de minute d'angle, 25 m, 9 mm Par défaut\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E10 après le passage : une nouvelle série d'après photo prend « Mon arme » ; régler sa distance (case « Garder aussi » cochée d'office) met la fiche à jour sans doublon",
+  "resultat": "réussi",
+  "detail": "3 séries ; « Calculé pour : Mon arme · 1/4 de minute d'angle, 25 m, 9 mm. » ; taille des trous proposée : 9 ; fiches : [('Mon arme', 50)]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E11 console pendant tout le passage",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E12 sans réseau après le passage : la bêta 4 s'ouvre, séries et matériel là, photo et tir simulé possibles",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.4', 'ecrit': 'Mouche · version 1.0 bêta 4', 'caches': {'mouche-1.0.0-beta.4': 28}, 'controle': True, 'base': ['tir v1'], 'sans_stockage': None} ; fichier témoin hors cache : 503 ; 3 séries, 1 arme ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E20 téléphone sans arme indiquée : après le passage, aucune fiche créée, aucune arme, séries identiques",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.4', 'ecrit': 'Mouche · version 1.0 bêta 4', 'caches': {'mouche-1.0.0-beta.4': 28}, 'controle': True, 'base': ['tir v1'], 'sans_stockage': None} ; fiches : 0 ; écarts de séries : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E21 sans arme : la série simulée s'affiche comme avant, et propose d'indiquer l'arme",
+  "resultat": "réussi",
+  "detail": "3 impacts, 35mm, 25sur 30 ; Réglage Indique ton arme pour avoir le réglage en clics. Ind ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E22 sans arme : l'indiquer après le passage crée une seule fiche « Mon arme », par défaut",
+  "resultat": "réussi",
+  "detail": "[('Mon arme', 25)]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E30 deux onglets ouverts sur la bêta 3, mise en ligne, l'onglet B est rechargé deux fois : il passe en bêta 4 ; P2 : la base reste en version 1",
+  "resultat": "réussi",
+  "detail": "départ : A 1.0.0-beta.3, B 1.0.0-beta.3 ; B après 1er rechargement : 1.0.0-beta.3 ; B après 2e : 1.0.0-beta.4, base ['tir v1'], avertissement « sans stockage » : None",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E31 onglet B (bêta 4) : séries identiques, une seule fiche « Mon arme » par défaut",
+  "resultat": "réussi",
+  "detail": "écarts : aucun ; [\"Mon arme 1/4 de minute d'angle, 25 m, 9 mm Par défaut\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E32 P2 : l'onglet A, resté en bêta 3, montre toujours les séries, sans avertissement",
+  "resultat": "réussi",
+  "detail": "version 1.0.0-beta.3 ; Progression y montre 2 série(s) ; avertissement : None",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E33 (défaut m12) une série tirée dans l'onglet A (bêta 3) après le passage de l'onglet B est gardée, et se voit dans la bêta 4",
+  "resultat": "réussi",
+  "detail": "série de 2 impacts tirée dans l'onglet A ; base : 3 séries ; Progression de l'onglet B (bêta 4) : 3 séries",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E36 P2 : arme changée depuis l'onglet resté en bêta 3 (100 m) : au rechargement de la bêta 4, la fiche « Mon arme » a suivi, sans doublon",
+  "resultat": "réussi",
+  "detail": "réglage écrit par la bêta 3 : {'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 100, 'calibreMm': 9} ; fiches après rechargement de la bêta 4 : [('Mon arme', 100, 9)] ; arme de l'appli : {'id': '4450a6c1-a4ed-495e-b96f-1781fd061484', 'nom': 'Mon arme', 'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 100, 'calibreMm': 9, 'munition_id': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E34 onglet A rechargé : bêta 4, trois séries, les deux d'avant intactes hors l'arme que la bêta 3 leur a redonnée",
+  "resultat": "réussi",
+  "detail": "1.0.0-beta.4 ; 3 séries ; fiches : 1 ; champs changés dans les séries d'avant : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E35 console des deux onglets",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E40 P2 : la bêta 3 revenue sur les données de la bêta 4 s'ouvre sur l'accueil, pas sur un premier lancement",
+  "resultat": "réussi",
+  "detail": "1re ouverture : version 1.0.0-beta.4 ; 2e : version 1.0.0-beta.3, base ['tir v1'], écran ('', 'Tir'), avertissement None",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E41 (défaut m12) la bêta 3 revenue montre les séries du tireur",
+  "resultat": "réussi",
+  "detail": "2 série(s) affichée(s) sur 2",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E42 la bêta 4 revenue : les séries d'avant sont intactes hors l'arme que la bêta 3 leur a redonnée",
+  "resultat": "réussi",
+  "detail": "1.0.0-beta.4, base ['tir v1'] ; 3 séries ; champs changés : aucun",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E43 (défaut m12) une série tirée pendant que la bêta 3 était revenue est gardée et se voit dans la bêta 4",
+  "resultat": "réussi",
+  "detail": "pendant le retour de la bêta 3 : série de 2 impacts ; au retour de la bêta 4 : 3 séries dans la base (2 avant)",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E44 P2 : l'arme changée depuis la bêta 3 revenue (75 m, .22) se retrouve dans la fiche « Mon arme », sans doublon",
+  "resultat": "réussi",
+  "detail": "fiches : [('Mon arme', 75, 5.6)] ; arme de l'appli : {'id': '41e8e18c-e79e-4778-956e-41f866c3e6c5', 'nom': 'Mon arme', 'clicValeur': 0.25, 'clicUnite': 'moa', 'distanceM': 75, 'calibreMm': 5.6, 'munition_id': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E45 console pendant le retour de la bêta 3 puis de la bêta 4",
+  "resultat": "réussi",
+  "detail": "bêta 3 : [] ; bêta 4 : [] ; Matériel : [\"Mon arme 1/4 de minute d'angle, 75 m, .22 LR (5,6 mm) Par défaut\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E50 P2 : deux onglets de la bêta 4 ouverts au même instant sur une arme laissée par la bêta 3 : une seule fiche « Mon arme », la même pour les deux onglets",
+  "resultat": "échec",
+  "detail": "2 essai(s) sur 9 avec deux fiches ou deux armes différentes : [{'cas': 'vraies données de la bêta 3, essai 1', 'fiches': ['Mon arme'], 'meme_arme': True}, {'cas': 'vraies données de la bêta 3, essai 2', 'fiches': ['Mon arme', 'Mon arme'], 'meme_arme': False}, {'cas': 'vraies données de la bêta 3, essai 3', 'fiches': ['Mon arme'], 'meme_arme': True}, {'cas': 'état remis à la main, rechargement au même instant, essai 1', 'fiches': ['Mon arme'], 'meme_arme': True}, {'cas': 'état remis à la main, rechargement au même instant, essai 2', 'fiches': ['Mon arme'], 'meme_arme': True}, {'cas': 'état remis à la main, rechargement au même instant, essai 3', 'fiches': ['Mon arme'], 'meme_arme': True}, {'cas': 'état remis à la main, rechargement au même instant, essai 4', 'fiches': ['Mon arme', 'Mon arme'], 'meme_arme': False}, {'cas': 'état remis à la main, rechargement au même instant, essai 5', 'fiches': ['Mon arme'], 'meme_arme': True}, {'cas': 'état remis à la main, rechargement au même instant, essai 6', 'fiches': ['Mon arme'], 'meme_arme': True}]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E51 constat P2 : bêta 4 avec deux fiches, arme changée depuis un onglet resté en bêta 3 (200 m, .45)",
+  "resultat": "constat",
+  "detail": "bêta 4 : 1.0.0-beta.4 ; avant : fiches [('Mon arme', 25, 9), ('Carabine 22', 50, 5.6)], par défaut « Mon arme » ; après rechargement de la bêta 4 : fiches [('Mon arme', 25, 9), ('Carabine 22', 50, 5.6), ('Mon arme (2)', 200, 11.5)], par défaut « Mon arme (2) » ; liste : [\"Mon arme 1/4 de minute d'angle, 25 m, 9 mm\", \"Carabine 22 1/8 de minute d'angle, 50 m, .22 LR (5,6 mm)\", \"Mon arme (2) 1/4 de minute d'angle, 200 m, .45 Par défaut\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E52 P2 : dans ce cas, aucune fiche existante n'est réécrite et l'arme par défaut a un identifiant",
+  "resultat": "réussi",
+  "detail": "fiches d'avant intactes : True ; 3 fiches",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E53 P2 : la bêta 3 réécrit des valeurs égales à celles de la fiche « Carabine 22 » : cette fiche devient l'arme par défaut, aucune fiche n'est créée",
+  "resultat": "réussi",
+  "detail": "fiches [('Mon arme', 25, 9), ('Carabine 22', 50, 5.6), ('Mon arme (2)', 200, 11.5)] ; par défaut « Carabine 22 »",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E54 console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E55 constat P2 : deux onglets en bêta 4, arme changée dans l'onglet A (« Arme B »)",
+  "resultat": "constat",
+  "detail": "avant : A « Arme A », B « Arme : Arme A » ; l'onglet B, non rechargé, affiche encore « Arme : Arme A », l'écran photo y dit « Taille reprise de ton arme « Arme A ». Une autre arme ? Tu la choisiras sur le résultat. », et la série y est comptée pour : « Calculé pour : Arme A · 1/4 de minute d'angle, 25 m, 9 mm. » ; stocks : {'Lot B': 100, 'Lot A': 90}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E56 P2 : dans l'onglet B, la série est comptée pour l'arme que cet onglet affiche, et c'est le lot de cette arme qui baisse (rien n'est mêlé)",
+  "resultat": "réussi",
+  "detail": "Calculé pour : Arme A · 1/4 de minute d'angle, 25 m, 9 mm. ; {'Lot B': 100, 'Lot A': 90}",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E57 P2 : une fois rechargé, l'onglet B prend l'arme choisie dans l'onglet A",
+  "resultat": "réussi",
+  "detail": "Arme : Arme B",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E58 console des deux onglets",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E60 P2 (défaut m12, F36) : la base monte en version 2 pendant que la page est ouverte : la page dit que l'appli a été mise à jour et demande de recharger",
+  "resultat": "réussi",
+  "detail": "titre « Mise à jour · Mouche » ; écran : « Mise à jour  L'appli a été mise à jour. Cette page vient d'une version plus ancienne : recharge-la pour continuer.  Tes séries sont gardées et t'attendent.  Recharger l'appli »",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E61 P2 : page de la bêta 4 ouverte sur une base déjà en version 2 : elle ne travaille pas en mémoire et ne se présente pas comme un premier lancement ; elle dit quoi faire",
+  "resultat": "réussi",
+  "detail": "écran après « Recharger l'appli » : « Mise à jour  L'appli a été mise à jour. Cette page vient d'une version plus ancienne : recharge-la pour continuer.  Tes séries sont gardées et t'attendent.  Recharger l'appli » ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E61b constat : dans ce cas simulé, recharger redonne la même page, puisqu'aucune version plus récente de l'appli n'existe ; le jour venu, le rechargement amènera la nouvelle version",
+  "resultat": "constat",
+  "detail": "Mise à jour  L'appli a été mise à jour. Cette page vient d'une version plus ancienne : recharge-la pour continuer.  Tes ",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "E62 P2 : montée de version en plein tir (2 impacts comptés) : la page s'arrête sur le message de mise à jour, et les 2 impacts sont dans la série interrompue gardée",
+  "resultat": "réussi",
+  "detail": "écran : « Mise à jour  L'appli a été mise à jour. Cette page vient d'une version plus ancienne : recharge-la pour continuer.  Tes  » ; impacts gardés dans la série interrompue : 2",
+  "preuve": ""
+ }
+]

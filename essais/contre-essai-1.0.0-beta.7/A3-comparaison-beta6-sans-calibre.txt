@@ -1,0 +1,12 @@
+beta6-sans-calibre
+  IMG_4235 : 2 impacts proposés dont 1 à vérifier ; redressée : True, résidu 0.368 mm
+  IMG_4325 : refusée (coupee)
+  IMG_4331 : 49 impacts proposés dont 31 à vérifier ; redressée : True, résidu 0.378 mm
+  IMG_4425 : 39 impacts proposés dont 28 à vérifier ; redressée : True, résidu 0.32 mm
+  IMG_4434 : 45 impacts proposés dont 23 à vérifier ; redressée : True, résidu 0.481 mm
+  IMG_4451 : 28 impacts proposés dont 15 à vérifier ; redressée : True, résidu 0.333 mm
+  cible-25m-2026-12-30 : 24 impacts proposés dont 9 à vérifier ; redressée : True, résidu 0.347 mm
+    contre mon relevé : 17 trouvés sur 35, 18 manqués, 7 en trop ; manqués : [(593, 691), (637, 683), (480, 738), (511, 725), (543, 724), (535, 758), (538, 800), (473, 827), (615, 850), (536, 856), (599, 900), (601, 923), (527, 964), (528, 986), (634, 1001), (652, 772), (654, 786), (663, 883)] ; en trop : [(585, 786), (669, 832), (565, 828), (570, 850), (573, 875), (648, 901), (669, 907)]
+    contre relevé de l'équipe : 17 trouvés sur 35, 18 manqués, 7 en trop ; manqués : [(637, 684), (593, 691), (511, 726), (544, 725), (481, 738), (537, 758), (655, 768), (652, 788), (539, 802), (473, 828), (617, 852), (537, 857), (598, 898), (660, 882), (605, 924), (529, 962), (530, 986), (634, 1002)] ; en trop : [(585, 786), (669, 821), (565, 828), (570, 850), (573, 875), (648, 901), (669, 907)]
+    contre mon relevé, tolérance 4.5 mm : 14 trouvés, 21 manqués, 10 en trop
+    contre mon relevé, tolérance 9 mm : 17 trouvés, 18 manqués, 7 en trop

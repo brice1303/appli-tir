@@ -1,0 +1,237 @@
+{
+ "nom": "P2-A1-ecran-en-retard",
+ "date": "2026-12-30T09:58:36+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 96.7,
+ "faits": 25,
+ "reussis": 25,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "R00a",
+   "quoi": "Préparation : série d'après photo, gardée avec ses munitions",
+   "resultat": "réussi",
+   "attendu": "ligne « cartouches sorties du lot »",
+   "obtenu": "1 impacts proposés ; 1 cartouche sortie du lot « Lot A ». Il en restait 199 après cette série.",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R00b",
+   "quoi": "Préparation : série simulée gardée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "#/serie/254162ac-c799-418c-bb03-0a00da07db96",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R01-1",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis onglet Tir 0,25 s après",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : onglet Tir ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-2",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis onglet Minuteur 0,25 s après",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur, onglet #/minuteur",
+   "preuve": null,
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : onglet Minuteur ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-3",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis onglet Matériel 0,25 s après",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel, onglet #/materiel",
+   "preuve": null,
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : onglet Matériel ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-4",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis bouton retour du navigateur 0,25 s après",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/progression, seul",
+   "obtenu": "écran « Progression », adresse #/progression, onglet #/progression",
+   "preuve": null,
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : bouton retour du navigateur ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-5",
+   "quoi": "Série avec munitions ouverte depuis Progression (lecture du lot lente, 0,9 s), puis adresse #/cible tapée 0,25 s après",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/cible, seul",
+   "obtenu": "écran « Ta cible », adresse #/cible, onglet #/tir",
+   "preuve": null,
+   "etapes": "Progression ; toucher la série d'après photo ; 0,25 s plus tard : adresse #/cible tapée ; attendre 2,6 s"
+  },
+  {
+   "id": "R01-T",
+   "quoi": "Témoin sans retard : même série ouverte, puis onglet Tir dès que l'écran obéit (le résultat s'affiche tout de suite et reste sourd un tiers de seconde)",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "mêmes gestes que R01-1, aucun retard posé ; le toucher sur l'onglet attend la fin du tiers de seconde sourd"
+  },
+  {
+   "id": "R01-7",
+   "quoi": "Suite de R01-1 : le résultat est affiché sous l'adresse #/tir ; l'onglet Tir touché de nouveau doit ramener l'accueil",
+   "resultat": "réussi",
+   "attendu": "écran « Tir »",
+   "obtenu": "avant : écran « Tir », adresse #/tir ; après le toucher sur l'onglet Tir : écran « Tir », adresse #/tir",
+   "preuve": null,
+   "etapes": "gestes de R01-1 ; attendre 2 s ; toucher l'onglet Tir"
+  },
+  {
+   "id": "R01-6",
+   "quoi": "Même scénario, toutes les lectures lentes (0,4 s chacune), adresse #/cible 0,95 s après",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/cible, seul",
+   "obtenu": "écran « Ta cible », adresse #/cible, onglet #/tir",
+   "preuve": null,
+   "etapes": "Progression ; toucher la série d'après photo ; 0,95 s plus tard : adresse #/cible ; attendre 3,2 s"
+  },
+  {
+   "id": "R04-T",
+   "quoi": "Témoin sans retard : « Régler les sons », puis onglet Tir aussitôt (le voile couvre l'onglet : la feuille s'ouvre et reste, c'est normal)",
+   "resultat": "réussi",
+   "attendu": "feuille « Sons » ouverte sur le minuteur",
+   "obtenu": "feuille « Sons » sur #/minuteur",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R04-1",
+   "quoi": "« Régler les sons » touché (lecture des réglages lente, 0,8 s), puis onglet Tir : la feuille « Sons » ne doit pas s'ouvrir sur l'accueil",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "#/minuteur ; retard posé : {\"idb\": {\"reglages\": 800}} ; toucher #btn-sons ; 150 ms plus tard : onglet #/tir ; attendre 2,6 s"
+  },
+  {
+   "id": "R04-2",
+   "quoi": "« Nouveau programme » touché (lecture lente), puis onglet Matériel : pas de feuille sur Matériel",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel, onglet #/materiel",
+   "preuve": null,
+   "etapes": "#/minuteur ; retard posé : {\"idb\": {\"reglages\": 800}} ; toucher #btn-programme-ajouter ; 150 ms plus tard : onglet #/materiel ; attendre 2,6 s"
+  },
+  {
+   "id": "R04-3",
+   "quoi": "Résultat : « Changer l'arme… » touché (lecture des armes lente), puis onglet Tir : pas de feuille sur l'accueil",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "#/serie/5dca397e-5f91-4839-a62f-7933dbc668a6 ; retard posé : {\"idb\": {\"armes\": 800}} ; toucher #btn-arme ; 150 ms plus tard : onglet #/tir ; attendre 2,6 s"
+  },
+  {
+   "id": "R04-4",
+   "quoi": "Résultat : « Changer l'arme… » touché (lecture lente), puis onglet Minuteur : pas de feuille sur le minuteur",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur, onglet #/minuteur",
+   "preuve": null,
+   "etapes": "#/serie/5dca397e-5f91-4839-a62f-7933dbc668a6 ; retard posé : {\"idb\": {\"armes\": 800}} ; toucher #btn-arme ; 150 ms plus tard : onglet #/minuteur ; attendre 2,6 s"
+  },
+  {
+   "id": "R05-1",
+   "quoi": "« Démarrer l'épreuve » touché (lecture des sons lente, 1,2 s), puis onglet Tir dès que l'écran obéit de nouveau : le minuteur ne doit pas démarrer par-dessus l'accueil",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Minuteur ; épreuve 830 ; lecture du magasin « reglages » retardée de 1200 ms ; « Démarrer l'épreuve » ; dès que le voile est parti : onglet Tir ; attendre 3 s"
+  },
+  {
+   "id": "R05-1b",
+   "quoi": "Suite : rien ne tourne derrière l'accueil (ni match en cours gardé, ni erreur répétée)",
+   "resultat": "réussi",
+   "attendu": "aucun match en cours, aucune erreur",
+   "obtenu": "match en cours gardé : aucun ; erreurs dans la console : 0, puis 0 une seconde plus tard ; première : aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R05-2",
+   "quoi": "« Démarrer l'épreuve » touché (lecture des sons lente, 0,5 s), puis onglet Tir dès que l'écran obéit de nouveau : le minuteur ne doit pas démarrer par-dessus l'accueil",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Minuteur ; épreuve 830 ; lecture du magasin « reglages » retardée de 500 ms ; « Démarrer l'épreuve » ; dès que le voile est parti : onglet Tir ; attendre 3 s"
+  },
+  {
+   "id": "R05-2b",
+   "quoi": "Suite : rien ne tourne derrière l'accueil (ni match en cours gardé, ni erreur répétée)",
+   "resultat": "réussi",
+   "attendu": "aucun match en cours, aucune erreur",
+   "obtenu": "match en cours gardé : aucun ; erreurs dans la console : 0, puis 0 une seconde plus tard ; première : aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R05-3",
+   "quoi": "« Démarrer l'épreuve » touché (lecture lente, 1,2 s), puis bouton retour du navigateur 0,2 s après : pas de minuteur par-dessus l'accueil",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/tir, seul",
+   "obtenu": "écran « Tir », adresse #/tir, onglet #/tir",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; onglet Minuteur ; épreuve 830 ; « Démarrer l'épreuve » ; 0,2 s plus tard : retour ; attendre 3 s"
+  },
+  {
+   "id": "R05-4",
+   "quoi": "Onglet Matériel touché (stockage lent, 0,9 s), puis l'épreuve 830 touchée sur la liste encore affichée : la feuille de l'épreuve ne doit pas rester sur Matériel",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/materiel, seul",
+   "obtenu": "écran « Matériel », adresse #/materiel, onglet #/materiel",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; Minuteur ; toutes les lectures retardées de 900 ms ; onglet Matériel ; 0,12 s plus tard : toucher « 830 » sur la liste encore à l'écran ; attendre 3 s"
+  },
+  {
+   "id": "R06-0",
+   "quoi": "Préparation : épreuve 830 menée jusqu'au premier « stop », 5 coups comptés",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "STOP, 5 coups",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "R06-1",
+   "quoi": "« Confirmer l'arrêt » touché (écriture lente, 0,9 s), puis retour du navigateur 0,2 s après : la liste du minuteur, sans erreur",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur, onglet #/minuteur",
+   "preuve": null,
+   "etapes": "page neuve, C50, horloge du navigateur avancée ; épreuve 830 jusqu'au premier « stop » ; « Arrêter » ; écritures retardées de 900 ms ; « Confirmer l'arrêt » ; 0,2 s plus tard : retour ; attendre 3 s"
+  },
+  {
+   "id": "R06-2",
+   "quoi": "Arme avec un lot de munitions : « Confirmer l'arrêt » touché (lecture du lot lente, 0,9 s), puis retour 0,2 s après : la liste du minuteur, pas le résultat du match par-dessus",
+   "resultat": "réussi",
+   "attendu": "écran de l'adresse #/minuteur, seul",
+   "obtenu": "écran « Minuteur », adresse #/minuteur, onglet #/minuteur",
+   "preuve": null,
+   "etapes": "page neuve, C50, un lot et une arme ; épreuve 830 jusqu'au premier « stop » ; « Arrêter » ; lecture du magasin « munitions » retardée de 900 ms ; « Confirmer l'arrêt » ; 0,2 s plus tard : retour ; attendre 3 s"
+  },
+  {
+   "id": "R99",
+   "quoi": "Aucune erreur dans la console pendant ces scénarios",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

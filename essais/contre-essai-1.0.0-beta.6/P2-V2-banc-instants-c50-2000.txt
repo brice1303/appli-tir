@@ -1,0 +1,8 @@
+| Cible | Séries | Tirs réels | Comptés à leur place | Manqués | En trop | Séries exactes | Témoin : manqués | Témoin : en trop | Témoin : séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| c50 | 20 | 200 | 200 | 0 | 0 | 20 | 0 | 0 | 20 |
+| **Total** | 20 | 200 | 200 | 0 | 0 | 20 | 0 | 0 | 20 |
+
+Témoin, séries à défaut : aucune
+
+20 séries, une image toutes les 133.3 ms, 2 processus, durée : 43 s

@@ -1,0 +1,31 @@
+1. commit du clone : 8a6c34f ; fichiers suivis : 155 ; modifications locales : 0
+2. fichiers suivis dont le chemin contient replica : 0
+3. chemins de tout l'historique contenant replica ou screens/ : 0
+4. chaînes interdites, arbre de travail (lignes) : 0
+5. chaînes interdites, git log -p des deux derniers commits (lignes) : 0
+6. chaînes interdites, tout l'historique, messages compris (lignes) : 0
+7. motifs de jeton ou de clé, arbre : 0 ; deux derniers commits : 0 ; tout l'historique : 0
+8. lignes ajoutées par les deux derniers commits qui parlent de mot de passe, secret, token, clé d'API (hors « jeton » de la charte) :
+   (fin de liste)
+9. images suivies : 27 ; images de l'historique absentes de l'arbre : 148
+    identique : replica/clone-screens/E1-accueil.png = essais/captures/F02_accueil.png 
+    identique : replica/design/tokens.css = app/css/jetons.css 
+    identique : replica/cibles.json = app/donnees/cibles.json 
+10. fichiers du dossier privé comparés par empreinte : 53 ; retrouvés à l'identique dans le dépôt (toute l'histoire) : 3 (liste ci-dessus)
+11. mentions du dossier privé dans les fichiers publics :
+./app/css/jetons.css:1:/* Généré par replica/design/generer_css.py à partir de tokens.json. Ne pas modifier à la main. */
+./app/js/base.js:2:// Les magasins portent les noms et les champs des tables de replica/schema.sql.
+./CLAUDE.md:3:Appli web installable pour téléphone (iPhone d'abord) : elle trouve seule la cible, compte chaque nouvel impact en direct, mesure le g
+./CLAUDE.md:22:- `npm run controle:tar` : compare les épreuves du TAR à la transcription du règlement (demande le dossier privé `replica/`).
+./CLAUDE.md:23:- `python3 replica/design/generer_css.py` : régénère `app/css/jetons.css` après un changement de `replica/design/tokens.json`.
+./CLAUDE.md:30:- `replica/` : cahier des charges (repérage de l'appli étudiée, architecture, cibles, minuteur, charte). Privé : jamais dans le dé
+./CLAUDE.md:31:- `replica/screens/` : captures privées de l'appli étudiée. Jamais livrées, jamais dans un dépôt public.
+./.gitignore:2:replica/
+./essais/ecrire_preuve.py:36:if (R / 'replica' / 'controle_tar.py').exists():
+./essais/ecrire_preuve.py:37:    code_tar, sortie_tar = lancer(['python3', 'replica/controle_tar.py'])
+./essais/ecrire_preuve.py:40:    code_tar, tar = None, 'non lancé : le cahier des charges (dossier privé `replica/`) n\'est pas sur cette machine'
+./essais/ecrire_preuve.py:41:if CONTRASTE.exists() and (R / 'replica' / 'design' / 'tokens.json').exists():
+./essais/ecrire_preuve.py:42:    code_c, sortie_c = lancer(['python3', str(CONTRASTE), 'replica/design/tokens.json'])
+./package.json:12:    "controle:tar": "python3 replica/controle_tar.py"
+12. preuve publiée, ligne sur l'adresse réelle : 11:- Essais à l'adresse réelle : non lancés.
+    rapports suivis : essais/rapport-1.0.0-beta.2-passage.json essais/rapport-1.0.0-beta.2.json essais/rapport-testeur-1.0.0-j1.md 

@@ -1,0 +1,170 @@
+[
+ {
+  "lot": "I",
+  "code": "bêta 4 utilisée pour de vrai : cible, lot, arme, séance, série simulée de 3 impacts ; service worker actif",
+  "resultat": "réussi",
+  "detail": "version 1.0.0-beta.4, base v1, {'armes': 1, 'carnet_tirs': 1, 'cible_modeles': 0, 'impacts': 3, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 1, 'reglages': 2, 'seances': 1, 'series': 1}, caches ['mouche-1.0.0-beta.4']",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "la bêta 5 servie à la même adresse : reçue en deux ouvertures au plus, ancien cache supprimé",
+  "resultat": "réussi",
+  "detail": "versions vues à chaque ouverture : ['1.0.0-beta.4', '1.0.0-beta.5'] ; caches : ['mouche-1.0.0-beta.5']",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "après le passage : base restée en version 1, séries, impacts, armes, lots, séances identiques ligne pour ligne",
+  "resultat": "réussi",
+  "detail": "base v1, {'armes': 1, 'carnet_tirs': 1, 'cible_modeles': 0, 'impacts': 3, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 1, 'reglages': 2, 'seances': 1, 'series': 1} ; magasins : ['armes', 'carnet_tirs', 'cible_modeles', 'impacts', 'matchs', 'minuteur_programmes', 'munitions', 'reglages', 'seances', 'series']",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "après le passage : l'écran Matériel montre l'arme, le lot (200 cartouches : un tir simulé n'en sort pas) et la séance",
+  "resultat": "réussi",
+  "detail": "[\"Arme passage 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm) Par défaut\", 'Lot passage .22 LR (5,6 mm) · 200 cartouches', '2 novembre 2026 Stand Contrôlée']",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "après le passage : la série tirée en bêta 4 est dans la progression",
+  "resultat": "réussi",
+  "detail": "1",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "page restée ouverte sur la bêta 4 : elle tire et garde une série de 2 impacts après l'arrivée de la bêta 5",
+  "resultat": "réussi",
+  "detail": "version de la page 1.0.0-beta.4, périmée : False, {'armes': 1, 'carnet_tirs': 1, 'cible_modeles': 0, 'impacts': 5, 'matchs': 0, 'minuteur_programmes': 0, 'munitions': 1, 'reglages': 2, 'seances': 1, 'series': 2} ; ",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "cette page rechargée passe en bêta 5",
+  "resultat": "réussi",
+  "detail": "1.0.0-beta.5",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "après le passage : match 821 gardé, 50 cartouches sorties du lot venu de la bêta 4 (200 → 150), base toujours en version 1",
+  "resultat": "réussi",
+  "detail": "stock 150 ; Match gardé : 40 sur 400. 50 cartouches sorties du lot « Lot passage », il en reste 150.",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "service worker : tous les fichiers de app/ (31, plus la page) sont gardés pour l'usage sans réseau, rien d'autre",
+  "resultat": "réussi",
+  "detail": "32 entrées ; manquants : [] ; en trop : []",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "sans réseau, après rechargement : l'appli s'ouvre sur le minuteur, les trois épreuves et le match gardé sont là",
+  "resultat": "réussi",
+  "detail": "{'version': '1.0.0-beta.5', 'epreuves': 3, 'matchs': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "sans réseau : une épreuve démarre, « chargez » joue le son importé (relu du téléphone)",
+  "resultat": "réussi",
+  "detail": "{'son': 'son:ef4f8e3b-1f51-4a53-8dff-8df21ee9970c', 'ok': True, 'pourquoi': '', 't': 194440} ; audio : [{'t': 194440, 'quoi': 'fichier', 'duree': 1, 'jouee': 8, 'etat': 'running'}]",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "sans réseau : Tir, Matériel, Progression s'ouvrent ; aucune requête vers l'extérieur de l'appli pendant tout le lot",
+  "resultat": "réussi",
+  "detail": "hors appli : [] ; requêtes échouées hors ligne : 0 []",
+  "preuve": ""
+ },
+ {
+  "lot": "I",
+  "code": "passage et hors ligne : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "choix de la cible : plus aucune mention « Dimensions à confirmer »",
+  "resultat": "réussi",
+  "detail": "6 cibles proposées",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "tir simulé : 6 coups dont 1 défait = 5 impacts ; groupement et score affichés = mon recalcul",
+  "resultat": "constat",
+  "detail": "affiché : 5, 67mm, 44sur 50 ; recalculé : 66.8 mm, 44 points ; bandeau : Tir simulé : ce n'est pas un résultat de stand.",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "tir simulé : pas de bouton « Ce tir date d'un autre jour ? » (réservé aux photos)",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "la série se retrouve dans la progression et se rouvre avec les mêmes chiffres",
+  "resultat": "réussi",
+  "detail": "5 67mm 44sur 50",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "photo : « plus » et « moins » changent les coups tirés d'un en un, en partant du nombre d'impacts trouvés, et l'écart suit",
+  "resultat": "réussi",
+  "detail": "12 impacts trouvés ; champ : vide → 13 → 14 → 11 ; noms : ['Un coup de moins', 'Un coup de plus'] ; « Tu annonces 13 coups, je compte 12 impacts : il en manque 1. Le trou e » ; « Tu annonces 11 coups, je compte 12 impacts : 1 de trop. Retire les ron »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "photo : bornes des boutons (1 au moins, 999 au plus), saisie fausse remplacée, boutons de 44 px au moins",
+  "resultat": "réussi",
+  "detail": "à 1, moins → 1 ; à 999, plus → 999 ; « abc », plus → 13 ; tailles [[56, 56], [56, 56]]",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "photo : un rond retiré puis « Annuler » : l'impact revient",
+  "resultat": "réussi",
+  "detail": "12 → 11 → 12",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "date d'un tir sur photo : proposée = aujourd'hui, demain refusé, vide refusé, avec un message",
+  "resultat": "constat",
+  "detail": "(False, \"Indique un jour, aujourd'hui au plus tard.\") (False, \"Indique un jour, aujourd'hui au plus tard.\")",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "date corrigée au 15 novembre : gardée sur la série (jour et séance), affichée sur le résultat",
+  "resultat": "réussi",
+  "detail": "debut_le 2026-11-15T11:00:00.000Z, séance du ['2026-11-15'], corrigée True",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "la date corrigée suit dans la progression et dans le carnet (dernière pratique)",
+  "resultat": "réussi",
+  "detail": "carnet : e compte sur les douze derniers mois. Il en faut 3, espacées d'au moins deux mois. Dernière pratique : 15 novembre 2026.",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "correctifs et tir simulé : console et requêtes extérieures",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright'] []",
+  "preuve": ""
+ }
+]

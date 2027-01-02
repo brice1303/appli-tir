@@ -1,0 +1,4 @@
+408c408
+<   if (moi !== C) { if (annonce && !o.etat.annonce) o.etat.annonce = annonce; return; }
+---
+>   // contrôle négatif du testeur : protection retirée

@@ -1,0 +1,8 @@
+V1-bloca ÉCHEC  Tir simulé, 2 impacts ; « Terminer » (bloc d'écriture retenu 2,5 s) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge — avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : None impacts, None tirs partis, None images ; feuille ouverte : None ; écran inerte : True
+V1-blocb ÉCHEC  Pendant l'enregistrement, plus aucune image n'est analysée — 30 images avant, None après 1,8 s
+V1-bloc ÉCHEC  touchers pendant l'enregistrement — TimeoutError : Page.wait_for_selector: Timeout 20000ms exceeded.
+V1-fina ÉCHEC  Tir simulé, 2 impacts ; « Terminer » (fin d'écriture annoncée 3 s en retard) ; pendant l'enregistrement : « Annuler » deux fois, « Tirer un coup », la croix, puis Tab et Entrée au clavier : rien ne bouge — avant les touchers : 2 impacts, 2 tirs partis, 30 images analysées ; après : None impacts, None tirs partis, None images ; feuille ouverte : None ; écran inerte : False
+V1-finb ÉCHEC  Pendant l'enregistrement, plus aucune image n'est analysée — 30 images avant, None après 1,8 s
+V1-fin ÉCHEC  touchers pendant l'enregistrement — TimeoutError : Page.wait_for_selector: Timeout 20000ms exceeded.
+
+P5-A18-serie-figee-NEGB : 6 contrôles, 0 réussis, 6 échecs, 0 non lancés — P5-A18-serie-figee-NEGB.json

@@ -1,0 +1,5 @@
+S11a RÉUSSI Tir simulé, « Terminer » (écritures lentes, 2,5 s), retour 0,3 s après : l'accueil ne présente pas la série comme « interrompue » — bloc « Série interrompue » : False ; bouton « Essayer sans caméra » : True
+S11b RÉUSSI Suite : « Essayer sans caméra » touché pendant que la série s'enregistre encore : un tir démarre, ou l'écran dit pourquoi il attend — 1,5 s après le toucher : adresse #/essai, écran « Cible trouvée. Ne touche plus au téléphone. », message « aucun »
+S11c RÉUSSI L'enregistrement fini, le tir simulé démarre, et la série précédente est gardée une fois — tir démarré : True ; séries gardées : [{'n': 1, 'mode': 'direct', 'simule': True, 'arme': None, 'coups': None, 'lot': None, 'sorties': None, 'cartouches': None}] ; série interrompue en base : None
+
+P5-A11-troisieme : 3 contrôles, 3 réussis, 0 échecs, 0 non lancés — P5-A11-troisieme.json

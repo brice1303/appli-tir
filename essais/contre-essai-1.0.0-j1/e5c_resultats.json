@@ -1,0 +1,17 @@
+[
+ {
+  "code": "E5 (passe 1) vidéo en rafale : 10 trous à 180 ms d'écart avec secousses -> 10 impacts, aucun faux",
+  "ok": true,
+  "detail": "comptés=10 ; faux (n, x, y, distance au centre)=[] ; trous vrais non comptés=[] ; consignes=['Cadre le rond noir dans le carré.', 'Cible trouvée. Ne touche plus au téléphone.', 'Tire quand tu veux.']"
+ },
+ {
+  "code": "E5 (passe 2) vidéo en rafale : 10 trous à 180 ms d'écart avec secousses -> 10 impacts, aucun faux",
+  "ok": true,
+  "detail": "comptés=10 ; faux (n, x, y, distance au centre)=[] ; trous vrais non comptés=[] ; consignes=['Cadre le rond noir dans le carré.', 'Cible trouvée. Ne touche plus au téléphone.', 'Tire quand tu veux.']"
+ },
+ {
+  "code": "E5 (passe 3) vidéo en rafale : 10 trous à 180 ms d'écart avec secousses -> 10 impacts, aucun faux",
+  "ok": true,
+  "detail": "comptés=10 ; faux (n, x, y, distance au centre)=[] ; trous vrais non comptés=[] ; consignes=['Cadre le rond noir dans le carré.', 'Cible trouvée. Ne touche plus au téléphone.', 'Tire quand tu veux.']"
+ }
+]

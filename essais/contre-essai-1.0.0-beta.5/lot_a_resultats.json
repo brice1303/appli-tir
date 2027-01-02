@@ -1,0 +1,233 @@
+[
+ {
+  "lot": "A",
+  "code": "830 liste : coups et maximum annoncés",
+  "resultat": "réussi",
+  "detail": "830 · Pistolet et revolver, armes récentes 25 m · 35 coups · sur 200",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 feuille : texte",
+  "resultat": "constat",
+  "detail": "Épreuve 830 Pistolet et revolver, armes récentes. 25 m, 35 coups, score sur 200. Essais : 5 coups en 3 min, hors match Précision : 10 coups en 7 min Vitesse 20 s : 2 séries de 5 coups en 20 s, sur gongs Vitesse 10 s : 2 séries de 5 coups en 10 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 10 et 57. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : suite des étapes annoncée par l'appli = lue sur le règlement (23 étapes)",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : 17 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ)",
+  "resultat": "réussi",
+  "detail": "écart le plus grand : 92 ms ; durées vues : [('PRÉPARATION', 299.993), ('CHARGEZ', 60.0), ('TIREZ', 180.0), ('CHARGEZ', 60.081), ('TIREZ', 420.0), ('CHARGEZ', 60.058), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.033), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.092), ('ATTENTION', 7.0), ('TIREZ', 10.0), ('CHARGEZ', 59.999), ('ATTENTION', 7.0), ('TIREZ', 10.0)]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur)",
+  "resultat": "réussi",
+  "detail": "28 bips lancés, 23 lignes au journal ; préparation sans son (voulu ?)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : score sur gongs à l'écran du résultat",
+  "resultat": "réussi",
+  "detail": "45 points sur gongs | 9 gongs tombés sur 20 notés. Score de l'épreuve : sur 200. | Vitesse 20 s, série 1 sur 2 : 3 gongs sur 5, 15 points Vitesse 20 s, série 2 sur 2 : 5 gongs sur 5, 25 points Vitesse 10 s, série 1 sur 2 : 0 gong sur 5, 0 point Vitesse 10 s, série 2 sur 2 : 1 gong sur 5, 5 points",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : champ des points de précision présent",
+  "resultat": "réussi",
+  "detail": "Points de la précision sur la cible en carton, sur 100 (facultatif)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : match gardé, total 132 sur 200, 35 coups",
+  "resultat": "réussi",
+  "detail": "{'epreuve': '830', 'total': 132, 'max': 200, 'coups': 35, 'precision': 87, 'complet_tir': True, 'date_locale': '2026-12-28', 'arme': None, 'munition': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : annonce et ligne du match",
+  "resultat": "réussi",
+  "detail": "Match gardé : 132 sur 200. | 830 · 132 sur 200 28 décembre 2026",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : brouillon effacé après « Garder », base en version 1",
+  "resultat": "réussi",
+  "detail": "version 1",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "830 : console et requêtes extérieures",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright'] [] (seul message : l'avertissement de mon propre outillage, qui bloque le service worker dans ce lot ; aucune erreur de l'appli, aucune requête extérieure)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 liste : coups et maximum annoncés",
+  "resultat": "réussi",
+  "detail": "832 · Pistolet et revolver, armes authentiques 25 m · 35 coups · sur 200",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 feuille : texte",
+  "resultat": "constat",
+  "detail": "Épreuve 832 Pistolet et revolver, armes authentiques. 25 m, 35 coups, score sur 200. Essais : 5 coups en 3 min, hors match Précision : 10 coups en 7 min Vitesse 20 s : 2 séries de 5 coups en 20 s, sur gongs Vitesse 10 s : 2 séries de 5 coups en 10 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 14 et 57. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : suite des étapes annoncée par l'appli = lue sur le règlement (23 étapes)",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : 17 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ)",
+  "resultat": "réussi",
+  "detail": "écart le plus grand : 89 ms ; durées vues : [('PRÉPARATION', 299.993), ('CHARGEZ', 60.0), ('TIREZ', 180.0), ('CHARGEZ', 60.089), ('TIREZ', 420.0), ('CHARGEZ', 60.064), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.028), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.049), ('ATTENTION', 7.0), ('TIREZ', 10.0), ('CHARGEZ', 60.078), ('ATTENTION', 7.0), ('TIREZ', 10.0)]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur)",
+  "resultat": "réussi",
+  "detail": "28 bips lancés, 23 lignes au journal ; préparation sans son (voulu ?)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : score sur gongs à l'écran du résultat",
+  "resultat": "réussi",
+  "detail": "45 points sur gongs | 9 gongs tombés sur 20 notés. Score de l'épreuve : sur 200. | Vitesse 20 s, série 1 sur 2 : 1 gong sur 5, 5 points Vitesse 20 s, série 2 sur 2 : 2 gongs sur 5, 10 points Vitesse 10 s, série 1 sur 2 : 4 gongs sur 5, 20 points Vitesse 10 s, série 2 sur 2 : 2 gongs sur 5, 10 points",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : champ des points de précision présent",
+  "resultat": "réussi",
+  "detail": "Points de la précision sur la cible en carton, sur 100 (facultatif)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : match gardé, total 132 sur 200, 35 coups",
+  "resultat": "réussi",
+  "detail": "{'epreuve': '832', 'total': 132, 'max': 200, 'coups': 35, 'precision': 87, 'complet_tir': True, 'date_locale': '2026-12-28', 'arme': None, 'munition': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : annonce et ligne du match",
+  "resultat": "réussi",
+  "detail": "Match gardé : 132 sur 200. | 832 · 132 sur 200 28 décembre 2026",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : brouillon effacé après « Garder », base en version 1",
+  "resultat": "réussi",
+  "detail": "version 1",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "832 : console et requêtes extérieures",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright'] [] (seul message : l'avertissement de mon propre outillage, qui bloque le service worker dans ce lot ; aucune erreur de l'appli, aucune requête extérieure)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 liste : coups et maximum annoncés",
+  "resultat": "réussi",
+  "detail": "821 · Carabine semi-automatique 22 LR 25 m et 50 m · 50 coups · sur 400",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 feuille : texte",
+  "resultat": "constat",
+  "detail": "Épreuve 821 Carabine semi-automatique 22 LR. 25 m et 50 m, 50 coups, score sur 400. Essais : 10 coups en 30 s, sur gongs, hors match Précision 30 s : 2 séries de 10 coups en 30 s, sur gongs Vitesse 20 s : 2 séries de 10 coups en 20 s, sur gongs 5 min de préparation, puis 1 min de chargement avant chaque série. Sur gongs : 7 secondes entre « attention » et « tirez ». Écran vert : tu peux tirer. Écran rouge : tu ne tires pas. Source : Règlement TAR FFTir, saison 2025-2026, diffusion du 12/01/2026, pages 18 et 62. Lu le 27 décembre 2026. En compétition, l'arbitre fait foi. Démarrer l'épreuve Copier en programme libre Fermer",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : suite des étapes annoncée par l'appli = lue sur le règlement (21 étapes)",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : 16 durées mesurées sur l'écran, mot, couleur (vert seulement pendant TIREZ)",
+  "resultat": "réussi",
+  "detail": "écart le plus grand : 90 ms ; durées vues : [('PRÉPARATION', 299.993), ('CHARGEZ', 60.0), ('ATTENTION', 7.0), ('TIREZ', 30.0), ('CHARGEZ', 60.09), ('ATTENTION', 7.0), ('TIREZ', 30.0), ('CHARGEZ', 60.058), ('ATTENTION', 7.0), ('TIREZ', 30.0), ('CHARGEZ', 60.069), ('ATTENTION', 7.0), ('TIREZ', 20.0), ('CHARGEZ', 60.072), ('ATTENTION', 7.0), ('TIREZ', 20.0)]",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : son demandé au début de chaque étape (journal de l'appli et appels réels à l'audio du navigateur)",
+  "resultat": "réussi",
+  "detail": "25 bips lancés, 21 lignes au journal ; préparation sans son (voulu ?)",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : score sur gongs à l'écran du résultat",
+  "resultat": "réussi",
+  "detail": "150 points sur gongs | 15 gongs tombés sur 40 notés. Score de l'épreuve : sur 400. | Précision 30 s, série 1 sur 2 : 10 gongs sur 10, 100 points Précision 30 s, série 2 sur 2 : 2 gongs sur 10, 20 points Vitesse 20 s, série 1 sur 2 : 0 gong sur 10, 0 point Vitesse 20 s, série 2 sur 2 : 3 gongs sur 10, 30 points",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : champ des points de précision absent",
+  "resultat": "réussi",
+  "detail": "aucun champ",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : match gardé, total 150 sur 400, 50 coups",
+  "resultat": "réussi",
+  "detail": "{'epreuve': '821', 'total': 150, 'max': 400, 'coups': 50, 'precision': None, 'complet_tir': True, 'date_locale': '2026-12-28', 'arme': None, 'munition': None}",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : annonce et ligne du match",
+  "resultat": "réussi",
+  "detail": "Match gardé : 150 sur 400. | 821 · 150 sur 400 28 décembre 2026",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : brouillon effacé après « Garder », base en version 1",
+  "resultat": "réussi",
+  "detail": "version 1",
+  "preuve": ""
+ },
+ {
+  "lot": "A",
+  "code": "821 : console et requêtes extérieures",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright'] [] (seul message : l'avertissement de mon propre outillage, qui bloque le service worker dans ce lot ; aucune erreur de l'appli, aucune requête extérieure)",
+  "preuve": ""
+ }
+]

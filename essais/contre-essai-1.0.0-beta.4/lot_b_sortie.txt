@@ -1,0 +1,35 @@
+OK      B01 Matériel sans lot : la phrase explique à quoi sert un lot | 
+OK      B02 désignation vide refusée, message qui dit quoi faire | titre « Nouveau lot de munitions » ; champs : ['Désignation', 'Calibre', 'Cartouches en stock', 'Me prévenir quand il en reste (facultatif)'] ; message : ['Donne un nom à ce lot, par exemple la marque et le type.']
+OK      B03 stock refusé (vide, lettres, négatif, décimal, 100 001, « 12 000 » avec espace, 1e3) | {'': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), 'abc': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '-5': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '1,5': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '1.5': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '100001': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '12 000': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.']), '1e3': (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.'])}
+INFO    B03b constat : « 12 000 » (avec une espace) est refusé alors que le message écrit lui-même « 100 000 » avec une espace | (False, ['Indique un nombre entier de cartouches, de 0 à 100 000.'])
+OK      B04 seuil d'alerte refusé (lettres, négatif, décimal, 100 001) | {'abc': (False, ['Indique un nombre entier, ou laisse vide.']), '-1': (False, ['Indique un nombre entier, ou laisse vide.']), '2,5': (False, ['Indique un nombre entier, ou laisse vide.']), '100001': (False, ['Indique un nombre entier, ou laisse vide.'])}
+OK      B05 lot ajouté : désignation, calibre et stock dans la liste, pas d'alerte à 50 pour un seuil de 20 | Lot A .22 LR (5,6 mm) · 50 cartouches
+OK      B06 la fiche de l'arme propose le lot ; une fois choisi, l'arme par défaut le porte | choix : ["Aucun lot : le stock n'est pas suivi", 'Lot A (50 cartouches)']
+OK      B07 tir simulé (3 impacts) : le stock ne bouge pas, pas de rubrique Munitions sur le résultat | stock 50 ; bandeau : Tir simulé : ce n'est pas un résultat de stand.
+OK      B08 série d'après une photo : le stock baisse du nombre d'impacts validés, le résultat le dit | 10 impacts validés ; stock 40 ; écran : « 10 cartouches sorties du lot « Lot A ». Il en restait 40 après cette série. »
+OK      B08b le résultat dit où corriger un chiffre | Munitions 10 cartouches sorties du lot « Lot A ». Il en restait 40 après cette série. Un chiffre à corriger ? Onglet Matériel, puis le lot.
+OK      B09 photo avec 15 coups annoncés : le stock baisse de 15, pas du nombre d'impacts | 10 impacts validés, 15 annoncés ; stock 25 (attendu 25) ; écran : « 15 coups annoncés, 10 impacts retenus. » « 15 cartouches sorties du lot « Lot A ». Il en restait 25 après cette série. » ; alerte : None
+OK      B10 photo avec 3 coups annoncés pour davantage d'impacts : le stock baisse de 3 | 10 impacts validés, 3 annoncés ; stock 22 (attendu 22) ; « 3 cartouches sorties du lot « Lot A ». Il en restait 22 après cette série. »
+OK      B11 stock à un de plus que seuil + impacts : pas d'étiquette | Lot A .22 LR (5,6 mm) · 31 cartouches
+OK      B12 la série laisse 21 cartouches pour un seuil de 20 : pas d'alerte | stock 21 ; alerte : None
+OK      B13 la série laisse exactement le seuil (20) : alerte sur le résultat et étiquette « Stock bas » dans la liste | résultat : « Stock bas : il reste 20 cartouches du lot « Lot A ». » ; liste : Lot A .22 LR (5,6 mm) · 20 cartouches Stock bas
+INFO    B14 constat : une série plus ancienne affiche aussi l'alerte du jour | série qui avait laissé 21 cartouches : « 10 cartouches sorties du lot « Lot A ». Il en restait 21 après cette série. » puis « Stock bas : il reste 20 cartouches du lot « Lot A ». » (l'alerte suit le stock d'aujourd'hui, la phrase du dessus le stock d'alors)
+OK      B15 supprimer une série : l'écran dit que le stock ne change pas, et il ne change pas | « Elle sera effacée de ce téléphone. Ce n'est pas réversible. Le stock de munitions ne change pas. » ; stock 20
+OK      B16 série plus grande que le stock restant (3) : le stock s'arrête à 0 | 10 impacts ; stock 0 ; écran : « 10 cartouches sorties du lot « Lot A ». Il en restait 0 après cette série. » ; « Stock bas : il reste 0 cartouche du lot « Lot A ». »
+INFO    B16b constat : l'écran dit que toutes les cartouches de la série sont sorties du lot alors qu'il n'en restait que 3 | « 10 cartouches sorties du lot « Lot A ». Il en restait 0 après cette série. »
+OK      B17 série suivante, stock déjà à 0 : il reste à 0 ; la liste écrit « 0 cartouche » | liste : Lot A .22 LR (5,6 mm) · 0 cartouche Stock bas ; résultat : Stock bas : il reste 0 cartouche du lot « Lot A ».
+INFO    B17b constat : à 0 cartouche, la série est gardée sans autre remarque que « Stock bas » | aucun message du genre « ton lot est vide, mets le stock à jour »
+OK      B18 sans seuil d'alerte : jamais d'étiquette, même à 0 | Lot A .22 LR (5,6 mm) · 0 cartouche
+OK      B19 seuil à 0 : pas d'alerte à 1 (« 1 cartouche »), alerte à 0 | Lot A .22 LR (5,6 mm) · 1 cartouche / Lot A .22 LR (5,6 mm) · 0 cartouche Stock bas
+OK      B20 deux armes, deux lots : seul le lot de l'arme par défaut baisse | Lot A 190, Lot B 80
+OK      B21 arme par défaut changée : c'est son lot (Lot B) qui baisse ; trois « Valider » dans le même instant ne sortent les cartouches qu'une fois | Lot B 70 (attendu 70), Lot A 190 ; « 10 cartouches sorties du lot « Lot B ». Il en restait 70 après cette série. »
+INFO    B22 constat : lot de 9 mm, trous de 5,6 mm sur la photo, cible tirée avec une autre arme | l'appli sort les cartouches du lot de l'arme par défaut sans demander avec quelle arme la cible a été tirée ; rien à l'écran de validation ne rappelle l'arme ni le lot
+OK      B23 supprimer un lot utilisé (deux touchers) : l'arme qui l'utilisait ne suit plus de stock | annonce : Lot « Lot B » supprimé. ; arme par défaut : lot None
+INFO    B23b constat : rien ne prévient que le lot supprimé était celui de l'arme par défaut | Lot « Lot B » supprimé.
+OK      B24 série suivante, arme sans lot : gardée, aucune rubrique Munitions, aucun stock touché | Lot A 190
+OK      B25 la série tirée avec le lot supprimé garde sa ligne Munitions | « 10 cartouches sorties du lot « Lot B ». Il en restait 70 après cette série. »
+OK      B26 désignation contenant du code de page : affichée comme du texte (liste, choix de l'arme, résultat, alerte) | liste : <img src=x onerror="window.__x=1"> .22 LR (5,6 mm) · 190 car ; résultat : 10 cartouches sorties du lot « <img src=x onerror="window.__x=1"> ». I
+OK      B27 après rechargement : lot, stock et lien avec l'arme gardés | 2 LR (5,6 mm) · 180 cartouches Stock bas
+OK      B28 console et requêtes hors de l'appli sur tout le lot | console : [] ; requêtes : []
+
+27 réussis, 0 échecs, 0 non faits, 6 constats / 33

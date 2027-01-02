@@ -1,0 +1,273 @@
+{
+ "nom": "P3-A11-troisieme",
+ "date": "2026-12-30T12:55:09+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 207.6,
+ "faits": 29,
+ "reussis": 25,
+ "echecs": 4,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "S1-matchsa",
+   "quoi": "Match 830, 5 coups, lot de 200 : page rechargée 0,9 s après « Garder ce match », pendant que le bloc d'écriture attend la lecture du magasin « matchs » (retardée de 3 s) : tout est écrit, ou rien",
+   "resultat": "réussi",
+   "attendu": "(aucun match, stock 200, match en attente) ou (un match, stock 195, rien en attente)",
+   "obtenu": "matchs gardés [] ; stock {'Lot M': 200} ; match en attente 830 ; reprise proposée : True",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; lecture du magasin « matchs » retardée de 3 s (le bloc reste ouvert) ; « Garder ce match » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "S1-matchsb",
+   "quoi": "Suite : le match repris (s'il était proposé) puis gardé : un match, 5 cartouches sorties une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "matchs [{'epreuve': '830', 'coups': 5, 'sorties': 5}] ; stock {'Lot M': 195} ; en attente None ; annonce « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot M », il en reste 195. » ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S1-munitionsa",
+   "quoi": "Match 830, 5 coups, lot de 200 : page rechargée 0,9 s après « Garder ce match », pendant que le bloc d'écriture attend la lecture du magasin « munitions » (retardée de 3 s) : tout est écrit, ou rien",
+   "resultat": "réussi",
+   "attendu": "(aucun match, stock 200, match en attente) ou (un match, stock 195, rien en attente)",
+   "obtenu": "matchs gardés [] ; stock {'Lot M': 200} ; match en attente 830 ; reprise proposée : True",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; lecture du magasin « munitions » retardée de 3 s (le bloc reste ouvert) ; « Garder ce match » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "S1-munitionsb",
+   "quoi": "Suite : le match repris (s'il était proposé) puis gardé : un match, 5 cartouches sorties une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "matchs [{'epreuve': '830', 'coups': 5, 'sorties': 5}] ; stock {'Lot M': 195} ; en attente None ; annonce « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot M », il en reste 195. » ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S1-reglagesa",
+   "quoi": "Match 830, 5 coups, lot de 200 : page rechargée 0,9 s après « Garder ce match », pendant que le bloc d'écriture attend la lecture du magasin « reglages » (retardée de 3 s) : tout est écrit, ou rien",
+   "resultat": "réussi",
+   "attendu": "(aucun match, stock 200, match en attente) ou (un match, stock 195, rien en attente)",
+   "obtenu": "matchs gardés [] ; stock {'Lot M': 200} ; match en attente 830 ; reprise proposée : True",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme ; épreuve 830 jusqu'au premier « stop » ; arrêt confirmé ; lecture du magasin « reglages » retardée de 3 s (le bloc reste ouvert) ; « Garder ce match » ; 0,9 s : recharger la page"
+  },
+  {
+   "id": "S1-reglagesb",
+   "quoi": "Suite : le match repris (s'il était proposé) puis gardé : un match, 5 cartouches sorties une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "matchs [{'epreuve': '830', 'coups': 5, 'sorties': 5}] ; stock {'Lot M': 195} ; en attente None ; annonce « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot M », il en reste 195. » ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S2a",
+   "quoi": "« Garder ce match », bloc d'écriture lent (3 lectures de 2,5 s), retour 0,3 s après : la liste arrive après le bloc, sans reprise proposée, avec le match gardé",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "reprise proposée : False ; matchs à l'écran : 1 ; base : [{'epreuve': '830', 'coups': 5, 'sorties': 5}], stock {'Lot M': 195}, en attente None ; annonce « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot M », il en reste 195. »",
+   "preuve": null,
+   "etapes": "lot de 200, arme ; 830 jusqu'au premier « stop » ; arrêt confirmé ; lectures du magasin « matchs » retardées de 2,5 s ; « Garder ce match » ; 0,3 s : retour"
+  },
+  {
+   "id": "S2b",
+   "quoi": "Suite : une autre épreuve démarre au premier toucher, sans « un match n'est pas fini »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "démarrée : True ; avertissement : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S3",
+   "quoi": "Le même match au résultat dans deux fenêtres, gardé dans la seconde puis dans la première : un match, 5 cartouches sorties une fois, la première le dit",
+   "resultat": "réussi",
+   "attendu": "« Ce match était déjà gardé. », un match, stock 195",
+   "obtenu": "seconde fenêtre : « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot M », il en reste 195. » ; première : « Ce match était déjà gardé. » ; base : [{'epreuve': '830', 'coups': 5, 'sorties': 5}], stock {'Lot M': 195}, en attente None",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S4a",
+   "quoi": "Photo, 5 coups annoncés, lot de 200 : page rechargée 1,2 s après « Valider », entre l'écriture de la série et celle de ses cartouches (écritures lentes) : série et cartouches ensemble, ou rien",
+   "resultat": "échec",
+   "attendu": "(aucune série, stock 200) ou (une série avec 5 cartouches sorties, stock 195)",
+   "obtenu": "séries [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme P', 'coups': None, 'lot': None, 'sorties': None, 'cartouches': None}] ; stock {'Lot P': 200}",
+   "preuve": null,
+   "etapes": "un lot de 200, une arme liée ; photo analysée, 5 coups annoncés ; écritures retardées de 3 s ; « Valider » ; 1,2 s : recharger la page"
+  },
+  {
+   "id": "S4b",
+   "quoi": "Suite : le résultat de cette série dit-il quelque chose des munitions ?",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "bloc « Munitions » présent : False ; coups annoncés gardés : None ; « Calculé pour » : Calculé pour : Arme P · 1/4 de minute d'angle, 25 m, .22 LR (5,6 mm).",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P3-S4b.png",
+   "etapes": null
+  },
+  {
+   "id": "S6a",
+   "quoi": "Série d'après photo, 5 coups, arme A (lot de 200) : 5 cartouches sorties du lot A",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot B': 100, 'Lot C': 2, 'Lot A': 195} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme A', 'coups': 5, 'lot': 'Lot A', 'sorties': 5, 'cartouches': 5}]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6b",
+   "quoi": "Série passée à l'arme B : les 5 cartouches retournent au lot A et sortent du lot B",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot B': 95, 'Lot C': 2, 'Lot A': 200} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme B', 'coups': 5, 'lot': 'Lot B', 'sorties': 5, 'cartouches': 5}] ; écran : « 5 cartouches sorties du lot « Lot B ». Il en restait 95 après cette série. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6c",
+   "quoi": "Retour à l'arme A, page rechargée 0,9 s après, pendant le bloc d'écriture (lectures des lots retardées de 3 s) : rien n'a bougé, ou tout a bougé",
+   "resultat": "réussi",
+   "attendu": "(A 200, B 95, série sur B) ou (A 195, B 100, série sur A)",
+   "obtenu": "{'Lot B': 95, 'Lot C': 2, 'Lot A': 200} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme B', 'coups': 5, 'lot': 'Lot B', 'sorties': 5, 'cartouches': 5}]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6d",
+   "quoi": "Série passée à l'arme C (lot de 2 cartouches) : le lot C tombe à 0, la série note 2 sorties pour 5 coups, l'écran le dit, les autres lots retrouvent tout",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot B': 100, 'Lot C': 0, 'Lot A': 200} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme C', 'coups': 5, 'lot': 'Lot C', 'sorties': 2, 'cartouches': 5}] ; écran : « 5 coups, mais le lot « Lot C » n'avait plus que 2 cartouches : il est à 0. Corrige le stock dans l'onglet Matériel s'il est faux. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6e",
+   "quoi": "Série passée à l'arme D (sans lot) : les 2 cartouches sorties retournent au lot C, la série ne porte plus de sortie",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "{'Lot B': 100, 'Lot C': 0, 'Lot A': 200} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme C', 'coups': 5, 'lot': 'Lot C', 'sorties': 2, 'cartouches': 5}]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6f",
+   "quoi": "Lot B supprimé alors que la série en porte une sortie, puis série repassée à l'arme A : pas d'erreur, 5 cartouches sortent du lot A",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot C': 2, 'Lot A': 195} ; série [{'n': 1, 'mode': 'photo', 'simule': False, 'arme': 'Arme A', 'coups': 5, 'lot': 'Lot A', 'sorties': 5, 'cartouches': 5}] ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S6g",
+   "quoi": "Tir simulé gardé avec une arme liée à un lot : rien ne sort du stock",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "{'Lot C': 2, 'Lot A': 195} ; ligne de munitions au résultat : False",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S7",
+   "quoi": "Navigateur sans stockage (données en mémoire) : photo de 5 coups puis match 830 de 5 coups, lot de 200 : stock 190, chaque sortie dite",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "avertissement sans stockage : True ; série : « 5 cartouches sorties du lot « Lot S ». Il en restait 195 après cette série. » ; match : « Match gardé : 0 sur 200, précision à compléter. 5 cartouches sorties du lot « Lot S », il en reste 190. » ; Matériel : Lot S / .22 LR (5,6 mm) · 190 cartouches ; erreurs aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S8-9",
+   "quoi": "Arme de 9 mm par défaut, essai sans caméra, six cibles : la taille de trou attendue par le comptage est celle des trous que le tir simulé dessine",
+   "resultat": "réussi",
+   "attendu": "largeur attendue = largeur du trou simulé (18,0 ; 11,9 ; 7,0 ; 4,3 ; 15,0 ; 5,0), sur les six cibles",
+   "obtenu": "arme en cours : 9 mm ; carabine-10m 18.0 (trou simulé 18.0, règle active ; avec le calibre de l'arme ce serait 36.0) ; pistolet-10m 11.9 (trou simulé 11.9, règle active ; avec le calibre de l'arme ce serait 23.9) ; c50 7.0 (trou simulé 7.0, règle active ; avec le calibre de l'arme ce serait 11.2) ; pistolet-vitesse-25m 4.3 (trou simulé 4.3, règle coupée ; avec le calibre de l'arme ce serait 6.9) ; carabine-50m 15.0 (trou simulé 15.0, règle active ; avec le calibre de l'arme ce serait 24.1) ; carabine-300m 5.0 (trou simulé 5.0, règle coupée ; avec le calibre de l'arme ce serait 5.8)",
+   "preuve": null,
+   "etapes": "page neuve ; Matériel, une arme de 9 mm ; pour chaque cible : « Essayer sans caméra », lire window.tir.etat().tir.trouAttenduPx"
+  },
+  {
+   "id": "S8-11.5",
+   "quoi": "Arme de .45 par défaut, essai sans caméra, six cibles : la taille de trou attendue par le comptage est celle des trous que le tir simulé dessine",
+   "resultat": "réussi",
+   "attendu": "largeur attendue = largeur du trou simulé (18,0 ; 11,9 ; 7,0 ; 4,3 ; 15,0 ; 5,0), sur les six cibles",
+   "obtenu": "arme en cours : 11.5 mm ; carabine-10m 18.0 (trou simulé 18.0, règle active ; avec le calibre de l'arme ce serait 46.0) ; pistolet-10m 11.9 (trou simulé 11.9, règle active ; avec le calibre de l'arme ce serait 30.5) ; c50 7.0 (trou simulé 7.0, règle active ; avec le calibre de l'arme ce serait 14.4) ; pistolet-vitesse-25m 4.3 (trou simulé 4.3, règle coupée ; avec le calibre de l'arme ce serait 8.8) ; carabine-50m 15.0 (trou simulé 15.0, règle active ; avec le calibre de l'arme ce serait 30.7) ; carabine-300m 5.0 (trou simulé 5.0, règle coupée ; avec le calibre de l'arme ce serait 7.4)",
+   "preuve": null,
+   "etapes": "page neuve ; Matériel, une arme de .45 ; pour chaque cible : « Essayer sans caméra », lire window.tir.etat().tir.trouAttenduPx"
+  },
+  {
+   "id": "S9a",
+   "quoi": "Phrases de confirmation courantes : chacune s'affiche sur son écran (15 essayées)",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "vues : arme par défaut « « Arme N2 » est maintenant ton arme par défaut. » ; arme supprimée « Arme « Arme N1 » supprimée. Les séries déjà tirées gardent leur réglag » ; lot supprimé « Lot « Lot N » supprimé. » ; séance supprimée « Séance supprimée du carnet. » ; programme enregistré « Programme « Prog N » enregistré. » ; programme créé « Programme « 830, à ma façon » créé. Tu peux le modifier dans « Mes pro » ; programme supprimé « Programme « 830, à ma façon » supprimé. » ; minuteur arrêté (retour à la liste) « Minuteur arrêté. » ; minuteur arrêté (dit par l'écran où l'on arrive) « Minuteur arrêté. » ; match abandonné « Match abandonné. » ; match gardé « Match gardé : 0 sur 200, précision à compléter. » ; match supprimé « Match 830 du 30 décembre 2026 supprimé. » ; aucun impact compté « Aucun impact compté : rien n'a été gardé. » ; série interrompue effacée « Série interrompue effacée. » ; série supprimée « Série supprimée. »",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S9b",
+   "quoi": "Chacune n'est montrée qu'une fois : l'onglet touché de nouveau, elle n'y est plus",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune ne reste",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S9c",
+   "quoi": "Console sans erreur sur ce parcours",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "aucune",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S10a",
+   "quoi": "Doublure du verrou d'écran, accordée 1,5 s après la demande ; minuteur quitté 0,4 s après son départ : le verrou accordé ensuite est rendu",
+   "resultat": "réussi",
+   "attendu": "[True]",
+   "obtenu": "verrous accordés, rendus ou non : [True]",
+   "preuve": null,
+   "etapes": "page neuve ; wakeLock.request remplacé par une doublure qui répond après 1,5 s ; épreuve 821 démarrée ; 0,4 s : retour ; attendre 2,2 s"
+  },
+  {
+   "id": "S10b",
+   "quoi": "Témoin : minuteur en marche, le verrou est tenu ; minuteur quitté, il est rendu",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "en marche : [True, False] ; après le retour : [True, True]",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S11a",
+   "quoi": "Tir simulé, « Terminer » (écritures lentes, 2,5 s), retour 0,3 s après : l'accueil ne présente pas la série comme « interrompue »",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "bloc « Série interrompue » : False ; bouton « Essayer sans caméra » : True",
+   "preuve": null,
+   "etapes": null
+  },
+  {
+   "id": "S11b",
+   "quoi": "Suite : « Essayer sans caméra » touché pendant que la série s'enregistre encore : un tir démarre, ou l'écran dit pourquoi il attend",
+   "resultat": "échec",
+   "attendu": "écran du tir, ou un message",
+   "obtenu": "1,5 s après le toucher : adresse #/tir, écran « Tir », message « aucun »",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/P3-S11b.png",
+   "etapes": "page neuve, C50 ; tir simulé, 1 tir compté ; écritures retardées de 2,5 s ; « Terminer » ; 0,3 s : retour ; toucher « Essayer sans caméra »"
+  },
+  {
+   "id": "S11c",
+   "quoi": "L'enregistrement fini, le tir simulé démarre, et la série précédente est gardée une fois",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "tir démarré : True ; séries gardées : [{'n': 1, 'mode': 'direct', 'simule': True, 'arme': None, 'coups': None, 'lot': None, 'sorties': None, 'cartouches': None}] ; série interrompue en base : None",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

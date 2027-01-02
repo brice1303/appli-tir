@@ -1,0 +1,282 @@
+[
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Supprimer ce programme » : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une arme : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » un lot : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer la suppression »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 Matériel, « Supprimer » une séance : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 touché deux fois (collé) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer : ne pas garder »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 touché deux fois (à 150 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer : ne pas garder »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 touché deux fois (à 300 ms) : rien n'est effacé, la confirmation reste demandée",
+  "resultat": "réussi",
+  "detail": "effacé : False ; bouton : « Confirmer : ne pas garder »",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 : le toucher voulu qui suit (une demi-seconde après le premier) confirme bien",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 : un toucher, puis un second 500 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ },
+ {
+  "lot": "1",
+  "code": "C2-D3 « Ne pas garder », écran de 320 × 568 : un toucher, puis un second 400 ms après : confirmé",
+  "resultat": "réussi",
+  "detail": "effacé : True",
+  "preuve": ""
+ }
+]

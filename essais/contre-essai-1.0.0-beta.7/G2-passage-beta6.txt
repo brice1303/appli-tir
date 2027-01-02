@@ -1,0 +1,9 @@
+RÉUSSI Ancienne appli ouverte et mise en cache — titre « Ta cible · Mouche », caches : ['mouche-1.0.0-beta.6']
+RÉUSSI Ancienne appli utilisée : une série gardée, une arme indiquée — arme déjà rangée en fiche : {'id': '968322cf-5fb3-4ea6-b6f8-0e623c57c8e9', 'nom': 'Mon arme', 'clicValeur': 0.5, 'clicUnite': 'moa', 'distanceM': 50, 'calibreMm': 5.6, 'munition_id': None} ; résultat : 2 impacts, groupement '39mm'
+RÉUSSI Première ouverture après la mise en ligne — titre affiché « Mouche » ; après quelques secondes, caches : ['mouche-1.0.0-beta.7']
+RÉUSSI Ouverture suivante : nouvelle appli — titre « Tir · Mouche », version chargée : 1.0.0-beta.7, caches : ['mouche-1.0.0-beta.7'], écran : « Tir / Pistolet précision 25 m et 50 m (C50) / Changer de cible /  / Arme : Mon arme /  / Dernière série / 30 déc., 19:10 / 2 impacts · groupement 39 mm · 19 poi
+RÉUSSI Données de l'ancienne version reprises : série à l'identique, arme devenue une fiche — base restée en version 1, 1 série, fiche d'arme : « Mon arme / 1/2 minute d'angle, 50 m, .22 LR (5,6 mm) / Par défaut » ; résultat avant ['2', '39mm'], après ['2', '39mm'] ; mêmes clics : True
+RÉUSSI Série tirée dans un onglet resté sur l'ancienne version, après la mise à jour : gardée — onglet en version 1.0.0-beta.6 ; avertissement « sans stockage » dans cet onglet : non ; séries vues par la nouvelle version : 2 (30 déc., 19:10 / 3 impacts · groupement 54 mm · 28 points /  ; 30 déc., 19:10 / 2 impacts · groupement 39 mm · 19 points / ) ; fic
+RÉUSSI Sans réseau après le passage (serveur arrêté) — titre « Tir · Mouche », version chargée : 1.0.0-beta.7, fichier témoin hors cache : 503
+RÉUSSI Données de l'ancienne appli et erreurs — donnée témoin de l'ancienne appli : présent ; erreurs relevées : aucune
+Depuis mouche-1.0.0-beta.6 : 8 réussis sur 8 — essais/rapport-1.0.0-beta.7-passage.json

@@ -1,0 +1,9 @@
+N01 RÉUSSI Défaut D95 rejoué par les moyens du testeur (réponse du règlement retenue au niveau du réseau, relâchée une fois Matériel affiché) : Minuteur, puis Matériel — écran « Matériel », adresse #/materiel
+N02 RÉUSSI Règlement retenu : Minuteur, Tir, puis Minuteur de nouveau ; le règlement arrive : la liste du minuteur, complète — écran « Minuteur », adresse #/minuteur
+N03 RÉUSSI Suite : sur cette liste, une épreuve démarre (bouton avec effet après un retard ; 3 demandes du règlement étaient en attente) — PRÉPARATION
+N04 RÉUSSI Règlement qui échoue (réseau coupé) après que Progression a été ouvert : pas d'écran d'erreur par-dessus Progression — écran « Progression », adresse #/progression
+N05 ÉCHEC  Règlement injoignable et on reste sur le minuteur : un message en français qui dit quoi faire — écran « Un souci » ; message : « Failed to fetch » ; onglet signalé : #/tir ; adresse #/minuteur
+N06 RÉUSSI Suite : le réseau revenu, l'onglet Minuteur s'ouvre sans recharger la page — écran « Minuteur »
+
+A4-autres-retards-NEG0 : 6 contrôles, 5 réussis, 1 échecs, 0 non lancés — A4-autres-retards-NEG0.json
+CONTROLE NEGATIF TERMINE

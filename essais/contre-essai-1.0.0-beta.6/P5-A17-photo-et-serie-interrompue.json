@@ -1,0 +1,30 @@
+{
+ "nom": "P5-A17-photo-et-serie-interrompue",
+ "date": "2026-12-30T14:59:37+0000",
+ "base": "http://localhost:8090/app/",
+ "duree_s": 15.7,
+ "faits": 2,
+ "reussis": 2,
+ "echecs": 0,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "W1",
+   "quoi": "Une série interrompue de 2 impacts attend ; une photo est validée : la photo est gardée, et la série interrompue de l'autre tir reste proposée",
+   "resultat": "réussi",
+   "attendu": "une série d'après photo, la série interrompue de 2 impacts toujours là",
+   "obtenu": "avant la photo : série interrompue 2 impacts ; après : séries [('photo', 1)], série interrompue 2 ; proposée sur l'accueil : True",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; recharger la page ; adresse #/photo, photo analysée, « Valider » ; onglet Tir"
+  },
+  {
+   "id": "W2",
+   "quoi": "Même scénario que C1, fin d'écriture annoncée 100 ms en retard seulement : pas de « série interrompue » pour la série gardée",
+   "resultat": "réussi",
+   "attendu": "",
+   "obtenu": "série gardée : [2] impacts ; série interrompue en base : None ; bloc sur l'accueil : False",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+[
+ {
+  "lot": "6c",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 250 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 248 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False",
+  "preuve": ""
+ },
+ {
+  "lot": "6c",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 280 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 291 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False",
+  "preuve": ""
+ },
+ {
+  "lot": "6c",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 310 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 315 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False",
+  "preuve": ""
+ },
+ {
+  "lot": "6c",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 250 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 254 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False",
+  "preuve": ""
+ },
+ {
+  "lot": "6c",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 280 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 283 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False",
+  "preuve": ""
+ },
+ {
+  "lot": "6c",
+  "code": "reprise C2-D2 (d) 320 × 568 : toucher visant « Pause » arrivé 310 ms environ après l'affichage du « stop » : aucun gong coché, rien de validé, ni pause ni arrêt armé",
+  "resultat": "réussi",
+  "detail": "toucher 304 ms après l'affichage (mesuré dans la page, horloge de l'appli) ; gongs cochés : [], validé False",
+  "preuve": ""
+ },
+ {
+  "lot": "6c",
+  "code": "constat 320 × 568 : toucher à l'ancienne place de « Pause », passé le tiers de seconde après l'affichage du « stop » : que touche-t-on ?",
+  "resultat": "constat",
+  "detail": "toucher 416 ms après l'affichage ; gongs cochés : [2], validé False, arrêt armé False",
+  "preuve": ""
+ }
+]

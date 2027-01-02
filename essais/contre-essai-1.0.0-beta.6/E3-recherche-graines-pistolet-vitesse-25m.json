@@ -1,0 +1,1148 @@
+{
+ "cible": "pistolet-vitesse-25m",
+ "graines": 300,
+ "seuil": 0.45,
+ "candidats": 69,
+ "trouvailles": [
+  {
+   "graine": 9,
+   "tirsSurTrait": [
+    "tir 1 à 0.03 px"
+   ],
+   "casAvecManqueEnPlus": 3,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 0,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": [
+      1
+     ]
+    },
+    {
+     "rythme": 1,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": [
+      1
+     ]
+    },
+    {
+     "rythme": 1,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "graine": 13,
+   "tirsSurTrait": [
+    "tir 1 à 0.25 px",
+    "tir 10 à 0.14 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 0,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       10
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       10
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 64,
+   "tirsSurTrait": [
+    "tir 8 à 0.41 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 1,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       8
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       8
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       8
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       8
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 71,
+   "tirsSurTrait": [
+    "tir 6 à 0.19 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 0,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 0,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 0,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 75,
+   "tirsSurTrait": [
+    "tir 2 à 0.15 px"
+   ],
+   "casAvecManqueEnPlus": 1,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 0,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 4
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 14,
+      "manques": [],
+      "trop": 4,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       2
+      ],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "graine": 104,
+   "tirsSurTrait": [
+    "tir 10 à 0.10 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 0,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 11,
+      "manques": [],
+      "trop": 1,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 11,
+      "manques": [],
+      "trop": 1,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 11,
+      "manques": [],
+      "trop": 1,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 123,
+   "tirsSurTrait": [
+    "tir 1 à 0.12 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 2,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 11,
+      "manques": [],
+      "trop": 1,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 136,
+   "tirsSurTrait": [
+    "tir 4 à 0.38 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 1,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       4
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       4
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 137,
+   "tirsSurTrait": [
+    "tir 4 à 0.44 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 2,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 2
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 12,
+      "manques": [],
+      "trop": 2,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 188,
+   "tirsSurTrait": [
+    "tir 3 à 0.03 px",
+    "tir 10 à 0.31 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 2,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       3
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       3
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 195,
+   "tirsSurTrait": [
+    "tir 2 à 0.28 px",
+    "tir 6 à 0.24 px"
+   ],
+   "casAvecManqueEnPlus": 1,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 1,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "graine": 218,
+   "tirsSurTrait": [
+    "tir 6 à 0.11 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 1,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       6
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 220,
+   "tirsSurTrait": [
+    "tir 8 à 0.19 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 0,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       8
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       8
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 229,
+   "tirsSurTrait": [
+    "tir 4 à 0.09 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 1,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       4
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       4
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 260,
+   "tirsSurTrait": [
+    "tir 1 à 0.28 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 2,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 11,
+      "manques": [],
+      "trop": 1,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 261,
+   "tirsSurTrait": [
+    "tir 1 à 0.45 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 2,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 11,
+      "manques": [],
+      "trop": 1,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 267,
+   "tirsSurTrait": [
+    "tir 1 à 0.11 px"
+   ],
+   "casAvecManqueEnPlus": 0,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 0,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 1,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       1
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    }
+   ]
+  },
+  {
+   "graine": 272,
+   "tirsSurTrait": [
+    "tir 10 à 0.04 px"
+   ],
+   "casAvecManqueEnPlus": 1,
+   "sur": 9,
+   "lignes": [
+    {
+     "rythme": 1,
+     "phase": 47.7,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       10
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       10
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 3.1,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       10
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       10
+      ],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": []
+    },
+    {
+     "rythme": 2,
+     "phase": 91.3,
+     "b6": {
+      "reels": 10,
+      "comptes": 9,
+      "manques": [
+       10
+      ],
+      "trop": 0,
+      "surTrait": 1
+     },
+     "b5": {
+      "reels": 10,
+      "comptes": 10,
+      "manques": [],
+      "trop": 0,
+      "surTrait": 0
+     },
+     "manquesEnPlus": [
+      10
+     ]
+    }
+   ]
+  }
+ ]
+}

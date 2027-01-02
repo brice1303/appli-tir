@@ -1,0 +1,111 @@
+{
+ "nature": "simulation : séances fabriquées par tirage au hasard, une par semaine ; aucun résultat de stand",
+ "regle": "sens annoncé si la pente dépasse le seuil de Student à 5 % des deux côtés et si la droite bouge d'au moins 5 % de la moyenne",
+ "sans_evolution": {
+  "jeux": 600,
+  "moyenne_mm": 50,
+  "ecart_type_mm": 7,
+  "sens_annonce": 31,
+  "avec_l_ancienne_regle_5_pour_cent_seul": 468,
+  "par_nombre_de_seances": {
+   "3": {
+    "jeux": 100,
+    "sens_annonce": 5
+   },
+   "4": {
+    "jeux": 100,
+    "sens_annonce": 3
+   },
+   "5": {
+    "jeux": 100,
+    "sens_annonce": 7
+   },
+   "6": {
+    "jeux": 100,
+    "sens_annonce": 5
+   },
+   "7": {
+    "jeux": 100,
+    "sens_annonce": 6
+   },
+   "8": {
+    "jeux": 100,
+    "sens_annonce": 5
+   }
+  }
+ },
+ "avec_evolution": [
+  {
+   "de_mm": 80,
+   "a_mm": 60,
+   "seances": 8,
+   "ecart_type_mm": 3.5,
+   "jeux": 300,
+   "evolution_dite": 296,
+   "sens_contraire": 0
+  },
+  {
+   "de_mm": 80,
+   "a_mm": 60,
+   "seances": 8,
+   "ecart_type_mm": 6,
+   "jeux": 300,
+   "evolution_dite": 214,
+   "sens_contraire": 0
+  },
+  {
+   "de_mm": 80,
+   "a_mm": 60,
+   "seances": 8,
+   "ecart_type_mm": 10,
+   "jeux": 300,
+   "evolution_dite": 96,
+   "sens_contraire": 0
+  },
+  {
+   "de_mm": 60,
+   "a_mm": 50,
+   "seances": 6,
+   "ecart_type_mm": 5,
+   "jeux": 300,
+   "evolution_dite": 61,
+   "sens_contraire": 0
+  },
+  {
+   "de_mm": 55,
+   "a_mm": 45,
+   "seances": 5,
+   "ecart_type_mm": 4,
+   "jeux": 300,
+   "evolution_dite": 87,
+   "sens_contraire": 0
+  },
+  {
+   "de_mm": 50,
+   "a_mm": 45,
+   "seances": 10,
+   "ecart_type_mm": 3,
+   "jeux": 300,
+   "evolution_dite": 103,
+   "sens_contraire": 0
+  },
+  {
+   "de_mm": 50,
+   "a_mm": 45,
+   "seances": 20,
+   "ecart_type_mm": 5,
+   "jeux": 300,
+   "evolution_dite": 85,
+   "sens_contraire": 0
+  },
+  {
+   "de_mm": 40,
+   "a_mm": 50,
+   "seances": 8,
+   "ecart_type_mm": 4,
+   "jeux": 300,
+   "evolution_dite": 144,
+   "sens_contraire": 0
+  }
+ ]
+}

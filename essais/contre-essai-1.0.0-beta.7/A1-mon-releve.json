@@ -1,0 +1,234 @@
+{
+ "quoi": "Relevé à l'œil des trous de la photo du propriétaire, fait par le testeur AVANT toute lecture de replica/cibles-reelles/verite.json et des images d'analyse de l'équipe. Positions en points de la photo d'origine (1200 x 1600), à 2 ou 3 points près. Appuis : agrandissements 3 à 12 fois, contraste relevé, et un relevé chiffré des taches plus sombres que l'encre (A1-taches.txt).",
+ "ecrit_le": "2026-12-30T18:27:20+0000",
+ "echelle": "2,02 points par mm (rond noir de 200 mm sur 404 points) ; un trou de 9 mm : 18 points",
+ "rond_noir": {
+  "centre": [
+   584,
+   814
+  ],
+  "rayon_px": 202
+ },
+ "total": 35,
+ "surs": 33,
+ "probables": 2,
+ "trous": [
+  {
+   "x": 593,
+   "y": 691,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 637,
+   "y": 683,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 480,
+   "y": 738,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 511,
+   "y": 725,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 543,
+   "y": 724,
+   "avis": "sûr",
+   "note": "gros, un seul"
+  },
+  {
+   "x": 535,
+   "y": 758,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 538,
+   "y": 800,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 485,
+   "y": 809,
+   "avis": "sûr",
+   "note": "doublé avec le suivant"
+  },
+  {
+   "x": 473,
+   "y": 827,
+   "avis": "sûr",
+   "note": "doublé avec le précédent"
+  },
+  {
+   "x": 602,
+   "y": 816,
+   "avis": "sûr",
+   "note": "à droite de la mouche"
+  },
+  {
+   "x": 666,
+   "y": 826,
+   "avis": "sûr",
+   "note": "sur le chiffre 9 de droite"
+  },
+  {
+   "x": 615,
+   "y": 850,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 536,
+   "y": 856,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 519,
+   "y": 889,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 431,
+   "y": 888,
+   "avis": "sûr",
+   "note": "déchirure allongée, un seul"
+  },
+  {
+   "x": 547,
+   "y": 907,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 599,
+   "y": 900,
+   "avis": "sûr",
+   "note": "sur le chiffre 9 du bas"
+  },
+  {
+   "x": 623,
+   "y": 885,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 601,
+   "y": 923,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 527,
+   "y": 964,
+   "avis": "sûr",
+   "note": "au-dessus du suivant"
+  },
+  {
+   "x": 528,
+   "y": 986,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 609,
+   "y": 982,
+   "avis": "sûr",
+   "note": ""
+  },
+  {
+   "x": 634,
+   "y": 1001,
+   "avis": "sûr",
+   "note": "au bord du noir"
+  },
+  {
+   "x": 587,
+   "y": 800,
+   "avis": "sûr",
+   "note": "amas central, lobe du haut"
+  },
+  {
+   "x": 574,
+   "y": 817,
+   "avis": "sûr",
+   "note": "amas central, lobe de gauche"
+  },
+  {
+   "x": 575,
+   "y": 836,
+   "avis": "probable",
+   "note": "amas central, lobe étroit (8 à 10 points de large)"
+  },
+  {
+   "x": 573,
+   "y": 858,
+   "avis": "sûr",
+   "note": "amas central, lobe du bas"
+  },
+  {
+   "x": 584,
+   "y": 862,
+   "avis": "probable",
+   "note": "amas central, lobe du bas : 25 à 30 points de large, donc deux trous"
+  },
+  {
+   "x": 652,
+   "y": 772,
+   "avis": "sûr",
+   "note": "amas de droite, tache noire allongée de 34 points : deux trous"
+  },
+  {
+   "x": 654,
+   "y": 786,
+   "avis": "sûr",
+   "note": "amas de droite, même tache"
+  },
+  {
+   "x": 647,
+   "y": 804,
+   "avis": "sûr",
+   "note": "amas de droite, lobe brun du bas"
+  },
+  {
+   "x": 663,
+   "y": 883,
+   "avis": "sûr",
+   "note": "amas du bas à droite"
+  },
+  {
+   "x": 654,
+   "y": 895,
+   "avis": "sûr",
+   "note": "amas du bas à droite"
+  },
+  {
+   "x": 596,
+   "y": 522,
+   "avis": "sûr",
+   "note": "hors du noir, zone 5 en haut, marqué d'une croix jaune"
+  },
+  {
+   "x": 404,
+   "y": 982,
+   "avis": "sûr",
+   "note": "hors du noir, en bas à gauche"
+  }
+ ],
+ "non_comptes": [
+  {
+   "x": 664,
+   "y": 901,
+   "note": "troisième trou possible dans l'amas du bas à droite : je ne le compte pas"
+  }
+ ]
+}

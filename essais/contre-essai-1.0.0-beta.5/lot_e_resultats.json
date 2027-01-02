@@ -1,0 +1,261 @@
+[
+ {
+  "lot": "E",
+  "code": "toucher double (collé) sur « Démarrer l'épreuve » : un seul déroulement, à l'étape 1",
+  "resultat": "réussi",
+  "detail": "étape 1 PRÉPARATION, pause : False, boutons : ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"], entrées : 1",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (collé) sur « Valider » les gongs : la série reste à l'écran, validée, corrigeable",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée : True, séries notées : 1, pause : False, boutons : ['Corriger les gongs', 'Série suivante', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (collé) sur « Série suivante » : chargement de la série suivante, ni en pause ni passé",
+  "resultat": "échec",
+  "detail": "étape 10 CHARGEZ, pause : True, reste 59983, boutons : ['Reprendre', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (collé) sur « Voir le résultat » : on arrive sur le résultat, rien n'est gardé ni jeté sans le dire",
+  "resultat": "réussi",
+  "detail": "écran : résultat, matchs gardés : 0, annonce : None",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (collé) sur « Garder ce match » : un seul match gardé",
+  "resultat": "réussi",
+  "detail": "1 match(s) ; écran : liste",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (collé) sur « Enregistrer » un programme : un seul programme créé",
+  "resultat": "réussi",
+  "detail": "1 programme(s) : ['Double'] ; écran : feuille : Nouveau programme",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (collé) sur « Copier en programme libre » : une seule copie",
+  "resultat": "échec",
+  "detail": "['830, à ma façon', '830, à ma façon']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (collé) : aucune erreur dans la console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) sur « Démarrer l'épreuve » : un seul déroulement, à l'étape 1",
+  "resultat": "réussi",
+  "detail": "étape 1 PRÉPARATION, pause : False, boutons : ['Pause', 'Passer cette attente', \"Confirmer l'arrêt\"], entrées : 1",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) sur « Valider » les gongs : la série reste à l'écran, validée, corrigeable",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, validée : True, séries notées : 1, pause : False, boutons : ['Corriger les gongs', 'Série suivante', \"Confirmer l'arrêt\"]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) sur « Série suivante » : chargement de la série suivante, ni en pause ni passé",
+  "resultat": "échec",
+  "detail": "étape 10 CHARGEZ, pause : True, reste 59842, boutons : ['Reprendre', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) sur « Voir le résultat » : on arrive sur le résultat, rien n'est gardé ni jeté sans le dire",
+  "resultat": "réussi",
+  "detail": "écran : résultat, matchs gardés : 0, annonce : None",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) sur « Garder ce match » : un seul match gardé",
+  "resultat": "réussi",
+  "detail": "1 match(s) ; écran : liste",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) sur « Enregistrer » un programme : un seul programme créé",
+  "resultat": "réussi",
+  "detail": "1 programme(s) : ['Double'] ; écran : feuille : Nouveau programme",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) sur « Copier en programme libre » : une seule copie",
+  "resultat": "réussi",
+  "detail": "['830, à ma façon']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "toucher double (à 150 ms) : aucune erreur dans la console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "bouton retour en plein match : l'appli revient à l'écran précédent, le minuteur se tait",
+  "resultat": "échec",
+  "detail": "route #/cible, plein écran encore là : False, sons demandés ensuite : 0 (aucune demande de confirmation avant de quitter)",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "retour sur le minuteur : le match attend, « 1 série sur gongs notée »",
+  "resultat": "réussi",
+  "detail": "Un match 821 du 28 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprendre à la série suivante Abandonner ce match",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "reprise après le bouton retour : chargement de la série suivante, 20 coups, gongs gardés",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ (Précision 30 s, série 2 sur 2 : 10 coups en 30 s), 20 coups",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "changement d'adresse en plein « tirez » : écran Matériel affiché, minuteur arrêté sans bruit",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "reprise après changement d'adresse en plein « tirez » : retour au chargement de cette série, coups non doublés",
+  "resultat": "réussi",
+  "detail": "étape 10 CHARGEZ, 20 coups",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "adresse inconnue en plein déroulement : retour à l'accueil sans erreur",
+  "resultat": "échec",
+  "detail": "#/cible []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "second onglet pendant un match : il propose de reprendre le match du premier",
+  "resultat": "constat",
+  "detail": "Un match 821 du 28 décembre 2026 n'est pas fini : 1 série sur gongs notée. Reprendre à la série suivante Abandonner ce match",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "même match fini et gardé dans les deux onglets : combien de matchs dans « Mes matchs » ?",
+  "resultat": "échec",
+  "detail": "2 matchs, même heure de début : True ; totaux [10, 10]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "deux onglets : le même nom de programme donné dans chacun (liste pas à jour dans le premier)",
+  "resultat": "constat",
+  "detail": "programmes gardés : ['Depuis B', 'depuis b']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "deux onglets : aucune erreur dans la console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "onglet caché 70 s pendant le chargement : au retour l'écran est sur TIREZ avec 27 s, à l'heure",
+  "resultat": "réussi",
+  "detail": "CHARGEZ → TIREZ, reste 26670 ms",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "étape découverte en retard : pas de son « tirez » joué après coup",
+  "resultat": "réussi",
+  "detail": "[{'son': 'bip-long', 'ok': False, 'pourquoi': 'étape découverte en retard, son non joué', 't': 107673}] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "après le retour : « stop » à l'heure prévue (pas de décalage)",
+  "resultat": "réussi",
+  "detail": "STOP",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "une heure d'un coup pendant un « stop » : l'appli attend toujours",
+  "resultat": "réussi",
+  "detail": "",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "une heure d'un coup pendant la préparation (téléphone verrouillé) : où en est l'appli ?",
+  "resultat": "constat",
+  "detail": "étape 4 STOP, 5 coups comptés comme tirés, écran : Déchargez. ; boutons : ['Série suivante', 'Arrêter']",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "après ce saut, « Arrêter » mène au résultat d'un match de 5 coups que personne n'a tirés",
+  "resultat": "constat",
+  "detail": "Résultat du match Épreuve 830 · Pistolet et revolver, armes récentes · match arrêté avant la fin 0 point sur gongs 0 gong tombé sur 0 noté. Score de l'épreuve : sur 200. Points de la précision sur la cible en carton, sur 100 (facultatif) Tu peux les ajouter pl",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "en pause, une heure d'un coup : toujours en pause, même temps restant",
+  "resultat": "réussi",
+  "detail": "289916 → 289916",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "sauts d'horloge : aucune erreur dans la console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "sans stockage : l'accueil prévient que rien ne sera gardé",
+  "resultat": "échec",
+  "detail": "None",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "sans stockage : programme créé, match 821 déroulé et gardé (80 sur 400), son importé, le temps de la visite",
+  "resultat": "réussi",
+  "detail": "programme True, match True, son True ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "E",
+  "code": "sans stockage : après rechargement tout est parti (annoncé), l'écran du minuteur le redit-il ?",
+  "resultat": "constat",
+  "detail": "bannière de match : None ; programmes : None ; avertissement sur l'écran Minuteur : None",
+  "preuve": ""
+ }
+]

@@ -1,0 +1,30 @@
+Lot                                              faits réussis échecs constats non faits
+A. Matériel, armes                                  73      72      0        1         0
+B. Matériel, munitions                              37      35      0        2         0
+C. Carnet de tir                                    84      82      0        2         0
+D. Photo, mesure des trous et coups annoncés       120      74     13       33         0
+E. Mise à jour bêta 3 → bêta 4                      52      46      0        6         0
+F. Non-régression                                   95      85      2        8         0
+G. Dossier à publier                                23      18      0        5         2
+H. Mots de l'interface                              14      11      0        3         0
+Total                                              498     423     15       60         2
+24 fichiers de résultats : p3_lot_a2_resultats.json, p3_lot_a3_resultats.json, p3_lot_a_resultats.json, p3_lot_a_resultats_a03.json, p3_lot_b_resultats.json, p3_lot_c_resultats.json, p3_lot_c_resultats_hasard.json, p3_lot_d_resultats_amas.json, p3_lot_d_resultats_bilan.json, p3_lot_d_resultats_gestes.json, p3_lot_d_resultats_mesure.json, p3_lot_d_resultats_n2.json, p3_lot_d_resultats_n3.json, p3_lot_d_resultats_n3_etapes.json, p3_lot_d_resultats_reelles.json, p3_lot_e_resultats.json, p3_lot_e_resultats_n1.json, p3_lot_e_resultats_n1_controle.json, p3_lot_f_resultats_affichage.json, p3_lot_f_resultats_camera.json, p3_lot_f_resultats_parcours.json, p3_lot_g_resultats.json, p3_lot_g_resultats_dossier.json, p3_lot_h_resultats.json
+
+Échecs et non faits :
+   échec | D55 P2 (coût de la règle du trou rond) : amas de trois en triangle, taille « Je ne sais pas », dix coups annoncés : les doublés proposés mènent à trois impacts sur l'amas  [p3_lot_d_resultats_amas.json]
+   échec | D05 position des deux impacts d'un doublé compté pour deux, taille indiquée : à moins de 0,3 calibre des vraies balles  [p3_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (tous ronds), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on annonce un coup de plus  [p3_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on  [p3_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (tous ronds), taille indiquée : compté pour deux, ou désigné en premier quand on annonce un coup de plus  [p3_lot_d_resultats_bilan.json]
+   échec | D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille indiquée : compté pour deux, ou désigné en premier quand on annonce u  [p3_lot_d_resultats_bilan.json]
+   échec | D44 trous de 5,6 mm, taille indiquée 9 mm (écart de 61 %) : l'écran le signale  [p3_lot_d_resultats_gestes.json]
+   échec | D78 P3 sur toutes mes photos : tous les doublés probables posés par le bouton, puis autant d'« Annuler » : même liste, dans le même ordre, mêmes impacts  [p3_lot_d_resultats_n2.json]
+   échec | D82 P3 aucun doublé probable n'est écarté alors que son trou porte encore tous ses ronds (au départ, sans aucun geste)  [p3_lot_d_resultats_n3.json]
+   échec | D83 P3 un doublé posé puis annulé : la liste des doublés probables revient comme avant, et le trou désigné est le même  [p3_lot_d_resultats_n3.json]
+   échec | D86 P3 (régression N3) amas_9_noir, « Je ne sais pas », 10 coups annoncés : les doublés proposés mènent à 10 impacts, trois sur chaque amas  [p3_lot_d_resultats_n3_etapes.json]
+   échec | D87 P3 (régression N3) amas_5.6_noir, la même chose  [p3_lot_d_resultats_n3_etapes.json]
+   échec | D88 P3 (régression N4) trois_discrets_9_noir, 11 coups annoncés : un doublé posé puis « Annuler », le cercle vert revient sur le même trou  [p3_lot_d_resultats_n3_etapes.json]
+   échec | F26 refus, refus_gros_plan_98mm.png : message qui dit quoi faire  [p3_lot_f_resultats_parcours.json]
+   échec | F26 refus, refus_gros_plan_180mm.png : message qui dit quoi faire  [p3_lot_f_resultats_parcours.json]
+   non fait | G61 suite de l'équipe, essais de passage, « npm run banc »  [p3_lot_g_resultats_dossier.json]
+   non fait | G62 nom de famille et nom de club dans les fichiers publics  [p3_lot_g_resultats_dossier.json]

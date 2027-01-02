@@ -1,0 +1,121 @@
+[
+ {
+  "lot": "H",
+  "code": "D34 oblique_19deg",
+  "resultat": "réussi",
+  "detail": "acceptée : redressée True, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.25 mm",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 oblique_22deg",
+  "resultat": "réussi",
+  "detail": "refus : « La cible est prise trop de biais. Reprends la photo bien en face. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 oblique_25deg",
+  "resultat": "réussi",
+  "detail": "refus : « La cible est prise trop de biais. Reprends la photo bien en face. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 oblique_30deg",
+  "resultat": "réussi",
+  "detail": "refus : « La cible est prise trop de biais. Reprends la photo bien en face. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 oblique_37deg",
+  "resultat": "réussi",
+  "detail": "refus : « La cible est prise trop de biais. Reprends la photo bien en face. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 oblique_45deg",
+  "resultat": "échec",
+  "detail": "refus : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 oblique_30deg_autre_axe",
+  "resultat": "réussi",
+  "detail": "refus : « La cible est prise trop de biais. Reprends la photo bien en face. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 oblique_cisaille_12",
+  "resultat": "réussi",
+  "detail": "refus : « La cible est prise trop de biais. Reprends la photo bien en face. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 photo de face, face_nette",
+  "resultat": "réussi",
+  "detail": "acceptée : redressée True, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.21 mm, 0 à vérifier",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 photo de face, face_floue_sigma2",
+  "resultat": "constat",
+  "detail": "acceptée : redressée True, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.60 mm, 0 à vérifier",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 photo de face, face_floue_sigma4",
+  "resultat": "constat",
+  "detail": "acceptée : redressée False, 10 trous retrouvés sur 10, 0 en trop, écart maximal 0.73 mm, 0 à vérifier",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 photo de face, face_floue_sigma8",
+  "resultat": "réussi",
+  "detail": "refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 photo de face, face_floue_sigma16",
+  "resultat": "réussi",
+  "detail": "refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 photo de face, face_floue_sigma30",
+  "resultat": "réussi",
+  "detail": "refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 photo de face, face_bougee_25px",
+  "resultat": "réussi",
+  "detail": "refus : « La photo est floue. Reprends-la en tenant le téléphone immobile. »",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 une photo vraiment floue, de face, donne encore « floue »",
+  "resultat": "réussi",
+  "detail": "refusées comme floues : ['face_floue_sigma8', 'face_floue_sigma16', 'face_floue_sigma30', 'face_bougee_25px'] ; refusées comme « de biais » : []",
+  "preuve": ""
+ },
+ {
+  "lot": "H",
+  "code": "D34 console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

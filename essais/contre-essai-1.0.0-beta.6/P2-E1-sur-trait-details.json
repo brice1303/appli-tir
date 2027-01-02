@@ -1,0 +1,183 @@
+{
+ "total": {
+  "series": 487,
+  "reels": 3457,
+  "m6": 7,
+  "f6": 0,
+  "m5": 7,
+  "f5": 0,
+  "pire": 0
+ },
+ "details": [
+  {
+   "cible": "carabine-10m",
+   "rayonTraitPx": 11,
+   "decalagePx": -9,
+   "graine": 9001,
+   "reels": 3,
+   "b6": {
+    "manques": [
+     {
+      "x": 251.6,
+      "y": 230,
+      "t": 4876
+     },
+     {
+      "x": 253.9,
+      "y": 232.7,
+      "t": 6625
+     }
+    ],
+    "enTrop": 0,
+    "surTrait": 1,
+    "residus": 0
+   },
+   "b5": {
+    "manques": [
+     {
+      "x": 251.6,
+      "y": 230,
+      "t": 4876
+     },
+     {
+      "x": 253.9,
+      "y": 232.7,
+      "t": 6625
+     }
+    ],
+    "enTrop": 0,
+    "residus": 1
+   }
+  },
+  {
+   "cible": "carabine-10m",
+   "rayonTraitPx": 11,
+   "decalagePx": -9,
+   "graine": 9002,
+   "reels": 3,
+   "b6": {
+    "manques": [
+     {
+      "x": 250.7,
+      "y": 233.5,
+      "t": 4418
+     },
+     {
+      "x": 251.3,
+      "y": 230.1,
+      "t": 6532
+     }
+    ],
+    "enTrop": 0,
+    "surTrait": 0,
+    "residus": 0
+   },
+   "b5": {
+    "manques": [
+     {
+      "x": 250.7,
+      "y": 233.5,
+      "t": 4418
+     },
+     {
+      "x": 251.3,
+      "y": 230.1,
+      "t": 6532
+     }
+    ],
+    "enTrop": 0,
+    "residus": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "rayonTraitPx": 38.4,
+   "decalagePx": -0.3,
+   "graine": 9001,
+   "reels": 8,
+   "b6": {
+    "manques": [
+     {
+      "x": 280.8,
+      "y": 207,
+      "t": 11209
+     }
+    ],
+    "enTrop": 0,
+    "surTrait": 0,
+    "residus": 0
+   },
+   "b5": {
+    "manques": [
+     {
+      "x": 280.8,
+      "y": 207,
+      "t": 11209
+     }
+    ],
+    "enTrop": 0,
+    "residus": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "rayonTraitPx": 69.12,
+   "decalagePx": 0,
+   "graine": 9002,
+   "reels": 8,
+   "b6": {
+    "manques": [
+     {
+      "x": 194.7,
+      "y": 270.6,
+      "t": 8342
+     }
+    ],
+    "enTrop": 0,
+    "surTrait": 0,
+    "residus": 0
+   },
+   "b5": {
+    "manques": [
+     {
+      "x": 194.7,
+      "y": 270.6,
+      "t": 8342
+     }
+    ],
+    "enTrop": 0,
+    "residus": 0
+   }
+  },
+  {
+   "cible": "pistolet-vitesse-25m",
+   "rayonTraitPx": 161.28,
+   "decalagePx": 0,
+   "graine": 9002,
+   "reels": 8,
+   "b6": {
+    "manques": [
+     {
+      "x": 118.3,
+      "y": 322.2,
+      "t": 8342
+     }
+    ],
+    "enTrop": 0,
+    "surTrait": 0,
+    "residus": 0
+   },
+   "b5": {
+    "manques": [
+     {
+      "x": 118.3,
+      "y": 322.2,
+      "t": 8342
+     }
+    ],
+    "enTrop": 0,
+    "residus": 0
+   }
+  }
+ ]
+}

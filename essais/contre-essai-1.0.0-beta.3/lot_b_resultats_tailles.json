@@ -1,0 +1,79 @@
+[
+ {
+  "lot": "B",
+  "code": "B50 écran de correction à 320 × 568",
+  "resultat": "réussi",
+  "detail": "débordement en largeur : accueil False, choix False, correction False ; photo 288 × 288 px (carrée : True) ; visible en entier sans défiler : True ; rond de 12 px ; libellés coupés : [] ; retrait puis annulation au doigt : 13 → 12 → 13 ; « Valider » atteignable : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B52 résultat avec photo à 320 × 568",
+  "resultat": "réussi",
+  "detail": "débordement : False ; photo gardée affichée en [288, 288] px ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B50 écran de correction à 390 × 844",
+  "resultat": "réussi",
+  "detail": "débordement en largeur : accueil False, choix False, correction False ; photo 358 × 358 px (carrée : True) ; visible en entier sans défiler : True ; rond de 12 px ; libellés coupés : [] ; retrait puis annulation au doigt : 13 → 12 → 13 ; « Valider » atteignable : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B52 résultat avec photo à 390 × 844",
+  "resultat": "réussi",
+  "detail": "débordement : False ; photo gardée affichée en [358, 358] px ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B50 écran de correction à 844 × 390",
+  "resultat": "réussi",
+  "detail": "débordement en largeur : accueil False, choix False, correction False ; photo 528 × 528 px (carrée : True) ; visible en entier sans défiler : False ; rond de 16.8 px ; libellés coupés : [] ; retrait puis annulation au doigt : 13 → 12 → 13 ; « Valider » atteignable : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B51 à 844 × 390, la photo tient-elle à l'écran ?",
+  "resultat": "constat",
+  "detail": "photo de 528 px de haut pour 390 px d'écran (67 px d'onglets) : il faut faire défiler pour voir le bas de la cible",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B52 résultat avec photo à 844 × 390",
+  "resultat": "réussi",
+  "detail": "débordement : False ; photo gardée affichée en [528, 528] px ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B50 écran de correction à 320 × 568, texte à 200 %",
+  "resultat": "réussi",
+  "detail": "débordement en largeur : accueil False, choix False, correction False ; photo 288 × 288 px (carrée : True) ; visible en entier sans défiler : True ; rond de 12 px ; libellés coupés : [] ; retrait puis annulation au doigt : 13 → 12 → 13 ; « Valider » atteignable : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B52 résultat avec photo à 320 × 568, texte à 200 %",
+  "resultat": "réussi",
+  "detail": "débordement : False ; photo gardée affichée en [288, 288] px ; console : []",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B50 écran de correction à 390 × 844, texte à 200 %",
+  "resultat": "réussi",
+  "detail": "débordement en largeur : accueil False, choix False, correction False ; photo 358 × 358 px (carrée : True) ; visible en entier sans défiler : True ; rond de 12 px ; libellés coupés : [] ; retrait puis annulation au doigt : 13 → 12 → 13 ; « Valider » atteignable : True",
+  "preuve": ""
+ },
+ {
+  "lot": "B",
+  "code": "B52 résultat avec photo à 390 × 844, texte à 200 %",
+  "resultat": "réussi",
+  "detail": "débordement : False ; photo gardée affichée en [358, 358] px ; console : []",
+  "preuve": ""
+ }
+]

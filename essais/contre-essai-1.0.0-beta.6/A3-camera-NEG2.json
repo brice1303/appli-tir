@@ -1,0 +1,48 @@
+{
+ "nom": "A3-camera-NEG2",
+ "date": "2026-12-30T07:40:49+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 17.0,
+ "faits": 4,
+ "reussis": 0,
+ "echecs": 4,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "K03",
+   "quoi": "La caméra met 1 s à s'ouvrir (et s'ouvre) ; bouton retour du navigateur 0,2 s après « Tirer en direct » : caméra refermée, rien derrière",
+   "resultat": "échec",
+   "attendu": "adresse #/tir, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "1 flux de caméra ouvert(s) au lieu de 0 : ['live'] ; série ouverte : {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 15} (attendu : non) ; une série est restée ouverte derrière l'écran ({'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 15})",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/K03.png",
+   "etapes": "page neuve, C50 ; getUserMedia retardé de 1 s (puis réussi) ; « Tirer en direct » ; 0,2 s plus tard : bouton retour du navigateur ; attendre 2,8 s"
+  },
+  {
+   "id": "K04",
+   "quoi": "La caméra met 1 s à s'ouvrir (et s'ouvre) ; croix « Quitter » 0,2 s après « Tirer en direct » : caméra refermée, rien derrière",
+   "resultat": "échec",
+   "attendu": "adresse #/tir, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "1 flux de caméra ouvert(s) au lieu de 0 : ['live'] ; série ouverte : {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 16} (attendu : non) ; une série est restée ouverte derrière l'écran ({'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 16})",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/K04.png",
+   "etapes": "page neuve, C50 ; getUserMedia retardé de 1 s (puis réussi) ; « Tirer en direct » ; 0,2 s plus tard : croix « Quitter » ; attendre 2,8 s"
+  },
+  {
+   "id": "K05",
+   "quoi": "La caméra met 1 s à s'ouvrir (et s'ouvre) ; adresse #/materiel tapée 0,2 s après « Tirer en direct » : caméra refermée, rien derrière",
+   "resultat": "échec",
+   "attendu": "adresse #/materiel, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "1 flux de caméra ouvert(s) au lieu de 0 : ['live'] ; série ouverte : {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 15} (attendu : non) ; une série est restée ouverte derrière l'écran ({'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 15})",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/K05.png",
+   "etapes": "page neuve, C50 ; getUserMedia retardé de 1 s (puis réussi) ; « Tirer en direct » ; 0,2 s plus tard : adresse #/materiel tapée ; attendre 2,8 s"
+  },
+  {
+   "id": "K06",
+   "quoi": "La demande « garder l'écran allumé » met 1,2 s ; retour pendant cette attente : caméra refermée, verrou rendu, pas de série",
+   "resultat": "échec",
+   "attendu": "adresse #/tir, 0 caméra ouverte, série ouverte : non",
+   "obtenu": "1 flux de caméra ouvert(s) au lieu de 0 : ['live'] ; série ouverte : {'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 14} (attendu : non) ; une série est restée ouverte derrière l'écran ({'mode': 'direct', 'etat': 'cherche', 'n': 0, 'images': 14})",
+   "preuve": "essais/contre-essai-1.0.0-beta.6/K06.png",
+   "etapes": "page neuve, C50 ; wakeLock.request retardé de 1,2 s ; « Tirer en direct » ; dès que la caméra est ouverte, 0,3 s plus tard : retour ; attendre 2,8 s"
+  }
+ ]
+}

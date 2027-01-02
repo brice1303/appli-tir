@@ -1,0 +1,107 @@
+[
+ {
+  "code": "F1a service worker installé et actif après la première visite",
+  "ok": true,
+  "detail": "{'scope': 'http://localhost:8090/app/', 'actif': True, 'etat': 'activated', 'controle': True}"
+ },
+ {
+  "code": "F1b tous les fichiers de l'appli sont gardés pour le hors-ligne",
+  "ok": true,
+  "detail": "cache ['tir-1.0.0-j1'] : 23 entrées ; fichiers de app/ : 23 ; absents du cache : []"
+ },
+ {
+  "code": "F1c réseau coupé, rechargement sur le résultat : l'écran s'affiche",
+  "ok": true,
+  "detail": "Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 12:31 · Pistolet précision 25 m et 50 m (C50"
+ },
+ {
+  "code": "F1d réseau coupé, appli relancée dans une nouvelle page : accueil avec la cible et la dernière série",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série | 27 déc., 12:31 | 3 impacts · groupement 36 mm · 25 points | Tir simulé | Tirer en direct | Essayer sans caméra |  | L'"
+ },
+ {
+  "code": "F1e réseau coupé : parcours complet (cible trouvée, 4 tirs, annuler, terminer, résultat)",
+  "ok": true,
+  "detail": "{\"impacts\": \"3\", \"groupement\": \"45mm\", \"score\": \"27sur 30\", \"ecart\": \"35 mm à droite et 3,9 mm en bas\"}"
+ },
+ {
+  "code": "F1f réseau coupé : les deux séries sont dans Progression, l'arme s'enregistre",
+  "ok": true,
+  "detail": "2 séries"
+ },
+ {
+  "code": "F1g réseau coupé : adresse avec paramètre (?graine=3) servie depuis le cache",
+  "ok": true,
+  "detail": "Tir | Pistolet précision 25 m et 50 m (C50) | Changer de cible | Dernière série "
+ },
+ {
+  "code": "F1h réseau coupé : « Tirer en direct » ouvre la caméra (mire d'essai)",
+  "ok": true,
+  "detail": "images=18 consigne=« Je ne vois pas la cible. Cadre le rond noir dans le carré. »"
+ },
+ {
+  "code": "F1i réseau coupé : aucune requête en échec visible, aucune erreur de console",
+  "ok": true,
+  "detail": "requêtes en échec (mises à jour en arrière-plan du service worker comprises) : 0 ; erreurs console : []"
+ },
+ {
+  "code": "F2a aucun lien vers un autre site dans les fichiers livrés ; appels réseau du code",
+  "ok": true,
+  "detail": "relevé : ['sw.js : fetch(', 'js/app.js : fetch(']"
+ },
+ {
+  "code": "F2b manifeste : nom, affichage plein écran, icônes présentes aux bonnes tailles",
+  "ok": true,
+  "detail": "name=Tir display=standalone start_url=./ orientation=any icônes={'icones/icone-192.png': ('192x192', '192x192'), 'icones/icone-512.png': ('512x512', '512x512'), 'icones/icone.svg': ('any', 'présent')} ; icône iPhone 180 : 180x180"
+ },
+ {
+  "code": "F2c liste du service worker = fichiers réellement livrés",
+  "ok": true,
+  "detail": "23 entrées ; listés mais absents : [] ; livrés mais non listés : [] ; VERSION=tir-1.0.0-j1"
+ },
+ {
+  "code": "F3a singulier dans la feuille « Quitter » avec 1 impact",
+  "ok": true,
+  "detail": "Quitter la série ? |  | Tu as 1 impact compté. |  | Garder et voir le résultat | Quitter sans garder"
+ },
+ {
+  "code": "F3b résultat avec 1 impact : groupement non calculé, et l'appli dit pourquoi",
+  "ok": true,
+  "detail": "Résultat |  | Tir simulé : ce n'est pas un résultat de stand. |  | 27 déc., 12:31 · Pistolet précision 25 m et 50 m (C50) |  | 1 | Groupement | Il faut au moins 2 impacts. | Impacts | 1 | Score estimé | 9sur 10 | Compté au centre du trou. | Centre du groupemen"
+ },
+ {
+  "code": "F3c résultat avec 1 impact : texte de remplacement du tracé au singulier",
+  "ok": false,
+  "detail": "« Tracé des 1 impacts sur la cible »"
+ },
+ {
+  "code": "F3d réglage avec 1 impact : donné avec la mise en garde « peu sûr »",
+  "ok": true,
+  "detail": "Réglage Dérive : 7 clics vers la gauche Hausse : 13 clics vers le bas Avec moins de 3 impacts, ce réglage est peu sûr. Modifier mon arme"
+ },
+ {
+  "code": "F3e Progression avec 1 série d'1 impact : singulier partout",
+  "ok": true,
+  "detail": "Progression |  | 1 série gardée sur ce téléphone. Les courbes arrivent dans une prochaine version. |  | 27 déc., 12:31 | 1 impact · 10 points | Tir simulé | Tir | Progression | Matériel | Minuteur"
+ },
+ {
+  "code": "F3f série interrompue avec 1 impact : singulier",
+  "ok": true,
+  "detail": "Tir |  | Série interrompue : 1 impact gardé. Garde-la ou efface-la avant d'en tirer une autre. |  | Voir le résultat | Effacer | Pistolet précision 25 m et 50 m"
+ },
+ {
+  "code": "F3g série interrompue : la phrase dit « Garde-la », le bouton dit « Voir le résultat »",
+  "ok": null,
+  "detail": "les deux mots ne se répondent pas ; « Garder et voir le résultat » existe déjà dans la feuille « Quitter »"
+ },
+ {
+  "code": "F3h aucun mot technique dans les textes de l'interface (recherche dans le code des écrans)",
+  "ok": false,
+  "detail": "72 textes relevés ; suspects : [\");\\n  if ($('#btn-retour')) $('#btn-retour').onclick = () => aller('#/tir');\\n}\\n\\n// --- Tir en direct et essai s\", \"; c.textAlign = 'center'; c.textBaseline = 'middle';\\n  for (const m of T.seance.positions()) {\\n    c.fillStyle\", \";\\n    return;\\n  }\\n  window.addEventListener('hashchange', rendre);\\n  await rendre();\\n  // Le service worker ga\", '}));\\n  } catch {\\n    return [];\\n  }\\n}\\n\\n// Plage de zoom offerte par la caméra, ou null si le navigateur ne la ', 'vaut 0 pour une base neuve.\\nexport function migrer(base, depuis) {\\n  if (depuis   {\\n    if (!globalThis.indexe', ', serie_id: id, ordre: i + 1, x: m.xMm, y: m.yMm,   // millimètres autour du centre de la cible, y vers le bas']"
+ },
+ {
+  "code": "F3i phrases de plus de 18 mots dans l'interface",
+  "ok": null,
+  "detail": "[\");\\n    $('#btn-recharger').onclick = () => location.reload();\\n    console.error(err);\\n  }\\n  const titre = $('h1', racine);\\n  if (titre && !e\", \");\\n    $('#btn-reessayer').onclick = () => rendre();\\n    $('#btn-essai').onclick = () => aller('#/essai');\\n    $('#btn-retour').onclick = ()\", \");\\n    };\\n    $('#btn-brouillon-effacer').onclick = async () => { await base.ecrireReglage('brouillon', null); etat.annonce = 'Série interro\", \");\\n  if ($('#btn-retour')) $('#btn-retour').onclick = () => aller('#/tir');\\n}\\n\\n// --- Tir en direct et essai sans caméra -------------------\", ');\\n}\\n\\n// --- Aiguillage -----------------------------------------------------------------------\\n\\nasync function rendre() {\\n  fermerFeuille()', \");\\n});\\n\\nasync function demarrer() {\\n  try {\\n    const reponse = await fetch('donnees/cibles.json');\\n    if (!reponse.ok) throw new Error('ca\", \", '', 'accueil');\\n  $('#btn-changer-cible').onclick = () => aller('#/cible');\\n  if (!enAttente) {\\n    $('#btn-direct').onclick = () => aller\", \", async (action) => {\\n    fermerFeuille();\\n    if (action === 'garder') await terminerTir();\\n    if (action === 'jeter') { await base.ecrire\", \", async (action, feuille) => {\\n    if (action !== 'garder') { fermerFeuille(); return; }\\n    const distanceM = Number(String($('#arme-distan\", \", serie_id: id, ordre: i + 1, x: m.xMm, y: m.yMm,   // millimètres autour du centre de la cible, y vers le bas\\n    origine: m.origine || 'de\", \";\\n    return;\\n  }\\n  window.addEventListener('hashchange', rendre);\\n  await rendre();\\n  // Le service worker garde l'appli pour qu'elle s'ouv\", \";\\n  document.title = 'Tir en direct · Tir';\\n  const travail = document.createElement('canvas');\\n  travail.width = travail.height = COTE;\\n  c\", ';\\n}\\n\\n// --- Accueil ---------------------------------------------------------------------\\n\\nasync function ecranTir() {\\n  if (!etat.cible) { ', \";\\n}\\n\\nexport async function lireReglage(cle, defaut = null) {\\n  const base = await ouvrir();\\n  const ligne = await reponse(base.transaction('\", \"; c.textAlign = 'center'; c.textBaseline = 'middle';\\n  for (const m of T.seance.positions()) {\\n    c.fillStyle = T.couleurs.impact; c.stroke\", \"Tirer en direct \\n        Essayer sans caméra \\n       L'essai sans caméra simule une cible et des tirs, pour voir comment ça marche.\", \"vaut 0 pour une base neuve.\\nexport function migrer(base, depuis) {\\n  if (depuis   {\\n    if (!globalThis.indexedDB) { ko(new Error('Ce naviga\", '}));\\n  } catch {\\n    return [];\\n  }\\n}\\n\\n// Plage de zoom offerte par la caméra, ou null si le navigateur ne la donne pas.\\nexport function pla']"
+ }
+]

@@ -1,0 +1,5 @@
+G1a RÉUSSI Vraie série de 3 impacts, lot de 200 ; écritures lentes (2,5 s) ; « Terminer » ; 0,3 s : retour du navigateur : la série est gardée une fois, 3 cartouches sorties — pendant l'enregistrement : accueil « sans série interrompue », base {'series': [{'id': '68ba51c0-3fe7-484e-9479-a51760bb77ca', 'n': 3, 'simule': False, 'sorties': None, 'reste': None}], 'brouillon': {'id': '68ba51c0-3fe7-484e-9479-a51760bb77ca', 'n': 3}, 'stock': [200]} ; après : {'series': [{'id': '68ba51c0-3fe7-484e-9479-a51760bb77ca', 'n': 3, 'simule': False, 'sorties': 3, 'reste': 197}], 'brou
+G1b RÉUSSI Une fois l'enregistrement fini, l'accueil ne propose plus cette série comme « interrompue » — bloc « série interrompue » encore à l'écran : False ; en base : série interrompue None
+G1d RÉUSSI Console sans erreur — aucune
+
+P3-A10-camera-stock-tard : 3 contrôles, 3 réussis, 0 échecs, 0 non lancés — P3-A10-camera-stock-tard.json

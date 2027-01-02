@@ -1,0 +1,277 @@
+debut 06:25:28
+E1 fini 06:48:08
+V3 fini 06:49:36
+== node E2-series.mjs aleatoire 10 : 06:49:36
+## aleatoire
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | aleatoire | 10 | 100 | 0 | 0 | 10 | 0 | 0 | 10 |
+| pistolet-10m | aleatoire | 10 | 100 | 0 | 0 | 10 | 0 | 2 | 9 |
+| c50 | aleatoire | 10 | 100 | 0 | 0 | 10 | 0 | 0 | 10 |
+| pistolet-vitesse-25m | aleatoire | 10 | 100 | 0 | 0 | 10 | 0 | 0 | 10 |
+| carabine-50m | aleatoire | 10 | 100 | 0 | 0 | 10 | 0 | 0 | 10 |
+| carabine-300m | aleatoire | 10 | 100 | 0 | 0 | 10 | 0 | 0 | 10 |
+| **Total** | | 60 | 600 | 0 | 0 | 60 | 0 | 2 | 59 |
+   fin code 0 : 06:52:51
+== node E2-series.mjs paires 1 : 06:52:51
+## paires
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 1 | 1 | 0 | 1 | 1 | 0 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | trait à 94 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 4 | 0 | 0 | 4 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 3 | 0 | 0 | 3 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 3 | 0 | 0 | 3 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 3 | 0 | 0 | 3 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 3 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 5 | 0 | 0 | 5 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 3 | 0 | 0 | 3 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 4 | 0 | 0 | 4 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 3 | 0 | 0 | 3 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 4 | 0 | 0 | 4 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 4 | 0 | 0 | 4 | 0 | 0 |
+| pistolet-vitesse-25m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 4 | 0 | 0 | 4 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 3 | 0 | 0 | 3 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 1 | 0 | 0 | 1 | 0 | 0 |
+| carabine-300m | trait à 96 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 2 | 0 | 0 | 2 | 0 | 0 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | trait à 100 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 1 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dehors ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dehors ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dedans ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou dedans ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou le long ; 700 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait d'abord | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | trait à 99 px ; centres à 0.7 calibre ; second trou le long ; 3000 ms d'écart ; trait ensuite | 1 | 8 | 0 | 0 | 1 | 0 | 0 | 1 |
+| **Total** | | 120 | 960 | 95 | 1 | 71 | 94 | 1 | 71 |
+   fin code 0 : 06:58:54
+== node E2-series.mjs repos 1 : 06:58:54
+## repos
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+premiere file arretee apres paires (sh 18962, enfant 21547) : 06:58:57
+E3 pv25 fini 07:22:16
+== node E2-series.mjs repos 1 : 07:22:16
+## repos
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 4 minutes sans tir | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | 4 minutes sans tir | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | 4 minutes sans tir | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-vitesse-25m | 4 minutes sans tir | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | 4 minutes sans tir | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | 4 minutes sans tir | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| **Total** | | 6 | 0 | 0 | 0 | 6 | 0 | 0 | 6 |
+   fin code 0 : 07:25:42
+== node E2-series.mjs longues 3 : 07:25:42
+## longues
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 30 tirs, un toutes les 0,7 à 1,6 s | 3 | 90 | 0 | 0 | 3 | 0 | 0 | 3 |
+| pistolet-10m | 30 tirs, un toutes les 0,7 à 1,6 s | 3 | 90 | 0 | 0 | 3 | 0 | 0 | 3 |
+| c50 | 30 tirs, un toutes les 0,7 à 1,6 s | 3 | 90 | 0 | 0 | 3 | 0 | 0 | 3 |
+| pistolet-vitesse-25m | 30 tirs, un toutes les 0,7 à 1,6 s | 3 | 90 | 2 | 0 | 1 | 2 | 0 | 1 |
+| carabine-50m | 30 tirs, un toutes les 0,7 à 1,6 s | 3 | 90 | 0 | 0 | 3 | 0 | 0 | 3 |
+| carabine-300m | 30 tirs, un toutes les 0,7 à 1,6 s | 3 | 90 | 0 | 0 | 3 | 0 | 0 | 3 |
+| **Total** | | 18 | 540 | 2 | 0 | 16 | 2 | 0 | 16 |
+   fin code 0 : 07:27:28
+== node E2-series.mjs rapides 4 : 07:27:28
+## rapides
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 15 tirs, un toutes les 0,7 s | 4 | 60 | 0 | 1 | 3 | 0 | 9 | 3 |
+| pistolet-10m | 15 tirs, un toutes les 0,7 s | 4 | 60 | 0 | 0 | 4 | 0 | 3 | 3 |
+| c50 | 15 tirs, un toutes les 0,7 s | 4 | 60 | 0 | 1 | 3 | 0 | 16 | 3 |
+| pistolet-vitesse-25m | 15 tirs, un toutes les 0,7 s | 4 | 60 | 0 | 0 | 4 | 0 | 1 | 3 |
+| carabine-50m | 15 tirs, un toutes les 0,7 s | 4 | 60 | 0 | 0 | 4 | 0 | 0 | 4 |
+| carabine-300m | 15 tirs, un toutes les 0,7 s | 4 | 60 | 0 | 0 | 4 | 0 | 7 | 3 |
+| **Total** | | 24 | 360 | 0 | 2 | 22 | 0 | 36 | 19 |
+   fin code 0 : 07:28:25
+== node E2-series.mjs durs 6 : 07:28:25
+## durs
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | durs | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-10m | durs | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| c50 | durs | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-vitesse-25m | durs | 6 | 60 | 3 | 0 | 4 | 3 | 0 | 4 |
+| carabine-50m | durs | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| carabine-300m | durs | 6 | 60 | 1 | 0 | 5 | 1 | 0 | 5 |
+| **Total** | | 36 | 360 | 4 | 0 | 33 | 4 | 0 | 33 |
+   fin code 0 : 07:30:35
+== node E2-series.mjs annuler 3 : 07:30:35
+## annuler
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 4 tirs, annulation du 4e, puis 2 tirs (le premier collé au trou annulé, ou ailleurs) | 6 | 30 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-10m | 4 tirs, annulation du 4e, puis 2 tirs (le premier collé au trou annulé, ou ailleurs) | 6 | 30 | 0 | 0 | 6 | 0 | 0 | 6 |
+| c50 | 4 tirs, annulation du 4e, puis 2 tirs (le premier collé au trou annulé, ou ailleurs) | 6 | 30 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-vitesse-25m | 4 tirs, annulation du 4e, puis 2 tirs (le premier collé au trou annulé, ou ailleurs) | 6 | 30 | 0 | 0 | 6 | 0 | 0 | 6 |
+| carabine-50m | 4 tirs, annulation du 4e, puis 2 tirs (le premier collé au trou annulé, ou ailleurs) | 6 | 30 | 0 | 0 | 6 | 0 | 0 | 6 |
+| carabine-300m | 4 tirs, annulation du 4e, puis 2 tirs (le premier collé au trou annulé, ou ailleurs) | 6 | 30 | 0 | 0 | 6 | 0 | 0 | 6 |
+| **Total** | | 36 | 180 | 0 | 0 | 36 | 0 | 0 | 36 |
+   fin code 0 : 07:32:07
+== node E2-series.mjs recadrer 2 : 07:32:07
+## recadrer
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 5 tirs, recadrage sans déplacement, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| carabine-10m | 5 tirs, recadrage, cible déplacée de 6 px, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| pistolet-10m | 5 tirs, recadrage sans déplacement, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| pistolet-10m | 5 tirs, recadrage, cible déplacée de 6 px, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| c50 | 5 tirs, recadrage sans déplacement, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| c50 | 5 tirs, recadrage, cible déplacée de 6 px, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| pistolet-vitesse-25m | 5 tirs, recadrage sans déplacement, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| pistolet-vitesse-25m | 5 tirs, recadrage, cible déplacée de 6 px, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| carabine-50m | 5 tirs, recadrage sans déplacement, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| carabine-50m | 5 tirs, recadrage, cible déplacée de 6 px, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| carabine-300m | 5 tirs, recadrage sans déplacement, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| carabine-300m | 5 tirs, recadrage, cible déplacée de 6 px, 5 tirs | 2 | 20 | 0 | 0 | 2 | 0 | 0 | 2 |
+| **Total** | | 24 | 240 | 0 | 0 | 24 | 0 | 0 | 24 |
+   fin code 0 : 07:33:22
+E3 c300 fini 07:40:33
+== node E2-series.mjs repos-durs 1 : 07:40:33
+## repos-durs
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | 4 minutes sans tir, cible qui tremble fort (3 px), éclairage qui varie de 15 % | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-10m | 4 minutes sans tir, cible qui tremble fort (3 px), éclairage qui varie de 15 % | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| c50 | 4 minutes sans tir, cible qui tremble fort (3 px), éclairage qui varie de 15 % | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| pistolet-vitesse-25m | 4 minutes sans tir, cible qui tremble fort (3 px), éclairage qui varie de 15 % | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-50m | 4 minutes sans tir, cible qui tremble fort (3 px), éclairage qui varie de 15 % | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| carabine-300m | 4 minutes sans tir, cible qui tremble fort (3 px), éclairage qui varie de 15 % | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 |
+| **Total** | | 6 | 0 | 0 | 0 | 6 | 0 | 0 | 6 |
+   fin code 0 : 07:44:10
+== node E2-series.mjs groupes 8 : 07:44:10
+## groupes
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | trous qui peuvent se chevaucher (centres à 0,6 calibre au moins) | 8 | 80 | 0 | 0 | 8 | 0 | 1 | 7 |
+| pistolet-10m | trous qui peuvent se chevaucher (centres à 0,6 calibre au moins) | 8 | 80 | 0 | 0 | 8 | 0 | 2 | 7 |
+| c50 | trous qui peuvent se chevaucher (centres à 0,6 calibre au moins) | 8 | 80 | 0 | 0 | 8 | 0 | 0 | 8 |
+| pistolet-vitesse-25m | trous qui peuvent se chevaucher (centres à 0,6 calibre au moins) | 8 | 80 | 0 | 0 | 8 | 0 | 0 | 8 |
+| carabine-50m | trous qui peuvent se chevaucher (centres à 0,6 calibre au moins) | 8 | 80 | 0 | 0 | 8 | 0 | 0 | 8 |
+| carabine-300m | trous qui peuvent se chevaucher (centres à 0,6 calibre au moins) | 8 | 80 | 0 | 0 | 8 | 0 | 0 | 8 |
+| **Total** | | 48 | 480 | 0 | 0 | 48 | 0 | 3 | 46 |
+   fin code 0 : 07:46:48
+== node E2-series.mjs cadence125 6 : 07:46:48
+## cadence125
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | cadence125 | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-10m | cadence125 | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| c50 | cadence125 | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-vitesse-25m | cadence125 | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| carabine-50m | cadence125 | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| carabine-300m | cadence125 | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| **Total** | | 36 | 360 | 0 | 0 | 36 | 0 | 0 | 36 |
+   fin code 0 : 07:48:53
+== node E2-series.mjs irregulier 6 : 07:48:53
+## irregulier
+| Cible | Cas | Séries | Tirs | B6 manqués | B6 en trop | B6 séries exactes | B5 manqués | B5 en trop | B5 séries exactes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| carabine-10m | irregulier | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-10m | irregulier | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| c50 | irregulier | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| pistolet-vitesse-25m | irregulier | 6 | 60 | 0 | 0 | 6 | 0 | 3 | 5 |
+| carabine-50m | irregulier | 6 | 60 | 0 | 0 | 6 | 0 | 0 | 6 |
+| carabine-300m | irregulier | 6 | 60 | 0 | 0 | 6 | 0 | 1 | 5 |
+| **Total** | | 36 | 360 | 0 | 0 | 36 | 0 | 4 | 34 |
+   fin code 0 : 07:50:32
+FILE 2 TERMINEE 07:50:32
+V6 fini 07:53:51
+FILE 3 TERMINEE 07:53:51

@@ -1,0 +1,25 @@
+{'delai': 965, 'depuis_etape': 982, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@989'], 'etape': 2, 'apres': (2, 'TIR', 0, True)}
+{'delai': 970, 'depuis_etape': 985, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@991'], 'etape': 4, 'apres': (4, 'TIR', 0, True)}
+{'delai': 975, 'depuis_etape': 991, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@997'], 'etape': 6, 'apres': (7, 'REPOS', 997, True)}
+{'delai': 980, 'depuis_etape': 997, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@12'], 'etape': 8, 'apres': (9, 'REPOS', 930.6000000014901, True)}
+{'delai': 983, 'depuis_etape': 1000, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@11'], 'etape': 10, 'apres': (11, 'REPOS', 897.6000000014901, True)}
+{'delai': 986, 'depuis_etape': 3, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@12'], 'etape': 13, 'apres': (13, 'REPOS', 964.2000000011176, True)}
+{'delai': 989, 'depuis_etape': 4, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@11'], 'etape': 15, 'apres': (15, 'REPOS', 931.3000000007451, True)}
+{'delai': 992, 'depuis_etape': 7, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@12'], 'etape': 17, 'apres': (17, 'REPOS', 964.5000000018626, True)}
+{'delai': 995, 'depuis_etape': 11, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@16'], 'etape': 19, 'apres': (19, 'REPOS', 893.9000000022352, True)}
+{'delai': 998, 'depuis_etape': 12, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@17'], 'etape': 21, 'apres': (21, 'REPOS', 955.7000000029802, True)}
+{'delai': 965, 'depuis_etape': 980, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@985'], 'etape': 22, 'apres': (22, 'TIR', 0, True)}
+{'delai': 970, 'depuis_etape': 984, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@988'], 'etape': 24, 'apres': (24, 'TIR', 4.800000002607703, True)}
+{'delai': 975, 'depuis_etape': 989, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@994'], 'etape': 26, 'apres': (26, 'TIR', 0, True)}
+{'delai': 980, 'depuis_etape': 993, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@999'], 'etape': 28, 'apres': (29, 'REPOS', 900.1000000033528, True)}
+{'delai': 983, 'depuis_etape': 998, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@10'], 'etape': 30, 'apres': (31, 'REPOS', 934.1000000033528, True)}
+{'delai': 986, 'depuis_etape': 1000, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@10'], 'etape': 32, 'apres': (33, 'REPOS', 968.0000000037253, True)}
+{'delai': 989, 'depuis_etape': 3, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@10'], 'etape': 35, 'apres': (35, 'REPOS', 901.7000000048429, True)}
+{'delai': 992, 'depuis_etape': 6, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@12'], 'etape': 37, 'apres': (37, 'REPOS', 933.1000000052154, True)}
+{'delai': 995, 'depuis_etape': 9, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@13'], 'etape': 39, 'apres': (39, 'REPOS', 963.5000000055879, True)}
+{'delai': 998, 'depuis_etape': 12, 'voile': False, 'pris': True, 'clics': ['btn-min-pause@17'], 'etape': 41, 'apres': (41, 'REPOS', 923.2000000067055, True)}
+OK      C3-D5 étapes de 1 s : « Pause » touché 20 fois dans les 40 derniers millièmes de l'étape ou à l'instant du changement : tous pris | pris : 20 sur 20 ; perdus : []
+OK      sonde 3 : console | []
+
+2 réussis, 0 échecs, 0 non faits, 0 constats / 2
+fini 0

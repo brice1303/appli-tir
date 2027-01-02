@@ -1,0 +1,58 @@
+[
+ {
+  "lot": "6",
+  "code": "essai sans caméra : à quel moment l'écran du tir cesse-t-il d'obéir (ms après le toucher sur « Essayer sans caméra ») ?",
+  "resultat": "constat",
+  "detail": "{'ecran_affiche': 84, 'voile_pose': 133, 'voile_parti': 460, 'tir_pret': 1646, 'sans_voile_ms': 20}",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "tir simulé : « Tirer » touché à l'instant où l'essai est prêt : le tir part-il ?",
+  "resultat": "constat",
+  "detail": "toucher 96 ms après ; voile posé à ce moment : False ; impacts : 1",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "tir simulé : « Tirer » touché 400 ms après que l'essai est prêt : le tir part",
+  "resultat": "réussi",
+  "detail": "toucher 440 ms après ; voile posé à ce moment : False ; impacts : 1",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "tir simulé : « Tirer » touché 500 ms après que l'essai est prêt : le tir part",
+  "resultat": "réussi",
+  "detail": "toucher 537 ms après ; voile posé à ce moment : False ; impacts : 1",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "tir simulé : quatre tirs de plus (un toutes les 0,7 s, cadence du bouton), « Annuler » dès le cinquième impact, « Terminer » 150 ms après : aucun toucher perdu, 4 impacts au résultat",
+  "resultat": "réussi",
+  "detail": "voile posé avant un tir : [False, False, False, False] ; avant « Annuler » : False ; avant « Terminer » : False ; après « Annuler » : 4 impacts ; résultat 4",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "tir simulé : console",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright']",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "caméra (film injecté) : à quel moment l'écran du direct cesse-t-il d'obéir (ms après le toucher sur « Tirer en direct ») ?",
+  "resultat": "constat",
+  "detail": "{'ecran_affiche': 54, 'voile_pose': 200, 'voile_parti': 561, 'tir_pret': 2385, 'sans_voile_ms': 146}",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "caméra (film injecté) : « Tirer en direct » touché deux fois (collé, 150 ms, 300 ms) donne le même état qu'un seul toucher : direct lancé, aucune feuille",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/direct', 'tir': 'compte', 'feuille': None, 'console': []} ; différences : {}",
+  "preuve": ""
+ }
+]

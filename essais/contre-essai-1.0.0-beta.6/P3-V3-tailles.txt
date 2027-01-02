@@ -1,0 +1,6 @@
+c50 : 0.8000 mm par point ; annoncé avec 5,6 mm : 7.0 ; trou simulé (5.6 mm) : 7.0
+carabine-10m : 0.2500 mm par point ; annoncé avec 5,6 mm : 22.4 ; trou simulé (4.5 mm) : 18.0
+pistolet-10m : 0.3767 mm par point ; annoncé avec 5,6 mm : 14.9 ; trou simulé (4.5 mm) : 11.9
+carabine-50m : 0.3740 mm par point ; annoncé avec 5,6 mm : 15.0 ; trou simulé (5.6 mm) : 15.0
+pistolet-vitesse-25m : 1.3021 mm par point ; annoncé avec 5,6 mm : 4.3 ; trou simulé (5.6 mm) : 4.3
+carabine-300m : 1.5625 mm par point ; annoncé avec 5,6 mm : 3.6 ; trou simulé (7.8 mm) : 5.0

@@ -1,0 +1,732 @@
+{
+ "E_nouveau": [
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  }
+ ],
+ "F_nouveau": [
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  }
+ ],
+ "E_ancien": [
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  }
+ ],
+ "F_ancien": [
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  }
+ ],
+ "D_ancien": [
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 2,
+   "bon": false
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  },
+  {
+   "fiches": 1,
+   "bon": true
+  }
+ ]
+}

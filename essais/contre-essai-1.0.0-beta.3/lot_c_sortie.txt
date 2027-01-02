@@ -1,0 +1,11 @@
+OK      IMG_4235.jpg | trouvée ; redressée : True ; 1 impacts proposés dont 1 à vérifier ; taille de trou estimée 5.6 mm ; durée 0.7 s ; parcours jusqu'au résultat : oui ; console : []
+INFO    IMG_4325.jpg | NON trouvée, raison affichée : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. » (0.1 s)
+OK      IMG_4331.jpg | trouvée ; redressée : True ; 49 impacts proposés dont 30 à vérifier ; taille de trou estimée 6.9 mm ; durée 0.7 s ; parcours jusqu'au résultat : oui ; console : []
+OK      IMG_4425.jpg | trouvée ; redressée : True ; 38 impacts proposés dont 27 à vérifier ; taille de trou estimée 8.7 mm ; durée 0.6 s ; parcours jusqu'au résultat : oui ; console : []
+OK      IMG_4434.jpg | trouvée ; redressée : True ; 44 impacts proposés dont 23 à vérifier ; taille de trou estimée 10.4 mm ; durée 0.7 s ; parcours jusqu'au résultat : oui ; console : []
+OK      IMG_4451.jpg | trouvée ; redressée : True ; 21 impacts proposés dont 5 à vérifier ; taille de trou estimée 7.1 mm ; durée 0.7 s ; parcours jusqu'au résultat : oui ; console : []
+OK      A2, complément : écart une fois retirée la rotation d'ensemble | 13 trous appariés sur 13 ; écart brut maximal 5.03 mm ; rotation d'ensemble -1.72° (mon cisaillement de 6 % penche l'ovale : les anneaux ne peuvent pas la révéler) ; écart maximal une fois la rotation retirée 0.21 mm, moyen 0.07 mm
+ECHEC   A2, complément : le point central de la pastille (rond rouge de 24 mm, point sombre de 8 mm) n'est pas un impact | 1 impact(s) proposé(s) au centre de la pastille : [(0, 0, 'sans réserve')] ; infos de l'appli : {'contraste': 166, 'pastille': True, 'pastilleMm': 24, 'trouHabituelMm': 9.5, 'taches': 13, 'calibreConnu': False}
+INFO    A2, complément : taille des trous « 9 mm » choisie sur l'écran photo, puis score | score affiché 103sur 140 « 1 mouche. Compté au centre du trou. » ; mon recalcul : 103 au centre du trou, 106 avec des trous de 9 mm. La taille indiquée sur l'écran photo ne sert pas au score ; il faut encore indiquer l'arme.
+
+6 réussis, 1 échecs, 0 non faits, 2 constats / 9

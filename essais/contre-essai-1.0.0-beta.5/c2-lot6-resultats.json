@@ -1,0 +1,44 @@
+[
+ {
+  "lot": "6",
+  "code": "390 × 844 : 10 écrans des autres onglets (cible, Matériel, feuille d'une arme, Tir, tir en cours, deux résultats, correction d'une photo, Progression, liste du minuteur) : largeur de l'écran tenue, rien dehors",
+  "resultat": "réussi",
+  "detail": "10 écrans",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "390 × 844 : parcours des onglets : tir simulé de 3 impacts (groupement et score = mon recalcul), photo de 12 impacts validée (12 cartouches sorties du lot : 80 → 68), 2 séries dans la progression",
+  "resultat": "échec",
+  "detail": "simulé : 3, 35mm (recalcul 35.2), 26sur 30 (recalcul 26) ; photo : 13 impacts ; séries : 2 ; stock 67",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "390 × 844 : console et requêtes extérieures",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright'] []",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "320 × 568 : 10 écrans des autres onglets (cible, Matériel, feuille d'une arme, Tir, tir en cours, deux résultats, correction d'une photo, Progression, liste du minuteur) : largeur de l'écran tenue, rien dehors",
+  "resultat": "réussi",
+  "detail": "10 écrans",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "320 × 568 : parcours des onglets : tir simulé de 3 impacts (groupement et score = mon recalcul), photo de 12 impacts validée (12 cartouches sorties du lot : 80 → 68), 2 séries dans la progression",
+  "resultat": "échec",
+  "detail": "simulé : 3, 36mm (recalcul 35.6), 26sur 30 (recalcul 26) ; photo : 13 impacts ; séries : 2 ; stock 67",
+  "preuve": ""
+ },
+ {
+  "lot": "6",
+  "code": "320 × 568 : console et requêtes extérieures",
+  "resultat": "réussi",
+  "detail": "['warning: Service Worker registration blocked by Playwright'] []",
+  "preuve": ""
+ }
+]

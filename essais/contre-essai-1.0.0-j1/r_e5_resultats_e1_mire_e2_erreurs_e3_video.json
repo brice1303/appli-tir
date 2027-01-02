@@ -1,0 +1,197 @@
+[
+ {
+  "code": "E1a caméra ouverte (mire d'essai de Chromium), l'image s'affiche",
+  "ok": true,
+  "detail": "mode=direct images analysées=74 zone={'x': 420, 'y': 0, 'c': 1080}"
+ },
+ {
+  "code": "E1b sans cible à l'image : consigne claire, pas de comptage",
+  "ok": true,
+  "detail": "consignes vues : ['Je ne vois pas la cible. Cadre le rond noir dans le carré.']"
+ },
+ {
+  "code": "E1c « Placer à la main » proposé après environ 6 s",
+  "ok": true,
+  "detail": "bouton apparu à 6000 ms après le toucher sur « Tirer en direct » (ouverture de la caméra comprise)"
+ },
+ {
+  "code": "E1d « Terminer » désactivé tant que la cible n'est pas trouvée",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E1e en direct, pas de mention « simulé » ; le bandeau donne la cible",
+  "ok": true,
+  "detail": "Pistolet précision 25 m et 50 m (C50)"
+ },
+ {
+  "code": "E1f placer à la main : consignes « centre » puis « bord »",
+  "ok": true,
+  "detail": "« Touche le centre du rond noir. » puis « Touche maintenant le bord du rond noir. »"
+ },
+ {
+  "code": "E1g bord touché au même endroit que le centre : refus avec un message qui dit quoi faire",
+  "ok": true,
+  "detail": "consigne après le toucher : « Touche le bord du rond noir, pas son centre. Touche de nouveau le bord. » ; état=cherche manuel=True"
+ },
+ {
+  "code": "E1g2 … et ce message reste affiché",
+  "ok": true,
+  "detail": "1,2 s plus tard : « Touche le bord du rond noir, pas son centre. Touche de nouveau le bord. »"
+ },
+ {
+  "code": "E1h bord touché à un quart de largeur : cible placée (rayon attendu 120 px d'analyse)",
+  "ok": true,
+  "detail": "géométrie={'x': 240, 'y': 240, 'rayon': 120, 'mmParPixel': 0.8333333333333334, 'rayonCible': 300} état=reference"
+ },
+ {
+  "code": "E1i après placement à la main sur une image qui bouge (mire animée) : ce que fait l'appli",
+  "ok": null,
+  "detail": "état=compte impacts comptés=0 hors cible=0 ; consignes : ['Cible trouvée. Ne touche plus au téléphone.', \"L'image bouge, j'attends.\", 'Tire quand tu veux.'] ; bouton Recadrer visible=False"
+ },
+ {
+  "code": "E1 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "code": "E2 caméra : refus (NotAllowedError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : refus -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. »"
+ },
+ {
+  "code": "E2 « Réessayer » avec la caméra toujours refusée : même écran, pas de blocage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E2 « Essayer sans caméra » depuis l'écran d'erreur lance le tir simulé",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E2 caméra : aucune caméra (NotFoundError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Aucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : aucune caméra -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« Aucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra. »"
+ },
+ {
+  "code": "E2 « Retour » depuis l'écran d'erreur ramène à l'accueil",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "code": "E2 caméra : caméra occupée (NotReadableError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : caméra occupée -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. »"
+ },
+ {
+  "code": "E2 caméra : contraintes (OverconstrainedError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Aucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : contraintes -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« Aucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra. »"
+ },
+ {
+  "code": "E2 caméra : abandon (AbortError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : abandon -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« La caméra est utilisée par une autre application. Ferme-la, puis réessaie. »"
+ },
+ {
+  "code": "E2 caméra : erreur inconnue (TypeError) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« La caméra n'a pas pu démarrer. Ferme les autres applis qui l'utilisent, recharge la page, puis réessaie. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : erreur inconnue -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« La caméra n'a pas pu démarrer. Ferme les autres applis qui l'utilisent, recharge la page, puis réessaie. »"
+ },
+ {
+  "code": "E2 caméra : navigateur sans accès caméra (ABSENT) -> message en français, sans jargon, boutons de sortie",
+  "ok": true,
+  "detail": "« Ce navigateur ne donne pas accès à la caméra en direct. Ouvre l'appli dans Safari ou Chrome. » ; boutons ['Réessayer', 'Essayer sans caméra', 'Retour']"
+ },
+ {
+  "code": "E2 caméra : navigateur sans accès caméra -> le message dit quoi faire",
+  "ok": true,
+  "detail": "« Ce navigateur ne donne pas accès à la caméra en direct. Ouvre l'appli dans Safari ou Chrome. »"
+ },
+ {
+  "code": "E3a vidéo de synthèse injectée à la place de la caméra : cible trouvée sans saisie, comptage démarré seul",
+  "ok": true,
+  "detail": "flux [960, 720] ; « compte » à 1400 ms ; consignes : [None, 'Cadre le rond noir dans le carré.', 'Cible trouvée. Ne touche plus au téléphone.', 'Tire quand tu veux.'] ; rapprochements=0 zone={'x': 120, 'y': 0, 'c': 720}"
+ },
+ {
+  "code": "E3b centre et taille du rond noir retrouvés dans la vidéo (vérité : centre 487;352, rayon 150 px)",
+  "ok": true,
+  "detail": "centre trouvé (486.5;351.6) rayon 150.0 px ; échelle 0.6669 mm par pixel vidéo (vérité 0.6667)"
+ },
+ {
+  "code": "E3c cinq trous apparus dans la vidéo -> cinq impacts comptés",
+  "ok": true,
+  "detail": "comptés=5 hors cible=0 ; consignes vues : ['Tire quand tu veux.']"
+ },
+ {
+  "code": "E3d positions des impacts à moins de 2 mm de la vérité de la vidéo, dans l'ordre d'apparition",
+  "ok": true,
+  "detail": "détectés=[(19.9, -30.1), (-44.5, 9.7), (59.9, 54.9), (-8.1, 3.9), (-112.0, -40.1)] ; vérité=[(20.0, -30.0), (-45.0, 10.0), (60.0, 55.0), (-8.0, 4.0), (-112.0, -40.0)] ; écarts mm=[0.14, 0.57, 0.13, 0.14, 0.13] ; ordre=[1, 2, 3, 4, 5]"
+ },
+ {
+  "code": "E3e côté de chaque impact (droite/gauche, haut/bas) conforme à la vidéo",
+  "ok": true,
+  "detail": "[('droite', 'haut'), ('gauche', 'bas'), ('droite', 'bas'), ('gauche', 'bas'), ('gauche', 'haut')]"
+ },
+ {
+  "code": "E3f « Annuler » en direct : le 5e impact est retiré et n'est pas recompté (le trou reste visible)",
+  "ok": true,
+  "detail": "4 impacts 2,5 s après"
+ },
+ {
+  "code": "E3g résultat d'un tir en direct : pas de mention « simulé »",
+  "ok": true,
+  "detail": "Résultat |  | 27 déc., 13:23 · Pistolet précision 25 m et 50 m (C50) |  | 1 | 2 | 3 | 4 | Groupement | 114mm | Plus gran"
+ },
+ {
+  "code": "E3h résultat = recalcul sur la vérité de la vidéo (4 impacts)",
+  "ok": true,
+  "detail": "groupement affiché 114.0 mm, vérité 114.2 ; score affiché « 35sur 40 », vérité 35 ; écart affiché « 6,8 mm à droite et 9,6 mm en bas », vérité 6.8 mm à droite, -9.8 mm en haut"
+ },
+ {
+  "code": "E3i la série en direct est gardée comme non simulée",
+  "ok": true,
+  "detail": "{\"simule\": false, \"reperage\": \"auto\", \"nb_impacts\": 4, \"echelle_mm_px\": 1.0002767243184036, \"distance_m\": null}"
+ },
+ {
+  "code": "E3j Progression : la série en direct n'a pas l'étiquette « Tir simulé »",
+  "ok": true,
+  "detail": "Progression |  | 1 série gardée sur ce téléphone. Les courbes arrivent dans une prochaine version. |  | 27 déc., 13:23 | 4 impacts · groupement 114 mm · 35 poin"
+ },
+ {
+  "code": "E3 aucune erreur de console",
+  "ok": true,
+  "detail": "[]"
+ }
+]

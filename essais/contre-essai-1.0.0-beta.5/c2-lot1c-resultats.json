@@ -1,0 +1,121 @@
+[
+ {
+  "lot": "1c",
+  "code": "M8 830 veille d'une heure pendant la préparation : retour au chargement des essais, 0 coup",
+  "resultat": "réussi",
+  "detail": "avant : étape 1 PRÉPARATION (290 s restantes), 0 coups ; veille de 3600 s ; au réveil : étape 2 CHARGEZ, reste 59.7 s, 0 coups, interdit ; « Le téléphone s'est mis en veille : le minuteur reprend au chargement. Essais : 5 coups en 3 min » ; sons : [('bip-grave', True, '')] ; audio : [392]",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 après le réveil au chargement, la série reprend son cours : « stop », coups comptés une fois",
+  "resultat": "réussi",
+  "detail": "étape 4 STOP, 5 coups",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 830 veille de 5 min 20 pendant la préparation (réveil en plein chargement) : chargement, à l'heure",
+  "resultat": "réussi",
+  "detail": "avant : étape 1 PRÉPARATION (290 s restantes), 0 coups ; veille de 320 s ; au réveil : étape 2 CHARGEZ, reste 29.2 s, 0 coups, interdit ; « Essais : 5 coups en 3 min » ; sons : [('bip-grave', False, 'étape découverte en re')] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 59,5 s pendant le chargement (réveil 1,5 s après « attention ») : « attention » montré, à l'heure",
+  "resultat": "réussi",
+  "detail": "avant : étape 6 CHARGEZ (58 s restantes), 10 coups ; veille de 60 s ; au réveil : étape 7 ATTENTION, reste 5.1 s, 10 coups, interdit ; « Précision 30 s, série 1 sur 2 » ; sons : [('bip-court', False, 'étape découverte en re')] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 63 s pendant le chargement (réveil 5 s après « attention ») : retour au chargement",
+  "resultat": "réussi",
+  "detail": "avant : étape 6 CHARGEZ (58 s restantes), 10 coups ; veille de 63 s ; au réveil : étape 6 CHARGEZ, reste 59.7 s, 10 coups, interdit ; « Le téléphone s'est mis en veille : le minuteur reprend au chargement. Précision 30 s, série 1 sur 2 : 10 coups en 30 s » ; sons : [('bip-grave', True, '')] ; audio : [392]",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 66,5 s pendant le chargement (réveil 1,5 s après « tirez ») : « tirez » montré sans son",
+  "resultat": "réussi",
+  "detail": "avant : étape 6 CHARGEZ (58 s restantes), 10 coups ; veille de 66 s ; au réveil : étape 8 TIREZ, reste 28.2 s, 10 coups, permis ; « Précision 30 s, série 1 sur 2 : 10 coups en 30 s » ; sons : [('bip-long', False, 'étape découverte en re')] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 75 s pendant le chargement (réveil 10 s après « tirez ») : retour au chargement, aucun coup compté",
+  "resultat": "réussi",
+  "detail": "avant : étape 6 CHARGEZ (58 s restantes), 10 coups ; veille de 75 s ; au réveil : étape 6 CHARGEZ, reste 59.7 s, 10 coups, interdit ; « Le téléphone s'est mis en veille : le minuteur reprend au chargement. Précision 30 s, série 1 sur 2 : 10 coups en 30 s » ; sons : [('bip-grave', True, '')] ; audio : [392]",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 10 min pendant le chargement (« tirez » passé en entier) : retour au chargement, aucun coup compté",
+  "resultat": "réussi",
+  "detail": "avant : étape 6 CHARGEZ (58 s restantes), 10 coups ; veille de 600 s ; au réveil : étape 6 CHARGEZ, reste 59.7 s, 10 coups, interdit ; « Le téléphone s'est mis en veille : le minuteur reprend au chargement. Précision 30 s, série 1 sur 2 : 10 coups en 30 s » ; sons : [('bip-grave', True, '')] ; audio : [392]",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 après le réveil au chargement, la série reprend son cours : « stop », coups comptés une fois",
+  "resultat": "réussi",
+  "detail": "étape 9 STOP, 20 coups",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 60 s pendant « attention » (« tirez » passé sans être vu) : retour au chargement, aucun coup compté",
+  "resultat": "réussi",
+  "detail": "avant : étape 7 ATTENTION (5 s restantes), 10 coups ; veille de 60 s ; au réveil : étape 6 CHARGEZ, reste 59.7 s, 10 coups, interdit ; « Le téléphone s'est mis en veille : le minuteur reprend au chargement. Précision 30 s, série 1 sur 2 : 10 coups en 30 s » ; sons : [('bip-grave', True, '')] ; audio : [392]",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 6,5 s pendant « attention » (réveil 1,5 s après « tirez ») : « tirez » montré sans son",
+  "resultat": "réussi",
+  "detail": "avant : étape 7 ATTENTION (5 s restantes), 10 coups ; veille de 6 s ; au réveil : étape 8 TIREZ, reste 28.2 s, 10 coups, permis ; « Précision 30 s, série 1 sur 2 : 10 coups en 30 s » ; sons : [('bip-long', False, 'étape découverte en re')] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 10 s pendant « tirez » : toujours « tirez », à l'heure",
+  "resultat": "réussi",
+  "detail": "avant : étape 8 TIREZ (25 s restantes), 10 coups ; veille de 10 s ; au réveil : étape 8 TIREZ, reste 14.6 s, 10 coups, permis ; « Précision 30 s, série 1 sur 2 : 10 coups en 30 s » ; sons : [] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille de 10 min pendant « tirez » (le tireur a tiré) : « stop », 20 coups comptés, pas de son en retard",
+  "resultat": "réussi",
+  "detail": "avant : étape 8 TIREZ (25 s restantes), 10 coups ; veille de 600 s ; au réveil : étape 9 STOP, reste None s, 20 coups, interdit ; « Déchargez. » ; sons : [('double-bip', False, 'étape découverte en re')] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 830 veille de 10 min pendant le « tirez » des essais : « stop », 5 coups",
+  "resultat": "réussi",
+  "detail": "avant : étape 3 TIREZ (175 s restantes), 0 coups ; veille de 600 s ; au réveil : étape 4 STOP, reste None s, 5 coups, interdit ; « Déchargez. » ; sons : [('double-bip', False, 'étape découverte en re')] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 830 veille de 100 s pendant le chargement des essais (réveil 42 s après « tirez », sans « attention » dans cette série) : retour au chargement",
+  "resultat": "réussi",
+  "detail": "avant : étape 2 CHARGEZ (58 s restantes), 0 coups ; veille de 100 s ; au réveil : étape 2 CHARGEZ, reste 59.7 s, 0 coups, interdit ; « Le téléphone s'est mis en veille : le minuteur reprend au chargement. Essais : 5 coups en 3 min » ; sons : [('bip-grave', True, '')] ; audio : [392]",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 821 veille d'une heure sur un « stop » : rien ne bouge",
+  "resultat": "réussi",
+  "detail": "avant : étape 9 STOP (attente du tireur), 20 coups ; veille de 3600 s ; au réveil : étape 9 STOP, reste None s, 20 coups, interdit ; « Déchargez. » ; sons : [] ; audio : []",
+  "preuve": ""
+ },
+ {
+  "lot": "1c",
+  "code": "M8 programme libre, veille d'une heure : « terminé », sans erreur",
+  "resultat": "réussi",
+  "detail": "TERMINÉ []",
+  "preuve": ""
+ }
+]

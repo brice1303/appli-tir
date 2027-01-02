@@ -1,0 +1,326 @@
+{
+ "version": "1.0.0-beta.3",
+ "base": "https://brice1303.github.io/appli-tir/",
+ "date": "2026-12-27T17:53:22+0000",
+ "navigateur": "Chromium (Playwright), format téléphone 390 × 844",
+ "duree_s": 248.2,
+ "reussis": 35,
+ "total": 35,
+ "essais": [
+  {
+   "id": "F01",
+   "fonction": "Première ouverture",
+   "attendu": "L'appli demande de choisir une cible ; les 6 cibles à zones du catalogue sont proposées",
+   "resultat": "réussi",
+   "constat": "6 cibles proposées dès l'ouverture, sans autre question",
+   "preuve": "essais/captures/F01_choix_cible.png",
+   "duree_s": 1.9
+  },
+  {
+   "id": "F02",
+   "fonction": "Choisir sa cible",
+   "attendu": "La cible choisie s'affiche sur l'accueil et reste choisie après rechargement",
+   "resultat": "réussi",
+   "constat": "C50 choisie, retrouvée après rechargement, sans repasser par le choix",
+   "preuve": "essais/captures/F02_accueil.png",
+   "duree_s": 1.2
+  },
+  {
+   "id": "F03",
+   "fonction": "Changer de cible",
+   "attendu": "Depuis l'accueil, on change de cible ; la cible en cours est cochée ; le retour ne change rien",
+   "resultat": "réussi",
+   "constat": "cible en cours cochée, retour sans effet, passage de la C50 à la carabine 50 m",
+   "preuve": null,
+   "duree_s": 1.2
+  },
+  {
+   "id": "F04",
+   "fonction": "Mise en route sans réglage",
+   "attendu": "En essai sans caméra, la cible est trouvée seule et le comptage démarre, sans aucune saisie ni aucun pointage",
+   "resultat": "réussi",
+   "constat": "cible trouvée et comptage prêt en 1.6 s, deux touchers en tout (cible déjà choisie, puis « Essayer »), centre à 1.0 px, échelle à 0.0 %",
+   "preuve": "essais/captures/F04_cible_trouvee.png",
+   "duree_s": 2.5
+  },
+  {
+   "id": "F05",
+   "fonction": "Comptage des impacts en direct",
+   "attendu": "5 tirs simulés donnent 5 impacts, chacun à moins de 2 mm de sa position vraie",
+   "resultat": "réussi",
+   "constat": "5 impacts pour 5 tirs, écart maximal 1.21 mm, aucun impact en trop après 1,5 s",
+   "preuve": "essais/captures/F05_cinq_impacts.png",
+   "duree_s": 7.9
+  },
+  {
+   "id": "F06",
+   "fonction": "Annuler le dernier impact",
+   "attendu": "Le dernier impact est retiré ; le bouton disparaît quand il n'y en a plus ; un nouveau tir est compté ensuite",
+   "resultat": "réussi",
+   "constat": "2 impacts, puis 1, puis 0 ; bouton masqué à 0 ; le tir suivant porte le numéro 1",
+   "preuve": null,
+   "duree_s": 4.8
+  },
+  {
+   "id": "F07",
+   "fonction": "Résultat : groupement et centre du groupement",
+   "attendu": "Les valeurs affichées égalent, à 2 mm près, celles calculées à part sur les positions vraies des tirs",
+   "resultat": "réussi",
+   "constat": "groupement 52 mm (vrai 52.9), centre à 30 mm à droite et 26 mm en haut (vrai 29.9 et 26.2)",
+   "preuve": "essais/captures/F07_resultat.png",
+   "duree_s": 6.5
+  },
+  {
+   "id": "F08",
+   "fonction": "Score estimé",
+   "attendu": "Le score affiché égale celui recalculé à part, sans calibre puis avec le calibre indiqué",
+   "resultat": "réussi",
+   "constat": "43 sur 50 sans calibre, 46 sur 50 avec un calibre de 9 mm : égaux au recalcul",
+   "preuve": null,
+   "duree_s": 6.6
+  },
+  {
+   "id": "F09",
+   "fonction": "Réglage en clics",
+   "attendu": "Après avoir indiqué son arme une fois, l'appli donne les clics et leur sens ; ils égalent le recalcul ; une distance nulle est refusée avec un message",
+   "resultat": "réussi",
+   "constat": "distance 0, « 12abc », « 0,5 », 1001, vide, « 1e3 » et −5 refusées (« Indique une distance entre 1 et 1000 mètres. ») ; « 25,5 » comprise et Entrée enregistre ; 1/4 MOA à 25 m : dérive 17 clics vers la gauche, hausse 14 clics vers le bas ; 0,1 mrad : dérive 12 clics ; arme gardée après rechargement",
+   "preuve": "essais/captures/F09_arme_refus.png",
+   "duree_s": 7.9
+  },
+  {
+   "id": "F10",
+   "fonction": "Série gardée",
+   "attendu": "La série terminée est gardée toute seule : on la retrouve sur l'accueil, dans Progression, et identique après rechargement",
+   "resultat": "réussi",
+   "constat": "série retrouvée à l'identique après rechargement, listée dans Progression avec l'étiquette « Tir simulé », et rappelée sur l'accueil",
+   "preuve": "essais/captures/F10_progression.png",
+   "duree_s": 5.2
+  },
+  {
+   "id": "F11",
+   "fonction": "Supprimer une série",
+   "attendu": "La suppression demande confirmation ; « Garder la série » ne supprime rien ; « Supprimer » l'efface pour de bon",
+   "resultat": "réussi",
+   "constat": "confirmation demandée ; refus sans effet ; suppression définitive, confirmée après rechargement",
+   "preuve": null,
+   "duree_s": 4.4
+  },
+  {
+   "id": "F12",
+   "fonction": "Quitter une série en cours",
+   "attendu": "Avec des impacts, quitter propose trois choix : continuer, garder et voir le résultat, quitter sans garder",
+   "resultat": "réussi",
+   "constat": "les trois choix font ce qu'ils disent ; sans impact, on quitte sans question",
+   "preuve": "essais/captures/F12_quitter.png",
+   "duree_s": 9.6
+  },
+  {
+   "id": "F13",
+   "fonction": "Terminer sans impact",
+   "attendu": "Rien n'est gardé et l'appli le dit",
+   "resultat": "réussi",
+   "constat": "retour à l'accueil avec « Aucun impact compté : rien n'a été gardé. », aucune série créée",
+   "preuve": null,
+   "duree_s": 2.7
+  },
+  {
+   "id": "F14",
+   "fonction": "Série interrompue",
+   "attendu": "Si l'appli est rechargée en plein tir, les impacts comptés sont proposés au retour ; on peut les garder ou les effacer ; une nouvelle série ne les écrase pas",
+   "resultat": "réussi",
+   "constat": "rechargement en plein tir : 3 impacts proposés, gardés à l'identique ; second brouillon effacé sans toucher à la série gardée ; adresse directe bloquée tant que le brouillon attend",
+   "preuve": "essais/captures/F14_serie_interrompue.png",
+   "duree_s": 9.3
+  },
+  {
+   "id": "F15",
+   "fonction": "Les six cibles du catalogue",
+   "attendu": "Pour chacune : cible trouvée seule, 2 tirs comptés et placés, résultat affiché",
+   "resultat": "réussi",
+   "constat": "2 tirs comptés sur chacune, écart maximal : carabine-10m (0.5 px), pistolet-10m (0.6 px), c50 (1.2 px), pistolet-vitesse-25m (0.6 px), carabine-50m (1.0 px), carabine-300m (0.2 px)",
+   "preuve": "essais/captures/F15_pistolet_vitesse.png",
+   "duree_s": 25.9
+  },
+  {
+   "id": "F16",
+   "fonction": "Caméra : cible trouvée, rapprochement automatique, tirs comptés",
+   "attendu": "Un film de cible est présenté à l'appli comme venant de la caméra : elle trouve la cible, se rapproche seule, et compte les 3 tirs du film",
+   "resultat": "réussi",
+   "constat": "film 1280 × 720, cible sur la moitié de la hauteur : prête en 2.5 s, zone analysée ramenée de 720 à 403 px, centre à 0.1 px, 3 tirs sur 3, écart maximal 2.8 mm",
+   "preuve": "essais/captures/F16_camera_trois_tirs.png",
+   "duree_s": 24.0
+  },
+  {
+   "id": "F17",
+   "fonction": "Caméra sans cible : placement à la main",
+   "attendu": "Si la cible n'est pas trouvée, « Placer à la main » apparaît après 6 secondes ; deux touchers suffisent ; un toucher trop près du centre est refusé avec une consigne",
+   "resultat": "réussi",
+   "constat": "bouton absent au début, proposé après 6 s (consigne : « Le rond noir sort du cadre. Recule un peu. ») ; centre puis bord ; bord collé au centre refusé (« Touche le bord du rond noir, pas son centre. Touche de nouveau le bord. ») ; comptage démarré",
+   "preuve": "essais/captures/F17_cible_introuvable.png",
+   "duree_s": 9.9
+  },
+  {
+   "id": "F18",
+   "fonction": "Caméra refusée, absente ou occupée",
+   "attendu": "Chaque cas donne un message qui dit quoi faire, avec « Réessayer » et « Essayer sans caméra »",
+   "resultat": "réussi",
+   "constat": "NotAllowedError : « Accès à la caméra refusé. Autorise la caméra pour ce site dans les réglages du navigateur, puis réessaie. » ; NotFoundError : « Aucune caméra trouvée sur cet appareil. Ouvre l'appli sur ton téléphone, ou essaie sans caméra. » ; NotReadableError : « La caméra est utilisée par une autre application. Ferme-la, puis réessaie. » ; « Essayer sans caméra » fonctionne depuis ce message ; cas « dans un aperçu » non lancé à cette adresse (la page d'essai qui encadre l'appli n'y est pas servie)",
+   "preuve": "essais/captures/F18_camera_refusee.png",
+   "duree_s": 5.7
+  },
+  {
+   "id": "F19",
+   "fonction": "Sans réseau",
+   "attendu": "Une fois ouverte une première fois, l'appli s'ouvre sans aucun réseau (navigateur relancé, toute connexion impossible) et permet une série complète",
+   "resultat": "réussi",
+   "constat": "navigateur relancé sans aucun réseau (témoin hors cache : 503) ; l'appli s'ouvre en 1.0.0-beta.3 depuis ses 26 fichiers gardés ; série de 2 tirs comptée et gardée",
+   "preuve": "essais/captures/F19_hors_ligne.png",
+   "duree_s": 6.3
+  },
+  {
+   "id": "F20",
+   "fonction": "Tailles d'écran",
+   "attendu": "À 320 × 568, 390 × 844, 844 × 390 (couché) et 1440 × 900 : rien ne déborde en largeur ; pendant le tir, « Terminer » est visible sans faire défiler",
+   "resultat": "réussi",
+   "constat": "vérifié à 320 × 568, 390 × 844, 568 × 320, 844 × 390, 1024 × 768, 1280 × 720, 1440 × 900 ; texte à 200 % : rien ne déborde, tous les boutons atteignables",
+   "preuve": "essais/captures/F20_tir_320x568.png",
+   "duree_s": 37.9
+  },
+  {
+   "id": "F21",
+   "fonction": "Au clavier seul",
+   "attendu": "Choisir la cible, lancer l'essai, tirer, terminer et régler l'arme se font avec Tab, Entrée et Échap, le focus restant visible",
+   "resultat": "réussi",
+   "constat": "parcours complet au clavier ; focus visible ; focus gardé dans la feuille ; Échap la ferme et rend le focus",
+   "preuve": null,
+   "duree_s": 4.0
+  },
+  {
+   "id": "F22",
+   "fonction": "Onglets",
+   "attendu": "Quatre onglets ; l'onglet en cours est signalé ; Matériel et Minuteur disent qu'ils ne sont pas encore construits",
+   "resultat": "réussi",
+   "constat": "quatre onglets, onglet en cours signalé, parties non construites annoncées comme telles, adresse inconnue ramenée à l'accueil",
+   "preuve": null,
+   "duree_s": 1.3
+  },
+  {
+   "id": "F23",
+   "fonction": "Données sur le téléphone",
+   "attendu": "La base est créée en version 1 avec ses 10 magasins ; aucune requête ne part ailleurs que vers l'appli",
+   "resultat": "réussi",
+   "constat": "version 1, 10 magasins ; 1 séance, 1 série et 2 impacts écrits avec les champs prévus ; aucune requête hors de l'appli",
+   "preuve": null,
+   "duree_s": 4.0
+  },
+  {
+   "id": "F25",
+   "fonction": "Navigateur qui refuse de garder les données",
+   "attendu": "L'appli reste utilisable et prévient que les séries seront perdues à la fermeture",
+   "resultat": "réussi",
+   "constat": "série complète, arme et liste des séries sans stockage ; message : « Ici, tes séries ne seront pas gardées après la fermeture. Pour les garder, ouvre l'appli dans Safari ou Chrome, hors navigation privée. »",
+   "preuve": "essais/captures/F25_sans_stockage.png",
+   "duree_s": 4.3
+  },
+  {
+   "id": "F26",
+   "fonction": "Bouton retour du téléphone",
+   "attendu": "Après un résultat, le retour ramène à l'accueil sans relancer de tir ; après une suppression, il ne rouvre pas la série supprimée",
+   "resultat": "réussi",
+   "constat": "retour depuis le résultat : accueil, aucun tir relancé, aucune série interrompue créée ; retour après suppression : pas de série fantôme",
+   "preuve": null,
+   "duree_s": 8.3
+  },
+  {
+   "id": "F27",
+   "fonction": "L'arme est gardée avec chaque série",
+   "attendu": "Changer l'arme sur une série ne change ni le réglage ni le score des autres ; la liste et le détail donnent le même score",
+   "resultat": "réussi",
+   "constat": "série A (25 m, 9 mm) inchangée après passage de la série B à 50 m et .22 ; scores identiques dans la liste et le détail ; distances 25 et 50 m gardées",
+   "preuve": null,
+   "duree_s": 10.5
+  },
+  {
+   "id": "F28",
+   "fonction": "Adresse abîmée et deux onglets",
+   "attendu": "Une adresse de série illisible affiche « Cette série n'existe plus » ; une série finie dans un onglet après avoir été gardée dans un autre n'existe qu'une fois",
+   "resultat": "réussi",
+   "constat": "trois adresses illisibles ou inconnues : « Cette série n'existe plus » ; série gardée dans un second onglet puis finie dans le premier : une seule série, de 5 impacts",
+   "preuve": null,
+   "duree_s": 6.9
+  },
+  {
+   "id": "F29",
+   "fonction": "Tir simulé : un coup à la fois",
+   "attendu": "Des touchers en rafale sur « Tirer un coup » ne créent ni tir en trop ni impact inventé",
+   "resultat": "réussi",
+   "constat": "12 touchers en 1,8 s : 3 tirs partis (un toutes les 0,7 s au plus), 3 impacts comptés, tous à leur place",
+   "preuve": null,
+   "duree_s": 6.9
+  },
+  {
+   "id": "F30",
+   "fonction": "Photo : de la photo au résultat",
+   "attendu": "Une photo prise de biais est redressée ; les trous visibles sont proposés à moins de 1,5 mm ; le résultat égale le recalcul ; la série et sa photo sont gardées",
+   "resultat": "réussi",
+   "constat": "7 impacts proposés pour 7 trous visibles, écart maximal 0.08 mm ; groupement 230.0 mm pour 230.4 recalculé ; photo gardée et retrouvée après rechargement",
+   "preuve": "essais/captures/F30_photo_correction.png",
+   "duree_s": 4.9
+  },
+  {
+   "id": "F31",
+   "fonction": "Photo : corriger du doigt",
+   "attendu": "Toucher un rond le retire ; « Annuler » le remet ; toucher près d'un trou ajoute un impact ramené sur son centre ; toucher ailleurs l'ajoute là ; au clavier, Entrée retire",
+   "resultat": "réussi",
+   "constat": "retrait, annulation, ajout ramené sur le trou (0.02 mm), ajout libre (0.25 mm), vue large, quart de tour (4 fois : retour au départ), rappel de la cible et du sens, retrait au clavier, changement de taille des trous",
+   "preuve": "essais/captures/F31_photo_retouches.png",
+   "duree_s": 3.3
+  },
+  {
+   "id": "F32",
+   "fonction": "Photo : refus et cas limites",
+   "attendu": "Un fichier qui n'est pas une image, un gros plan où le rond sort du cadre, une photo prise de côté : message qui dit quoi faire ; une cible neuve : aucun impact inventé, rien à valider",
+   "resultat": "réussi",
+   "constat": "pas_une_photo.txt : « Je n'arrive pas à lire ce fichier. Choisis une photo. » ; gros_plan.png : « Le rond noir n'est pas en entier sur la photo. Reprends-la d'un peu plus loin. » ; de_cote.png : « La cible est prise trop de biais. Reprends la photo bien en face. » ; cible neuve : aucun impact proposé, « Valider » inactif",
+   "preuve": "essais/captures/F32_photo_cible_neuve.png",
+   "duree_s": 2.0
+  },
+  {
+   "id": "F33",
+   "fonction": "Photo d'une vraie cible",
+   "attendu": "Sur une photo de vraie cible tirée (trous à fond clair) : cible trouvée, photo redressée, impacts proposés, série gardée",
+   "resultat": "réussi",
+   "constat": "photo réelle analysée en 0.7 s : redressée, 49 impacts proposés dont 30 à vérifier, série gardée. Le nombre réel de trous n'est pas connu : ce n'est pas une mesure de justesse",
+   "preuve": null,
+   "duree_s": 1.8
+  },
+  {
+   "id": "F34",
+   "fonction": "Nom et version à l'écran",
+   "attendu": "L'accueil affiche le nom de l'appli et sa version, pour savoir sur le téléphone quelle version est installée",
+   "resultat": "réussi",
+   "constat": "accueil : « Mouche · version 1.0 bêta 3 »",
+   "preuve": null,
+   "duree_s": 1.1
+  },
+  {
+   "id": "F35",
+   "fonction": "Onglets en très gros texte",
+   "attendu": "Texte à 200 %, à 320 × 568 et 390 × 844 : chaque nom d'onglet se lit en entier, rien ne déborde ; à taille normale la barre garde sa hauteur",
+   "resultat": "réussi",
+   "constat": "320 × 568 : 4 noms lisibles en entier ; 390 × 844 : 4 noms lisibles en entier",
+   "preuve": null,
+   "duree_s": 2.2
+  },
+  {
+   "id": "F24",
+   "fonction": "Mots de l'interface",
+   "attendu": "Aucun des mots techniques bannis n'apparaît ; chaque bouton a un nom ; la consigne de tir est annoncée aux lecteurs d'écran",
+   "resultat": "réussi",
+   "constat": "9 écrans relus : aucun mot banni (référence, étalonn, zone surveillée, calibrage, seuil…), tous les boutons nommés, consigne annoncée",
+   "preuve": null,
+   "duree_s": 4.6
+  }
+ ]
+}

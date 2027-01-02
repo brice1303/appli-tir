@@ -1,0 +1,56 @@
+[
+ {
+  "lot": "3",
+  "code": "M12 carabine 10 m, plomb de 4,5 mm : mouche jusqu'à 2,0 mm du centre, 10 sans mouche de 2,0 à 2,5 mm, 9 au-delà",
+  "resultat": "réussi",
+  "detail": "distance, points, mouche : [[0,10,true],[0.5,10,true],[1.5,10,true],[1.99,10,true],[2,10,true],[2.001,10,false],[2.01,10,false],[2.25,10,false],[2.49,10,false],[2.5,10,false],[2.501,9,false],[2.51,9,false],[3,9,false],[4.99,9,false],[5,9,false],[5.01,8,false]]"
+ },
+ {
+  "lot": "3",
+  "code": "M12 carabine 10 m, calibre inconnu : jamais de mouche (le 10 se compte au centre du trou)",
+  "resultat": "réussi",
+  "detail": "[[0,10,false],[0.1,10,false],[0.25,10,false],[0.26,9,false],[1,9,false],[2,9,false]]"
+ },
+ {
+  "lot": "3",
+  "code": "M12 série de 6 plombs (centres à 0 ; 1,70 ; 2,05 ; 2,30 ; 2,60 ; 10 mm) : 2 mouches avec 4,5 mm, 0 sans calibre ; la bêta 4 en comptait 4",
+  "resultat": "réussi",
+  "detail": "bêta 5 : total 56, mouches 2 ; sans calibre : total 52, mouches 0 ; règle de la bêta 4 : mouches 4"
+ },
+ {
+  "lot": "3",
+  "code": "M12 les autres cibles à zones : points et mouche identiques à la bêta 4 sur 14035 impacts (5 calibres, 401 distances par cible)",
+  "resultat": "réussi",
+  "detail": "0 écart(s) []"
+ },
+ {
+  "lot": "3",
+  "code": "M12 catalogue : dimensions (zones, mouche, visuel, plaques) inchangées depuis la bêta 4 pour les 10 cibles ; une seule cible porte une règle de mouche à part",
+  "resultat": "réussi",
+  "detail": "dimensions changées : [] ; règles : [[\"carabine-10m\",\"point-emporte\"]]"
+ },
+ {
+  "lot": "3",
+  "code": "M12 app/donnees/cibles.json et replica/cibles.json identiques octet pour octet",
+  "resultat": "réussi",
+  "detail": "true"
+ },
+ {
+  "lot": "3",
+  "code": "M12 la note de vérification de la carabine 10 m ne dit plus « mouche identique »",
+  "resultat": "réussi",
+  "detail": "page 20 du document FFTir « Règles techniques générales ISSF » de décembre 2020, lue le 2026-12-28 : zones et visuel identiques ; la mouche y est définie par le point blanc du 10 enlevé en entier, règle appliquée depuis la 1.0 bêta 5"
+ },
+ {
+  "lot": "3",
+  "code": "M12 les trois autres cibles relues gardent leur mention (leur mouche était conforme)",
+  "resultat": "réussi",
+  "detail": "[[\"pistolet-10m\",true],[\"carabine-50m\",true],[\"carabine-300m\",true]]"
+ },
+ {
+  "lot": "3",
+  "code": "M12 calibre plus petit ou égal au point blanc : pas de mouche ; juste au-dessus : mouche au centre exact",
+  "resultat": "réussi",
+  "detail": "[[0.4,false],[0.5,false],[0.6,true]]"
+ }
+]

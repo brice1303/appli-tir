@@ -1,0 +1,30 @@
+{
+ "nom": "P5-A18-serie-figee-NEGC",
+ "date": "2026-12-30T15:09:56+0000",
+ "base": "http://localhost:8097/app/",
+ "duree_s": 38.2,
+ "faits": 2,
+ "reussis": 1,
+ "echecs": 1,
+ "non_lances": 0,
+ "controles": [
+  {
+   "id": "V3a",
+   "quoi": "Tir simulé, 2 impacts ; l'écriture de la série est refusée (après 1,2 s d'attente) : l'appli le dit, rien n'est écrit à moitié, les 2 impacts restent, et « Annuler » touché pendant l'attente n'a rien retiré",
+   "resultat": "réussi",
+   "attendu": "message qui dit quoi faire, aucune série, série interrompue de 2 impacts",
+   "obtenu": "feuille « La série n'a pas pu être gardée » : La série n'a pas pu être gardée /  / Écriture refusée (testeur) /  / Tes impacts sont toujours là. Libère un peu de place sur le téléphone, puis touche de nouveau « Terminer ». /  / Compris ; séries [] ; série interrompue : 2 impacts ; à l'écran : 2 impacts",
+   "preuve": null,
+   "etapes": "page neuve, C50 ; tir simulé, 2 tirs comptés ; toute écriture dans le magasin des séries refusée (bloc annulé, erreur de place) après une lecture retenue 1,2 s ; « Terminer » ; 0,3 s : « Annuler »"
+  },
+  {
+   "id": "V3",
+   "quoi": "enregistrement refusé",
+   "resultat": "échec",
+   "attendu": "",
+   "obtenu": "TimeoutError : Page.tap: Timeout 30000ms exceeded.",
+   "preuve": null,
+   "etapes": null
+  }
+ ]
+}

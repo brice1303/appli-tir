@@ -1,0 +1,10 @@
+
+c50, graine 32001, 15 tirs espacés de 0,7 s, 0.800 mm/px, trou de 7.0 px
+bêta 6 : 16 impacts pour 15 tirs (0 manqué, 1 en trop) ; taches écartées « sur un trait » : 15
+bêta 5 : 31 impacts pour 15 tirs (0 manqué, 16 en trop)
+  impact en trop compté à 5898 ms en (433.3 ; 280.1) px : à 0.03 px d'un trait de zone ; tir vrai le plus proche : n° 1, à 66.2 px (9.5 calibre) ; tache : 26 px, part sur un trait 0.42 ; derniers tirs partis : 3983, 4683, 5383 ms
+
+carabine-10m, graine 32001, 15 tirs espacés de 0,7 s, 0.250 mm/px, trou de 18.0 px
+bêta 6 : 16 impacts pour 15 tirs (0 manqué, 1 en trop) ; taches écartées « sur un trait » : 10
+bêta 5 : 24 impacts pour 15 tirs (0 manqué, 9 en trop)
+  impact en trop compté à 5898 ms en (176.4 ; 203.0) px : à 0.01 px d'un trait de zone ; tir vrai le plus proche : n° 8, à 37.6 px (2.1 calibre) ; tache : 29 px, part sur un trait 0.40 ; derniers tirs partis : 3983, 4683, 5383 ms

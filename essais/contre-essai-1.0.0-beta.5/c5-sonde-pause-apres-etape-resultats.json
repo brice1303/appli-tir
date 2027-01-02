@@ -1,0 +1,16 @@
+[
+ {
+  "lot": "sonde-pause-2",
+  "code": "C3-D5 étapes de 1 s : « Pause » touché 24 fois à des délais choisis après un changement d'étape arrivé seul (de 0 à 950 ms) : tous pris",
+  "resultat": "réussi",
+  "detail": "pris : 24 sur 24 ; perdus : []",
+  "preuve": ""
+ },
+ {
+  "lot": "sonde-pause-2",
+  "code": "sonde 2 : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

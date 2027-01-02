@@ -1,0 +1,66 @@
+[
+ {
+  "cas": "b",
+  "cible": "pistolet-vitesse-25m",
+  "calTrou": 5.6,
+  "calAnnonce": 9,
+  "rayonTraitPx": 69.12,
+  "decalagePx": 0.3,
+  "graine": 9002,
+  "manquesB6Seule": [
+   {
+    "x": 290.8,
+    "y": 289.6,
+    "t": 4465
+   }
+  ]
+ },
+ {
+  "cas": "b",
+  "cible": "pistolet-vitesse-25m",
+  "calTrou": 5.6,
+  "calAnnonce": 9,
+  "rayonTraitPx": 130.56,
+  "decalagePx": 0,
+  "graine": 9002,
+  "manquesB6Seule": [
+   {
+    "x": 360.3,
+    "y": 159,
+    "t": 17179
+   }
+  ]
+ },
+ {
+  "cas": "b",
+  "cible": "pistolet-vitesse-25m",
+  "calTrou": 5.6,
+  "calAnnonce": 11.5,
+  "rayonTraitPx": 69.12,
+  "decalagePx": 0.3,
+  "graine": 9002,
+  "manquesB6Seule": [
+   {
+    "x": 290.8,
+    "y": 289.6,
+    "t": 4465
+   }
+  ]
+ },
+ {
+  "cas": "b",
+  "cible": "pistolet-vitesse-25m",
+  "calTrou": 5.6,
+  "calAnnonce": 11.5,
+  "rayonTraitPx": 130.56,
+  "decalagePx": 0,
+  "graine": 9002,
+  "manquesB6Seule": [
+   {
+    "x": 360.3,
+    "y": 159,
+    "t": 17179
+   }
+  ]
+ }
+]

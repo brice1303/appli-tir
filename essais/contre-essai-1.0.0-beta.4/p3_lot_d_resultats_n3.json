@@ -1,0 +1,30 @@
+[
+ {
+  "lot": "D",
+  "code": "D82 P3 aucun doublé probable n'est écarté alors que son trou porte encore tous ses ronds (au départ, sans aucun geste)",
+  "resultat": "échec",
+  "detail": "code servi : troisième contrôle ; 119 cas (photo et réglage de taille) avec au moins un doublé probable ; doublés probables sans impact à moins de 0,8 trou de leur centre : 2, dont 2 sur un amas de trois balles et 0 ailleurs ; [{'photo': 'amas_5.6_noir', 'taille': 'je ne sais pas', 'rang': 1, 'distance_en_trous': 0.8, 'vrai_trou': 'amas', 'disposition': 'ligne', 'balles': 3, 'impacts_sur_ce_trou': 2}, {'photo': 'amas_9_noir', 'taille': 'je ne sais pas', 'rang': 1, 'distance_en_trous': 0.81, 'vrai_trou': 'amas', 'disposition': 'ligne', 'balles': 3, 'impacts_sur_ce_trou': 2}]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D83 P3 un doublé posé puis annulé : la liste des doublés probables revient comme avant, et le trou désigné est le même",
+  "resultat": "échec",
+  "detail": "code servi : troisième contrôle ; 119 cas ; liste différente après « Annuler » : 2, dont premier trou désigné différent : 2, message différent : 0 ; [('trois_discrets_9_noir', 'je ne sais pas', [0.23, 0.23, 0.21]), ('trois_discrets_9_noir', '9', [0.23, 0.23, 0.21])]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D84 P3 console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D85 constat P3 : le même contrôle D83 sur le code du second passage",
+  "resultat": "constat",
+  "detail": "code servi : second passage ; 119 cas ; liste différente après « Annuler » : 0",
+  "preuve": ""
+ }
+]

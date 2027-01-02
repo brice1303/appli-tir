@@ -1,0 +1,179 @@
+=== Photos : généralités ===
+durée d'analyse : de 0.33 à 1.07 s ; redressées : 66 sur 66
+  vue face      : 54 photos, rotation d'ensemble retirée : 0.00° à 0.22°
+  vue biais     : 8 photos, rotation d'ensemble retirée : 2.16° à 2.26°
+  vue telephone : 4 photos, rotation d'ensemble retirée : 0.00° à 0.20°
+  trous de 5.6 mm, inconnue : taille mesurée par l'appli sur les trous ronds 6.3 à 6.9 mm (moyenne 6.49) ; taille retenue pour compter 6.3 à 6.9 mm
+  trous de 5.6 mm, indiquee : taille mesurée par l'appli sur les trous ronds 6.3 à 6.9 mm (moyenne 6.49) ; taille retenue pour compter 5.3 à 5.3 mm
+  trous de 9 mm, inconnue : taille mesurée par l'appli sur les trous ronds 9.7 à 10.5 mm (moyenne 10.01) ; taille retenue pour compter 9.7 à 10.5 mm
+  trous de 9 mm, indiquee : taille mesurée par l'appli sur les trous ronds 9.7 à 10.5 mm (moyenne 10.01) ; taille retenue pour compter 8.5 à 8.5 mm
+OK      D01 aucun impact proposé hors d'un trou (rotation d'ensemble retirée), sur les 66 photos et les deux conditions | 0 impact(s) proposé(s) à plus d'un calibre de toute balle, sur 1513 proposés
+
+=== Trous seuls : faux doublés ===
+-- taille « Je ne sais pas »
+   rond                                           408 trous | comptés 0 :  0 | 1 : 408 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.13 mm, au plus 0.56 mm
+   ovale 10 %                                      28 trous | comptés 0 :  0 | 1 :  28 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.13 mm, au plus 0.54 mm
+   ovale 20 %                                      16 trous | comptés 0 :  0 | 1 :  16 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.16 mm, au plus 0.45 mm
+   ovale 30 %                                      16 trous | comptés 0 :  0 | 1 :  16 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.15 mm, au plus 0.54 mm
+   agrandi 15 %                                    20 trous | comptés 0 :  0 | 1 :  20 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.12 mm, au plus 0.39 mm
+   agrandi 30 %                                     8 trous | comptés 0 :  0 | 1 :   8 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.12 mm, au plus 0.21 mm
+   déchiré court                                   20 trous | comptés 0 :  0 | 1 :  20 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.29 mm, au plus 0.58 mm
+   déchiré long                                     8 trous | comptés 0 :  0 | 1 :   8 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.53 mm, au plus 0.76 mm
+-- taille indiquée
+   rond                                           408 trous | comptés 0 :  0 | 1 : 408 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.13 mm, au plus 0.56 mm
+   ovale 10 %                                      28 trous | comptés 0 :  0 | 1 :  28 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.14 mm, au plus 0.54 mm
+   ovale 20 %                                      16 trous | comptés 0 :  0 | 1 :  16 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.17 mm, au plus 0.50 mm
+   ovale 30 %                                      16 trous | comptés 0 :  0 | 1 :  15 | 2 :   1 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.14 mm, au plus 0.54 mm
+   agrandi 15 %                                    20 trous | comptés 0 :  0 | 1 :  20 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.13 mm, au plus 0.39 mm
+   agrandi 30 %                                     8 trous | comptés 0 :  0 | 1 :   8 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.12 mm, au plus 0.21 mm
+   déchiré court                                   20 trous | comptés 0 :  0 | 1 :  20 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.28 mm, au plus 0.58 mm
+   déchiré long                                     8 trous | comptés 0 :  0 | 1 :   8 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.51 mm, au plus 0.76 mm
+OK      D02 trous ronds seuls, taille « Je ne sais pas » : un impact proposé par trou | 408 sur 408 (100 %) ; fautes : []
+OK      D03 trous seuls un peu ovales (10 % et 20 %), taille « Je ne sais pas » : jamais comptés pour deux | faux doublés : 0 sur 44 (0 %) ; trous manqués : 0 ; où : []
+OK      D03 trous seuls agrandis (15 % et 30 %), taille « Je ne sais pas » : jamais comptés pour deux | faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []
+OK      D03 trous seuls déchirés, taille « Je ne sais pas » : jamais comptés pour deux | faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []
+INFO    D03 constat : trous seuls ovales à 30 %, taille « Je ne sais pas » | faux doublés : 0 sur 16 (0 %) ; trous manqués : 0 ; où : [] (un ovale de 30 % a la forme d'un doublé décalé de 30 % : je ne le compte pas en échec)
+OK      D02 trous ronds seuls, taille indiquée : un impact proposé par trou | 408 sur 408 (100 %) ; fautes : []
+OK      D03 trous seuls un peu ovales (10 % et 20 %), taille indiquée : jamais comptés pour deux | faux doublés : 0 sur 44 (0 %) ; trous manqués : 0 ; où : []
+OK      D03 trous seuls agrandis (15 % et 30 %), taille indiquée : jamais comptés pour deux | faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []
+OK      D03 trous seuls déchirés, taille indiquée : jamais comptés pour deux | faux doublés : 0 sur 28 (0 %) ; trous manqués : 0 ; où : []
+INFO    D03 constat : trous seuls ovales à 30 %, taille indiquée | faux doublés : 1 sur 16 (6 %) ; trous manqués : 0 ; où : [('seuls_5.6_noir', 'ovale', 1.3)] (un ovale de 30 % a la forme d'un doublé décalé de 30 % : je ne le compte pas en échec)
+
+=== Doublés : comptés pour deux ? ===
+-- taille « Je ne sais pas »
+   doublé décalé de 10 % du calibre                32 trous | comptés 0 :  0 | 1 :  32 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen nan mm, au plus nan mm
+   doublé décalé de 20 % du calibre                38 trous | comptés 0 :  0 | 1 :  38 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen nan mm, au plus nan mm
+   doublé décalé de 30 % du calibre                32 trous | comptés 0 :  0 | 1 :  23 | 2 :   9 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.67 mm, au plus 0.99 mm
+   doublé décalé de 50 % du calibre                30 trous | comptés 0 :  0 | 1 :   0 | 2 :  30 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.40 mm, au plus 0.85 mm
+   doublé décalé de 80 % du calibre                24 trous | comptés 0 :  0 | 1 :   0 | 2 :  24 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.38 mm, au plus 1.20 mm
+     5.6 mm sur le noir : 10 % : 0 sur 9 ; 20 % : 0 sur 12 ; 30 % : 4 sur 9 ; 50 % : 10 sur 10 ; 80 % : 7 sur 7
+     5.6 mm sur le clair : 10 % : 0 sur 7 ; 20 % : 0 sur 7 ; 30 % : 1 sur 7 ; 50 % : 5 sur 5 ; 80 % : 5 sur 5
+     9 mm sur le noir : 10 % : 0 sur 9 ; 20 % : 0 sur 12 ; 30 % : 3 sur 9 ; 50 % : 10 sur 10 ; 80 % : 7 sur 7
+     9 mm sur le clair : 10 % : 0 sur 7 ; 20 % : 0 sur 7 ; 30 % : 1 sur 7 ; 50 % : 5 sur 5 ; 80 % : 5 sur 5
+     vue face : 10 % : 0 sur 24 ; 20 % : 0 sur 30 ; 30 % : 8 sur 24 ; 50 % : 22 sur 22 ; 80 % : 16 sur 16
+     vue biais : 10 % : 0 sur 4 ; 20 % : 0 sur 4 ; 30 % : 0 sur 4 ; 50 % : 4 sur 4 ; 80 % : 4 sur 4
+     vue telephone : 10 % : 0 sur 4 ; 20 % : 0 sur 4 ; 30 % : 1 sur 4 ; 50 % : 4 sur 4 ; 80 % : 4 sur 4
+-- taille indiquée
+   doublé décalé de 10 % du calibre                32 trous | comptés 0 :  0 | 1 :  32 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen nan mm, au plus nan mm
+   doublé décalé de 20 % du calibre                38 trous | comptés 0 :  0 | 1 :  38 | 2 :   0 | 3 et plus :  0 | écart quand le compte est juste : moyen nan mm, au plus nan mm
+   doublé décalé de 30 % du calibre                32 trous | comptés 0 :  0 | 1 :  17 | 2 :  15 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.69 mm, au plus 2.51 mm
+   doublé décalé de 50 % du calibre                30 trous | comptés 0 :  0 | 1 :   0 | 2 :  30 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.46 mm, au plus 0.94 mm
+   doublé décalé de 80 % du calibre                24 trous | comptés 0 :  0 | 1 :   0 | 2 :  24 | 3 et plus :  0 | écart quand le compte est juste : moyen 0.48 mm, au plus 1.31 mm
+     5.6 mm sur le noir : 10 % : 0 sur 9 ; 20 % : 0 sur 12 ; 30 % : 7 sur 9 ; 50 % : 10 sur 10 ; 80 % : 7 sur 7
+     5.6 mm sur le clair : 10 % : 0 sur 7 ; 20 % : 0 sur 7 ; 30 % : 1 sur 7 ; 50 % : 5 sur 5 ; 80 % : 5 sur 5
+     9 mm sur le noir : 10 % : 0 sur 9 ; 20 % : 0 sur 12 ; 30 % : 4 sur 9 ; 50 % : 10 sur 10 ; 80 % : 7 sur 7
+     9 mm sur le clair : 10 % : 0 sur 7 ; 20 % : 0 sur 7 ; 30 % : 3 sur 7 ; 50 % : 5 sur 5 ; 80 % : 5 sur 5
+     vue face : 10 % : 0 sur 24 ; 20 % : 0 sur 30 ; 30 % : 10 sur 24 ; 50 % : 22 sur 22 ; 80 % : 16 sur 16
+     vue biais : 10 % : 0 sur 4 ; 20 % : 0 sur 4 ; 30 % : 3 sur 4 ; 50 % : 4 sur 4 ; 80 % : 4 sur 4
+     vue telephone : 10 % : 0 sur 4 ; 20 % : 0 sur 4 ; 30 % : 2 sur 4 ; 50 % : 4 sur 4 ; 80 % : 4 sur 4
+OK      D04 doublés décalés de 80 % (nettement décalés), taille « Je ne sais pas » : comptés pour deux | comptés pour deux : 24 sur 24 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.38 mm en moyenne, 1.20 mm au plus (0.21 calibre)
+OK      D04 doublés décalés de 50 % (nettement décalés), taille « Je ne sais pas » : comptés pour deux | comptés pour deux : 30 sur 30 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.40 mm en moyenne, 0.85 mm au plus (0.15 calibre)
+INFO    D04 constat : doublés décalés de 30 %, taille « Je ne sais pas » | comptés pour deux : 9 sur 32 (28 %) ; comptés pour un : 23 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.67 mm en moyenne, 0.99 mm au plus (0.13 calibre)
+INFO    D04 constat : doublés décalés de 20 %, taille « Je ne sais pas » | comptés pour deux : 0 sur 38 (0 %) ; comptés pour un : 38 ; autre compte : []
+INFO    D04 constat : doublés décalés de 10 %, taille « Je ne sais pas » | comptés pour deux : 0 sur 32 (0 %) ; comptés pour un : 32 ; autre compte : []
+OK      D05 position des deux impacts d'un doublé compté pour deux, taille « Je ne sais pas » : à moins de 0,3 calibre des vraies balles | 63 doublés ; pire cas 1.20 mm pour un calibre de 5.6 mm (doubles_5.6_clair_1_biais, décalage 80 %) ; tous marqués « à vérifier » : True
+OK      D05b les doublés comptés pour deux sont marqués « à vérifier », taille « Je ne sais pas » | 63 sur 63
+OK      D04 doublés décalés de 80 % (nettement décalés), taille indiquée : comptés pour deux | comptés pour deux : 24 sur 24 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.48 mm en moyenne, 1.31 mm au plus (0.23 calibre)
+OK      D04 doublés décalés de 50 % (nettement décalés), taille indiquée : comptés pour deux | comptés pour deux : 30 sur 30 (100 %) ; comptés pour un : 0 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.46 mm en moyenne, 0.94 mm au plus (0.16 calibre)
+INFO    D04 constat : doublés décalés de 30 %, taille indiquée | comptés pour deux : 15 sur 32 (47 %) ; comptés pour un : 17 ; autre compte : [] ; écart des deux impacts posés aux vraies balles : 0.69 mm en moyenne, 2.51 mm au plus (0.45 calibre)
+INFO    D04 constat : doublés décalés de 20 %, taille indiquée | comptés pour deux : 0 sur 38 (0 %) ; comptés pour un : 38 ; autre compte : []
+INFO    D04 constat : doublés décalés de 10 %, taille indiquée | comptés pour deux : 0 sur 32 (0 %) ; comptés pour un : 32 ; autre compte : []
+ECHEC   D05 position des deux impacts d'un doublé compté pour deux, taille indiquée : à moins de 0,3 calibre des vraies balles | 69 doublés ; pire cas 2.51 mm pour un calibre de 5.6 mm (doubles_5.6_noir_1_biais, décalage 30 %) ; tous marqués « à vérifier » : True
+OK      D05b les doublés comptés pour deux sont marqués « à vérifier », taille indiquée | 69 sur 69
+
+=== Doublés comptés pour un : sont-ils dans la liste des doublés probables ? ===
+  taille « Je ne sais pas », 10 % : 32 comptés pour un ; dans la liste : 22 ; premier de la liste : 3
+  taille « Je ne sais pas », 20 % : 38 comptés pour un ; dans la liste : 37 ; premier de la liste : 15
+  taille « Je ne sais pas », 30 % : 23 comptés pour un ; dans la liste : 23 ; premier de la liste : 23
+  taille « Je ne sais pas » : trous seuls présents dans la liste des doublés probables : 66 sur 524 ; par forme : dechire 0.35 : 2 sur 20 ; dechire 0.6 : 0 sur 8 ; grand 1.15 : 12 sur 20 ; grand 1.3 : 8 sur 8 ; ovale 1.1 : 8 sur 28 ; ovale 1.2 : 6 sur 16 ; ovale 1.3 : 16 sur 16 ; rond  : 14 sur 408
+  taille indiquée, 10 % : 32 comptés pour un ; dans la liste : 27 ; premier de la liste : 3
+  taille indiquée, 20 % : 38 comptés pour un ; dans la liste : 38 ; premier de la liste : 21
+  taille indiquée, 30 % : 17 comptés pour un ; dans la liste : 17 ; premier de la liste : 17
+  taille indiquée : trous seuls présents dans la liste des doublés probables : 69 sur 523 ; par forme : dechire 0.35 : 2 sur 20 ; dechire 0.6 : 0 sur 8 ; grand 1.15 : 12 sur 20 ; grand 1.3 : 8 sur 8 ; ovale 1.1 : 9 sur 28 ; ovale 1.2 : 6 sur 16 ; ovale 1.3 : 15 sur 15 ; rond  : 17 sur 408
+
+=== Un seul doublé sur la cible, un coup de plus annoncé : le premier trou désigné est-il le bon ? ===
+-- taille « Je ne sais pas »
+   décalage 10 %, cible leurres  : 4 photos | déjà compté pour deux : 0 | désigné en premier : 0 | raté : 4
+   décalage 10 %, cible propre   : 4 photos | déjà compté pour deux : 0 | désigné en premier : 2 | raté : 2
+   décalage 20 %, cible leurres  : 4 photos | déjà compté pour deux : 0 | désigné en premier : 4 | raté : 0
+   décalage 20 %, cible propre   : 4 photos | déjà compté pour deux : 0 | désigné en premier : 4 | raté : 0
+   décalage 30 %, cible leurres  : 4 photos | déjà compté pour deux : 1 | désigné en premier : 3 | raté : 0
+   décalage 30 %, cible propre   : 4 photos | déjà compté pour deux : 2 | désigné en premier : 2 | raté : 0
+ECHEC   D06 un doublé parmi neuf trous seuls (tous ronds), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on annonce un coup de plus | 10 sur 12 (83 %) ; ratés : [('un_double_10_5.6_noir_propre', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_propre', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]
+ECHEC   D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille « Je ne sais pas » : compté pour deux, ou désigné en premier quand on annonce un coup de plus | 8 sur 12 (67 %) ; ratés : [('un_double_10_5.6_noir_leurres', 'proposés sur le doublé : 1, rang 3, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_leurres', 'proposés sur le doublé : 1, rang None, impacts 10 pour 11 balles'), ('un_double_10_9_noir_leurres', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_9_clair_leurres', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]
+-- taille indiquée
+   décalage 10 %, cible leurres  : 4 photos | déjà compté pour deux : 0 | désigné en premier : 0 | raté : 4
+   décalage 10 %, cible propre   : 4 photos | déjà compté pour deux : 0 | désigné en premier : 2 | raté : 2
+   décalage 20 %, cible leurres  : 4 photos | déjà compté pour deux : 0 | désigné en premier : 4 | raté : 0
+   décalage 20 %, cible propre   : 4 photos | déjà compté pour deux : 0 | désigné en premier : 4 | raté : 0
+   décalage 30 %, cible leurres  : 4 photos | déjà compté pour deux : 1 | désigné en premier : 3 | raté : 0
+   décalage 30 %, cible propre   : 4 photos | déjà compté pour deux : 2 | désigné en premier : 2 | raté : 0
+ECHEC   D06 un doublé parmi neuf trous seuls (tous ronds), taille indiquée : compté pour deux, ou désigné en premier quand on annonce un coup de plus | 10 sur 12 (83 %) ; ratés : [('un_double_10_5.6_noir_propre', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_propre', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]
+ECHEC   D06 un doublé parmi neuf trous seuls (dont un ovale de 10 %, un agrandi de 15 %, un déchiré), taille indiquée : compté pour deux, ou désigné en premier quand on annonce un coup de plus | 8 sur 12 (67 %) ; ratés : [('un_double_10_5.6_noir_leurres', 'proposés sur le doublé : 1, rang 3, impacts 10 pour 11 balles'), ('un_double_10_5.6_clair_leurres', 'proposés sur le doublé : 1, rang None, impacts 10 pour 11 balles'), ('un_double_10_9_noir_leurres', 'proposés sur le doublé : 1, rang 2, impacts 10 pour 11 balles'), ('un_double_10_9_clair_leurres', 'proposés sur le doublé : 1, rang 1, impacts 10 pour 11 balles')]
+
+=== Amas de trois trous ===
+  taille « Je ne sais pas » : amas_5.6_noir, en triangle : 2 proposés pour 3 balles, rang parmi les doublés probables : 0
+  taille « Je ne sais pas » : amas_5.6_noir, en ligne : 2 proposés pour 3 balles, rang parmi les doublés probables : 1
+  taille « Je ne sais pas » : amas_9_noir, en triangle : 2 proposés pour 3 balles, rang parmi les doublés probables : 0
+  taille « Je ne sais pas » : amas_9_noir, en ligne : 2 proposés pour 3 balles, rang parmi les doublés probables : 1
+INFO    D07 constat : amas de trois trous, taille « Je ne sais pas » | trois impacts proposés : 0 sur 4 (0 %) ; [('amas_5.6_noir', 'triangle', 2, 'dans la liste des doublés probables'), ('amas_5.6_noir', 'ligne', 2, 'dans la liste des doublés probables'), ('amas_9_noir', 'triangle', 2, 'dans la liste des doublés probables'), ('amas_9_noir', 'ligne', 2, 'dans la liste des doublés probables')]
+  taille indiquée : amas_5.6_noir, en triangle : 3 proposés pour 3 balles, écart au plus 2.12 mm, rang parmi les doublés probables : None
+  taille indiquée : amas_5.6_noir, en ligne : 3 proposés pour 3 balles, écart au plus 0.98 mm, rang parmi les doublés probables : None
+  taille indiquée : amas_9_noir, en triangle : 3 proposés pour 3 balles, écart au plus 3.66 mm, rang parmi les doublés probables : None
+  taille indiquée : amas_9_noir, en ligne : 3 proposés pour 3 balles, écart au plus 1.58 mm, rang parmi les doublés probables : None
+OK      D07 amas de trois trous, taille indiquée : trois impacts proposés | 4 sur 4 (100 %) ; [('amas_5.6_noir', 'triangle', 3), ('amas_5.6_noir', 'ligne', 3), ('amas_9_noir', 'triangle', 3), ('amas_9_noir', 'ligne', 3)]
+
+=== Plusieurs doublés sur la même cible ===
+  taille « Je ne sais pas » : trois_doubles_5.6_noir (3 doublés à 50 %, 7 trous seuls) : 13 impacts pour 13 balles ; doublés comptés pour deux : 3 sur 3 ; rangs des doublés dans la liste : [None, None, None] ; trous seuls dans la liste : 0 ; candidats : 0
+  taille « Je ne sais pas » : trois_doubles_9_noir (3 doublés à 50 %, 7 trous seuls) : 13 impacts pour 13 balles ; doublés comptés pour deux : 3 sur 3 ; rangs des doublés dans la liste : [None, None, None] ; trous seuls dans la liste : 0 ; candidats : 0
+  taille « Je ne sais pas » : trois_discrets_5.6_noir (3 doublés à 20 %, 7 trous seuls) : 10 impacts pour 13 balles ; doublés comptés pour deux : 0 sur 3 ; rangs des doublés dans la liste : [0, 1, 2] ; trous seuls dans la liste : 1 ; candidats : 4
+  taille « Je ne sais pas » : trois_discrets_9_noir (3 doublés à 20 %, 7 trous seuls) : 10 impacts pour 13 balles ; doublés comptés pour deux : 0 sur 3 ; rangs des doublés dans la liste : [2, 0, 1] ; trous seuls dans la liste : 0 ; candidats : 3
+OK      D08 trois doublés à 50 % sur la même cible, taille « Je ne sais pas » : tous comptés pour deux, aucun trou seul compté pour deux | 6 sur 6
+OK      D09 trois doublés à 20 % sur la même cible, taille « Je ne sais pas » : les trois premiers trous désignés sont les trois doublés | rangs : [('trois_discrets_5.6_noir', 1, 0), ('trois_discrets_5.6_noir', 1, 1), ('trois_discrets_5.6_noir', 1, 2), ('trois_discrets_9_noir', 1, 2), ('trois_discrets_9_noir', 1, 0), ('trois_discrets_9_noir', 1, 1)]
+  taille indiquée : trois_doubles_5.6_noir (3 doublés à 50 %, 7 trous seuls) : 13 impacts pour 13 balles ; doublés comptés pour deux : 3 sur 3 ; rangs des doublés dans la liste : [None, None, None] ; trous seuls dans la liste : 0 ; candidats : 0
+  taille indiquée : trois_doubles_9_noir (3 doublés à 50 %, 7 trous seuls) : 13 impacts pour 13 balles ; doublés comptés pour deux : 3 sur 3 ; rangs des doublés dans la liste : [None, None, None] ; trous seuls dans la liste : 0 ; candidats : 0
+  taille indiquée : trois_discrets_5.6_noir (3 doublés à 20 %, 7 trous seuls) : 10 impacts pour 13 balles ; doublés comptés pour deux : 0 sur 3 ; rangs des doublés dans la liste : [0, 1, 2] ; trous seuls dans la liste : 1 ; candidats : 4
+  taille indiquée : trois_discrets_9_noir (3 doublés à 20 %, 7 trous seuls) : 10 impacts pour 13 balles ; doublés comptés pour deux : 0 sur 3 ; rangs des doublés dans la liste : [2, 0, 1] ; trous seuls dans la liste : 0 ; candidats : 3
+OK      D08 trois doublés à 50 % sur la même cible, taille indiquée : tous comptés pour deux, aucun trou seul compté pour deux | 6 sur 6
+OK      D09 trois doublés à 20 % sur la même cible, taille indiquée : les trois premiers trous désignés sont les trois doublés | rangs : [('trois_discrets_5.6_noir', 1, 0), ('trois_discrets_5.6_noir', 1, 1), ('trois_discrets_5.6_noir', 1, 2), ('trois_discrets_9_noir', 1, 2), ('trois_discrets_9_noir', 1, 0), ('trois_discrets_9_noir', 1, 1)]
+
+=== Vues : de face, de biais, cadrage téléphone (doublés du 1er tirage, taille indiquée) ===
+  vue face      : 479 trous au compte juste, écart moyen 0.19 mm, au plus 3.66 mm
+  vue biais     : 87 trous au compte juste, écart moyen 0.26 mm, au plus 2.51 mm
+  vue telephone : 30 trous au compte juste, écart moyen 0.26 mm, au plus 0.83 mm
+INFO    D10 constat : mêmes cibles vues de biais (12° et 7°) : mêmes comptes que de face ? | 8 photos ; comptes différents : [('doubles_9_noir_1_biais', 'indiquee', 'comptes par trou [1, 1, 2, 2, 2, 1, 1, 1, 1, 1] contre [1, 1, 1, 2, 2, 1, 1, 1, 1, 1] de face'), ('seuls_5.6_noir_biais', 'indiquee', 'comptes par trou [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] contre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2] de face')] ; écart au plus 2.51 mm (doubles_5.6_noir_1_biais) une fois la rotation d'ensemble retirée
+INFO    D10 constat : mêmes cibles vues au cadrage téléphone (3024 x 4032, ramenée à 1600 par l’appli) : mêmes comptes que de face ? | 4 photos ; comptes différents : aucun ; écart au plus 0.83 mm (doubles_9_noir_1_tel) une fois la rotation d'ensemble retirée
+INFO    D11 constat : rotation d'ensemble des photos de biais | 2.16° à 2.26° : à 200 mm du centre, cela déplace un impact de 7.9 mm. Le groupement et le score n'en dépendent pas ; le sens du réglage, un peu
+
+=== Un coup de plus annoncé : ce que l'écran dit du trou désigné (66 photos, deux conditions) ===
+  taille « Je ne sais pas »  | il manque vraiment une balle | bon trou     | affirmé              | 24 photos
+  taille « Je ne sais pas »  | il manque vraiment une balle | bon trou     | sans certitude       | 19 photos
+  taille « Je ne sais pas »  | il manque vraiment une balle | mauvais trou | sans certitude       |  6 photos
+  taille « Je ne sais pas »  | il ne manque aucune balle    |              | aucun trou désigné   |  6 photos
+  taille « Je ne sais pas »  | il ne manque aucune balle    | mauvais trou | sans certitude       | 11 photos
+OK      D12 P2 (défaut m7) quand il manque vraiment une balle, un trou désigné à tort n'est jamais affirmé : l'écran dit « sans certitude », taille « Je ne sais pas » | trous désignés à tort et affirmés : aucun ; le bon trou est désigné sur 43 photos sur 49, dont 24 affirmés et 19 « sans certitude » ; mauvais trou, dit « sans certitude » : 6
+INFO    D12b constat : il ne manque aucune balle et j'annonce quand même un coup de plus, taille « Je ne sais pas » | 17 photos : aucun trou désigné sur 6, un trou désigné « sans certitude » sur 11, un trou affirmé sur 0 ([] ; trous ronds agrandis de 30 % désignés : 6, dont « sans certitude » : 6)
+OK      D13 P2 (défaut m6) trou désigné hors de la vue de près : l'écran le dit et dit comment le voir, taille « Je ne sais pas » | 24 photos où le trou désigné est hors de la vue ; messages sans la mention : aucun
+  taille indiquée            | il manque vraiment une balle | bon trou     | affirmé              | 20 photos
+  taille indiquée            | il manque vraiment une balle | bon trou     | sans certitude       | 21 photos
+  taille indiquée            | il manque vraiment une balle | mauvais trou | sans certitude       |  6 photos
+  taille indiquée            | il ne manque aucune balle    |              | aucun trou désigné   |  7 photos
+  taille indiquée            | il ne manque aucune balle    | mauvais trou | affirmé              |  1 photos
+  taille indiquée            | il ne manque aucune balle    | mauvais trou | sans certitude       | 11 photos
+OK      D12 P2 (défaut m7) quand il manque vraiment une balle, un trou désigné à tort n'est jamais affirmé : l'écran dit « sans certitude », taille indiquée | trous désignés à tort et affirmés : aucun ; le bon trou est désigné sur 41 photos sur 47, dont 20 affirmés et 21 « sans certitude » ; mauvais trou, dit « sans certitude » : 6
+INFO    D12b constat : il ne manque aucune balle et j'annonce quand même un coup de plus, taille indiquée | 19 photos : aucun trou désigné sur 7, un trou désigné « sans certitude » sur 11, un trou affirmé sur 1 ([('seuls_5.6_noir', 'grand', 1.3, 'touche un trait d’anneau')] ; trous ronds agrandis de 30 % désignés : 6, dont « sans certitude » : 5)
+OK      D13 P2 (défaut m6) trou désigné hors de la vue de près : l'écran le dit et dit comment le voir, taille indiquée | 22 photos où le trou désigné est hors de la vue ; messages sans la mention : aucun
+
+=== Avant / après (premier passage -> second passage) ===
+  seuls_5.6_noir             indiquee  grand    1.3       : 1 balle(s), 2 impact(s) proposé(s) avant, 1 maintenant
+  seuls_5.6_noir_biais       indiquee  grand    1.3       : 1 balle(s), 2 impact(s) proposé(s) avant, 1 maintenant
+  seuls_5.6_noir_biais       indiquee  ovale    1.3       : 1 balle(s), 2 impact(s) proposé(s) avant, 1 maintenant
+  seuls_5.6_clair            indiquee  grand    1.3       : 1 balle(s), 2 impact(s) proposé(s) avant, 1 maintenant
+  seuls_5.6_clair_biais      indiquee  grand    1.3       : 1 balle(s), 2 impact(s) proposé(s) avant, 1 maintenant
+  taille « Je ne sais pas » : faux doublés sur trous seuls : 0 -> 0 ; doublés comptés pour deux : 10 % : 0 -> 0 ; 20 % : 0 -> 0 ; 30 % : 9 -> 9 ; 50 % : 30 -> 30 ; 80 % : 24 -> 24 ; amas de trois comptés trois : 0 -> 0 ; impacts proposés : 751 -> 751
+  taille indiquée : faux doublés sur trous seuls : 6 -> 1 ; doublés comptés pour deux : 10 % : 0 -> 0 ; 20 % : 0 -> 0 ; 30 % : 15 -> 15 ; 50 % : 30 -> 30 ; 80 % : 24 -> 24 ; amas de trois comptés trois : 4 -> 4 ; impacts proposés : 767 -> 762
+OK      D14 P2 (défaut m8) la règle du trou rond retire des faux doublés | trous seuls qui ne sont plus comptés pour deux : [('seuls_5.6_noir', 'indiquee', 'grand', 1.3), ('seuls_5.6_noir_biais', 'indiquee', 'grand', 1.3), ('seuls_5.6_noir_biais', 'indiquee', 'ovale', 1.3), ('seuls_5.6_clair', 'indiquee', 'grand', 1.3), ('seuls_5.6_clair_biais', 'indiquee', 'grand', 1.3)]
+  amas de trois, second passage : [('amas_5.6_noir', 'inconnue', 'triangle', '2 proposés', '2 à vérifier', 'rang parmi les trous désignés : 0'), ('amas_5.6_noir', 'inconnue', 'ligne', '2 proposés', '2 à vérifier', 'rang parmi les trous désignés : 1'), ('amas_5.6_noir', 'indiquee', 'triangle', '3 proposés', '3 à vérifier', 'rang parmi les trous désignés : None'), ('amas_5.6_noir', 'indiquee', 'ligne', '3 proposés', '3 à vérifier', 'rang parmi les trous désignés : None'), ('amas_9_noir', 'inconnue', 'triangle', '2 proposés', '2 à vérifier', 'rang parmi les trous désignés : 0'), ('amas_9_noir', 'inconnue', 'ligne', '2 proposés', '2 à vérifier', 'rang parmi les trous désignés : 1'), ('amas_9_noir', 'indiquee', 'triangle', '3 proposés', '3 à vérifier', 'rang parmi les trous désignés : None'), ('amas_9_noir', 'indiquee', 'ligne', '3 proposés', '3 à vérifier', 'rang parmi les trous désignés : None')]
+OK      D15 P2 la règle du trou rond ne fait perdre aucun doublé vrai ni aucune balle d'un amas | doublés ou amas moins bien comptés qu'au premier passage : aucun
+
+27 réussis, 5 échecs, 0 non faits, 14 constats / 46

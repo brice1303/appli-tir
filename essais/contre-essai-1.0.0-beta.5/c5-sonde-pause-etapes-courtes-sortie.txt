@@ -1,0 +1,30 @@
+{'n': 1, 'depuis_ma_reprise': None, 'depuis_etape': 11, 'voile': False, 'pris': True}
+{'n': 2, 'depuis_ma_reprise': 1603, 'depuis_etape': 568, 'voile': False, 'pris': True}
+{'n': 3, 'depuis_ma_reprise': 1414, 'depuis_etape': 997, 'voile': False, 'pris': False}
+{'n': 4, 'depuis_ma_reprise': 1562, 'depuis_etape': 145, 'voile': False, 'pris': True}
+{'n': 5, 'depuis_ma_reprise': 1499, 'depuis_etape': 665, 'voile': False, 'pris': True}
+{'n': 6, 'depuis_ma_reprise': 1661, 'depuis_etape': 361, 'voile': False, 'pris': True}
+{'n': 7, 'depuis_ma_reprise': 844, 'depuis_etape': 227, 'voile': False, 'pris': True}
+{'n': 8, 'depuis_ma_reprise': 834, 'depuis_etape': 1, 'voile': False, 'pris': True}
+{'n': 9, 'depuis_ma_reprise': 1505, 'depuis_etape': 520, 'voile': False, 'pris': True}
+{'n': 10, 'depuis_ma_reprise': 1432, 'depuis_etape': 997, 'voile': False, 'pris': True}
+{'n': 11, 'depuis_ma_reprise': 1747, 'depuis_etape': 761, 'voile': False, 'pris': True}
+{'n': 12, 'depuis_ma_reprise': 1714, 'depuis_etape': 496, 'voile': False, 'pris': True}
+{'n': 13, 'depuis_ma_reprise': 837, 'depuis_etape': 351, 'voile': False, 'pris': True}
+{'n': 14, 'depuis_ma_reprise': 648, 'depuis_etape': 12, 'voile': False, 'pris': True}
+{'n': 15, 'depuis_ma_reprise': 1371, 'depuis_etape': 402, 'voile': False, 'pris': True}
+{'n': 16, 'depuis_ma_reprise': 1078, 'depuis_etape': 393, 'voile': False, 'pris': True}
+{'n': 17, 'depuis_ma_reprise': 142, 'depuis_etape': 1157, 'voile': True, 'pris': False}
+{'n': 18, 'depuis_ma_reprise': 276, 'depuis_etape': 1291, 'voile': True, 'pris': False}
+{'n': 19, 'depuis_ma_reprise': 409, 'depuis_etape': 1424, 'voile': False, 'pris': True}
+{'n': 20, 'depuis_ma_reprise': 313, 'depuis_etape': 143, 'voile': True, 'pris': False}
+{'n': 21, 'depuis_ma_reprise': 445, 'depuis_etape': 276, 'voile': False, 'pris': True}
+{'n': 22, 'depuis_ma_reprise': 282, 'depuis_etape': 1180, 'voile': True, 'pris': False}
+{'n': 23, 'depuis_ma_reprise': 415, 'depuis_etape': 1313, 'voile': False, 'pris': True}
+{'n': 24, 'depuis_ma_reprise': 115, 'depuis_etape': 2046, 'voile': True, 'pris': False}
+ECHEC   C3-D5 étapes de 1 s : « Pause » touché 16 fois à des instants quelconques de l'étape, aucun bouton ne venant de changer : les 16 sont pris | pris : 15 sur 16 ; instants dans l'étape (ms) : [11, 568, 997, 145, 665, 361, 227, 1, 520, 997, 761, 496, 351, 12, 402, 393] ; voile posé au moment du toucher : 0 fois
+INFO    étapes de 1 s : « Pause » touché 100 à 330 ms après ma propre reprise (les boutons viennent de changer) : combien sont pris ? | pris : 3 sur 8 ; délais après la reprise (ms) : [142, 276, 409, 313, 445, 282, 415, 115]
+OK      sonde : console | []
+
+1 réussis, 1 échecs, 0 non faits, 1 constats / 3
+fini 0

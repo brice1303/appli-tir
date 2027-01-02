@@ -1,0 +1,79 @@
+[
+ {
+  "lot": "8",
+  "code": "C3-D4 tir simulé, 4 impacts, Entrée MAINTENUE 1 200 ms sur « Annuler » (18 appuis répétés) : un seul impact retiré",
+  "resultat": "réussi",
+  "detail": "3 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "tir simulé : Entrée frappée de nouveau ensuite (voulu) : un impact de plus retiré",
+  "resultat": "réussi",
+  "detail": "2 impacts restants",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "C3-D4 tir simulé, Entrée MAINTENUE 1 500 ms sur « Terminer » (29 appuis répétés) : une série gardée, résultat affiché, aucune feuille ouverte derrière",
+  "resultat": "réussi",
+  "detail": "1 série(s) ; écran #/serie/ ; feuille : None",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "C3-D4 résultat, Entrée MAINTENUE 1 500 ms sur « Supprimer » (29 appuis répétés) : la question est posée, la série est toujours là",
+  "resultat": "réussi",
+  "detail": "1 série(s) ; feuille : Supprimer cette série ?",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "C3-D4 accueil, Entrée MAINTENUE 1 500 ms sur « Changer de cible » (29 appuis répétés) : la liste est affichée, la cible n'a pas changé",
+  "resultat": "réussi",
+  "detail": "('#/cible', 'c50')",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "C3-D4 Matériel, Entrée MAINTENUE 1 500 ms sur « Ajouter une arme » (29 appuis répétés) : la feuille est ouverte, aucune arme enregistrée, aucun message d'erreur",
+  "resultat": "réussi",
+  "detail": "feuille : Nouvelle arme ; armes : 0 ; messages : []",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "Entrée maintenue, tir et Matériel : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "C3-D4 photo, trois ronds retirés, Entrée MAINTENUE 1 200 ms sur « Annuler » (21 appuis répétés) : un seul geste annulé",
+  "resultat": "réussi",
+  "detail": "12 → 9 → 10",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "photo, Entrée maintenue 1 000 ms sur « Un coup de plus » (14 appuis répétés) : le nombre monte à chaque répétition (voulu)",
+  "resultat": "réussi",
+  "detail": "10 → 24",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "C3-D4 photo, Entrée MAINTENUE 1 500 ms sur « Valider » (29 appuis répétés) : une série gardée, résultat affiché, aucune feuille ouverte derrière",
+  "resultat": "réussi",
+  "detail": "1 série(s) ; écran #/serie/ ; feuille : None",
+  "preuve": ""
+ },
+ {
+  "lot": "8",
+  "code": "Entrée maintenue, photo : console",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ }
+]

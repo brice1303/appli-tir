@@ -1,0 +1,79 @@
+[
+ {
+  "lot": "3",
+  "code": "tir simulé, « Tirer un coup » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/essai', 'cible': 'c50', 'impacts_tir': 2, 'titre': 'Tire quand tu veux.', 'series': 0, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "tir simulé, « Annuler » le dernier impact (3 impacts) : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "échec",
+  "detail": "un toucher : {'route': '#/essai', 'feuille': None, 'cible': 'c50', 'impacts_tir': 2, 'impacts_photo': None, 'coups': None, 'titre': 'Tire quand tu veux.', 'coche': None, 'series': 0, 'armes': 0, 'console': []} ; différences avec deux : {'deux collés': {'impacts_tir': (2, 1)}, 'deux à 150 ms': {'impacts_tir': (2, 1)}}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "tir simulé, « Terminer » (2 impacts) : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/serie/…', 'cible': 'c50', 'titre': 'Résultat', 'series': 1, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "tir simulé, « Quitter » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/essai', 'feuille': 'Quitter la série ?', 'cible': 'c50', 'impacts_tir': 2, 'titre': 'Tire quand tu veux.', 'series': 0, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "tir simulé, « Quitter » puis « Quitter sans garder » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/tir', 'cible': 'c50', 'titre': 'Tir', 'series': 0, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "tir simulé, « Quitter » puis « Garder et voir le résultat » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/serie/…', 'cible': 'c50', 'titre': 'Résultat', 'series': 1, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "résultat, « Nouvelle série » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/essai', 'cible': 'c50', 'impacts_tir': 0, 'titre': 'Tire quand tu veux.', 'series': 1, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "résultat, « Supprimer » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/serie/…', 'feuille': 'Supprimer cette série ?', 'cible': 'c50', 'titre': 'Résultat', 'series': 1, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "résultat, « Supprimer », puis « Supprimer » dans la feuille : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/progression', 'cible': 'c50', 'titre': 'Progression', 'series': 0, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "résultat, « Indiquer mon arme » : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/serie/…', 'feuille': 'Ton arme', 'cible': 'c50', 'titre': 'Résultat', 'series': 1, 'armes': 0}",
+  "preuve": ""
+ },
+ {
+  "lot": "3",
+  "code": "progression, une série de la liste : deux touchers au même endroit donnent le même état qu'un seul",
+  "resultat": "réussi",
+  "detail": "un toucher : {'route': '#/serie/…', 'cible': 'c50', 'titre': 'Résultat', 'series': 1, 'armes': 0}",
+  "preuve": ""
+ }
+]

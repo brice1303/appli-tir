@@ -1,0 +1,23 @@
+OK      C2-D2 (a) 320 × 568, épreuve 821, « Corriger les gongs » touché deux fois (collé) : les trois gongs notés reviennent cochés, rien d'autre ne change | gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 30 points »
+OK      C2-D2 (a) 320 × 568, épreuve 821, « Corriger les gongs » touché deux fois (à 150 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change | gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 30 points »
+OK      C2-D2 (a) 320 × 568, épreuve 821, « Corriger les gongs » touché deux fois (à 300 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change | gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 30 points »
+OK      C2-D2 (a) 320 × 568, épreuve 830, « Corriger les gongs » touché deux fois (collé) : les trois gongs notés reviennent cochés, rien d'autre ne change | gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points »
+OK      C2-D2 (a) 320 × 568, épreuve 830, « Corriger les gongs » touché deux fois (à 150 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change | gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points »
+OK      C2-D2 (a) 320 × 568, épreuve 830, « Corriger les gongs » touché deux fois (à 300 ms) : les trois gongs notés reviennent cochés, rien d'autre ne change | gongs cochés [0, 1, 2], bouton « Valider : 3 gongs, 15 points »
+OK      C2-D2 (b) 320 × 568, « Reprendre : noter les gongs » touché deux fois (collé) : sur le « stop », aucun gong coché, rien de validé | gongs cochés : []
+OK      C2-D2 (c) 320 × 568, « Voir le résultat » touché deux fois (collé) : résultat affiché, aucune série changée, rien de gardé ni de jeté | ['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; total 80 sur 400
+OK      C2-D2 (b) 320 × 568, « Reprendre : noter les gongs » touché deux fois (à 150 ms) : sur le « stop », aucun gong coché, rien de validé | gongs cochés : []
+OK      C2-D2 (c) 320 × 568, « Voir le résultat » touché deux fois (à 150 ms) : résultat affiché, aucune série changée, rien de gardé ni de jeté | ['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; total 80 sur 400
+OK      C2-D2 (b) 320 × 568, « Reprendre : noter les gongs » touché deux fois (à 300 ms) : sur le « stop », aucun gong coché, rien de validé | gongs cochés : []
+OK      C2-D2 (c) 320 × 568, « Voir le résultat » touché deux fois (à 300 ms) : résultat affiché, aucune série changée, rien de gardé ni de jeté | ['2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points', '2 gongs sur 10, 20 points'] ; total 80 sur 400
+OK      C2-D2 (d) 320 × 568, toucher visant « Pause » arrivé 30 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé | gongs cochés : [], validé False, arrêt armé False
+OK      C2-D2 (d) 320 × 568, toucher visant « Pause » arrivé 200 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé | gongs cochés : [], validé False, arrêt armé False
+OK      C2-D2 (d) 320 × 568, toucher visant « Arrêter » arrivé 30 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé | gongs cochés : [], validé False, arrêt armé False
+OK      C2-D2 (d) 320 × 568, toucher visant « Arrêter » arrivé 200 ms après la fin du « tirez » : aucun gong coché, rien de validé, arrêt non armé | gongs cochés : [], validé False, arrêt armé False
+OK      320 × 568, gong touché 404 ms après l'arrivée du « stop » : coché ; retouché 100 ms plus tard : décoché (voulu) | [3] puis []
+OK      320 × 568, dix gongs touchés d'affilée (un tous les 80 ms environ) : les dix sont cochés, aucun toucher perdu | cochés : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] ; bouton « Valider : 10 gongs, 100 points »
+OK      320 × 568, résultat : « plus » touché trois fois de suite (un toucher tous les 120 ms), une demi-seconde après l'affichage : trois gongs de plus, total à jour | 4 gongs sur 10, 40 points ; 160 sur 400
+OK      320 × 568, gongs et résultat : console | []
+
+20 réussis, 0 échecs, 0 non faits, 0 constats / 20
+fini 0

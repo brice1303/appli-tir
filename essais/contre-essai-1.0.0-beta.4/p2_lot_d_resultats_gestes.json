@@ -1,0 +1,289 @@
+[
+ {
+  "lot": "D",
+  "code": "D20 champ « Coups tirés sur cette cible » : étiquette, mention « facultatif », phrase d'aide, clavier de chiffres, vide au départ",
+  "resultat": "réussi",
+  "detail": "{'etiquette': 'Coups tirés sur cette cible (facultatif)', 'aide': \"Si tu l'indiques, je te dis s'il manque un impact ou s'il y en a de trop.\", 'clavier': 'numeric', 'valeur': ''}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D21 autant de coups que d'impacts : « Le compte y est »",
+  "resultat": "réussi",
+  "detail": "Le compte y est : 10 coups, 10 impacts.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D22 moins de coups que d'impacts : l'écran dit combien sont en trop et quoi faire",
+  "resultat": "réussi",
+  "detail": "Tu annonces 8 coups, je compte 10 impacts : 2 de trop. Retire les ronds qui ne sont pas des trous.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D23 un coup de plus que d'impacts : message, cercle vert sur le vrai doublé, bouton « Ajouter le doublé le plus probable »",
+  "resultat": "réussi",
+  "detail": "Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées. ; cercle à 0.04 mm du centre du vrai doublé",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D23b constat : aspect du cercle",
+  "resultat": "constat",
+  "detail": "bordure rgb(47, 210, 127), 3px, dashed, 27 px de large à l'écran",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D24 « Ajouter le doublé le plus probable » : un impact de plus, deux impacts sur le vrai doublé à moins de 0,3 calibre des vraies balles, « Le compte y est »",
+  "resultat": "réussi",
+  "detail": "11 impacts ; 2 sur le doublé, écart au plus 0.04 mm ; « Le compte y est : 11 coups, 11 impacts. » ; « 11 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 2 ronds en pointillés sont à vérifier. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D25 les deux impacts du doublé ajouté sont marqués « à vérifier »",
+  "resultat": "réussi",
+  "detail": "[('detecte', True), ('double', True)]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D26 « Annuler le dernier geste » défait le doublé : mêmes impacts qu'avant, au même endroit, le cercle et le bouton reviennent",
+  "resultat": "réussi",
+  "detail": "10 impacts, identiques : True ; « Tu annonces 11 coups, je compte 10 impacts : il en manque 1. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D27 constat : trois coups de plus annoncés sur cette cible",
+  "resultat": "constat",
+  "detail": "2 trou(x) désigné(s) possible(s) au départ ; après un doublé ajouté : « Tu annonces 13 coups, je compte 11 impacts : il en manque 2. Le trou entouré en vert est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. » ; bouton : Ajouter le doublé le plus probable",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D28 P2 : une saisie qui n'est pas un nombre de coups (lettres, 0, négatif, décimal) est signalée, avec ce qu'il faut écrire ; le champ vide ne l'est pas",
+  "resultat": "réussi",
+  "detail": "{'abc': ['Indique un nombre de coups, de 1 à 999, en chiffres.', 'true', True], '0': ['Indique un nombre de coups, de 1 à 999, en chiffres.', 'true', True], '-3': ['Indique un nombre de coups, de 1 à 999, en chiffres.', 'true', True], '1,5': ['Indique un nombre de coups, de 1 à 999, en chiffres.', 'true', True], '': [None, None, True]} ; « 12 » suivi d'une espace et « 7 » précédé d'une espace sont lus : True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D29 champ limité à trois chiffres à la frappe",
+  "resultat": "réussi",
+  "detail": "123",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D30 le message suit les retouches : un rond retiré, « il en manque 1 »",
+  "resultat": "réussi",
+  "detail": "Tu annonces 10 coups, je compte 9 impacts : il en manque 1. Le trou entouré en vert est plus grand que les autres : deux balles y sont peut-être passées.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D31 quart de tour : les impacts tournent avec l'image (x, y) -> (-y, x)",
+  "resultat": "réussi",
+  "detail": "quarts 1",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D32 « Annuler le dernier geste » défait un quart de tour seul : image et impacts reviennent",
+  "resultat": "réussi",
+  "detail": "quarts 0 ; écart d'image avec le départ : 1 niveau(x) sur 1 octets parmi 2 560 000 ; après le quart de tour : 1550187 octets",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D33 trois quarts de tour puis trois « Annuler » : retour exact au départ",
+  "resultat": "réussi",
+  "detail": "quarts 3 puis 0",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D34 après un quart de tour : le cercle vert est sur le doublé tourné, et le doublé ajouté tombe sur les vraies balles",
+  "resultat": "réussi",
+  "detail": "cercle à 0.04 mm ; doublé : 2 impacts, écart au plus 0.04 mm",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D35 quart de tour, doublé, quart de tour, puis trois « Annuler » : retour exact au départ",
+  "resultat": "réussi",
+  "detail": "après le 2e quart : écart 0.04 mm ; à la fin : quarts 0, impacts identiques True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D36 doublé ajouté, un de ses deux ronds retiré, puis deux « Annuler » : retour exact au départ",
+  "resultat": "réussi",
+  "detail": "10 impacts après le retrait ; identiques à la fin : True",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D37 console sur ces gestes",
+  "resultat": "réussi",
+  "detail": "[]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D38 série validée avec le doublé : impacts, groupement et score égaux à mon recalcul, « 11 coups annoncés, 11 impacts retenus »",
+  "resultat": "réussi",
+  "detail": "11 impacts, 164mm (mon calcul 164.0), 94sur 110 (mon calcul 94) ; « 11 coups annoncés, 11 impacts retenus. » ; origines gardées : {'detecte': 10, 'double': 1}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D39 trois_discrets_5.6_noir : trois coups de plus annoncés, les trois trous désignés tour à tour sont les trois doublés, impacts posés à moins de 0,3 calibre",
+  "resultat": "réussi",
+  "detail": "10 impacts vus pour 13 balles ; trous désignés (0 à 2 = doublés) : [0, 1, 2] ; écarts : [(0.1, 2), (0.17, 2), (0.22, 2)] ; « Le compte y est : 13 coups, 13 impacts. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D39 trois_discrets_9_noir : trois coups de plus annoncés, les trois trous désignés tour à tour sont les trois doublés, impacts posés à moins de 0,3 calibre",
+  "resultat": "réussi",
+  "detail": "10 impacts vus pour 13 balles ; trous désignés (0 à 2 = doublés) : [1, 2, 0] ; écarts : [(0.06, 2), (0.17, 2), (0.09, 2)] ; « Le compte y est : 13 coups, 13 impacts. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D40 constat : dix trous ronds seuls, onze coups annoncés (le onzième est hors du carton)",
+  "resultat": "constat",
+  "detail": "un trou rond est désigné comme doublé probable dans 2 cas sur 8 : [('ronds_5.6_clair', 'inconnue', 1), ('ronds_5.6_clair', 'indiquee', 1)] ; sinon : «  1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D41 doublé hors de la vue de près (trou sur le clair) : le cercle est visible, ou l'écran dit d'ouvrir la vue large",
+  "resultat": "réussi",
+  "detail": "doublé à (111 ; 127) mm, vue de près : ±115 mm, donc hors de la vue : True ; cercle affiché : False ; message : « Tu annonces 11 coups, je compte 10 impacts : il en manque 1. Un trou hors de cette vue (touche « Voir toute la cible » pour le voir entouré en vert) est un peu plus grand que les autres, sans certitude : regarde-le avant d'y ajouter une balle. » ; résumé : « 10 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. 7 hors de cette vue : touche « Voir toute la cible ». »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D41b constat : dans cette vue, « Ajouter le doublé le plus probable » pose un impact qu'on ne voit pas",
+  "resultat": "constat",
+  "detail": "11 impacts, 3 ronds visibles ; « 11 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 2 ronds en pointillés sont à vérifier. 8 hors de cette vue : touche « Voir toute la cible ». »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D42 en vue large, le cercle vert est affiché sur le vrai doublé",
+  "resultat": "réussi",
+  "detail": "cercle à 0.11 mm",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D43 trous de 9 mm, taille indiquée 5,6 mm (écart de 61 %) : l'écran le signale et dit quoi faire",
+  "resultat": "réussi",
+  "detail": "30 impacts proposés pour 10 trous ; « Les trous de cette photo font environ 10 mm : cela ne colle pas à la taille choisie, « .22 LR (5,6 mm) ». Vérifie la taille des trous, juste en dessous : le compte en dépend. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D44 trous de 5,6 mm, taille indiquée 9 mm (écart de 61 %) : l'écran le signale",
+  "resultat": "échec",
+  "detail": "10 impacts proposés pour 10 trous ; alerte : None",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D45 taille juste, ou « Je ne sais pas » : pas d'alerte",
+  "resultat": "réussi",
+  "detail": "9 mm sur 9 mm : (10, None) ; 5,6 sur 5,6 : (10, None) ; je ne sais pas : (10, None)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D46 le message d'alerte cite la taille telle que le tireur l'a choisie",
+  "resultat": "réussi",
+  "detail": "taille choisie « 6,5 mm » sur des trous de 9 mm : « Les trous de cette photo font environ 10 mm : cela ne colle pas à la taille choisie, « 6,5 mm ». Vérifie la taille des trous, juste en dessous : le compte en dépend. »",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D48 constat : cible de 5,6 mm (15 balles, dont 5 doublés) analysée avec la taille « 9 mm »",
+  "resultat": "constat",
+  "detail": "taille 5,6 : 13 impacts ; taille 9 : 12 impacts, alerte de taille : None ; les doublés nets (50 % et 80 %) ne sont plus comptés pour deux et rien ne le signale",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D49 P2 (défaut m11) : « 1 coup » au singulier",
+  "resultat": "réussi",
+  "detail": "Tu annonces 1 coup, je compte 0 impact : il en manque 1. Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D49b constat : tous les ronds retirés, un coup annoncé : ce que dit l'écran",
+  "resultat": "constat",
+  "detail": "« Aucun trou ne me paraît assez grand pour deux balles : touche l'endroit du trou oublié. Il est peut-être hors du carton. » ; bouton du doublé : None (au premier passage, l'écran désignait encore un trou)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D50 P2 : après un doublé ajouté, le résumé n'invite plus à changer la taille des trous (ce qui effacerait le doublé)",
+  "resultat": "réussi",
+  "detail": "11 impacts. Touche un trou oublié pour l'ajouter, un rond pour le retirer. Les 2 ronds en pointillés sont à vérifier.",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D51 P2 : sous la photo, dans l'ordre : les trois outils, le champ « Coups tirés », son message, le bouton du doublé",
+  "resultat": "réussi",
+  "detail": "du haut vers le bas : photo, voir, tourner, annuler, coups tirés, message, bouton du doublé, taille, valider : [200, 582, 582, 634, 730, 854, 1022, 1130, 1253]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D52 P2 : à 390 x 844, le champ « Coups tirés », son message et le bouton « Ajouter le doublé le plus probable » tiennent ensemble à l'écran",
+  "resultat": "réussi",
+  "detail": "de l'étiquette du champ au bas du bouton : 376 px pour 777 px visibles (écran de 844 px moins la barre d'onglets de 67 px)",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D52b constat : la photo entière et le bouton du doublé",
+  "resultat": "constat",
+  "detail": "du haut de la photo au bas du bouton : 878 px pour 777 px visibles ; du bas de la photo au bas du bouton : 520 px (573 px au premier passage). Le cercle vert et le bouton sont ensemble à l'écran si le trou désigné est à moins de 257 px du bas de la photo, haute de 358 px",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D56 P2 : libellés courts des outils, nom complet pour les lecteurs d'écran",
+  "resultat": "réussi",
+  "detail": "[['Voir toute la cible', None], ['Tourner', \"Tourner la photo d'un quart de tour\"], ['Annuler', 'Annuler le dernier geste']] ; hauts et bas des trois outils : [[582, 626], [582, 626], [634, 678]]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D53 constat P2 : cible à deux amas de trois (triangle, ligne) et quatre trous seuls, taille « Je ne sais pas », dix coups annoncés",
+  "resultat": "constat",
+  "detail": "{'amas_5.6_noir': {'depart': 8, 'balles': 10, 'doubles_ajoutes': ['sans certitude', 'sans certitude'], 'fin': 10, 'message': 'Le compte y est : 10 coups, 10 impacts.', 'avec_taille': 10}, 'amas_9_noir': {'depart': 8, 'balles': 10, 'doubles_ajoutes': ['sans certitude', 'affirmé'], 'fin': 10, 'message': 'Le compte y est : 10 coups, 10 impacts.', 'avec_taille': 10}}",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D54 P2 : sur ces cibles, le doublé proposé puis la taille indiquée mènent au bon compte",
+  "resultat": "réussi",
+  "detail": "avec la taille indiquée : [('amas_5.6_noir', 10, 10), ('amas_9_noir', 10, 10)] ; sans la taille, après tous les doublés proposés : [('amas_5.6_noir', 10, 10), ('amas_9_noir', 10, 10)]",
+  "preuve": ""
+ },
+ {
+  "lot": "D",
+  "code": "D47 console et requêtes hors de l'appli sur tout le script",
+  "resultat": "réussi",
+  "detail": "[] []",
+  "preuve": ""
+ }
+]

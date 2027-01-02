@@ -1,0 +1,8 @@
+OK      B20 clavier : accueil > Analyser une photo > choisir un fichier | « Analyser une photo » atteint en 3 Tab, « Choisir » en 1 Tab ; sélecteur de fichier ouvert par Entrée
+OK      B21 clavier : retirer un impact (Entrée sur un rond) puis annuler | rond atteint en 1 Tab ({'contour': 'solid 3px', 'nom': 'Impact 2. Entrée pour le retirer.', 'w': 12}) ; Entrée : 13 → 12 ; le focus passe sur « btn-photo-annuler » ; Entrée : 12 → 13
+OK      B22 clavier : Espace sur un rond le retire aussi | 12 impacts
+ECHEC   B23 clavier : ajouter un impact | la photo n'est pas atteignable au clavier (tabindex toile -1, zone -1) et aucune touche n'ajoute d'impact : AJOUTER un impact est impossible au clavier seul. Retirer, annuler, changer de vue, changer la taille, valider : possibles.
+OK      B24 clavier : vue large, taille des trous, valider | vue large : True ; taille choisie aux flèches : 4.5 mm ; résultat atteint : True
+OK      B25 console (clavier) | []
+
+5 réussis, 1 échecs, 0 non faits, 0 constats / 6
